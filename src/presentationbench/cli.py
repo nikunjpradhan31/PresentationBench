@@ -1,0 +1,270 @@
+"""Command-line interface (spec section 12).
+
+Subcommands are implemented incrementally; commands not yet wired raise a clear
+error rather than producing fabricated output.
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+
+from . import __version__
+from .config import build_client
+
+
+def _cmd_models_probe(args: argparse.Namespace) -> int:
+    """Verify the configured model endpoints are reachable."""
+    print("Probing model endpoints ...")
+    text_client = build_client("verification", cache_dir=args.cache_dir)
+    text = text_client.complete_text(
+        [{"role": "user", "content": "Reply with exactly: ok"}], max_tokens=1000
+    )
+    print(f"  text model {text_client.model}: {text!r}")
+    return 0 if text.strip() else 1
+
+
+def _cmd_datasets_inspect(args: argparse.Namespace) -> int:
+    """Inspect an upstream dataset manifest."""
+    from collections import Counter
+    from pathlib import Path
+
+    source = args.source
+    if source == "deckbench":
+        path = (
+            Path(__file__).resolve().parents[2]
+            / "third_party/deckbench/data/paper_slide_urls.json"
+        )
+        data = json.loads(path.read_text())
+        confs = Counter(v["conference"] for v in data.values())
+        years = Counter(v["year"] for v in data.values())
+        print(f"deckbench manifest: {len(data)} entries at {path}")
+        print(f"  conferences: {dict(confs)}")
+        print(f"  years: {dict(years)}")
+        return 0
+    print(f"unknown source: {source}")
+    return 1
+
+
+def _cmd_datasets_prepare(args: argparse.Namespace) -> int:
+    """Build a curated manifest JSONL from an upstream source."""
+    from .datasets.manifest import (
+        iter_deckbench_records,
+        save_manifest,
+    )
+
+    manifest_path = args.manifest or "data/manifests/papers.jsonl"
+    records = list(iter_deckbench_records())
+    save_manifest(records, manifest_path)
+    print(f"wrote {len(records)} records to {manifest_path}")
+    return 0
+
+
+def _cmd_parse(args: argparse.Namespace) -> int:
+    from .pipeline import run_parse
+
+    manifest = args.manifest or "data/manifests/papers.jsonl"
+    client = None
+    if args.transcribe:
+        from .config import build_client
+
+        client = build_client("visual")
+    summary = run_parse(manifest, transcribe=args.transcribe, client=client)
+    print(json.dumps(summary, indent=2))
+    return 0
+
+
+def _cmd_reference(args: argparse.Namespace) -> int:
+    from pathlib import Path
+
+    from .annotation.reference import build_candidate_reference
+    from .annotation.review import (
+        export_review_markdown,
+        freeze_reference,
+        load_reference,
+        validate_reference,
+    )
+    from .config import PROJECT_ROOT, build_client
+    from .datasets.manifest import load_manifest
+    from .parsing.paper import load_parsed_paper
+
+    paper_id = args.paper
+    manifest = load_manifest(args.manifest or PROJECT_ROOT / "data/manifests/papers.jsonl")
+    paper_rec = next((p for p in manifest if p.paper_id == paper_id), None)
+    if paper_rec is None:
+        print(f"paper {paper_id} not found in manifest", file=sys.stderr)
+        return 1
+
+    parsed_path = PROJECT_ROOT / "data/parsed/papers" / f"{paper_id}.json"
+    if not parsed_path.exists():
+        print(f"parsed paper missing at {parsed_path}; run 'parse' first", file=sys.stderr)
+        return 1
+    parsed = load_parsed_paper(parsed_path)
+
+    candidate_path = PROJECT_ROOT / "data/candidate_references" / f"{paper_id}.json"
+    gold_path = PROJECT_ROOT / "data/references" / f"{paper_id}.json"
+
+    if args.action == "build":
+        client = build_client("reference_extraction")
+        ref = build_candidate_reference(paper_id, parsed, client, paper_rec.source_sha256 or "")
+        candidate_path.parent.mkdir(parents=True, exist_ok=True)
+        candidate_path.write_text(ref.model_dump_json(indent=2))
+        print(f"wrote candidate reference to {candidate_path}")
+        print(f"  claims={len(ref.claims)} evidence={len(ref.evidence)} questions={len(ref.questions)}")
+        return 0
+
+    if args.action == "export-review":
+        ref = load_reference(candidate_path)
+        review_path = PROJECT_ROOT / "data/candidate_references" / f"{paper_id}.review.md"
+        export_review_markdown(ref, review_path)
+        print(f"wrote review worksheet to {review_path}")
+        return 0
+
+    if args.action == "validate":
+        ref = load_reference(candidate_path)
+        issues = validate_reference(ref)
+        if issues:
+            for i in issues:
+                print(f"ISSUE: {i}")
+            return 1
+        print("reference valid")
+        return 0
+
+    if args.action == "freeze":
+        from datetime import date
+
+        ref = load_reference(candidate_path)
+        ref = freeze_reference(
+            ref,
+            reviewer_id=args.reviewer,
+            review_date=date.today().isoformat(),
+            out_path=gold_path,
+        )
+        print(f"froze verified reference to {gold_path} (hash={ref.content_hash[:12]})")
+        return 0
+
+    print(f"unknown action {args.action}", file=sys.stderr)
+    return 2
+
+
+def _cmd_evaluate(args: argparse.Namespace) -> int:
+    from pathlib import Path
+
+    from .config import PROJECT_ROOT, build_client, get_profile
+    from .evaluation.evaluate import evaluate_deck
+    from .parsing.deck import load_slides
+    from .parsing.paper import load_parsed_paper
+    from .reporting import write_report
+
+    paper_id = args.paper
+    deck_id = args.deck
+    profile_id = args.profile
+
+    if args.reference_mode == "verified":
+        ref_path = PROJECT_ROOT / "data/references" / f"{paper_id}.json"
+    else:
+        ref_path = PROJECT_ROOT / "data/candidate_references" / f"{paper_id}.json"
+    if not ref_path.exists():
+        print(f"reference missing at {ref_path}", file=sys.stderr)
+        return 1
+    from .schemas import Reference
+
+    reference = Reference.model_validate_json(ref_path.read_text())
+
+    deck_path = PROJECT_ROOT / "data/parsed/decks" / f"{deck_id}.json"
+    if not deck_path.exists():
+        print(f"parsed deck missing at {deck_path}; run 'parse' first", file=sys.stderr)
+        return 1
+    slides = load_slides(deck_path)
+
+    parsed_paper = load_parsed_paper(
+        PROJECT_ROOT / "data/parsed/papers" / f"{paper_id}.json"
+    )
+    paper_text = "\n\n".join(parsed_paper.pages)
+
+    max_slides = get_profile(profile_id)["max_slides"]
+    client = build_client("verification")
+
+    result = evaluate_deck(
+        reference,
+        slides,
+        profile_id,
+        paper_text,
+        client,
+        deck_id=deck_id,
+        max_slides=max_slides,
+    )
+
+    out = write_report(result, PROJECT_ROOT / "results")
+    print(f"wrote report to {out}")
+    print(f"  IWCC={result['scorecard']['iwcc']:.3f} EG={result['scorecard']['eg']:.3f} "
+          f"SF={result['scorecard']['sf']:.3f}")
+    return 0
+
+
+def _not_implemented(name: str):
+    def _run(args: argparse.Namespace) -> int:
+        print(f"command '{name}' is not implemented yet", file=sys.stderr)
+        return 2
+
+    return _run
+
+
+def build_parser() -> argparse.ArgumentParser:
+    parser = argparse.ArgumentParser(prog="presentationbench")
+    parser.add_argument("--version", action="version", version=__version__)
+    sub = parser.add_subparsers(dest="command", required=True)
+
+    p_models = sub.add_parser("models", help="model endpoint utilities")
+    p_models.add_argument("action", choices=["probe"])
+    p_models.add_argument("--cache-dir", default=None)
+    p_models.set_defaults(func=_cmd_models_probe)
+
+    def _cmd_datasets(args: argparse.Namespace) -> int:
+        if args.action == "inspect":
+            return _cmd_datasets_inspect(args)
+        return _cmd_datasets_prepare(args)
+
+    p_ds = sub.add_parser("datasets", help="dataset utilities")
+    p_ds.add_argument("action", choices=["inspect", "prepare"])
+    p_ds.add_argument("--source", default="deckbench")
+    p_ds.add_argument("--manifest", default=None)
+    p_ds.set_defaults(func=_cmd_datasets)
+
+    p_parse = sub.add_parser("parse", help="normalize papers/decks to canonical PDF + slide content")
+    p_parse.add_argument("--manifest", default=None)
+    p_parse.add_argument("--transcribe", action="store_true", help="VLM-transcribe raster-only slides")
+    p_parse.set_defaults(func=_cmd_parse)
+
+    p_ref = sub.add_parser("reference", help="build/validate/freeze scientific reference models")
+    p_ref.add_argument("action", choices=["build", "export-review", "validate", "freeze"])
+    p_ref.add_argument("--paper", required=True)
+    p_ref.add_argument("--manifest", default=None)
+    p_ref.add_argument("--reviewer", default="reviewer")
+    p_ref.set_defaults(func=_cmd_reference)
+
+    p_eval = sub.add_parser("evaluate", help="evaluate a single deck")
+    p_eval.add_argument("--paper", required=True)
+    p_eval.add_argument("--deck", required=True)
+    p_eval.add_argument("--profile", required=True)
+    p_eval.add_argument("--reference-mode", choices=["verified", "automatic"], default="verified")
+    p_eval.set_defaults(func=_cmd_evaluate)
+
+    # Remaining commands (spec 12) are registered as placeholders until wired up.
+    for cmd in ("generate", "evaluate-batch", "evaluate-new", "baseline", "analyze"):
+        p = sub.add_parser(cmd)
+        p.add_argument("_args", nargs=argparse.REMAINDER)
+        p.set_defaults(func=_not_implemented(cmd))
+
+    return parser
+
+
+def main(argv: list[str] | None = None) -> int:
+    parser = build_parser()
+    args = parser.parse_args(argv)
+    return args.func(args)
+
+
+if __name__ == "__main__":
+    raise SystemExit(main())

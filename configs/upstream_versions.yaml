@@ -1,0 +1,94 @@
+# Pinned upstream resources used by PresentationBench.
+# Recorded on 2026-11-27 during M0 reuse audit.
+# All repos are shallow-cloned under third_party/ (gitignored); the commit hashes
+# below are the source of truth for reproducibility.
+
+retrieval_date: "2026-11-27"
+
+pptagent:
+  name: PPTAgent
+  url: https://github.com/icip-cas/PPTAgent
+  tag: v0.2.0
+  commit: d53296bc0ddd73e81d51c523d20dd711c7f233f3
+  commit_date: "2025-10-11"
+  license: MIT
+  python_requirement: ">=3.11"
+  notes: >
+    EMNLP 2025 runtime (paper arXiv:2501.03936). Generation entrypoint in
+    pptagent/pptgen.py; PPTEval (Content/Design/Coherence) in pptagent/ppteval.py
+    with prompts under pptagent/prompts/ppteval/. Depends on numpy<2.0.0 and
+    openai>=1.107.3 (OpenAI-compatible). The current repo main branch is
+    DeepPresenter (ACL 2026) and is intentionally not used here.
+  reusable:
+    - pptagent/pptagent/ppteval.py        # PPTEval judge (reuse)
+    - pptagent/pptagent/pptgen.py         # generation adapter
+    - pptagent/pptagent/prompts/ppteval/  # PPTEval prompts
+
+presentbench:
+  name: PresentBench
+  url: https://github.com/PresentBench/PresentBench
+  commit: e70ff01da962274e1e3cc03f77ec435ad66c5eb6
+  commit_date: "2026-07-29"
+  license: Apache-2.0
+  python_requirement: "3.11 (per README)"
+  notes: >
+    Fine-grained rubric/checklist judge. Entrypoint judge.py
+    (--api_type gemini|openai --model ... --slides ... --material ...
+    --judge_prompt ...). Dataset on HF PresentBench/PresentBench (238 instances,
+    ~54 checklist items each). Uses google-genai and an OpenAI-compatible API.
+    NotebookLM demo deck available on the project page.
+  reusable:
+    - judge.py
+    - scoring.py
+    - utils/pdf_to_images.py
+    - utils/pptx_to_pdf.py
+
+deckbench:
+  name: DeckBench
+  url: https://github.com/morgan-heisler/DeckBench
+  commit: 47393cf4cb8590215ec2276b9603af05e90015f4
+  commit_date: "2026-05-22"
+  license: MIT (code); dataset metadata research-only
+  python_requirement: "3.10+ (heavy deps: torch, sentence-transformers)"
+  notes: >
+    Paper-to-slide generation/editing benchmark. data/paper_slide_urls.json maps
+    294 paper ids (ECCV 22, ICLR 107, CVPR 107, ICML 58) to paper_url and
+    author slides_url. Reference-based metrics under metrics/ (deck_metrics.py,
+    slide_metrics.py, evaluator.py) using all-MiniLM-L6-v2, clip-vit-base-patch32
+    and gpt2 embeddings. Bulk generated decks: HF mheisler/DeckBench
+    deck_list_all.zip (~1.2 GB), containing generated HTML decks and/or rendered
+    slide images (verified during M0).
+  dataset:
+    manifest: data/paper_slide_urls.json
+    bulk_archive: https://huggingface.co/datasets/mheisler/DeckBench/resolve/main/deck_list_all.zip
+    bulk_archive_bytes: 1202846510
+    archive_inspection: pending  # see docs/upstream_integrations.md after download
+  reusable:
+    - metrics/deck_metrics.py
+    - metrics/slide_metrics.py
+    - metrics/evaluator.py
+    - generation_evaluation.py
+
+paper2video:
+  name: Paper2Video (PresentQuiz)
+  url: https://github.com/showlab/Paper2Video
+  commit: 47beb503e24218f8f8b3075f5d2bed7844d199b4
+  commit_date: "2026-03-05"
+  license: MIT
+  python_requirement: "3.10 (heavy deps: camel, docling, marker, torch)"
+  notes: >
+    PresentQuiz comprehension evaluation lives under src/evaluation/PresentQuiz/
+    (create_paper_questions.py + PresentQuiz.py). Heavy dependency footprint
+    (camel, docling, marker, pytesseract, torch, pytorch_fid). Plan: implement a
+    thin slide-QA adaptation instead of importing this runtime; label as
+    "PresentQuiz-adapted".
+  reusable:
+    - src/evaluation/PresentQuiz/create_paper_questions.py  # protocol reference only
+
+# Model endpoints (credentials in .env, not versioned)
+models:
+  ollama_cloud_base_url: https://ollama.com/v1
+  text_model: deepseek-v4-pro:0813
+  vlm_model: deepseek-v4.1-flash     # multimodal (text+image)
+  vlm_fallback: null                  # qwen3.8-flash-next not available on gateway
+  local_embedding_model: qwen3-embedding:4b   # via local ollama http://localhost:11434

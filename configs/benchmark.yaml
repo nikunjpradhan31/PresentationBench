@@ -1,0 +1,22 @@
+# Benchmark-wide configuration. Override before freezing the benchmark.
+
+benchmark:
+  schema_version: "1.0"
+  render_dpi: 160
+  # Heuristic content-task page budgets (spec section 2). Configurable.
+  max_content_task_pages:
+    10min: 10
+    30min: 25
+  # Reference target size (spec 7), not a hard limit.
+  target_units_per_paper: [12, 20]
+  target_questions_per_paper: [8, 12]
+  # Slide budget for full-deck verifier before falling back to retrieval.
+  full_context_max_slides: 25
+
+evaluation:
+  # P0 metric weights: importance weights 3/2/1/0 are defined per-claim in the
+  # reference; these are global switches.
+  importance_weight: 3   # weight of "essential" claims in IWCC
+  gated_evidence: true   # strict gated EG (spec 8.2 refinement)
+  depth_scale: 4         # depth levels 0..4 (spec 7.3)
+  required_depth_only_for_required_claims: true

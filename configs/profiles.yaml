@@ -1,0 +1,75 @@
+# Audience-duration profiles. Shared public task profiles used by both the
+# generator and the evaluator. Exact gold annotations are never part of this file.
+#
+# Slide maxima are heuristic design constraints (spec section 2), not empirically
+# validated conversion factors. Override in benchmark.yaml before freezing.
+
+profiles:
+  UG10:
+    audience_id: undergraduate_cs
+    audience_label: "Undergraduate CS student"
+    prior_knowledge:
+      - programming
+      - data_structures
+      - introductory_CS_concepts
+    learning_objectives:
+      - understand_the_problem_and_motivation
+      - grasp_the_central_contribution_at_a_conceptual_level
+      - understand_the_main_result_and_its_significance
+    nominal_duration_minutes: 10
+    max_slides: 10
+    required_prerequisites: []
+
+  UG30:
+    audience_id: undergraduate_cs
+    audience_label: "Undergraduate CS student"
+    prior_knowledge:
+      - programming
+      - data_structures
+      - introductory_CS_concepts
+    learning_objectives:
+      - understand_the_problem_and_motivation
+      - grasp_the_central_contribution_at_a_conceptual_level
+      - understand_the_main_result_and_its_significance
+      - understand_mechanism_and_relevant_context
+    nominal_duration_minutes: 30
+    max_slides: 25
+    required_prerequisites: []
+
+  RES10:
+    audience_id: domain_researcher
+    audience_label: "Domain researcher"
+    prior_knowledge:
+      - field_specific_background
+      - field_terminology
+    learning_objectives:
+      - understand_technical_novelty
+      - understand_mechanism_and_methodological_validity
+      - interpret_primary_results_with_conditions
+    nominal_duration_minutes: 10
+    max_slides: 10
+    required_prerequisites: []
+
+  RES30:
+    audience_id: domain_researcher
+    audience_label: "Domain researcher"
+    prior_knowledge:
+      - field_specific_background
+      - field_terminology
+    learning_objectives:
+      - understand_technical_novelty
+      - understand_mechanism_and_methodological_validity
+      - interpret_primary_results_with_conditions
+      - understand_limitations_and_implications
+    nominal_duration_minutes: 30
+    max_slides: 25
+    required_prerequisites: []
+
+# Contrasts used in the controlled experiment (spec section 4).
+contrasts:
+  audience:
+    - [UG10, RES10]
+    - [UG30, RES30]
+  budget:
+    - [UG10, UG30]
+    - [RES10, RES30]
