@@ -65,11 +65,45 @@ profiles:
     max_slides: 25
     required_prerequisites: []
 
+  GRAD10:
+    audience_id: graduate_phd
+    audience_label: "Graduate & PhD student"
+    prior_knowledge:
+      - programming
+      - algorithms_and_data_structures
+      - graduate_core_concepts
+    learning_objectives:
+      - understand_technical_novelty
+      - understand_mechanism_and_methodological_validity
+      - interpret_primary_results_with_conditions
+    nominal_duration_minutes: 10
+    max_slides: 10
+    required_prerequisites: []
+
+  GRAD30:
+    audience_id: graduate_phd
+    audience_label: "Graduate & PhD student"
+    prior_knowledge:
+      - programming
+      - algorithms_and_data_structures
+      - graduate_core_concepts
+    learning_objectives:
+      - understand_technical_novelty
+      - understand_mechanism_and_methodological_validity
+      - interpret_primary_results_with_conditions
+      - understand_limitations_and_implications
+    nominal_duration_minutes: 30
+    max_slides: 25
+    required_prerequisites: []
+
 # Contrasts used in the controlled experiment (spec section 4).
 contrasts:
   audience:
-    - [UG10, RES10]
-    - [UG30, RES30]
+    - [UG10, GRAD10]
+    - [GRAD10, RES10]
+    - [UG30, GRAD30]
+    - [GRAD30, RES30]
   budget:
     - [UG10, UG30]
+    - [GRAD10, GRAD30]
     - [RES10, RES30]

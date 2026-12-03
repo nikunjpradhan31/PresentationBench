@@ -14,9 +14,9 @@ from .aggregate import build_scorecard
 from .judges import (
     extract_assertions,
     format_deck,
-    judge_claim_coverage,
-    judge_evidence,
-    verify_assertions,
+    judge_claims_batch,
+    judge_evidence_batch,
+    verify_assertions_batch,
 )
 
 
@@ -33,39 +33,33 @@ def evaluate_deck(
     deck_text = format_deck(slides)
     paper_id = reference.paper_id
 
-    claim_judgments = []
-    for claim in reference.claims:
-        pr = claim.profiles.get(profile_id)
-        if not pr or not pr.required or pr.weight <= 0:
-            continue
-        claim_judgments.append(
-            judge_claim_coverage(
-                client,
-                paper_id=paper_id,
-                deck_id=deck_id,
-                profile_id=profile_id,
-                claim=claim,
-                deck_text=deck_text,
-            )
-        )
+    req_claims = [
+        c for c in reference.claims
+        if (pr := c.profiles.get(profile_id)) and pr.required and pr.weight > 0
+    ]
+    claim_judgments = judge_claims_batch(
+        client,
+        paper_id=paper_id,
+        deck_id=deck_id,
+        profile_id=profile_id,
+        claims=req_claims,
+        deck_text=deck_text,
+    )
 
-    evidence_judgments = []
-    for claim in reference.claims:
-        pr = claim.profiles.get(profile_id)
-        if not pr or not pr.required or not pr.evidence_required:
-            continue
-        evidence_judgments.append(
-            judge_evidence(
-                client,
-                paper_id=paper_id,
-                deck_id=deck_id,
-                claim=claim,
-                deck_text=deck_text,
-            )
-        )
+    ev_claims = [
+        c for c in req_claims
+        if c.profiles[profile_id].evidence_required
+    ]
+    evidence_judgments = judge_evidence_batch(
+        client,
+        paper_id=paper_id,
+        deck_id=deck_id,
+        claims=ev_claims,
+        deck_text=deck_text,
+    )
 
     assertions = extract_assertions(client, deck_id=deck_id, deck_text=deck_text)
-    assertion_verifications = verify_assertions(
+    assertion_verifications = verify_assertions_batch(
         client,
         paper_id=paper_id,
         deck_id=deck_id,

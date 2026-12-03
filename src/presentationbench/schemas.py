@@ -19,7 +19,7 @@ SCHEMA_VERSION = "1.0"
 # Profile IDs used throughout the project. Kept configurable in spirit; the
 # reference schema does not hard-restrict keys so new profiles can be added,
 # but the canonical four are declared here.
-CANONICAL_PROFILE_IDS = ("UG10", "UG30", "RES10", "RES30")
+CANONICAL_PROFILE_IDS = ("UG10", "UG30", "GRAD10", "GRAD30", "RES10", "RES30")
 
 
 # ---------------------------------------------------------------------------

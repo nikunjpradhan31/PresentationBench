@@ -49,31 +49,40 @@ def build_scorecard(
 
     # Map claim_id -> weight and judgment
     jmap = {j.claim_id: j for j in claim_judgments}
-    weights = [c.profiles[profile_id].weight for c in claims]
-    coverage_scores = [
-        jmap[c.claim_id].coverage_score
-        if c.claim_id in jmap and jmap[c.claim_id].status == "ok"
-        else 0.0
-        for c in claims
-    ]
+    n_unknown_claims = 0
+    weights = []
+    coverage_scores = []
+    for c in claims:
+        j = jmap.get(c.claim_id)
+        if j is None or j.status != "ok":
+            n_unknown_claims += 1
+            continue
+        weights.append(c.profiles[profile_id].weight)
+        coverage_scores.append(j.coverage_score)
 
-    iwcc = importance_weighted_claim_coverage(weights, coverage_scores)
+    iwcc = importance_weighted_claim_coverage(weights, coverage_scores) if weights else float("nan")
     essential_recall = essential_claim_recall(weights, coverage_scores)
     unweighted = unweighted_required_coverage(coverage_scores)
 
     # Evidence grounding
     ev_claims = [c for c in claims if c.profiles[profile_id].evidence_required]
     emap = {e.claim_id: e for e in evidence_judgments}
-    ev_weights = [c.profiles[profile_id].weight for c in ev_claims]
-    ev_scores = [
-        emap[c.claim_id].evidence_score if c.claim_id in emap else 0.0
-        for c in ev_claims
-    ]
-    eg = evidence_grounding(ev_weights, ev_scores)
+    n_unknown_evidence = 0
+    ev_weights = []
+    ev_scores = []
+    for c in ev_claims:
+        e = emap.get(c.claim_id)
+        if e is None or e.status != "ok":
+            n_unknown_evidence += 1
+            continue
+        ev_weights.append(c.profiles[profile_id].weight)
+        ev_scores.append(e.evidence_score)
+    eg = evidence_grounding(ev_weights, ev_scores) if ev_weights else float("nan")
 
     # Faithfulness
     verdicts = [a.verdict for a in assertion_verifications if a.status == "ok"]
     sf = scientific_faithfulness(verdicts)
+    n_unknown_assertions = sum(1 for a in assertion_verifications if a.status != "ok")
     critical_errors = [a for a in assertion_verifications if a.critical_error]
 
     # Depth fit (eligible = accurately communicated required claims)
@@ -115,4 +124,7 @@ def build_scorecard(
         "required_claim_count": len(claims),
         "evidence_claim_count": len(ev_claims),
         "assertion_count": len(verdicts),
+        "claim_unknown_count": n_unknown_claims,
+        "evidence_unknown_count": n_unknown_evidence,
+        "assertion_unknown_count": n_unknown_assertions,
     }

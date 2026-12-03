@@ -352,3 +352,414 @@ def judge_evidence(
         rationale=out.rationale,
         status="ok",
     )
+
+
+# ---------------------------------------------------------------------------
+# Batched judges (one call per judgment type per deck)
+# ---------------------------------------------------------------------------
+
+def _int_list(v):
+    if isinstance(v, list):
+        out = []
+        for x in v:
+            if isinstance(x, int):
+                out.append(x)
+            elif isinstance(x, str):
+                digits = "".join(ch for ch in x if ch.isdigit())
+                if digits:
+                    out.append(int(digits))
+        return out
+    if isinstance(v, (int, str)):
+        digits = "".join(ch for ch in str(v) if ch.isdigit())
+        return [int(digits)] if digits else []
+    return []
+
+
+def _bool_or_false(v):
+    if v is None:
+        return False
+    return bool(v)
+
+
+def _coerce_verdict(v, kind="faithfulness"):
+    """Map numeric score-like values onto verdict enums; otherwise normalize strings."""
+    if isinstance(v, (int, float)):
+        x = float(v)
+        mapping = {1.0: "supported", 0.5: "partial", 0.0: "unsupported"} if kind == "faithfulness" else None
+    else:
+        sv = str(v).strip().lower().replace(" ", "_").replace("-", "_")
+        mapping = {
+            "supported": "supported",
+            "support": "supported",
+            "partial": "partial",
+            "partially_supported": "partial",
+            "contradicted": "contradicted",
+            "contradiction": "contradicted",
+            "unsupported": "unsupported",
+            "external_context": "external_context",
+            "unknown": "unknown",
+        }
+        return mapping.get(sv, "unknown")
+    if kind == "faithfulness":
+        for k in (1.0, 0.5, 0.0):
+            if abs(x - k) < 1e-6:
+                return mapping[k]
+        return "unknown"
+    return "unknown"
+
+
+_VERDICT_MAP = {
+    "complete": "complete",
+    "complete.": "complete",
+    "partial": "partial",
+    "missing": "missing",
+    "misrepresented": "misrepresented",
+    "misrepresented": "misrepresented",
+    "unknown": "unknown",
+    "full": "complete",
+}
+
+
+class BatchClaimJudgmentLLM(BaseModel):
+    model_config = {"extra": "ignore"}
+    claim_id: str
+    verdict: CoverageVerdict
+    coverage_score: float = 0.0
+
+    @field_validator("verdict", mode="before")
+    @classmethod
+    def _coerce_cverdict(cls, v):
+        if isinstance(v, str):
+            sv = v.strip().lower().replace(" ", "_").replace("-", "_")
+            mapping = {
+                "complete": "complete",
+                "full": "complete",
+                "partial": "partial",
+                "absent": "missing",
+                "missing": "missing",
+                "misrepresented": "misrepresented",
+                "misrepresented": "misrepresented",
+                "false": "misrepresented",
+                "incorrect": "misrepresented",
+                "unknown": "unknown",
+            }
+            return mapping.get(sv, "unknown")
+        return v
+    observed_depth: int = 0
+    slide_ids: list[int] = Field(default_factory=list)
+    rationale: str = ""
+    missing_elements: list[str] = Field(default_factory=list)
+    critical_error: bool = False
+
+    @field_validator("coverage_score", mode="before")
+    @classmethod
+    def _clamp(cls, v):
+        try:
+            return max(0.0, min(1.0, float(v)))
+        except Exception:
+            return 0.0
+
+    @field_validator("observed_depth", mode="before")
+    @classmethod
+    def _clamp_depth(cls, v):
+        try:
+            return max(0, min(4, int(float(v))))
+        except Exception:
+            return 0
+
+    @field_validator("slide_ids", mode="before")
+    @classmethod
+    def _coerce_slides(cls, v):
+        return _int_list(v)
+
+    @field_validator("critical_error", mode="before")
+    @classmethod
+    def _coerce_crit(cls, v):
+        return _bool_or_false(v)
+
+
+class BatchClaimJudgmentsLLM(BaseModel):
+    model_config = {"extra": "ignore"}
+    judgments: list[BatchClaimJudgmentLLM]
+
+
+class BatchEvidenceJudgmentLLM(BaseModel):
+    model_config = {"extra": "ignore"}
+    claim_id: str
+    presence: float = 0.0
+    relevance: float = 0.0
+    accuracy: float = 0.0
+    interpretation: float = 0.0
+    slide_ids: list[int] = Field(default_factory=list)
+    rationale: str = ""
+
+    @field_validator("slide_ids", mode="before")
+    @classmethod
+    def _coerce_slides(cls, v):
+        return _int_list(v)
+
+
+class BatchEvidenceJudgmentsLLM(BaseModel):
+    model_config = {"extra": "ignore"}
+    judgments: list[BatchEvidenceJudgmentLLM]
+
+
+class BatchAssertionVerdictLLM(BaseModel):
+    model_config = {"extra": "ignore"}
+    index: int
+    verdict: FaithfulnessVerdict
+    score: float = 0.0
+    source_evidence_ids: list[str] = Field(default_factory=list)
+    critical_error: bool = False
+    error_category: str | None = None
+    rationale: str = ""
+
+    @field_validator("verdict", mode="before")
+    @classmethod
+    def _coerce_verdict(cls, v):
+        return _coerce_verdict(v, "faithfulness")
+
+    @field_validator("index", mode="before")
+    @classmethod
+    def _coerce_index(cls, v):
+        if isinstance(v, int):
+            return v
+        digits = "".join(ch for ch in str(v) if ch.isdigit())
+        return int(digits) if digits else 0
+
+    @field_validator("score", mode="before")
+    @classmethod
+    def _clamp_score(cls, v):
+        try:
+            return max(0.0, min(1.0, float(v)))
+        except Exception:
+            return 0.0
+
+    @field_validator("critical_error", mode="before")
+    @classmethod
+    def _coerce_crit(cls, v):
+        return _bool_or_false(v)
+
+
+class BatchAssertionVerdictsLLM(BaseModel):
+    model_config = {"extra": "ignore"}
+    verdicts: list[BatchAssertionVerdictLLM]
+
+
+BATCH_COVERAGE_PROMPT = """\
+Judge EVERY claim below against the visible slide content. Return one judgment per
+claim_id, exactly once, preserving the claim_id strings.
+
+Input claims (JSON):
+{claims_json}
+
+Verdict scale: complete=1.0, partial=0.5, missing=0.0, misrepresented=0.0,
+unknown=cannot judge (coverage_score 0, still include it with verdict "unknown").
+
+Return JSON: {{"judgments": [...]}} with keys claim_id, verdict, coverage_score,
+observed_depth (0-4), slide_ids, rationale, missing_elements, critical_error.
+
+DECK CONTENT:
+{deck_text}
+"""
+
+BATCH_EVIDENCE_PROMPT = """\
+For EACH claim below, judge whether the deck communicates supporting evidence.
+Four binary-ish (0.0 or 1.0) indicators per claim; return one judgment per claim_id.
+
+Claims (JSON):
+{claims_json}
+
+Indicators: presence, relevance, accuracy, interpretation (each 0.0 or 1.0).
+A source citation alone does not count as evidence.
+
+Return JSON: {{"judgments": [...]}} with keys claim_id, presence, relevance, accuracy,
+interpretation, slide_ids, rationale.
+
+DECK CONTENT:
+{deck_text}
+"""
+
+BATCH_VERIFY_PROMPT = """\
+Verify EACH assertion below against the source paper. For each, return exactly one
+verdict keyed by its index.
+
+Assertions (JSON, index = position):
+{assertions_json}
+
+Verdicts: supported=1.0, partial=0.5, contradicted=0.0, unsupported=0.0, unknown,
+external_context.
+
+Return JSON: {{"verdicts": [...]}} with keys index, verdict, score,
+source_evidence_ids, critical_error, error_category (fabrication|reversed_result|
+wrong_comparator|scope_expansion|unsupported_causality|method_misrepresentation|
+omitted_qualifier or null), rationale.
+
+PAPER:
+{paper_text}
+"""
+
+
+def judge_claims_batch(
+    client: ModelClient,
+    *,
+    paper_id: str,
+    deck_id: str,
+    profile_id: str,
+    claims: Sequence[Claim],
+    deck_text: str,
+) -> list[ClaimJudgment]:
+    import json as _json
+
+    req = []
+    for c in claims:
+        pr = c.profiles.get(profile_id)
+        req.append(
+            {
+                "claim_id": c.claim_id,
+                "claim": _claim_brief(c),
+                "depth_min": pr.depth_min if pr else 1,
+                "depth_max": pr.depth_max if pr else 3,
+                "evidence_required": bool(pr.evidence_required) if pr else False,
+            }
+        )
+    prompt = BATCH_COVERAGE_PROMPT.replace("{claims_json}", _json.dumps(req, indent=1)).replace(
+        "{deck_text}", deck_text
+    )
+    out = client.complete_json(
+        [
+            {"role": "system", "content": SYSTEM_COVERAGE},
+            {"role": "user", "content": prompt},
+        ],
+        BatchClaimJudgmentsLLM,
+        max_tokens=40000,
+    )
+    by_id = {j.claim_id: j for j in out.judgments}
+    results: list[ClaimJudgment] = []
+    for c in claims:
+        j = by_id.get(c.claim_id)
+        if j is None:
+            results.append(
+                ClaimJudgment(
+                    paper_id=paper_id, deck_id=deck_id, profile_id=profile_id,
+                    claim_id=c.claim_id, verdict=CoverageVerdict.unknown,
+                    coverage_score=0.0, slide_ids=[], observed_depth=0,
+                    rationale="no verdict returned by judge", status="unknown",
+                )
+            )
+        else:
+            results.append(
+                ClaimJudgment(
+                    paper_id=paper_id, deck_id=deck_id, profile_id=profile_id,
+                    claim_id=c.claim_id, verdict=j.verdict,
+                    coverage_score=j.coverage_score, slide_ids=j.slide_ids,
+                    source_evidence_ids=list(c.source_evidence_ids),
+                    observed_depth=j.observed_depth, rationale=j.rationale,
+                    missing_elements=j.missing_elements, critical_error=j.critical_error,
+                    status="ok",
+                )
+            )
+    return results
+
+
+def judge_evidence_batch(
+    client: ModelClient,
+    *,
+    paper_id: str,
+    deck_id: str,
+    claims: Sequence[Claim],
+    deck_text: str,
+) -> list[EvidenceJudgment]:
+    import json as _json
+
+    req = [{"claim_id": c.claim_id, "claim": _claim_brief(c)} for c in claims]
+    if not req:
+        return []
+    prompt = BATCH_EVIDENCE_PROMPT.replace("{claims_json}", _json.dumps(req, indent=1)).replace(
+        "{deck_text}", deck_text
+    )
+    out = client.complete_json(
+        [
+            {"role": "system", "content": SYSTEM_EVIDENCE},
+            {"role": "user", "content": prompt},
+        ],
+        BatchEvidenceJudgmentsLLM,
+        max_tokens=6000,
+    )
+    by_id = {j.claim_id: j for j in out.judgments}
+    results: list[EvidenceJudgment] = []
+    for c in claims:
+        j = by_id.get(c.claim_id)
+        if j is None:
+            results.append(
+                EvidenceJudgment(
+                    paper_id=paper_id, deck_id=deck_id, claim_id=c.claim_id,
+                    presence=0.0, relevance=0.0, accuracy=0.0, interpretation=0.0,
+                    evidence_score=0.0, slide_ids=[], rationale="no verdict returned",
+                    status="unknown",
+                )
+            )
+        else:
+            e = j.presence * j.relevance * j.accuracy * (0.5 + 0.5 * j.interpretation)
+            results.append(
+                EvidenceJudgment(
+                    paper_id=paper_id, deck_id=deck_id, claim_id=c.claim_id,
+                    presence=j.presence, relevance=j.relevance, accuracy=j.accuracy,
+                    interpretation=j.interpretation, evidence_score=e,
+                    slide_ids=j.slide_ids, rationale=j.rationale,
+                    status="ok",
+                )
+            )
+    return results
+
+
+def verify_assertions_batch(
+    client: ModelClient,
+    *,
+    paper_id: str,
+    deck_id: str,
+    assertions: Sequence[AssertionLLM],
+    paper_text: str,
+) -> list[AssertionVerification]:
+    import json as _json
+
+    if not assertions:
+        return []
+    req = [{"index": i, "assertion": a.assertion, "slide_id": a.slide_id}
+           for i, a in enumerate(assertions)]
+    prompt = BATCH_VERIFY_PROMPT.replace(
+        "{assertions_json}", _json.dumps(req, indent=1)
+    ).replace("{paper_text}", paper_text)
+    out = client.complete_json(
+        [
+            {"role": "system", "content": SYSTEM_VERIFY},
+            {"role": "user", "content": prompt},
+        ],
+        BatchAssertionVerdictsLLM,
+        max_tokens=40000,
+    )
+    by_idx = {v.index: v for v in out.verdicts}
+    results: list[AssertionVerification] = []
+    for i, a in enumerate(assertions):
+        v = by_idx.get(i)
+        if v is None:
+            results.append(
+                AssertionVerification(
+                    paper_id=paper_id, deck_id=deck_id, assertion_id=f"A{i+1:03d}",
+                    assertion=a.assertion, verdict=FaithfulnessVerdict.unknown,
+                    score=0.0, slide_ids=[a.slide_id], source_evidence_ids=[],
+                    critical_error=False, error_category=None,
+                    rationale="no verdict returned", status="unknown",
+                )
+            )
+        else:
+            results.append(
+                AssertionVerification(
+                    paper_id=paper_id, deck_id=deck_id, assertion_id=f"A{i+1:03d}",
+                    assertion=a.assertion, verdict=v.verdict, score=v.score,
+                    slide_ids=[a.slide_id], source_evidence_ids=v.source_evidence_ids,
+                    critical_error=v.critical_error, error_category=v.error_category,
+                    rationale=v.rationale, status="ok",
+                )
+            )
+    return results

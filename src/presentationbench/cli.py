@@ -148,58 +148,167 @@ def _cmd_reference(args: argparse.Namespace) -> int:
     return 2
 
 
-def _cmd_evaluate(args: argparse.Namespace) -> int:
-    from pathlib import Path
-
+def _run_eval(paper_id, deck_id, profile_id, reference_mode, project_root):
     from .config import PROJECT_ROOT, build_client, get_profile
     from .evaluation.evaluate import evaluate_deck
     from .parsing.deck import load_slides
     from .parsing.paper import load_parsed_paper
-    from .reporting import write_report
-
-    paper_id = args.paper
-    deck_id = args.deck
-    profile_id = args.profile
-
-    if args.reference_mode == "verified":
-        ref_path = PROJECT_ROOT / "data/references" / f"{paper_id}.json"
-    else:
-        ref_path = PROJECT_ROOT / "data/candidate_references" / f"{paper_id}.json"
-    if not ref_path.exists():
-        print(f"reference missing at {ref_path}", file=sys.stderr)
-        return 1
     from .schemas import Reference
+
+    if reference_mode == "verified":
+        ref_path = project_root / "data/references" / f"{paper_id}.json"
+    else:
+        ref_path = project_root / "data/candidate_references" / f"{paper_id}.json"
+    if not ref_path.exists():
+        raise FileNotFoundError(f"reference missing at {ref_path}")
 
     reference = Reference.model_validate_json(ref_path.read_text())
 
-    deck_path = PROJECT_ROOT / "data/parsed/decks" / f"{deck_id}.json"
+    deck_path = project_root / "data/parsed/decks" / f"{deck_id}.json"
     if not deck_path.exists():
-        print(f"parsed deck missing at {deck_path}; run 'parse' first", file=sys.stderr)
-        return 1
+        raise FileNotFoundError(f"parsed deck missing at {deck_path}; run 'parse' first")
     slides = load_slides(deck_path)
 
-    parsed_paper = load_parsed_paper(
-        PROJECT_ROOT / "data/parsed/papers" / f"{paper_id}.json"
-    )
+    parsed_paper = load_parsed_paper(project_root / "data/parsed/papers" / f"{paper_id}.json")
     paper_text = "\n\n".join(parsed_paper.pages)
 
     max_slides = get_profile(profile_id)["max_slides"]
     client = build_client("verification")
-
-    result = evaluate_deck(
-        reference,
-        slides,
-        profile_id,
-        paper_text,
-        client,
-        deck_id=deck_id,
-        max_slides=max_slides,
+    return evaluate_deck(
+        reference, slides, profile_id, paper_text, client,
+        deck_id=deck_id, max_slides=max_slides,
     )
+
+
+def _cmd_generate(args: argparse.Namespace) -> int:
+    from pathlib import Path
+
+    from .config import PROJECT_ROOT, build_client, get_profile
+    from .datasets.manifest import load_manifest, save_manifest
+    from .generation import deckbuilder
+    from .schemas import DeckRecord, DeckSourceType, ProfileProvenance
+
+    manifest = load_manifest(args.manifest or PROJECT_ROOT / "data/manifests/papers.jsonl")
+    paper = next((p for p in manifest if p.paper_id == args.paper), None)
+    if paper is None:
+        print(f"paper {args.paper} not found in manifest", file=sys.stderr)
+        return 1
+    parsed_path = PROJECT_ROOT / "data/parsed/papers" / f"{args.paper}.json"
+    if not parsed_path.exists():
+        print(f"parsed paper missing at {parsed_path}; run 'parse' first", file=sys.stderr)
+        return 1
+
+    profile = get_profile(args.profile)
+    profile_desc = (
+        f"{profile['audience_label']}; nominal {profile['nominal_duration_minutes']} min; "
+        f"prior knowledge: {', '.join(profile['prior_knowledge'])}"
+    )
+    num_slides = profile["max_slides"]
+    profile_desc += f"; objective: {'; '.join(profile.get('learning_objectives', []))}"
+
+    deck_id = f"{args.paper}_GEN_{args.profile}"
+    out_dir = PROJECT_ROOT / "data" / "pdf_decks"
+    client = build_client("verification")
+    info = deckbuilder.generate_deck(
+        parsed_path, profile_desc, num_slides, out_dir, deck_id, client
+    )
+
+    pdf_path = info["pdf"]
+    from .datasets.manifest import sha256_file
+    rec = [d for d in paper.decks if d.deck_id == deck_id]
+    known = {d.deck_id for d in paper.decks}
+    deck_rec = DeckRecord(
+        deck_id=deck_id,
+        source_type=DeckSourceType.generated,
+        generator="presentationbench_local_simple_generator",
+        generator_revision="0.1.0",
+        pdf_path=str(Path(pdf_path)),
+        profile_id=args.profile,
+        profile_provenance=ProfileProvenance.controlled,
+        source_url=None,
+        sha256=sha256_file(pdf_path),
+        format="pdf",
+        rendering_method="python-pptx+libreoffice",
+        license_status="generated",
+    )
+    if deck_id in known:
+        paper.decks = [deck_rec if d.deck_id == deck_id else d for d in paper.decks]
+    else:
+        paper.decks.append(deck_rec)
+    save_manifest(manifest, args.manifest or PROJECT_ROOT / "data/manifests/papers.jsonl")
+
+    # register this deck in the parsed cache so evaluation can load it
+    from .pipeline import run_parse
+    run_parse(args.manifest or PROJECT_ROOT / "data/manifests/papers.jsonl")
+    print(f"generated {deck_id} -> {pdf_path}")
+    return 0
+
+
+def _cmd_evaluate(args: argparse.Namespace) -> int:
+    from .config import PROJECT_ROOT
+    from .reporting import write_report
+
+    try:
+        result = _run_eval(args.paper, args.deck, args.profile, args.reference_mode, PROJECT_ROOT)
+    except FileNotFoundError as e:
+        print(str(e), file=sys.stderr)
+        return 1
 
     out = write_report(result, PROJECT_ROOT / "results")
     print(f"wrote report to {out}")
     print(f"  IWCC={result['scorecard']['iwcc']:.3f} EG={result['scorecard']['eg']:.3f} "
           f"SF={result['scorecard']['sf']:.3f}")
+    return 0
+
+
+def _cmd_evaluate_batch(args: argparse.Namespace) -> int:
+    from .config import PROJECT_ROOT
+    from .datasets.manifest import load_manifest
+    from .reporting import write_report
+
+    manifest = load_manifest(args.manifest or PROJECT_ROOT / "data/manifests/papers.jsonl")
+    targets = []
+    for p in manifest:
+        if args.split and p.split != args.split:
+            continue
+        for deck in p.decks:
+            if args.deck_type == "generated" and deck.source_type.value == "human_authored":
+                continue
+            if args.deck_type == "author" and deck.source_type.value != "human_authored":
+                continue
+            if args.generator_substr and args.generator_substr not in (deck.generator or ""):
+                continue
+            targets.append((p.paper_id, deck.deck_id))
+
+    if args.limit:
+        targets = targets[: args.limit]
+
+    print(f"batch targets: {len(targets)} deck(s)")
+    if args.dry_run:
+        for paper_id, deck_id in targets:
+            print(f"  {paper_id:16} {deck_id}")
+        return 0
+
+    results = []
+    for paper_id, deck_id in targets:
+        if args.resume and (PROJECT_ROOT / "results" / f"{deck_id}.report.md").exists():
+            print(f"  skip {deck_id} (report exists)", flush=True)
+            continue
+        try:
+            result = _run_eval(paper_id, deck_id, args.profile, args.reference_mode, PROJECT_ROOT)
+            write_report(result, PROJECT_ROOT / "results")
+            sc = result["scorecard"]
+            results.append({"paper_id": paper_id, "deck_id": deck_id,
+                            "iwcc": sc["iwcc"], "eg": sc["eg"], "sf": sc["sf"],
+                            "essential_recall": sc["essential_recall"]})
+            print(f"  done {deck_id}: IWCC={sc['iwcc']:.3f} EG={sc['eg']:.3f} SF={sc['sf']:.3f}", flush=True)
+        except Exception as e:  # noqa: BLE001
+            print(f"  ERROR {deck_id}: {e}", flush=True)
+            results.append({"paper_id": paper_id, "deck_id": deck_id, "error": str(e)})
+
+    summary = PROJECT_ROOT / "results" / "batch_summary.json"
+    summary.write_text(json.dumps({"profile": args.profile, "decks": results}, indent=2))
+    print(f"wrote batch summary to {summary}")
     return 0
 
 
@@ -251,8 +360,27 @@ def build_parser() -> argparse.ArgumentParser:
     p_eval.add_argument("--reference-mode", choices=["verified", "automatic"], default="verified")
     p_eval.set_defaults(func=_cmd_evaluate)
 
+    p_batch = sub.add_parser("evaluate-batch", help="batch-evaluate decks")
+    p_batch.add_argument("--split", default=None, help="filter manifest split (development/evaluation)")
+    p_batch.add_argument("--deck-type", choices=["generated", "author", "all"], default="all")
+    p_batch.add_argument("--generator-substr", default=None, help="only decks whose generator contains this substring")
+    p_batch.add_argument("--profile", default="UG10")
+    p_batch.add_argument("--reference-mode", choices=["verified", "automatic"], default="automatic")
+    p_batch.add_argument("--manifest", default=None)
+    p_batch.add_argument("--limit", type=int, default=None)
+    p_batch.add_argument("--resume", action="store_true", help="skip decks whose report already exists")
+    p_batch.add_argument("--dry-run", action="store_true")
+    p_batch.set_defaults(func=_cmd_evaluate_batch)
+
     # Remaining commands (spec 12) are registered as placeholders until wired up.
-    for cmd in ("generate", "evaluate-batch", "evaluate-new", "baseline", "analyze"):
+    p_gen = sub.add_parser("generate", help="generate a deck from a paper (local simple fallback)")
+    p_gen.add_argument("--paper", required=True)
+    p_gen.add_argument("--profile", required=True)
+    p_gen.add_argument("--generator", choices=["simple"], default="simple")
+    p_gen.add_argument("--manifest", default=None)
+    p_gen.set_defaults(func=_cmd_generate)
+
+    for cmd in ("evaluate-new", "baseline", "analyze"):
         p = sub.add_parser(cmd)
         p.add_argument("_args", nargs=argparse.REMAINDER)
         p.set_defaults(func=_not_implemented(cmd))
