@@ -11,30 +11,23 @@ defaults:
 roles:
   # Separate model roles per spec section 9. All OpenAI-compatible chat models.
   reference_extraction:
-    model: deepseek-v4-pro:0813
+    model: deepseek-v4.1-flash
     temperature: 0.0
   verification:              # claim/evidence/faithfulness judging
-    model: deepseek-v4-pro:0813
+    model: glm-5.3-flash
     temperature: 0.0
   evidence_judge:
     model: deepseek-v4.1-flash
     temperature: 0.0
   slide_qa:                  # comprehension answerability
-    model: deepseek-v4-pro:0813
+    model: glm-5.3-flash
     temperature: 0.0
   answer_judge:
-    model: deepseek-v4-pro:0813
+    model: glm-5.3-flash
     temperature: 0.0
   visual:                    # chart/figure/equation/layout inspection (VLM)
     model: deepseek-v4.1-flash
     temperature: 0.0
-
-# Local embedding service (running ollama at localhost:11434)
-embeddings:
-  provider: local_ollama
-  base_url: http://localhost:11434
-  model: qwen3-embedding:4b
-  dimension: 2560
 
 cache:
   enabled: true

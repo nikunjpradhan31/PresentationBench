@@ -7,10 +7,12 @@ a *scientific reference model* against the **visible content of PDF slides only*
 
 ## Status
 
-Scaffold + M0–M3 implemented: upstream reuse audit, data ingestion, reference
-model construction, and the core P0 metrics (IWCC, EG, SF, audience depth) plus
-efficiency, with one complete paper-to-score evaluation on a development paper
-(DreamBooth, CVPR 2023).
+Agent-verified benchmark on 20 DECKBench papers (40 decks: 21 AUTHOR + 21 DECKBENCH
+HTML). All plan metrics are implemented: IWCC, EG (P/R/A/I), SF, AA (depth + PK/CR/LA),
+budget/WCE/redundancy/information-density, narrative coherence, visual quality, and
+comprehension answerability (CA). GRAD10/30 are distinct intermediate profiles between
+UG and RES. References are agent-verified (see `annotation/verify.py`); verification
+failures are quarantined, not scored. PPTAgent generation is a future phase.
 
 ## Layout
 
@@ -38,21 +40,22 @@ presentationbench datasets inspect --source deckbench
 # normalize papers/decks (renders images; --transcribe for raster decks)
 presentationbench parse --manifest data/manifests/papers.jsonl
 
-# build + review + freeze a reference model
-presentationbench reference build --paper 23180
-presentationbench reference export-review --paper 23180
-presentationbench reference validate --paper 23180
-presentationbench reference freeze --paper 23180 --reviewer <id>
+# build + verify + freeze a reference model (auto-verified; quarantined on failure)
+presentationbench reference build --paper 1041
+presentationbench reference verify --paper 1041          # or --all --no-llm for deterministic checks
+presentationbench reference export-review --paper 1041
+presentationbench reference validate --paper 1041
 
-# evaluate a deck
-presentationbench evaluate --paper 23180 --deck 23180_DECKBENCH --profile UG10 \
-    --reference-mode automatic
+# evaluate a deck (all profiles; DECKBench decks are screening across profiles)
+presentationbench evaluate --paper 1041 --deck 1041_AUTHOR --profile UG10 --reference-mode verified
+presentationbench evaluate-batch --profile UG10 --reference-mode verified  # or --profile GRAD10 etc.
+
+# see plan.txt for the 6 profiles (UG10/30, GRAD10/30, RES10/30) and all metrics
 ```
 
 ## Model endpoints
 
 - Text/VLM via Ollama cloud (`https://ollama.com/v1`, OpenAI-compatible).
-- Text: `deepseek-v4-pro:0813`; VLM: `deepseek-v4.1-flash`.
-- Local embeddings: `qwen3-embedding:4b` (ollama `localhost:11434`).
+- Text: `deepseek-v4.1-flash` (reference/verifying); `glm-5.3-flash` (verification/QA); VLM: `deepseek-v4.1-flash`.
 
 See `docs/upstream_integrations.md` for the upstream audit and reuse decisions.

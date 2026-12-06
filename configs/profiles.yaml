@@ -18,7 +18,8 @@ profiles:
       - understand_the_main_result_and_its_significance
     nominal_duration_minutes: 10
     max_slides: 10
-    required_prerequisites: []
+    required_prerequisites:
+      - introductory_CS_concepts
 
   UG30:
     audience_id: undergraduate_cs
@@ -34,36 +35,8 @@ profiles:
       - understand_mechanism_and_relevant_context
     nominal_duration_minutes: 30
     max_slides: 25
-    required_prerequisites: []
-
-  RES10:
-    audience_id: domain_researcher
-    audience_label: "Domain researcher"
-    prior_knowledge:
-      - field_specific_background
-      - field_terminology
-    learning_objectives:
-      - understand_technical_novelty
-      - understand_mechanism_and_methodological_validity
-      - interpret_primary_results_with_conditions
-    nominal_duration_minutes: 10
-    max_slides: 10
-    required_prerequisites: []
-
-  RES30:
-    audience_id: domain_researcher
-    audience_label: "Domain researcher"
-    prior_knowledge:
-      - field_specific_background
-      - field_terminology
-    learning_objectives:
-      - understand_technical_novelty
-      - understand_mechanism_and_methodological_validity
-      - interpret_primary_results_with_conditions
-      - understand_limitations_and_implications
-    nominal_duration_minutes: 30
-    max_slides: 25
-    required_prerequisites: []
+    required_prerequisites:
+      - introductory_CS_concepts
 
   GRAD10:
     audience_id: graduate_phd
@@ -72,13 +45,16 @@ profiles:
       - programming
       - algorithms_and_data_structures
       - graduate_core_concepts
+      - probability_and_statistics
+      - machine_learning_fundamentals
     learning_objectives:
       - understand_technical_novelty
-      - understand_mechanism_and_methodological_validity
+      - understand_mechanism_and_reproducibility
       - interpret_primary_results_with_conditions
     nominal_duration_minutes: 10
     max_slides: 10
-    required_prerequisites: []
+    required_prerequisites:
+      - graduate_core_concepts
 
   GRAD30:
     audience_id: graduate_phd
@@ -87,14 +63,51 @@ profiles:
       - programming
       - algorithms_and_data_structures
       - graduate_core_concepts
+      - probability_and_statistics
+      - machine_learning_fundamentals
     learning_objectives:
       - understand_technical_novelty
-      - understand_mechanism_and_methodological_validity
+      - understand_mechanism_and_reproducibility
       - interpret_primary_results_with_conditions
-      - understand_limitations_and_implications
+      - grasp_limitations_for_future_work
     nominal_duration_minutes: 30
     max_slides: 25
-    required_prerequisites: []
+    required_prerequisites:
+      - graduate_core_concepts
+
+  RES10:
+    audience_id: domain_researcher
+    audience_label: "Domain researcher"
+    prior_knowledge:
+      - field_specific_background
+      - field_terminology
+      - research_literature_in_domain
+    learning_objectives:
+      - understand_technical_novelty
+      - assess_methodological_validity
+      - interpret_primary_results_with_conditions
+      - evaluate_against_prior_work
+    nominal_duration_minutes: 10
+    max_slides: 10
+    required_prerequisites:
+      - field_terminology
+
+  RES30:
+    audience_id: domain_researcher
+    audience_label: "Domain researcher"
+    prior_knowledge:
+      - field_specific_background
+      - field_terminology
+      - research_literature_in_domain
+    learning_objectives:
+      - understand_technical_novelty
+      - assess_methodological_validity
+      - interpret_primary_results_with_conditions
+      - evaluate_limitations_and_implications_vs_prior_work
+    nominal_duration_minutes: 30
+    max_slides: 25
+    required_prerequisites:
+      - field_terminology
 
 # Contrasts used in the controlled experiment (spec section 4).
 contrasts:

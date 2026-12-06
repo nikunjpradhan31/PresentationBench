@@ -89,8 +89,47 @@ def _cmd_reference(args: argparse.Namespace) -> int:
     from .datasets.manifest import load_manifest
     from .parsing.paper import load_parsed_paper
 
-    paper_id = args.paper
     manifest = load_manifest(args.manifest or PROJECT_ROOT / "data/manifests/papers.jsonl")
+
+    # verify with --all does not need single-paper lookup
+    if args.action == "verify":
+        from .parsing.paper import load_parsed_paper as _lpp
+        from .annotation.verify import verify_and_freeze
+        from .annotation.review import load_reference as _lr
+
+        if args.all:
+            candidates = [p.paper_id for p in manifest]
+        else:
+            if not args.paper:
+                print("specify --paper or --all", file=sys.stderr)
+                return 1
+            candidates = [args.paper]
+        for pid in candidates:
+            cpath = PROJECT_ROOT / "data/candidate_references" / f"{pid}.json"
+            gpath = PROJECT_ROOT / "data/references" / f"{pid}.json"
+            ppath = PROJECT_ROOT / "data/parsed/papers" / f"{pid}.json"
+            if not cpath.exists():
+                print(f"candidate missing for {pid} at {cpath}", file=sys.stderr)
+                continue
+            ref = _lr(cpath)
+            parsed = _lpp(ppath) if ppath.exists() else None
+            page_texts = parsed.pages if parsed else []
+            client = None
+            if not args.no_llm:
+                try:
+                    from .config import build_client as _bc
+                    client = _bc("verification")
+                except Exception as e:
+                    print(f"  warning: LLM unavailable for {pid}: {e}", file=sys.stderr)
+            out_path = gpath if not args.no_freeze else PROJECT_ROOT / "data/references" / "verify_logs" / f"{pid}.verify.json"
+            report = verify_and_freeze(ref, page_texts, out_path, client=client)
+            print(f"  {pid}: {report['status']} issues={report['issues'][:2] if report['issues'] else []} actions={report.get('actions',[])}")
+        return 0
+
+    paper_id = args.paper
+    if not paper_id:
+        print("specify --paper", file=sys.stderr)
+        return 1
     paper_rec = next((p for p in manifest if p.paper_id == paper_id), None)
     if paper_rec is None:
         print(f"paper {paper_id} not found in manifest", file=sys.stderr)
@@ -291,7 +330,7 @@ def _cmd_evaluate_batch(args: argparse.Namespace) -> int:
 
     results = []
     for paper_id, deck_id in targets:
-        if args.resume and (PROJECT_ROOT / "results" / f"{deck_id}.report.md").exists():
+        if args.resume and (PROJECT_ROOT / "results" / args.profile / f"{deck_id}.report.md").exists():
             print(f"  skip {deck_id} (report exists)", flush=True)
             continue
         try:
@@ -309,6 +348,95 @@ def _cmd_evaluate_batch(args: argparse.Namespace) -> int:
     summary = PROJECT_ROOT / "results" / "batch_summary.json"
     summary.write_text(json.dumps({"profile": args.profile, "decks": results}, indent=2))
     print(f"wrote batch summary to {summary}")
+    return 0
+
+
+def _cmd_analyze(args: argparse.Namespace) -> int:
+    """Analyze benchmark results: per-profile AUTHOR vs DECKBENCH deltas."""
+    import csv
+    import json
+    from pathlib import Path
+    from collections import defaultdict
+
+    results_dir = Path(args.results_dir or "results")
+    report_files = sorted(results_dir.rglob("*.report.json"))
+    if args.profile:
+        report_files = [f for f in report_files if args.profile in str(f)]
+
+    rows: list[dict[str, Any]] = []
+    for rf in report_files:
+        try:
+            data = json.loads(rf.read_text())
+            sc = data.get("scorecard", {})
+            rows.append({
+                "paper_id": data.get("paper_id", ""),
+                "deck_id": data.get("deck_id", ""),
+                "profile_id": data.get("profile_id", ""),
+                "deck_type": "AUTHOR" if "AUTHOR" in data.get("deck_id", "") else "DECKBENCH" if "DECKBENCH" in data.get("deck_id", "") else "unknown",
+                "iwcc": sc.get("iwcc", float("nan")),
+                "eg": sc.get("eg", float("nan")),
+                "sf": sc.get("sf", float("nan")),
+                "aa": sc.get("audience_adaptation", float("nan")),
+                "ca": sc.get("ca", float("nan")),
+                "budget": sc.get("budget_compliance", float("nan")),
+                "wce": sc.get("weighted_claim_efficiency", float("nan")),
+            })
+        except Exception:
+            continue
+
+    if not rows:
+        print("no reports found", file=sys.stderr)
+        return 1
+
+    # Write benchmark_summary.csv
+    csv_path = Path(args.output or results_dir / "benchmark_summary.csv")
+    if rows:
+        fieldnames = list(rows[0].keys())
+        with open(csv_path, "w", newline="") as f:
+            w = csv.DictWriter(f, fieldnames=fieldnames)
+            w.writeheader()
+            w.writerows(rows)
+        print(f"wrote {len(rows)} rows to {csv_path}")
+
+    # Per-profile paired deltas
+    by_profile: dict[str, list[dict[str, Any]]] = defaultdict(list)
+    for r in rows:
+        by_profile[r["profile_id"]].append(r)
+
+    analysis_lines = ["# Benchmark Analysis", ""]
+    for profile_id in sorted(by_profile):
+        prof_rows = by_profile[profile_id]
+        # Group by paper
+        by_paper: dict[str, dict[str, dict[str, Any]]] = defaultdict(dict)
+        for r in prof_rows:
+            by_paper[r["paper_id"]][r["deck_type"]] = r
+        deltas = []
+        for pid, decks in by_paper.items():
+            if "AUTHOR" in decks and "DECKBENCH" in decks:
+                d = {}
+                for k in ("iwcc", "eg", "sf", "aa", "ca"):
+                    av = decks["AUTHOR"].get(k)
+                    dv = decks["DECKBENCH"].get(k)
+                    try:
+                        if av == av and dv == dv:  # not NaN
+                            d[k] = dv - av
+                    except Exception:
+                        pass
+                deltas.append(d)
+
+        analysis_lines.append(f"## {profile_id} (n={len(prof_rows)} decks, {len(deltas)} paired)")
+        if deltas:
+            for metric in ("iwcc", "eg", "sf", "aa", "ca"):
+                vals = [d[metric] for d in deltas if metric in d]
+                if vals:
+                    mean = sum(vals) / len(vals)
+                    analysis_lines.append(f"- {metric} DECKBENCH-AUTHOR mean delta: {mean:+.3f} (n={len(vals)})")
+        analysis_lines.append("")
+
+    analysis_path = Path(args.analysis_output or results_dir / "analysis.md")
+    analysis_path.write_text("\n".join(analysis_lines))
+    print(f"wrote analysis to {analysis_path}")
+    print("\n".join(analysis_lines))
     return 0
 
 
@@ -347,10 +475,13 @@ def build_parser() -> argparse.ArgumentParser:
     p_parse.set_defaults(func=_cmd_parse)
 
     p_ref = sub.add_parser("reference", help="build/validate/freeze scientific reference models")
-    p_ref.add_argument("action", choices=["build", "export-review", "validate", "freeze"])
-    p_ref.add_argument("--paper", required=True)
+    p_ref.add_argument("action", choices=["build", "export-review", "validate", "freeze", "verify"])
+    p_ref.add_argument("--paper", required=False, default=None)
     p_ref.add_argument("--manifest", default=None)
     p_ref.add_argument("--reviewer", default="reviewer")
+    p_ref.add_argument("--all", action="store_true", dest="all", help="operate on all papers in manifest")
+    p_ref.add_argument("--no-freeze", action="store_true", help="verify only, do not freeze")
+    p_ref.add_argument("--no-llm", action="store_true", help="skip LLM checks")
     p_ref.set_defaults(func=_cmd_reference)
 
     p_eval = sub.add_parser("evaluate", help="evaluate a single deck")
@@ -380,7 +511,14 @@ def build_parser() -> argparse.ArgumentParser:
     p_gen.add_argument("--manifest", default=None)
     p_gen.set_defaults(func=_cmd_generate)
 
-    for cmd in ("evaluate-new", "baseline", "analyze"):
+    p_analyze = sub.add_parser("analyze", help="aggregate benchmark reports into summary CSV + analysis")
+    p_analyze.add_argument("--results-dir", default="results")
+    p_analyze.add_argument("--profile", default=None, help="filter to profile (optional)")
+    p_analyze.add_argument("--output", default=None, help="output CSV path")
+    p_analyze.add_argument("--analysis-output", default=None, help="output analysis markdown path")
+    p_analyze.set_defaults(func=_cmd_analyze)
+
+    for cmd in ("evaluate-new", "baseline"):
         p = sub.add_parser(cmd)
         p.add_argument("_args", nargs=argparse.REMAINDER)
         p.set_defaults(func=_not_implemented(cmd))

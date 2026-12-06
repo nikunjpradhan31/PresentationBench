@@ -125,6 +125,45 @@ def parse_deckbench_html(
     return records
 
 
+def extract_slide_images_to_assets(
+    zip_path: str | Path,
+    paper_id: str,
+    out_dir: str | Path = "data/assets",
+    *,
+    image_names: Iterable[str] | None = None,
+) -> list[Path]:
+    """Extract slide images from zip to data/assets/{paper_id}/ for VLM judges."""
+    names = list(image_names) if image_names is not None else list_deck_slide_images(zip_path, paper_id)
+    out_dir = Path(out_dir) / paper_id
+    out_dir.mkdir(parents=True, exist_ok=True)
+    out_paths: list[Path] = []
+    with zipfile.ZipFile(zip_path) as z:
+        for idx, name in enumerate(names, start=1):
+            ext = Path(name).suffix or ".png"
+            out_path = out_dir / f"slide_{idx:02d}{ext}"
+            out_path.write_bytes(z.read(name))
+            out_paths.append(out_path)
+    return out_paths
+
+
+def parse_deckbench_html_with_images(
+    zip_path: str | Path,
+    paper_id: str,
+    deck_id: str,
+    assets_dir: str | Path = "data/assets",
+) -> list:
+    """Like parse_deckbench_html but attaches image_path from extracted assets."""
+    records = parse_deckbench_html(zip_path, paper_id, deck_id)
+    # Ensure images extracted
+    try:
+        img_paths = extract_slide_images_to_assets(zip_path, paper_id, out_dir=assets_dir)
+    except Exception:
+        img_paths = []
+    for rec, p in zip(records, img_paths):
+        rec.image_path = str(p)
+    return records
+
+
 def extract_deck_to_pdf(
     zip_path: str | Path,
     paper_id: str,

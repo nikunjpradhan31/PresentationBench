@@ -37,18 +37,44 @@ class ClaimJudgmentLLM(BaseModel):
 
 
 class AssertionLLM(BaseModel):
-    model_config = {"extra": "forbid"}
-    assertion: str
-    slide_id: int
+    model_config = {"extra": "ignore", "populate_by_name": True}
+    assertion: str = ""
+    slide_id: int = 1
+
+    @field_validator("assertion", mode="before")
+    @classmethod
+    def _coerce_assertion(cls, v: Any) -> Any:
+        if v is None:
+            return ""
+        return str(v)
+
+    @classmethod
+    def __get_pydantic_core_schema__(cls, *args, **kwargs):
+        # intercept raw dict to handle text->assertion and slide->slide_id aliases
+        from pydantic_core import core_schema
+        inner = super().__get_pydantic_core_schema__(*args, **kwargs)
+        def _alias_handler(data):
+            if isinstance(data, dict):
+                if "assertion" not in data and "text" in data:
+                    data = {**data, "assertion": data["text"]}
+                if "slide_id" not in data and "slide" in data:
+                    data = {**data, "slide_id": data["slide"]}
+            return data
+        return core_schema.no_info_before_validator_function(_alias_handler, inner)
 
     @field_validator("slide_id", mode="before")
     @classmethod
     def _coerce_slide_id(cls, v: Any) -> Any:
+        if v is None:
+            return 1
         if isinstance(v, str):
             digits = "".join(ch for ch in v if ch.isdigit())
             if digits:
                 return int(digits)
-        return v
+        try:
+            return int(v)
+        except Exception:
+            return 1
 
 
 class AssertionsLLM(BaseModel):

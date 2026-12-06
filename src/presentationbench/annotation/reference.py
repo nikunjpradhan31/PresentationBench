@@ -166,18 +166,19 @@ PAPER:
 # Deterministic profile-requirement defaults (provisional; human-reviewed)
 # ---------------------------------------------------------------------------
 
-# Default depth ranges by claim type and profile. Heuristic; a human may override.
+# Default depth ranges by claim type and profile. GRAD = intermediate (between UG and RES);
+# RES = peer expert (maximum technical depth). Heuristic; a human may override.
 _DEPTH_RANGES: dict[ClaimType, dict[str, tuple[int, int]]] = {
-    ClaimType.problem: {"UG10": (1, 1), "UG30": (1, 2), "GRAD10": (1, 1), "GRAD30": (1, 2), "RES10": (1, 1), "RES30": (1, 2)},
-    ClaimType.gap: {"UG10": (1, 1), "UG30": (1, 2), "GRAD10": (1, 1), "GRAD30": (1, 2), "RES10": (1, 1), "RES30": (1, 2)},
-    ClaimType.contribution: {"UG10": (1, 2), "UG30": (1, 2), "GRAD10": (1, 2), "GRAD30": (1, 2), "RES10": (1, 2), "RES30": (1, 2)},
-    ClaimType.method: {"UG10": (1, 2), "UG30": (2, 3), "GRAD10": (2, 3), "GRAD30": (3, 4), "RES10": (2, 3), "RES30": (3, 4)},
-    ClaimType.primary_finding: {"UG10": (1, 3), "UG30": (2, 3), "GRAD10": (3, 4), "GRAD30": (3, 4), "RES10": (3, 4), "RES30": (3, 4)},
-    ClaimType.secondary_finding: {"UG10": (1, 2), "UG30": (1, 3), "GRAD10": (2, 3), "GRAD30": (2, 4), "RES10": (2, 3), "RES30": (2, 4)},
-    ClaimType.assumption: {"UG10": (1, 1), "UG30": (1, 2), "GRAD10": (1, 2), "GRAD30": (2, 3), "RES10": (1, 2), "RES30": (2, 3)},
-    ClaimType.limitation: {"UG10": (1, 1), "UG30": (1, 2), "GRAD10": (1, 2), "GRAD30": (1, 2), "RES10": (1, 2), "RES30": (1, 2)},
+    ClaimType.problem: {"UG10": (1, 1), "UG30": (1, 2), "GRAD10": (1, 2), "GRAD30": (1, 2), "RES10": (1, 2), "RES30": (1, 2)},
+    ClaimType.gap: {"UG10": (1, 1), "UG30": (1, 2), "GRAD10": (1, 2), "GRAD30": (1, 2), "RES10": (1, 2), "RES30": (1, 2)},
+    ClaimType.contribution: {"UG10": (1, 2), "UG30": (1, 2), "GRAD10": (1, 2), "GRAD30": (2, 3), "RES10": (2, 3), "RES30": (2, 3)},
+    ClaimType.method: {"UG10": (1, 2), "UG30": (2, 3), "GRAD10": (2, 3), "GRAD30": (3, 4), "RES10": (3, 4), "RES30": (4, 4)},
+    ClaimType.primary_finding: {"UG10": (1, 2), "UG30": (2, 3), "GRAD10": (2, 3), "GRAD30": (3, 4), "RES10": (3, 4), "RES30": (3, 4)},
+    ClaimType.secondary_finding: {"UG10": (1, 2), "UG30": (1, 3), "GRAD10": (2, 3), "GRAD30": (2, 4), "RES10": (2, 4), "RES30": (3, 4)},
+    ClaimType.assumption: {"UG10": (1, 1), "UG30": (1, 2), "GRAD10": (1, 2), "GRAD30": (2, 3), "RES10": (2, 3), "RES30": (3, 4)},
+    ClaimType.limitation: {"UG10": (1, 1), "UG30": (1, 2), "GRAD10": (1, 2), "GRAD30": (2, 3), "RES10": (2, 3), "RES30": (3, 4)},
     ClaimType.implication: {"UG10": (1, 1), "UG30": (1, 2), "GRAD10": (1, 1), "GRAD30": (1, 2), "RES10": (1, 1), "RES30": (1, 2)},
-    ClaimType.implementation_detail: {"UG10": (0, 0), "UG30": (1, 2), "GRAD10": (1, 3), "GRAD30": (2, 4), "RES10": (1, 3), "RES30": (2, 4)},
+    ClaimType.implementation_detail: {"UG10": (0, 0), "UG30": (1, 2), "GRAD10": (1, 3), "GRAD30": (2, 4), "RES10": (2, 4), "RES30": (3, 4)},
 }
 
 
@@ -185,11 +186,16 @@ CYCLE_PROFILES = ("UG10", "UG30", "GRAD10", "GRAD30", "RES10", "RES30")
 
 
 def _default_profiles(claim_type: ClaimType, importance: int) -> dict[str, ProfileRequirements]:
-    """Provisional profile requirements derived from type and global importance."""
+    """Profile requirements derived from type and global importance.
+    GRAD = intermediate depth; RES = peer expert (requires limitations/assumptions at lower importance)."""
     profiles: dict[str, ProfileRequirements] = {}
     for profile_id in CYCLE_PROFILES:
         lo, hi = _DEPTH_RANGES[claim_type][profile_id]
-        required = importance >= 2
+        # RES requires limitations/assumptions at importance >= 1; others at >= 2
+        if profile_id.startswith("RES") and claim_type in (ClaimType.limitation, ClaimType.assumption):
+            required = importance >= 1
+        else:
+            required = importance >= 2
         evidence_required = claim_type in (
             ClaimType.primary_finding,
             ClaimType.secondary_finding,
