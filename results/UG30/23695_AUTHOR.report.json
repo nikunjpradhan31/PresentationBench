@@ -1,0 +1,1849 @@
+{
+  "paper_id": "23695",
+  "deck_id": "23695_AUTHOR",
+  "profile_id": "UG30",
+  "scorecard": {
+    "iwcc": 0.4,
+    "essential_recall": 0.6,
+    "unweighted_required_coverage": 0.36666666666666664,
+    "eg": 0.0625,
+    "sf": 0.9375,
+    "critical_error_count": 0,
+    "critical_error_categories": [],
+    "depth_fit": 1.0,
+    "pk": 1.0,
+    "cr": 1.0,
+    "la": 0.0,
+    "audience_adaptation": 0.75,
+    "budget_compliance": 1.0,
+    "weighted_claim_efficiency": 0.6363636363636364,
+    "redundancy_ratio": 0.43478260869565216,
+    "information_density": 0.4893939393939394,
+    "words_per_slide": 58.72727272727273,
+    "density_score": 0.4893939393939394,
+    "target_wps": 120.0,
+    "word_count": 1292.0,
+    "actual_slides": 22,
+    "max_slides": 25,
+    "required_claim_count": 15,
+    "evidence_claim_count": 7,
+    "assertion_count": 16,
+    "claim_unknown_count": 0,
+    "evidence_unknown_count": 0,
+    "assertion_unknown_count": 0,
+    "prerequisite_ordering": NaN,
+    "narrative_flow": 0.8,
+    "narrative_flow_items": [
+      {
+        "item": "agenda_roadmap",
+        "passed": false,
+        "rationale": "There is no agenda/outline/roadmap slide anywhere near the start (or elsewhere). Slide 2 jumps directly into Background content."
+      },
+      {
+        "item": "logical_arc_problem_method_results_limitations",
+        "passed": true,
+        "rationale": "The deck follows a coherent arc: motivation (CV accuracy vs. computational cost, slides 2-6), problem setup in ERM (7-8), review of existing methods (NS, IJ) and their limitations when \u03b8\u0302 is unknown (9-14), proposed method IACV (15-19), and its advantages/guarantees (20-21). Caveat: actual experimental findings are only asserted ('Numerically performs well') with no shown results."
+      },
+      {
+        "item": "transitions",
+        "passed": true,
+        "rationale": "Slides are built incrementally with repeated section titles ('Background', 'Existing Approaches for Approximating \u03b8\u0302\u2212i', 'Guarantees for Existing Methods and Limitations') and running header/footer text (author/date) providing continuity between sections."
+      },
+      {
+        "item": "consistent_framing",
+        "passed": true,
+        "rationale": "Terminology (leave-one-out CV, \u03b8\u0302\u2212i, IACV, NS/IJ estimators), citation style, and narrative voice remain uniform throughout; the question-driven framing ('Can we find efficient approximations...', 'What if \u03b8\u0302 is unknown?') carries consistently."
+      },
+      {
+        "item": "signposting",
+        "passed": true,
+        "rationale": "Clear section-titled slide headers (Background, Prediction Error Estimation, Existing Approaches, Guarantees...; General Setup, IACV, Advantages and Guarantees, Bibliography) orient the viewer, though no explicit progress indicators (e.g., numbered sections) are present."
+      }
+    ],
+    "visual_quality": 0.7,
+    "visual_quality_items": [
+      {
+        "item": "font_size_legible",
+        "passed": true,
+        "rationale": "Body text and math are large and readable; headings and footers distinct. Citation text on the Background slide and bibliography is smaller but still legible."
+      },
+      {
+        "item": "contrast",
+        "passed": true,
+        "rationale": "Dark text on white background, red headings, and blue emphasis all read clearly; citation text in slide 6 is small/faint but still readable \u2014 no washed-out text."
+      },
+      {
+        "item": "no_overflow_clipping",
+        "passed": false,
+        "rationale": "The Bibliography slide visibly clips the reference text (Rad and Maleki, 2020) at the bottom edge, cutting off mid-line and overlapping the footer. Slide 19's long 'where' formula also runs nearly to the bottom edge of the frame near clipped."
+      },
+      {
+        "item": "alignment",
+        "passed": true,
+        "rationale": "Bullets, equations, and header/footer elements are consistently aligned with clear vertical rhythm; centered equations are properly centered."
+      },
+      {
+        "item": "consistent_template",
+        "passed": true,
+        "rationale": "All content slides share the same Beamer template: red section headers, consistent footer with presenter/date/page number, same bullet styles and title placement."
+      },
+      {
+        "item": "figure_legibility",
+        "passed": true,
+        "rationale": "Only images are the two portrait photos on the title slide, which are sharp and adequately sized; no blurry figures or tables elsewhere."
+      },
+      {
+        "item": "label_completeness",
+        "passed": true,
+        "rationale": "Equations have all symbols defined immediately after (e.g., Z, \u2113, \u03b1t, St explained); footnote-free text slides need no axes/legends."
+      },
+      {
+        "item": "density_sane",
+        "passed": false,
+        "rationale": "Content density is uneven: the cumulative-build slides (2-6, 9-12) leave slides mostly blank at the start, while slide 19 crams an existing derivation plus a long equation, and slide 21 pastes 'Thank you' onto an Advantages slide rather than a dedicated closing slide."
+      },
+      {
+        "item": "color_consistency",
+        "passed": true,
+        "rationale": "Coherent scheme: red for headings/emphasis, blue for definitions/hyperlinks, dark text for body. The small citation text rendered in a muted tone is a minor inconsistency but not jarring."
+      },
+      {
+        "item": "whitespace_balance",
+        "passed": false,
+        "rationale": "Several slides (2-4, 9-10, 14, 20) have large empty regions in the lower two-thirds of the slide, while slide 19 and the bibliography are cramped to the bottom edge with little margin. Whitespace distribution is unbalanced across the deck."
+      }
+    ],
+    "visual_overflow": {
+      "per_slide_words": [
+        23,
+        19,
+        35,
+        50,
+        58,
+        96,
+        49,
+        96,
+        19,
+        39,
+        60,
+        72,
+        43,
+        54,
+        71,
+        44,
+        62,
+        77,
+        111,
+        28,
+        37,
+        105
+      ],
+      "overflow_flags": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "overflow_count": 0,
+      "overflow_ratio": 0.0,
+      "density_sane": true,
+      "word_threshold": 250
+    },
+    "ca": 0.5,
+    "ca_deck": 0.5,
+    "ca_paper": 1.0,
+    "ca_question_only": 0.4166666666666667,
+    "ca_delta": 0.08333333333333331,
+    "qa_records": [
+      {
+        "paper_id": "23695",
+        "deck_id": "23695_AUTHOR",
+        "question_id": "Q01",
+        "condition": "question_only",
+        "answer": "NS and IJ are derived as first-order/perturbative approximations around the exact full-data ERM minimizer. If the iterative algorithm is stopped early, the iterate is far from the true optimum (large gradient), so the first-order approximation error can dominate and the approximations become inaccurate. IACV instead approximates the CV solution around the actual (non-converged) iterate, matching the same inexact optimization path.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Correctly identifies that NS/IJ need the exact optimizer, that early stopping causes large approximation error; but omits slow convergence/limited compute and misframes error as first-order Taylor error rather than plugging into formulas targeting the wrong leave-one-out minimizer.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23695",
+        "deck_id": "23695_AUTHOR",
+        "question_id": "Q02",
+        "condition": "question_only",
+        "answer": "IACV extends approximate CV (like NS/IJ) to the setting where the full-data algorithm is run for finitely many (non-converged) iterations: it provides valid, provably accurate leave-one-out CV approximations along the entire optimization trajectory, with both computational and statistical accuracy guarantees for GD and SGD, whereas NS/IJ are accurate only at/near convergence.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Covers non-converged solvers, trajectory-wide guarantees with computational/statistical accuracy. Missing the explicit t-step LOO iterate target and the fact that IACV recovers the NS estimator at convergence.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23695",
+        "deck_id": "23695_AUTHOR",
+        "question_id": "Q03",
+        "condition": "question_only",
+        "answer": "Rather than recomputing each leave-one-out gradient at every iteration, IACV uses the full-data gradient at each point and subtracts a linear correction: each LOO gradient is approximated by the full-data gradient minus the held-out term's individual gradient (evaluated at the current iterate). Thus only per-observation gradients are needed, which can be stored/reused, avoiding n separate gradient recomputations per iteration.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Captures the idea of approximating LOO gradients using shared full-data quantities without recomputation, but omits the Taylor/Hessian correction and the substitution of the previous IACV estimate for the unknown leave-one-out iterate; the described correction (subtracting individual held-out gradient) is only part of the scheme.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23695",
+        "deck_id": "23695_AUTHOR",
+        "question_id": "Q04",
+        "condition": "question_only",
+        "answer": "Exact LOO CV with GD costs O(n) gradient evaluations per iteration (one run per held-out point), i.e., O(pn) per iteration. IACV runs a single GD pass, using stored per-observation gradients, so per-iteration cost is O(np) but with only one recursion \u2014 effectively O(p) per iteration plus the gradient computation, versus O(np) recursive evaluations (O(n^2 p)) for exact CV. It is faster when the cost of computing/storing the individual gradients is amortized and single-gradient evaluation dominates (roughly when p << n or gradients are cheap once computed), i.e., when n\u00b7(cost of one gradient update) << n\u00b7(cost of running separate LOO recursions).",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Conveys qualitatively that IACV reduces per-iteration cost versus exact LOO and when it is faster, but omits the precise costs O(n^2 A_p + np) vs O(n(A_p+B_p)+np^2) and the condition B_p + p^2 << n A_p.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23695",
+        "deck_id": "23695_AUTHOR",
+        "question_id": "Q05",
+        "condition": "question_only",
+        "answer": "Exact LOO CV needs to store only O(p) state per recursion (or none beyond the current iterate), whereas IACV requires storing each observation's current individual gradient, i.e., O(np) memory. In the n >> p regime this is not a major issue because p is small, so np memory is modest (and often gradients can be recomputed on the fly or only sparse residuals stored).",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Captures IACV's higher memory (O(np) gradient storage) and that it is acceptable when n >> p, but omits Hessian storage/p^2 term and incorrectly states exact LOO CV needs only O(p) rather than O(np).",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23695",
+        "deck_id": "23695_AUTHOR",
+        "question_id": "Q06",
+        "condition": "question_only",
+        "answer": "The assumptions are: (1) the loss is smooth (Lipschitz-continuous gradient / L-smoothness) and each individual objective is well-conditioned (e.g., Lipschitz Hessian with bounded curvature), (2) individual gradients/losses are bounded appropriately (e.g., Lipschitz-continuity of the data gradients, bounded gradient norms), and (3) strong convexity of the loss/regularized objective (positive definite Hessian with lower bound). The step size is taken smaller than 1/L (at most the inverse Lipschitz constant, e.g., \u03b7 < 1/L) with \u03b7\u00b7t scaling in the bound.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Loosely parallel assumptions (smoothness/Lipschitz Hessian, bounded gradients, strong convexity/eigenvalue lower bound, step ~1/L) but misses the exact eigenvalue bounds n\u03bb0\u2013n\u03bb1, \u03b1_t \u2264 1/(n\u03bb1), and gamma < 2\u03bb0 with n large.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23695",
+        "deck_id": "23695_AUTHOR",
+        "question_id": "Q07",
+        "condition": "question_only",
+        "answer": "For GD, the iterate approximation error of IACV is O(t\u00b7\u03b7) \u2014 linear in the number of iterations t (times step size), degrading slowly \u2014 and it is on the same order as the baseline error of NS/IJ (which is also proportional to the gradient norm / distance to optimum, O(t\u00b7\u03b7)). The CV (loss) error inherits this order: IACV's CV error is bounded by the same O(t\u00b7\u03b7) order plus the usual statistical CV error, so accuracy persists for many iterations, with error growing only linearly while NS/IJ error near a non-converged iterate can be much larger in practice.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Contradicts the key: claims iterate/CV error scales as O(t\u00b7\u03b7) rather than the baseline O(1/n) versus IACV O(1/n^2) uniformly over t.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23695",
+        "deck_id": "23695_AUTHOR",
+        "question_id": "Q08",
+        "condition": "question_only",
+        "answer": "SGD has more noise: the iterate error of the SGD recursion and the gradient fluctuations at non-converged iterates are larger, so IACV's guarantee for SGD has an error rate on the order of O(\u221a(t/K)) or with an extra factor K (number of passes/iterate scaling), i.e., worse than GD's linear O(t\u00b7\u03b7) rate. The extra K factor arises from assuming a bound on the noise/variance of individual stochastic gradients (bounded conditional variance) relative to the deterministic GD setting.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Correctly notes an extra factor K tied to batch size and that SGD rates are worse than GD, but the specific rate O(1/(nK)), the unchanged O(1/n) baseline, and the reverse Jensen inflation factor n/K are missing or wrong (O(\u221a(t/K)) is incorrect).",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23695",
+        "deck_id": "23695_AUTHOR",
+        "question_id": "Q09",
+        "condition": "question_only",
+        "answer": "As the number of iterations t \u2192 \u221e (convergence of GD, full-data iterates approaching the ERM optimum), the IACV estimator converges to the NS estimator \u2014 IACV's first update coincides structurally with NS and the difference to NS is O(\u03b7) per step. Since IACV reduces to NS at convergence but remains valid (and provably accurate) at earlier iterations, it is a safe generalization/extension of NS: it never loses NS's accuracy at convergence and adds validity in the non-converged regime.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "States that IACV converges to the NS estimator as t\u2192\u221e given GD convergence, and that IACV is a safe extension of NS with per-iteration validity at earlier iterations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23695",
+        "deck_id": "23695_AUTHOR",
+        "question_id": "Q10",
+        "condition": "question_only",
+        "answer": "In the logistic ridge regression (n >> p) GD simulations, IACV's CV error estimates track exact LOO CV closely for all iterations, while NS and IJ show substantial bias/inaccuracy at early and intermediate iterations, converging to IACV's accuracy only near convergence (e.g., after many thousands of iterations). Plots of difference-to-exact-CV versus iteration show IACV's error staying small throughout, roughly constant/linear, and matching NS's error only when the gradient is nearly zero.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Correctly describes IACV tracking exact CV while NS/IJ are inaccurate before convergence and matching near convergence, but misses the quadratic decrease in n (1.5e-3 to 6.8e-5) and the 6\u20137\u00d7 speedup over exact LOO CV.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23695",
+        "deck_id": "23695_AUTHOR",
+        "question_id": "Q11",
+        "condition": "question_only",
+        "answer": "The SGD simulations show IACV remains accurate and closer to exact CV than NS and IJ, which exhibit large errors for stochastic recursions. For very many iterations (near convergence, very small effective step), NS/IJ eventually catch up and IACV becomes essentially identical to NS \u2014 matching the theory \u2014 so the advantage of IACV is most pronounced at moderate iteration counts where NS/IJ are still inaccurate.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Contradicts a central finding: claims NS/IJ eventually catch up to IACV after many iterations, whereas the key result is that NS never reaches IACV even after T=10^5 iterations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23695",
+        "deck_id": "23695_AUTHOR",
+        "question_id": "Q12",
+        "condition": "question_only",
+        "answer": "Limitations/open questions include: extending IACV beyond smooth strongly convex losses (e.g., to nonconvex objectives like deep learning, or to algorithms with momentum/Adam); handling adaptive/hyperparameter-tuned training; improving memory footprint for high dimensions when n is not >> p; tightening the error bounds (the linear-in-t dependence); and theoretical treatment for other resampling schemes (K-fold, bootstrap) and general CV-dependent model selection guarantees.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Lists limitations not in the answer key (deep learning, Adam, K-fold/bootstrap) and omits the key open questions: SGD analogue of Theorem 5.1, p>n/active-set adaptation, and removal of the n/K inflation factor; only a generic high-dimension memory point overlaps.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23695",
+        "deck_id": "23695_AUTHOR",
+        "question_id": "Q01",
+        "condition": "deck",
+        "answer": "NS and IJ assume \u03b8\u0302 (the full-data ERM solution) is exactly known. When an iterative algorithm is stopped before convergence, \u03b8\u0302 is only an approximation, so the assumptions underlying NS/IJ fail and their approximations become inaccurate. (Slides 10\u201313)",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          10,
+          11,
+          12,
+          13
+        ],
+        "judge_rationale": "States NS/IJ require exact optimizer and that early stopping breaks the assumption before convergence, citing slides 10-13. Missing examples (slow convergence, limited compute) and the explicit point that plugging the intermediate iterate estimates the wrong target.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23695",
+        "deck_id": "23695_AUTHOR",
+        "question_id": "Q02",
+        "condition": "deck",
+        "answer": "IACV approximates the leave-one-out solutions \u03b8\u0302_{-i}^{(t)} at every iteration of the iterative solver (rather than assuming exact convergence), giving guaranteed per-iteration error control while reducing computational complexity; it recovers the one-step Newton method in the limit and numerically performs well. (Slides 14, 17, 20)",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          14,
+          17,
+          20
+        ],
+        "judge_rationale": "Covers approximating LOO iterates at every iteration without convergence, per-iteration error control, reduced complexity, and recovery of NS in the limit; citations (14,17,20) support the claims.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23695",
+        "deck_id": "23695_AUTHOR",
+        "question_id": "Q03",
+        "condition": "deck",
+        "answer": "At each iteration, instead of computing the exact gradient at each \u03b8\u0302_{-i}^{(t-1)}, IACV uses the previous iterate approximation \u03b8\u0303_{-i}^{(t-1)} and a first-order Taylor expansion of the gradient around full-data \u03b8\u0302^{(t-1)}: \u2207g(Z_{S_t\\i}; \u03b8\u0302^{(t-1)}) + \u2207\u00b2g(Z_{S_t\\i}; \u03b8\u0302^{(t-1)})[\u03b8\u0303_{-i}^{(t-1)} \u2212 \u03b8\u0302^{(t-1)}]. (Slides 18\u201319)",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          18,
+          19
+        ],
+        "judge_rationale": "Correctly states the Taylor expansion of the gradient around the full-data iterate (slides 18-19), with Hessian correction term and substitution of the previous IACV estimate; shared base point enabling efficiency is implicit but the formula given matches the key.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23695",
+        "deck_id": "23695_AUTHOR",
+        "question_id": "Q04",
+        "condition": "deck",
+        "answer": "Not in deck; IACV has 'smaller computation complexity' than exact LOOCV (slide 20), but the n >> p per-iteration complexity comparison and the exact condition making it faster are not given in the deck.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          20
+        ],
+        "judge_rationale": "Correctly notes the deck only states 'smaller computation complexity' (slide 20), but the required complexity expressions, the O(n^2)\u2192O(n) reduction, and the B_p + p^2 << n A_p condition are absent.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23695",
+        "deck_id": "23695_AUTHOR",
+        "question_id": "Q05",
+        "condition": "deck",
+        "answer": "Not in deck. The deck only states IACV has smaller computational complexity (slide 20); memory trade-offs and the n >> p memory argument are not covered.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          20
+        ],
+        "judge_rationale": "Honest answer that the memory trade-off is not covered in the deck; only slide 20's complexity claim is cited, no required memory elements present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23695",
+        "deck_id": "23695_AUTHOR",
+        "question_id": "Q06",
+        "condition": "deck",
+        "answer": "Not in deck. The deck mentions 'guaranteed per-iteration error control' (slide 20) but does not state the three regularity assumptions or the step-size condition used in the theory.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          20
+        ],
+        "judge_rationale": "Correctly reports the deck lacks the assumptions and step-size condition, citing slide 20; no required elements present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23695",
+        "deck_id": "23695_AUTHOR",
+        "question_id": "Q07",
+        "condition": "deck",
+        "answer": "Not in deck. The deck does not present theoretical error-rate orders for IACV's iterate approximation error, CV error, or baseline error.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No citations and no content; only states the error orders are not in the deck. Missing all required elements and no supporting slide.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23695",
+        "deck_id": "23695_AUTHOR",
+        "question_id": "Q08",
+        "condition": "deck",
+        "answer": "Not in deck. The deck includes SGD as an example of an iterative solver (slide 15) but gives no SGD-specific error rates or K-factor assumptions.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          15
+        ],
+        "judge_rationale": "Correctly notes the deck only mentions SGD as an iterative solver example (slide 15) with no SGD-specific rates; no required elements present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23695",
+        "deck_id": "23695_AUTHOR",
+        "question_id": "Q09",
+        "condition": "deck",
+        "answer": "IACV recovers the existing one-step Newton (NS) method in the limit, making NS a limiting case and thus IACV a safe extension. (Slide 20)",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          20
+        ],
+        "judge_rationale": "States IACV recovers NS in the limit, making it a safe extension (slide 20), but omits the formal convergence conditions, the t\u2192\u221e statement, and per-iteration guarantee reasoning.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23695",
+        "deck_id": "23695_AUTHOR",
+        "question_id": "Q10",
+        "condition": "deck",
+        "answer": "Not in deck. The deck claims 'numerically performs well' (slide 20) but contains no logistic ridge regression GD simulation details.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          20
+        ],
+        "judge_rationale": "Correctly reports the GD simulation details are not in the deck, citing only slide 20; no required empirical patterns present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23695",
+        "deck_id": "23695_AUTHOR",
+        "question_id": "Q11",
+        "condition": "deck",
+        "answer": "Not in deck. The deck does not discuss SGD simulation results comparing IACV with NS and IJ.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No citations and no substantive content; the required SGD simulation findings are entirely absent.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23695",
+        "deck_id": "23695_AUTHOR",
+        "question_id": "Q12",
+        "condition": "deck",
+        "answer": "Not in deck. The deck's conclusion lists advantages (slides 20\u201321) and an arXiv link, but no limitations or open questions are stated.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          20,
+          21
+        ],
+        "judge_rationale": "Correctly notes the deck lists advantages (slides 20-21) but no limitations or open questions; no required elements present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23695",
+        "deck_id": "23695_AUTHOR",
+        "question_id": "Q01",
+        "condition": "source_paper",
+        "answer": "NS and IJ approximations are derived from a Taylor/Newton expansion at the exact minimizer \u03b8\u0302, so their accuracy relies on \u03b8\u0302 being the exact ERM solution. When an iterative algorithm is stopped before convergence, the iterate \u03b8\u0302(t) is far from \u03b8\u0302, so the expansion is invalid; NS and IJ then suffer large errors and can even be worse than the noninformative baseline of using the full-data iterate.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Covers exact minimizer requirement, non-convergence, invalid expansion/large error (partial credit for early stopping examples implicitly via 'stopped before convergence'; core elements all present).",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23695",
+        "deck_id": "23695_AUTHOR",
+        "question_id": "Q02",
+        "condition": "source_paper",
+        "answer": "IACV extends CV approximation guarantees to hold along the entire trajectory of an iterative first-order algorithm, including iterations far before convergence, rather than assuming the exact ERM solution is available. It leverages the iterative structure with efficient per-iteration gradient approximations, and at convergence it recovers the NS estimator, thus generalizing existing methods.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All elements: trajectory-wide guarantees, pre-convergence applicability, recovers NS at convergence, generalizes existing methods.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23695",
+        "deck_id": "23695_AUTHOR",
+        "question_id": "Q03",
+        "condition": "source_paper",
+        "answer": "At each iteration, IACV approximates the leave-one-out iterates by approximating the gradient \u2207g(Z_{S_t\\{i}}; \u03b8\u0302\u2212i^{(t\u22121)}) with its Taylor expansion around the full-data iterate \u03b8\u0302^{(t\u22121)} (common to all i): \u2207g(Z_{S_t\\i}; \u03b8\u0302\u2212i^{(t\u22121)}) \u2248 \u2207g(Z_{S_t\\i}; \u03b8\u0302^{(t\u22121)}) + \u2207\u00b2g(Z_{S_t\\i}; \u03b8\u0302^{(t\u22121)})[\u03b8\u0302\u2212i^{(t\u22121)} \u2212 \u03b8\u0302^{(t\u22121)}], substituting the previous estimate \u03b8\u0302\u2212i^{(t\u22121)} for the unknown leave-one-out iterate. Gradients/Hessians are thus computed at one shared point \u03b8\u0302^{(t\u22121)}.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All elements present: Taylor expansion, shared full-data base point, Hessian correction, previous IACV estimate substitution, efficiency from shared point.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23695",
+        "deck_id": "23695_AUTHOR",
+        "question_id": "Q04",
+        "condition": "source_paper",
+        "answer": "For GD, IACV's per-iteration cost is O(n(A_p + B_p) + np\u00b2) versus O(n\u00b2A_p + np) for exact leave-one-out CV (Table 1). IACV is faster when B_p + p\u00b2 \u226a nA_p; since typically A_p = O(p) and B_p = O(p\u00b2), this condition is typically satisfied when n \u226b p.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Both complexity expressions, O(n^2)->O(n) reduction, and condition B_p + p^2 << n A_p present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23695",
+        "deck_id": "23695_AUTHOR",
+        "question_id": "Q05",
+        "condition": "source_paper",
+        "answer": "IACV must additionally store the Hessian: memory O(np + p\u00b2) versus O(np) for exact CV. Since the p\u00b2 term is dominated when n \u226b p, both methods have the same order of memory in that regime, so the extra storage is not a major issue there.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Hessian storage, O(np+p^2) vs O(np), same order when n >> p, all present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23695",
+        "deck_id": "23695_AUTHOR",
+        "question_id": "Q06",
+        "condition": "source_paper",
+        "answer": "The three assumptions (Assumptions 4.1\u20134.3): (1) the Hessian of F(\u00b7\u2212i) is well-conditioned at all iterates, with \u03bb_min \u2265 n\u03bb\u2080 and \u03bb_max \u2264 n\u03bb\u2081; (2) uniformly bounded gradients \u2225\u2207\u2113(Z_i; \u03b8\u0302^{(t\u22121)})\u2225 \u2264 \u03b7_i; (3) the Hessian \u2207\u00b2F(Z\u2212i; \u00b7) is n\u03b3-Lipschitz. The step-size condition is \u03b1_t \u2264 1/(n\u03bb\u2081), plus \u03b3 < 2\u03bb\u2080 and n \u2265 4\u2225\u03b7\u2225\u221e/(2\u03bb\u2080\u2212\u03b3).",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All five elements: conditioned Hessian with n-lambda bounds, bounded gradients, Lipschitz Hessian, step size constraint, gamma < 2 lambda_0 and n large.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23695",
+        "deck_id": "23695_AUTHOR",
+        "question_id": "Q07",
+        "condition": "source_paper",
+        "answer": "For GD, IACV's approximation error is bounded by O(1/n\u00b2) (Err_approx \u2264 4\u03b3\u2225\u03b7\u2225\u00b2\u221e/[\u03bb\u2080(2\u03bb\u2080\u2212\u03b3)\u00b2n\u00b2]), and its CV error is likewise O(1/n\u00b2) (Theorems 4.4, 4.6). Crucially, these are smaller order than the 'baseline' error \u2225\u03b8\u0302^{(t)} \u2212 \u03b8\u0302\u2212i^{(t)}\u2225 = O(1/n), so IACV improves over simply using the full-data estimate\u2014and achieves this along all iterations, not just at convergence.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All elements: baseline O(1/n), both IACV errors O(1/n^2), uniform over iterations, improvement over baseline.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23695",
+        "deck_id": "23695_AUTHOR",
+        "question_id": "Q08",
+        "condition": "source_paper",
+        "answer": "For SGD, expected approximation and CV errors scale as O(1/(nK)) (with batch size K) rather than O(1/n\u00b2) for GD, while the baseline error remains O(1/n) independent of K. The extra K factor comes from the inflation factor n/K in Assumption 4.10 (a reverse-Jensen-style condition, stochastic analogues of the GD assumptions); an open question is whether n/K can be removed if the assumption holds only for t \u2265 T\u2080.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All elements: O(1/(nK)) errors, baseline O(1/n), reverse-Jensen n/K factor, K as batch size.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23695",
+        "deck_id": "23695_AUTHOR",
+        "question_id": "Q09",
+        "condition": "source_paper",
+        "answer": "Theorem 5.1 shows that if \u03b8\u0302^{(t)} converges to \u03b8\u0302 (with fixed step size \u03b1 < 1/(n\u03bb\u2081), Assumption 4.1 holding along iterates, and continuity of gradients/Hessians), the IACV estimator \u03b8\u0302\u2212i^{(t)} converges to the NS estimator \u03b8\u0302\u2212i^{NS} as t\u2192\u221e. Hence at convergence IACV coincides with NS, while also providing valid guarantees before convergence\u2014making it a safe extension of NS regardless of whether the algorithm converges to the ERM solution.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Convergence to NS as t\u2192\u221e under convergence/continuity conditions, NS as limit, per-iteration guarantees making IACV a safe extension.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23695",
+        "deck_id": "23695_AUTHOR",
+        "question_id": "Q10",
+        "condition": "source_paper",
+        "answer": "In the GD logistic ridge simulation, before convergence NS and IJ's approximation and CV errors exceed even the noninformative baseline, while IACV's errors are substantially lower, more stable (narrower quartile bands), and track exact CV accurately. At convergence IACV nearly coincides with NS (as predicted by Theorem 5.1), IJ remains higher, and increasing n from 250 to 1000 reduces IACV's limiting error from 1.5\u00d710\u207b\u00b3 to 6.8\u00d710\u207b\u2075, matching the O(1/n\u00b2) theory. IACV is also ~6\u20137\u00d7 faster than exact CV at n=1000.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All empirical elements: NS/IJ worse than baseline early, IACV lower/stabler, quadratic decrease 1.5e-3 to 6.8e-5, matches NS at convergence, 6-7x faster.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23695",
+        "deck_id": "23695_AUTHOR",
+        "question_id": "Q11",
+        "condition": "source_paper",
+        "answer": "In SGD simulations, IACV again clearly beats NS and IJ, which show errors above the baseline at early iterations. Unlike GD, the NS error does not reach the IACV error even after T = 10\u2075 iterations\u2014likely due to SGD's slow convergence\u2014and it is unclear whether NS and IACV share the same limit, since Theorem 5.1's proof technique fails for SGD (decaying step sizes). IACV also retains clear runtime advantages over exact CV.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All elements: IACV outperforms, NS/IJ overlap/worse early, NS doesn't match IACV after 10^5 iterations, faster than exact CV.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23695",
+        "deck_id": "23695_AUTHOR",
+        "question_id": "Q12",
+        "condition": "source_paper",
+        "answer": "Open issues include: (1) whether an analogue of Theorem 5.1 (IACV \u2192 NS at convergence) holds for SGD, since the current proof fails with decaying step sizes; (2) whether the n/K factor in Assumption 4.10 can be removed (giving O(1/n\u00b2) SGD rates) if the assumption holds only for t \u2265 T\u2080; and (3) extending IACV to the high-dimensional p > n regime, e.g., adapting the approach of Stephenson & Broderick (2020) with \u2113\u2081-regularization and NS on the active set, with theoretical guarantees for the sparse high-dimensional case.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All elements: SGD limit question, high-dimensional p>n open, active-set adaptation with l1, n/K factor removal open.",
+        "status": "ok"
+      }
+    ]
+  },
+  "claim_judgments": [
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "profile_id": "UG30",
+      "claim_id": "C01",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        4,
+        8,
+        13
+      ],
+      "source_evidence_ids": [
+        "E01"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slides 4 and 8 state computing LOO CV is expensive because the model needs to be fitted n times; slide 13 mentions large-scale problems as a context.",
+      "missing_elements": [
+        "n\u22121 training points detail (harmless)",
+        "'high cost when n is large' only implied"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "profile_id": "UG30",
+      "claim_id": "C02",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "source_evidence_ids": [
+        "E02"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slides 10-12 present NS and IJ estimators and state they rely on the exact ERM solution \u03b8\u0302; slide 13 lists restrictive scenarios: limited computational budget, slow convergence (SGD), and early stopping to avoid overfitting.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "profile_id": "UG30",
+      "claim_id": "C03",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        14,
+        15,
+        17,
+        18,
+        19,
+        20
+      ],
+      "source_evidence_ids": [
+        "E03"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 14 introduces IACV as the new solution when \u03b8\u0302 is unknown; slides 15, 17, 19 show it approximates LOO iterates for iterative solvers (GD, proxGD, SGD) under twice-differentiability, and slide 20 mentions per-iteration error control and recovery of Newton step in the limit.",
+      "missing_elements": [
+        "explicit 'whole trajectory including at convergence' phrasing (only implied)"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "profile_id": "UG30",
+      "claim_id": "C04",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        18,
+        19,
+        15
+      ],
+      "source_evidence_ids": [
+        "E04"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 18 explicitly labels the two approximation ingredients (approx previous iterate \u03b8\u0303(t\u22121)_{\u2212i}; Taylor expansion at \u03b8\u0302(t\u2211)) and slide 19 gives the resulting IACV update using full-data \u03b8\u0302(t\u22121); slide 15 states g is twice-differentiable.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "profile_id": "UG30",
+      "claim_id": "C05",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        19
+      ],
+      "source_evidence_ids": [
+        "E05"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 19 gives the generic IACV update with \u2207g and \u2207\u00b2g at Z_{St\\i}, which specializes to the GD form, but the deck never presents the GD-specific specialization (h\u22610, St=[n], Z_{\u2212i}, F in place of g) as stated in the claim.",
+      "missing_elements": [
+        "GD-specific update formula with Z\u2212i and h\u22610",
+        "St=[n] substitution"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "profile_id": "UG30",
+      "claim_id": "C08",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E08"
+      ],
+      "observed_depth": 0,
+      "rationale": "The deck only lists 'smaller computation complexity' qualitatively (slide 20); no per-iteration complexity expressions or n >> p efficiency condition appear.",
+      "missing_elements": [
+        "n(Ap+Bp)+np\u00b2 vs n\u00b2Ap+np comparison",
+        "efficiency condition Bp+p\u00b2 << nAp"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "profile_id": "UG30",
+      "claim_id": "C10",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E10"
+      ],
+      "observed_depth": 0,
+      "rationale": "No slides present Assumptions 4.1-4.3 or any Hessian eigenvalue, gradient bound, or Hessian Lipschitz conditions.",
+      "missing_elements": [
+        "all three assumptions with constants n\u03bb0, n\u03bb1, \u03b7_i, n\u03b3"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "profile_id": "UG30",
+      "claim_id": "C11",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E11"
+      ],
+      "observed_depth": 0,
+      "rationale": "No theorem, error bounds, or O(1/n\u00b2) result appears anywhere in the deck; 'guaranteed per-iteration error control' (slide 20) is qualitative only, and the required evidence is absent.",
+      "missing_elements": [
+        "Theorem 4.x statement",
+        "both iterate-difference bounds",
+        "O(1/n\u00b2) improvement over O(1/n)"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "profile_id": "UG30",
+      "claim_id": "C12",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E12"
+      ],
+      "observed_depth": 0,
+      "rationale": "No CV error bound, Theorem 4.4, or Assumption 4.5 content is visible; the required evidence is absent.",
+      "missing_elements": [
+        "Theorem 4.4 bound",
+        "Assumption 4.5"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "profile_id": "UG30",
+      "claim_id": "C14",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E14"
+      ],
+      "observed_depth": 0,
+      "rationale": "No slides state SGD assumptions 4.7-4.10 or the reverse Jensen factor n/K; SGD is only named as an example solver (slide 15).",
+      "missing_elements": [
+        "all SGD assumptions",
+        "reverse Jensen \u03b2 n/K factor"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "profile_id": "UG30",
+      "claim_id": "C15",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E15"
+      ],
+      "observed_depth": 0,
+      "rationale": "No SGD theorem, bounds, or O(1/(nK)) rate appears in the deck; the required evidence is absent.",
+      "missing_elements": [
+        "both SGD error bounds",
+        "conditions \u03b3\u03b2<2\u03bb0, \u03b1t, K lower bound",
+        "O(1/(nK)) rate"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "profile_id": "UG30",
+      "claim_id": "C16",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E16"
+      ],
+      "observed_depth": 0,
+      "rationale": "No SGD CV error bound, Theorem 4.11, or Assumption 4.12 content is visible; required evidence absent.",
+      "missing_elements": [
+        "Theorem 4.11 bound",
+        "Assumption 4.12"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "profile_id": "UG30",
+      "claim_id": "C17",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        20
+      ],
+      "source_evidence_ids": [
+        "E17"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 20 explicitly states IACV 'recovers the existing one-step Newton method in the limit', matching the core proposition; conditions are not detailed but the proposition is the depth-1 statement and evidence is present.",
+      "missing_elements": [
+        "conditions (\u03b1<1/(n\u03bb1), continuity)",
+        "gd-only / proxgd analogue nuance"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "profile_id": "UG30",
+      "claim_id": "C18",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E18"
+      ],
+      "observed_depth": 0,
+      "rationale": "The deck contains no simulations or numbers; only 'numerically performs well' (slide 20). All required facts (specific error values, 6-7x speedup, n=250/1000) and evidence are absent.",
+      "missing_elements": [
+        "all simulation results and numerical values",
+        "runtime speedup",
+        "comparison to NS/IJ"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "profile_id": "UG30",
+      "claim_id": "C19",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E19"
+      ],
+      "observed_depth": 0,
+      "rationale": "No SGD simulation results are visible in the deck; all required facts and evidence are absent.",
+      "missing_elements": [
+        "SGD simulation results",
+        "NS does not match after 10^5 iterations",
+        "runtime comparison"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    }
+  ],
+  "evidence_judgments": [
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "claim_id": "C11",
+      "presence": 0.0,
+      "relevance": 1.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        20
+      ],
+      "rationale": "Slide 20 only qualitatively asserts 'Guaranteed per-iteration error control'; no theorem, bound expressions (e.g., the O(1/n^2) rates), assumptions, or conditions are shown anywhere in the deck.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "claim_id": "C12",
+      "presence": 0.0,
+      "relevance": 1.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        20
+      ],
+      "rationale": "The CV error bound for GD (Theorem 4.4, Assumption 4.5, O(1/n^2) rate) is not presented; only a generic bullet about per-iteration error control appears.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "claim_id": "C15",
+      "presence": 0.0,
+      "relevance": 1.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        15
+      ],
+      "rationale": "SGD appears only as an example of an iterative solver (slide 15). No SGD error bounds O(1/(nK)) or related conditions are communicated.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "claim_id": "C16",
+      "presence": 0.0,
+      "relevance": 1.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [],
+      "rationale": "No SGD CV error result, theorem, or bound appears anywhere in the deck.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "claim_id": "C17",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.5,
+      "slide_ids": [
+        20
+      ],
+      "rationale": "Slide 20 explicitly lists 'Recover the existing one-step Newton method in the limit', matching the claim's proposition; however, no conditions (GD-only, convergence, continuity) or proof sketch are given, so the assertion alone is not substantiated evidence.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "claim_id": "C18",
+      "presence": 0.0,
+      "relevance": 1.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        20
+      ],
+      "rationale": "Only 'Numerically performs well' is stated; no simulation setup, error values (1.5e-3, 6.8e-5), speedup figures, plots, or comparisons to NS/IJ/exact LOO are shown.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "claim_id": "C19",
+      "presence": 0.0,
+      "relevance": 1.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        20
+      ],
+      "rationale": "No SGD simulation results are presented anywhere; the deck contains no numbers, plots, or comparisons supporting the SGD advantage claim.",
+      "status": "ok"
+    }
+  ],
+  "assertion_verifications": [
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "assertion_id": "A001",
+      "assertion": "Cross-validation (CV) is a popular tool for assessing and selecting predictive models.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "Abstract"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper: 'Cross-validation (CV) is one of the most popular tools for assessing and selecting predictive models.'",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "assertion_id": "A002",
+      "assertion": "Leave-one-out CV or n-fold CV has high accuracy for out-of-sample error estimation [Arlot and Celisse, 2010].",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "Sec 1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper states LOO CV 'often offers the most accurate prediction for the out-of-sample risk in many practical and challenging scenarios (Arlot & Celisse, 2010; ...)'.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "assertion_id": "A003",
+      "assertion": "Computing leave-one-out CV can be expensive as the model needs to be fitted n times.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "Sec 1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "'the superior performance of leave-one-out CV is accompanied by high computational cost when n is large, as the potentially complex model needs to be fitted n times.'",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "assertion_id": "A004",
+      "assertion": "Open question: can we find efficient approximations for leave-one-out CV?",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "Sec 1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Central question of the paper: new approximation schemes for LOO CV without exact/converged solutions \u2014 matches the open question framing.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "assertion_id": "A005",
+      "assertion": "Much progress has been made to speed up leave-one-out CV under the ERM framework [Beirami et al., 2017, Giordano et al., 2019, Wang et al., 2018, Wilson et al., 2020, Rad and Maleki, 2020, Stephenson and Broderick, 2020].",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "Sec 1",
+        "Sec 1 'Background'"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper cites 'much progress in the recent literature particularly in the context of empirical risk minimization (ERM)' with the listed references (plus Obuchi & Kabashima, Koh & Liang).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "assertion_id": "A006",
+      "assertion": "The prediction error of the ERM estimator can be estimated via leave-one-out CV: CV({\u03b8-hat_{-i}})=\u03a3_i \u2113(Z_i; \u03b8-hat_{-i}), where each \u03b8-hat_{-i} solves ERM on data excluding Z_i; computing \u03b8-hat_{-i} for i=1,...,n can be expensive.",
+      "verdict": "partial",
+      "score": 0.5,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "Eq (2)"
+      ],
+      "critical_error": false,
+      "error_category": "omitted_qualifier",
+      "rationale": "Paper's CV loss is CV = (1/n) \u03a3_i \u2113(Z_i; \u03b8\u0302_{-i}); assertion omits the 1/n averaging factor. Qualitative content (\u03b8\u0302_{-i} minimizes F(Z_{-i};\u00b7), computing them expensive) matches.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "assertion_id": "A007",
+      "assertion": "Existing approaches assume F(\u00b7, \u03b8) is twice continuously differentiable in \u03b8.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "Sec 1 'Background'"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "'Here for simplicity we consider the case where F is twice differentiable' \u2014 existing NS/IJ approaches assume twice differentiability of F(\u00b7,\u03b8).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "assertion_id": "A008",
+      "assertion": "The one Newton-step (NS) estimator approximates \u03b8-hat_{-i} as \u03b8-hat \u2212 [\u2207\u00b2\u03b8F(Z_{-i}; \u03b8-hat)]^{-1}\u2207\u03b8F(Z_{-i}; \u03b8-hat) [Beirami et al., 2017].",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "Eq (3)"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Formula matches Eq (3) exactly with Beirami et al. 2017 (and Rad & Maleki 2020) citation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "assertion_id": "A009",
+      "assertion": "The infinitesimal jackknife (IJ) estimator approximates \u03b8-hat_{-i} as \u03b8-hat \u2212 [\u2207\u00b2\u03b8F(Z; \u03b8-hat)]^{-1}\u2207\u03b8F(Z_{-i}; \u03b8-hat) [Giordano et al., 2019].",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        11
+      ],
+      "source_evidence_ids": [
+        "Eq (4)"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Formula matches Eq (4) with Hessian at full data Z, cited to Giordano et al., 2019.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "assertion_id": "A010",
+      "assertion": "The NS and IJ methods rely on the assumption that \u03b8-hat can be exactly obtained.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        12
+      ],
+      "source_evidence_ids": [
+        "Sec 1 'The challenge'"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "'The accuracy of the estimators in (3) and (4) relies heavily on the assumption that b\u03b8 can be computed exactly.'",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "assertion_id": "A011",
+      "assertion": "The assumption of exact \u03b8-hat can be restrictive in scenarios such as large-scale problems with limited computational budget, slow-convergence algorithms like SGD, and early stopping to avoid overfitting.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        13
+      ],
+      "source_evidence_ids": [
+        "Sec 1",
+        "Abstract"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper lists limited computational resources, slow-convergence SGD, and early stopping to avoid overfitting as scenarios where exact solution is not available.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "assertion_id": "A012",
+      "assertion": "The proposed new solution is Iterative Approximate Cross-Validation (IACV).",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        14
+      ],
+      "source_evidence_ids": [
+        "Sec 1",
+        "Sec 2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper proposes Iterative Approximate CV (IACV) as its new method.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "assertion_id": "A013",
+      "assertion": "The setup considers F(Z; \u03b8) = g(Z; \u03b8) + h(\u03b8) where g is twice-differentiable in \u03b8 and h may be nondifferentiable, solved by an iterative solver of proximal form with examples including GD, proxGD, and SGD.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        15
+      ],
+      "source_evidence_ids": [
+        "Sec 2.1 Eq (5)"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Framework F = g + h with g twice-differentiable in \u03b8 and h possibly nondifferentiable; iterative proximal-form solver with GD, proxGD, SGD as examples.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "assertion_id": "A014",
+      "assertion": "IACV's goal is to generate approximations \u03b8-tilde(t)_{-i} \u2248 \u03b8-hat(t)_{-i} at each iteration t \u2265 1 and for each i \u2208 [n].",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        17
+      ],
+      "source_evidence_ids": [
+        "Sec 2.2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "'produces approximations \u03b8\u0302(t)_{-i} \u2248 \u03b8\u0303(t)_{-i}, at each iteration t \u2265 1 and for each i \u2208 [n]' \u2014 IACV's stated goal.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "assertion_id": "A015",
+      "assertion": "IACV constructs the approximation using an approximation of the previous iterate and a Taylor expansion of the gradient at \u03b8-hat(t\u22121): \u03b8-tilde(t)_{-i} = argmin { (1/(2\u03b1_t))\u2016\u03b8 \u2212 \u03b8'\u2016\u2082\u00b2 + h(\u03b8) } with \u03b8' = \u03b8-tilde(t\u22121)_{-i} \u2212 \u03b1_t[\u2207\u03b8g(Z_{St\\i}; \u03b8-hat(t\u22121)) + \u2207\u00b2\u03b8g(Z_{St\\i}; \u03b8-hat(t\u22121))[\u03b8-tilde(t\u22121)_{-i} \u2212 \u03b8-hat(t\u22121)]].",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        19
+      ],
+      "source_evidence_ids": [
+        "Sec 2.2 Eqs (10)-(11)"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Matches Eq (11): uses previous iterate approximation \u03b8\u0303(t\u22121)_{-i} and Taylor expansion of the gradient at \u03b8\u0302(t\u22121), combined with the proximal argmin step.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "assertion_id": "A016",
+      "assertion": "IACV has advantages: smaller computational complexity, guaranteed per-iteration error control, recovers the existing one-step Newton method in the limit, and numerically performs well.",
+      "verdict": "partial",
+      "score": 0.5,
+      "slide_ids": [
+        20
+      ],
+      "source_evidence_ids": [
+        "Sec 3 Table 1",
+        "Sec 4",
+        "Sec 5 Thm 5.1",
+        "Sec 6"
+      ],
+      "critical_error": false,
+      "error_category": "omitted_qualifier",
+      "rationale": "Advantages broadly supported: lower computational complexity (though conditioned on n \u226b p and at the price of higher memory cost O(np+p\u00b2)), guaranteed per-iteration error bounds (Thm 4.4/4.6/4.11/4.13), recovers NS at convergence (Thm 5.1/A.3, GD and ProxGD only \u2014 'in the limit' claim overstated for SGD where it's an open question), and good empirical performance. Omitted conditional qualifiers.",
+      "status": "ok"
+    }
+  ],
+  "qa_records": [
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "question_id": "Q01",
+      "condition": "question_only",
+      "answer": "NS and IJ are derived as first-order/perturbative approximations around the exact full-data ERM minimizer. If the iterative algorithm is stopped early, the iterate is far from the true optimum (large gradient), so the first-order approximation error can dominate and the approximations become inaccurate. IACV instead approximates the CV solution around the actual (non-converged) iterate, matching the same inexact optimization path.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Correctly identifies that NS/IJ need the exact optimizer, that early stopping causes large approximation error; but omits slow convergence/limited compute and misframes error as first-order Taylor error rather than plugging into formulas targeting the wrong leave-one-out minimizer.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "question_id": "Q02",
+      "condition": "question_only",
+      "answer": "IACV extends approximate CV (like NS/IJ) to the setting where the full-data algorithm is run for finitely many (non-converged) iterations: it provides valid, provably accurate leave-one-out CV approximations along the entire optimization trajectory, with both computational and statistical accuracy guarantees for GD and SGD, whereas NS/IJ are accurate only at/near convergence.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Covers non-converged solvers, trajectory-wide guarantees with computational/statistical accuracy. Missing the explicit t-step LOO iterate target and the fact that IACV recovers the NS estimator at convergence.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "question_id": "Q03",
+      "condition": "question_only",
+      "answer": "Rather than recomputing each leave-one-out gradient at every iteration, IACV uses the full-data gradient at each point and subtracts a linear correction: each LOO gradient is approximated by the full-data gradient minus the held-out term's individual gradient (evaluated at the current iterate). Thus only per-observation gradients are needed, which can be stored/reused, avoiding n separate gradient recomputations per iteration.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Captures the idea of approximating LOO gradients using shared full-data quantities without recomputation, but omits the Taylor/Hessian correction and the substitution of the previous IACV estimate for the unknown leave-one-out iterate; the described correction (subtracting individual held-out gradient) is only part of the scheme.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "question_id": "Q04",
+      "condition": "question_only",
+      "answer": "Exact LOO CV with GD costs O(n) gradient evaluations per iteration (one run per held-out point), i.e., O(pn) per iteration. IACV runs a single GD pass, using stored per-observation gradients, so per-iteration cost is O(np) but with only one recursion \u2014 effectively O(p) per iteration plus the gradient computation, versus O(np) recursive evaluations (O(n^2 p)) for exact CV. It is faster when the cost of computing/storing the individual gradients is amortized and single-gradient evaluation dominates (roughly when p << n or gradients are cheap once computed), i.e., when n\u00b7(cost of one gradient update) << n\u00b7(cost of running separate LOO recursions).",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Conveys qualitatively that IACV reduces per-iteration cost versus exact LOO and when it is faster, but omits the precise costs O(n^2 A_p + np) vs O(n(A_p+B_p)+np^2) and the condition B_p + p^2 << n A_p.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "question_id": "Q05",
+      "condition": "question_only",
+      "answer": "Exact LOO CV needs to store only O(p) state per recursion (or none beyond the current iterate), whereas IACV requires storing each observation's current individual gradient, i.e., O(np) memory. In the n >> p regime this is not a major issue because p is small, so np memory is modest (and often gradients can be recomputed on the fly or only sparse residuals stored).",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Captures IACV's higher memory (O(np) gradient storage) and that it is acceptable when n >> p, but omits Hessian storage/p^2 term and incorrectly states exact LOO CV needs only O(p) rather than O(np).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "question_id": "Q06",
+      "condition": "question_only",
+      "answer": "The assumptions are: (1) the loss is smooth (Lipschitz-continuous gradient / L-smoothness) and each individual objective is well-conditioned (e.g., Lipschitz Hessian with bounded curvature), (2) individual gradients/losses are bounded appropriately (e.g., Lipschitz-continuity of the data gradients, bounded gradient norms), and (3) strong convexity of the loss/regularized objective (positive definite Hessian with lower bound). The step size is taken smaller than 1/L (at most the inverse Lipschitz constant, e.g., \u03b7 < 1/L) with \u03b7\u00b7t scaling in the bound.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Loosely parallel assumptions (smoothness/Lipschitz Hessian, bounded gradients, strong convexity/eigenvalue lower bound, step ~1/L) but misses the exact eigenvalue bounds n\u03bb0\u2013n\u03bb1, \u03b1_t \u2264 1/(n\u03bb1), and gamma < 2\u03bb0 with n large.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "question_id": "Q07",
+      "condition": "question_only",
+      "answer": "For GD, the iterate approximation error of IACV is O(t\u00b7\u03b7) \u2014 linear in the number of iterations t (times step size), degrading slowly \u2014 and it is on the same order as the baseline error of NS/IJ (which is also proportional to the gradient norm / distance to optimum, O(t\u00b7\u03b7)). The CV (loss) error inherits this order: IACV's CV error is bounded by the same O(t\u00b7\u03b7) order plus the usual statistical CV error, so accuracy persists for many iterations, with error growing only linearly while NS/IJ error near a non-converged iterate can be much larger in practice.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Contradicts the key: claims iterate/CV error scales as O(t\u00b7\u03b7) rather than the baseline O(1/n) versus IACV O(1/n^2) uniformly over t.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "question_id": "Q08",
+      "condition": "question_only",
+      "answer": "SGD has more noise: the iterate error of the SGD recursion and the gradient fluctuations at non-converged iterates are larger, so IACV's guarantee for SGD has an error rate on the order of O(\u221a(t/K)) or with an extra factor K (number of passes/iterate scaling), i.e., worse than GD's linear O(t\u00b7\u03b7) rate. The extra K factor arises from assuming a bound on the noise/variance of individual stochastic gradients (bounded conditional variance) relative to the deterministic GD setting.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Correctly notes an extra factor K tied to batch size and that SGD rates are worse than GD, but the specific rate O(1/(nK)), the unchanged O(1/n) baseline, and the reverse Jensen inflation factor n/K are missing or wrong (O(\u221a(t/K)) is incorrect).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "question_id": "Q09",
+      "condition": "question_only",
+      "answer": "As the number of iterations t \u2192 \u221e (convergence of GD, full-data iterates approaching the ERM optimum), the IACV estimator converges to the NS estimator \u2014 IACV's first update coincides structurally with NS and the difference to NS is O(\u03b7) per step. Since IACV reduces to NS at convergence but remains valid (and provably accurate) at earlier iterations, it is a safe generalization/extension of NS: it never loses NS's accuracy at convergence and adds validity in the non-converged regime.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "States that IACV converges to the NS estimator as t\u2192\u221e given GD convergence, and that IACV is a safe extension of NS with per-iteration validity at earlier iterations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "question_id": "Q10",
+      "condition": "question_only",
+      "answer": "In the logistic ridge regression (n >> p) GD simulations, IACV's CV error estimates track exact LOO CV closely for all iterations, while NS and IJ show substantial bias/inaccuracy at early and intermediate iterations, converging to IACV's accuracy only near convergence (e.g., after many thousands of iterations). Plots of difference-to-exact-CV versus iteration show IACV's error staying small throughout, roughly constant/linear, and matching NS's error only when the gradient is nearly zero.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Correctly describes IACV tracking exact CV while NS/IJ are inaccurate before convergence and matching near convergence, but misses the quadratic decrease in n (1.5e-3 to 6.8e-5) and the 6\u20137\u00d7 speedup over exact LOO CV.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "question_id": "Q11",
+      "condition": "question_only",
+      "answer": "The SGD simulations show IACV remains accurate and closer to exact CV than NS and IJ, which exhibit large errors for stochastic recursions. For very many iterations (near convergence, very small effective step), NS/IJ eventually catch up and IACV becomes essentially identical to NS \u2014 matching the theory \u2014 so the advantage of IACV is most pronounced at moderate iteration counts where NS/IJ are still inaccurate.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Contradicts a central finding: claims NS/IJ eventually catch up to IACV after many iterations, whereas the key result is that NS never reaches IACV even after T=10^5 iterations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "question_id": "Q12",
+      "condition": "question_only",
+      "answer": "Limitations/open questions include: extending IACV beyond smooth strongly convex losses (e.g., to nonconvex objectives like deep learning, or to algorithms with momentum/Adam); handling adaptive/hyperparameter-tuned training; improving memory footprint for high dimensions when n is not >> p; tightening the error bounds (the linear-in-t dependence); and theoretical treatment for other resampling schemes (K-fold, bootstrap) and general CV-dependent model selection guarantees.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Lists limitations not in the answer key (deep learning, Adam, K-fold/bootstrap) and omits the key open questions: SGD analogue of Theorem 5.1, p>n/active-set adaptation, and removal of the n/K inflation factor; only a generic high-dimension memory point overlaps.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "question_id": "Q01",
+      "condition": "deck",
+      "answer": "NS and IJ assume \u03b8\u0302 (the full-data ERM solution) is exactly known. When an iterative algorithm is stopped before convergence, \u03b8\u0302 is only an approximation, so the assumptions underlying NS/IJ fail and their approximations become inaccurate. (Slides 10\u201313)",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "judge_rationale": "States NS/IJ require exact optimizer and that early stopping breaks the assumption before convergence, citing slides 10-13. Missing examples (slow convergence, limited compute) and the explicit point that plugging the intermediate iterate estimates the wrong target.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "question_id": "Q02",
+      "condition": "deck",
+      "answer": "IACV approximates the leave-one-out solutions \u03b8\u0302_{-i}^{(t)} at every iteration of the iterative solver (rather than assuming exact convergence), giving guaranteed per-iteration error control while reducing computational complexity; it recovers the one-step Newton method in the limit and numerically performs well. (Slides 14, 17, 20)",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        14,
+        17,
+        20
+      ],
+      "judge_rationale": "Covers approximating LOO iterates at every iteration without convergence, per-iteration error control, reduced complexity, and recovery of NS in the limit; citations (14,17,20) support the claims.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "question_id": "Q03",
+      "condition": "deck",
+      "answer": "At each iteration, instead of computing the exact gradient at each \u03b8\u0302_{-i}^{(t-1)}, IACV uses the previous iterate approximation \u03b8\u0303_{-i}^{(t-1)} and a first-order Taylor expansion of the gradient around full-data \u03b8\u0302^{(t-1)}: \u2207g(Z_{S_t\\i}; \u03b8\u0302^{(t-1)}) + \u2207\u00b2g(Z_{S_t\\i}; \u03b8\u0302^{(t-1)})[\u03b8\u0303_{-i}^{(t-1)} \u2212 \u03b8\u0302^{(t-1)}]. (Slides 18\u201319)",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        18,
+        19
+      ],
+      "judge_rationale": "Correctly states the Taylor expansion of the gradient around the full-data iterate (slides 18-19), with Hessian correction term and substitution of the previous IACV estimate; shared base point enabling efficiency is implicit but the formula given matches the key.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "question_id": "Q04",
+      "condition": "deck",
+      "answer": "Not in deck; IACV has 'smaller computation complexity' than exact LOOCV (slide 20), but the n >> p per-iteration complexity comparison and the exact condition making it faster are not given in the deck.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        20
+      ],
+      "judge_rationale": "Correctly notes the deck only states 'smaller computation complexity' (slide 20), but the required complexity expressions, the O(n^2)\u2192O(n) reduction, and the B_p + p^2 << n A_p condition are absent.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "question_id": "Q05",
+      "condition": "deck",
+      "answer": "Not in deck. The deck only states IACV has smaller computational complexity (slide 20); memory trade-offs and the n >> p memory argument are not covered.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        20
+      ],
+      "judge_rationale": "Honest answer that the memory trade-off is not covered in the deck; only slide 20's complexity claim is cited, no required memory elements present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "question_id": "Q06",
+      "condition": "deck",
+      "answer": "Not in deck. The deck mentions 'guaranteed per-iteration error control' (slide 20) but does not state the three regularity assumptions or the step-size condition used in the theory.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        20
+      ],
+      "judge_rationale": "Correctly reports the deck lacks the assumptions and step-size condition, citing slide 20; no required elements present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "question_id": "Q07",
+      "condition": "deck",
+      "answer": "Not in deck. The deck does not present theoretical error-rate orders for IACV's iterate approximation error, CV error, or baseline error.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No citations and no content; only states the error orders are not in the deck. Missing all required elements and no supporting slide.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "question_id": "Q08",
+      "condition": "deck",
+      "answer": "Not in deck. The deck includes SGD as an example of an iterative solver (slide 15) but gives no SGD-specific error rates or K-factor assumptions.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        15
+      ],
+      "judge_rationale": "Correctly notes the deck only mentions SGD as an iterative solver example (slide 15) with no SGD-specific rates; no required elements present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "question_id": "Q09",
+      "condition": "deck",
+      "answer": "IACV recovers the existing one-step Newton (NS) method in the limit, making NS a limiting case and thus IACV a safe extension. (Slide 20)",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        20
+      ],
+      "judge_rationale": "States IACV recovers NS in the limit, making it a safe extension (slide 20), but omits the formal convergence conditions, the t\u2192\u221e statement, and per-iteration guarantee reasoning.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "question_id": "Q10",
+      "condition": "deck",
+      "answer": "Not in deck. The deck claims 'numerically performs well' (slide 20) but contains no logistic ridge regression GD simulation details.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        20
+      ],
+      "judge_rationale": "Correctly reports the GD simulation details are not in the deck, citing only slide 20; no required empirical patterns present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "question_id": "Q11",
+      "condition": "deck",
+      "answer": "Not in deck. The deck does not discuss SGD simulation results comparing IACV with NS and IJ.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No citations and no substantive content; the required SGD simulation findings are entirely absent.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "question_id": "Q12",
+      "condition": "deck",
+      "answer": "Not in deck. The deck's conclusion lists advantages (slides 20\u201321) and an arXiv link, but no limitations or open questions are stated.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        20,
+        21
+      ],
+      "judge_rationale": "Correctly notes the deck lists advantages (slides 20-21) but no limitations or open questions; no required elements present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "question_id": "Q01",
+      "condition": "source_paper",
+      "answer": "NS and IJ approximations are derived from a Taylor/Newton expansion at the exact minimizer \u03b8\u0302, so their accuracy relies on \u03b8\u0302 being the exact ERM solution. When an iterative algorithm is stopped before convergence, the iterate \u03b8\u0302(t) is far from \u03b8\u0302, so the expansion is invalid; NS and IJ then suffer large errors and can even be worse than the noninformative baseline of using the full-data iterate.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Covers exact minimizer requirement, non-convergence, invalid expansion/large error (partial credit for early stopping examples implicitly via 'stopped before convergence'; core elements all present).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "question_id": "Q02",
+      "condition": "source_paper",
+      "answer": "IACV extends CV approximation guarantees to hold along the entire trajectory of an iterative first-order algorithm, including iterations far before convergence, rather than assuming the exact ERM solution is available. It leverages the iterative structure with efficient per-iteration gradient approximations, and at convergence it recovers the NS estimator, thus generalizing existing methods.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All elements: trajectory-wide guarantees, pre-convergence applicability, recovers NS at convergence, generalizes existing methods.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "question_id": "Q03",
+      "condition": "source_paper",
+      "answer": "At each iteration, IACV approximates the leave-one-out iterates by approximating the gradient \u2207g(Z_{S_t\\{i}}; \u03b8\u0302\u2212i^{(t\u22121)}) with its Taylor expansion around the full-data iterate \u03b8\u0302^{(t\u22121)} (common to all i): \u2207g(Z_{S_t\\i}; \u03b8\u0302\u2212i^{(t\u22121)}) \u2248 \u2207g(Z_{S_t\\i}; \u03b8\u0302^{(t\u22121)}) + \u2207\u00b2g(Z_{S_t\\i}; \u03b8\u0302^{(t\u22121)})[\u03b8\u0302\u2212i^{(t\u22121)} \u2212 \u03b8\u0302^{(t\u22121)}], substituting the previous estimate \u03b8\u0302\u2212i^{(t\u22121)} for the unknown leave-one-out iterate. Gradients/Hessians are thus computed at one shared point \u03b8\u0302^{(t\u22121)}.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All elements present: Taylor expansion, shared full-data base point, Hessian correction, previous IACV estimate substitution, efficiency from shared point.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "question_id": "Q04",
+      "condition": "source_paper",
+      "answer": "For GD, IACV's per-iteration cost is O(n(A_p + B_p) + np\u00b2) versus O(n\u00b2A_p + np) for exact leave-one-out CV (Table 1). IACV is faster when B_p + p\u00b2 \u226a nA_p; since typically A_p = O(p) and B_p = O(p\u00b2), this condition is typically satisfied when n \u226b p.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Both complexity expressions, O(n^2)->O(n) reduction, and condition B_p + p^2 << n A_p present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "question_id": "Q05",
+      "condition": "source_paper",
+      "answer": "IACV must additionally store the Hessian: memory O(np + p\u00b2) versus O(np) for exact CV. Since the p\u00b2 term is dominated when n \u226b p, both methods have the same order of memory in that regime, so the extra storage is not a major issue there.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Hessian storage, O(np+p^2) vs O(np), same order when n >> p, all present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "question_id": "Q06",
+      "condition": "source_paper",
+      "answer": "The three assumptions (Assumptions 4.1\u20134.3): (1) the Hessian of F(\u00b7\u2212i) is well-conditioned at all iterates, with \u03bb_min \u2265 n\u03bb\u2080 and \u03bb_max \u2264 n\u03bb\u2081; (2) uniformly bounded gradients \u2225\u2207\u2113(Z_i; \u03b8\u0302^{(t\u22121)})\u2225 \u2264 \u03b7_i; (3) the Hessian \u2207\u00b2F(Z\u2212i; \u00b7) is n\u03b3-Lipschitz. The step-size condition is \u03b1_t \u2264 1/(n\u03bb\u2081), plus \u03b3 < 2\u03bb\u2080 and n \u2265 4\u2225\u03b7\u2225\u221e/(2\u03bb\u2080\u2212\u03b3).",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All five elements: conditioned Hessian with n-lambda bounds, bounded gradients, Lipschitz Hessian, step size constraint, gamma < 2 lambda_0 and n large.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "question_id": "Q07",
+      "condition": "source_paper",
+      "answer": "For GD, IACV's approximation error is bounded by O(1/n\u00b2) (Err_approx \u2264 4\u03b3\u2225\u03b7\u2225\u00b2\u221e/[\u03bb\u2080(2\u03bb\u2080\u2212\u03b3)\u00b2n\u00b2]), and its CV error is likewise O(1/n\u00b2) (Theorems 4.4, 4.6). Crucially, these are smaller order than the 'baseline' error \u2225\u03b8\u0302^{(t)} \u2212 \u03b8\u0302\u2212i^{(t)}\u2225 = O(1/n), so IACV improves over simply using the full-data estimate\u2014and achieves this along all iterations, not just at convergence.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All elements: baseline O(1/n), both IACV errors O(1/n^2), uniform over iterations, improvement over baseline.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "question_id": "Q08",
+      "condition": "source_paper",
+      "answer": "For SGD, expected approximation and CV errors scale as O(1/(nK)) (with batch size K) rather than O(1/n\u00b2) for GD, while the baseline error remains O(1/n) independent of K. The extra K factor comes from the inflation factor n/K in Assumption 4.10 (a reverse-Jensen-style condition, stochastic analogues of the GD assumptions); an open question is whether n/K can be removed if the assumption holds only for t \u2265 T\u2080.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All elements: O(1/(nK)) errors, baseline O(1/n), reverse-Jensen n/K factor, K as batch size.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "question_id": "Q09",
+      "condition": "source_paper",
+      "answer": "Theorem 5.1 shows that if \u03b8\u0302^{(t)} converges to \u03b8\u0302 (with fixed step size \u03b1 < 1/(n\u03bb\u2081), Assumption 4.1 holding along iterates, and continuity of gradients/Hessians), the IACV estimator \u03b8\u0302\u2212i^{(t)} converges to the NS estimator \u03b8\u0302\u2212i^{NS} as t\u2192\u221e. Hence at convergence IACV coincides with NS, while also providing valid guarantees before convergence\u2014making it a safe extension of NS regardless of whether the algorithm converges to the ERM solution.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Convergence to NS as t\u2192\u221e under convergence/continuity conditions, NS as limit, per-iteration guarantees making IACV a safe extension.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "question_id": "Q10",
+      "condition": "source_paper",
+      "answer": "In the GD logistic ridge simulation, before convergence NS and IJ's approximation and CV errors exceed even the noninformative baseline, while IACV's errors are substantially lower, more stable (narrower quartile bands), and track exact CV accurately. At convergence IACV nearly coincides with NS (as predicted by Theorem 5.1), IJ remains higher, and increasing n from 250 to 1000 reduces IACV's limiting error from 1.5\u00d710\u207b\u00b3 to 6.8\u00d710\u207b\u2075, matching the O(1/n\u00b2) theory. IACV is also ~6\u20137\u00d7 faster than exact CV at n=1000.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All empirical elements: NS/IJ worse than baseline early, IACV lower/stabler, quadratic decrease 1.5e-3 to 6.8e-5, matches NS at convergence, 6-7x faster.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "question_id": "Q11",
+      "condition": "source_paper",
+      "answer": "In SGD simulations, IACV again clearly beats NS and IJ, which show errors above the baseline at early iterations. Unlike GD, the NS error does not reach the IACV error even after T = 10\u2075 iterations\u2014likely due to SGD's slow convergence\u2014and it is unclear whether NS and IACV share the same limit, since Theorem 5.1's proof technique fails for SGD (decaying step sizes). IACV also retains clear runtime advantages over exact CV.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All elements: IACV outperforms, NS/IJ overlap/worse early, NS doesn't match IACV after 10^5 iterations, faster than exact CV.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23695",
+      "deck_id": "23695_AUTHOR",
+      "question_id": "Q12",
+      "condition": "source_paper",
+      "answer": "Open issues include: (1) whether an analogue of Theorem 5.1 (IACV \u2192 NS at convergence) holds for SGD, since the current proof fails with decaying step sizes; (2) whether the n/K factor in Assumption 4.10 can be removed (giving O(1/n\u00b2) SGD rates) if the assumption holds only for t \u2265 T\u2080; and (3) extending IACV to the high-dimensional p > n regime, e.g., adapting the approach of Stephenson & Broderick (2020) with \u2113\u2081-regularization and NS on the active set, with theoretical guarantees for the sparse high-dimensional case.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All elements: SGD limit question, high-dimensional p>n open, active-set adaptation with l1, n/K factor removal open.",
+      "status": "ok"
+    }
+  ],
+  "provenance": {
+    "git_sha": "a4f2c81",
+    "timestamp": "2026-12-05T23:17:51.279909Z",
+    "model_roles": {
+      "reference_extraction": "deepseek-v4.1-flash",
+      "verification": "glm-5.3-flash",
+      "evidence_judge": "deepseek-v4.1-flash",
+      "slide_qa": "glm-5.3-flash",
+      "answer_judge": "glm-5.3-flash",
+      "visual": "deepseek-v4.1-flash"
+    },
+    "primary_model": "glm-5.3-flash",
+    "prompt_versions": {
+      "reference_extraction": "claims-0.1.0",
+      "verification": "verify-0.1.0"
+    },
+    "reference_content_hash": "f91a445b65d73ace966cd84d9b382ef6386af8cd3ea0c5a4a63b837a78585173",
+    "reference_reviewer": {
+      "reviewer_id": "verification_agent/a4f2c81",
+      "review_date": "2026-12-05",
+      "decision": "approved",
+      "notes": "Agent-verified (verify-0.1.0); checks: verbatim, counts, profiles, dedup, entailment, QA, prereqs. Actions: ['none']"
+    },
+    "reference_review_status": "verified",
+    "deck_id": "23695_AUTHOR",
+    "profile_id": "UG30"
+  }
+}

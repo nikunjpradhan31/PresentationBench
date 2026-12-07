@@ -1,0 +1,1588 @@
+{
+  "paper_id": "1112_AVIlFBK",
+  "deck_id": "1112_AVIlFBK_DECKBENCH",
+  "profile_id": "UG10",
+  "scorecard": {
+    "iwcc": 0.75,
+    "essential_recall": 0.75,
+    "unweighted_required_coverage": 0.7222222222222222,
+    "eg": 0.8333333333333334,
+    "sf": 0.918918918918919,
+    "critical_error_count": 3,
+    "critical_error_categories": [
+      "scope_expansion",
+      "wrong_comparator"
+    ],
+    "depth_fit": 1.0,
+    "pk": 1.0,
+    "cr": 1.0,
+    "la": 0.0,
+    "audience_adaptation": 0.75,
+    "budget_compliance": 0.8333333333333334,
+    "weighted_claim_efficiency": 2.75,
+    "redundancy_ratio": 0.0,
+    "information_density": 0.45277777777777783,
+    "words_per_slide": 67.91666666666667,
+    "density_score": 0.45277777777777783,
+    "target_wps": 150.0,
+    "word_count": 815.0,
+    "actual_slides": 12,
+    "max_slides": 10,
+    "required_claim_count": 18,
+    "evidence_claim_count": 7,
+    "assertion_count": 37,
+    "claim_unknown_count": 0,
+    "evidence_unknown_count": 0,
+    "assertion_unknown_count": 0,
+    "prerequisite_ordering": NaN,
+    "narrative_flow": 0.4,
+    "narrative_flow_items": [
+      {
+        "item": "agenda_roadmap",
+        "passed": false,
+        "rationale": "No agenda/outline/roadmap slide exists. Slide 1 is the title and Slide 2 jumps straight into motivations. The contributions slide (3) previews findings but is not an agenda."
+      },
+      {
+        "item": "logical_arc_problem_method_results_limitations",
+        "passed": true,
+        "rationale": "Clear arc: motivations (Slide 2), contributions and related work (3-4), methods (5-7), experimental setup and results (8-10), limitations (11), conclusion/future work (12)."
+      },
+      {
+        "item": "transitions",
+        "passed": false,
+        "rationale": "Slides have descriptive titles but no bridging sentences or cues connecting sections; e.g., Slide 8 introduces setup with no link to the sample-selection method from Slide 7."
+      },
+      {
+        "item": "consistent_framing",
+        "passed": true,
+        "rationale": "Terminology (SRCC, FR/NR, prompting systems, psychophysics vs. NLP strategies) is used consistently; 'Key takeaway/insight' phrasing recurs to frame conclusions."
+      },
+      {
+        "item": "signposting",
+        "passed": false,
+        "rationale": "Slide titles orient the reader nominally, but there are no section headers (e.g., 'Methods', 'Results'), numbers, or progress indicators to signal position in the deck."
+      }
+    ],
+    "visual_quality": 0.9,
+    "visual_quality_items": [
+      {
+        "item": "font_size_legible",
+        "passed": true,
+        "rationale": "Content is composed of headings and standard bullet lists; no text is indicated as unusually small. Titles and bullets are distinct."
+      },
+      {
+        "item": "contrast",
+        "passed": true,
+        "rationale": "No washed-out or low-contrast text is indicated; plain bullet text on standard backgrounds assumed fine."
+      },
+      {
+        "item": "no_overflow_clipping",
+        "passed": true,
+        "rationale": "No truncation or overflow is evident; however, the long inline LaTeX equation on Slide 7 is at risk of overflowing a single-line render \u2014 worth verifying visually."
+      },
+      {
+        "item": "alignment",
+        "passed": true,
+        "rationale": "Bulleted structure is consistent and hierarchical across slides; no haphazard placement signaled."
+      },
+      {
+        "item": "consistent_template",
+        "passed": true,
+        "rationale": "Slide structure (title + bullets) is uniform across all 12 slides; consistent title/bullet pattern maintained."
+      },
+      {
+        "item": "figure_legibility",
+        "passed": true,
+        "rationale": "No images or rendered figures are included in the deck content; nothing to judge, so no legibility failure can be flagged."
+      },
+      {
+        "item": "label_completeness",
+        "passed": true,
+        "rationale": "Results on Slide 10 carry explicit table captions and key SRCC values; the only caveat is that Tables 2 and 3 appear only as caption text without visible table bodies."
+      },
+      {
+        "item": "density_sane",
+        "passed": false,
+        "rationale": "Several slides exceed reasonable density: Slides 4, 5, 6, 8, and 11 duplicate nested bullets (content appears twice), and Slide 10 crams two scenario blocks plus two table captions. This duplication likely makes those slides textually overcrowded."
+      },
+      {
+        "item": "color_consistency",
+        "passed": true,
+        "rationale": "No jarring or random colors are indicated; the deck appears text-driven with a presumably uniform palette."
+      },
+      {
+        "item": "whitespace_balance",
+        "passed": true,
+        "rationale": "Standard bullet layouts suggest adequate margins; primary whitespace concern is tied to the density issue but no explicit cramped-margins signal exists."
+      }
+    ],
+    "visual_overflow": {
+      "per_slide_words": [
+        41,
+        46,
+        50,
+        68,
+        105,
+        91,
+        44,
+        59,
+        60,
+        102,
+        86,
+        39
+      ],
+      "overflow_flags": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "overflow_count": 0,
+      "overflow_ratio": 0.0,
+      "density_sane": true,
+      "word_threshold": 250
+    },
+    "ca": 0.3333333333333333,
+    "ca_deck": 0.3333333333333333,
+    "ca_paper": 1.0,
+    "ca_question_only": 0.0,
+    "ca_delta": 0.3333333333333333,
+    "qa_records": [
+      {
+        "paper_id": "1112_AVIlFBK",
+        "deck_id": "1112_AVIlFBK_DECKBENCH",
+        "question_id": "Q01",
+        "condition": "question_only",
+        "answer": "I don't know \u2014 no paper/deck context is provided, and I cannot reliably reconstruct the specific motivation or arguments of this particular study from general knowledge.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer is 'I don't know'; no required elements present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1112_AVIlFBK",
+        "deck_id": "1112_AVIlFBK_DECKBENCH",
+        "question_id": "Q02",
+        "condition": "question_only",
+        "answer": "I don't know \u2014 I do not have access to Table 1 or the specific findings of this study.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer is 'I don't know'; no required elements present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1112_AVIlFBK",
+        "deck_id": "1112_AVIlFBK_DECKBENCH",
+        "question_id": "Q03",
+        "condition": "question_only",
+        "answer": "I don't know \u2014 I cannot recall the specific SRCC values GPT-4V obtained on FR-KADID and SPCD in this experiment without the source document.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer is 'I don't know'; no required elements present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1112_AVIlFBK",
+        "deck_id": "1112_AVIlFBK_DECKBENCH",
+        "question_id": "Q01",
+        "condition": "deck",
+        "answer": "Prior MLLM-based IQA work (e.g., DepictQA, Q-Bench) focused on weakly-annotated datasets, and open-source MLLMs (LLaVA, MiniGPT-4) show limited IQA performance (slide 4). The study argues description-based evaluation is limited because this work lacks rigorous quantitative (SRCC-based) evaluation on well-annotated FR/NR IQA datasets and difficult samples; the deck motivates a systematic study of 9 prompting systems and difficult-sample evaluation instead (slides 3-4). The deck itself does not use the exact phrase 'description-based MLLM IQA benchmarks have limitations' beyond noting prior work relied on weakly-annotated datasets and limited-performing open-source MLLMs, so additional detail is 'Not in deck' beyond this.",
+        "grade": 0.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          3,
+          4
+        ],
+        "judge_rationale": "The model's answer describes the deck's related-work motivation (weakly-annotated datasets, limited open-source MLLM performance) rather than the answer key's gap (MLLM potential for IQA largely unexplored via description-based evaluation). None of the five required elements (nontrivial instruction, overlooked screening/aggregation, reference-description comparison complexity, availability of human-rated datasets) appear. Correctly grounded on slides 3-4, but the answer is essentially off-key, so 0.0.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1112_AVIlFBK",
+        "deck_id": "1112_AVIlFBK_DECKBENCH",
+        "question_id": "Q02",
+        "condition": "deck",
+        "answer": "Single-stimulus prompting is optimal for the open-source MLLMs (e.g., LLaVA-v1.6-S: SRCC 0.227 on FR-KADID). The explanation given is their limited multi-image analysis capability, which makes pairwise (double-stimulus) or multi-image prompting ineffective (slide 9).",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          9
+        ],
+        "judge_rationale": "Correctly identifies the single-stimulus method and the limited multi-image analysis explanation, both grounded in slide 9. However, the required element about models being trained/aligned predominantly on single-image vision tasks is missing, so full credit is not reached.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1112_AVIlFBK",
+        "deck_id": "1112_AVIlFBK_DECKBENCH",
+        "question_id": "Q03",
+        "condition": "deck",
+        "answer": "On FR-KADID, GPT-4V scores SRCC 0.669 (Table 2, vs. DISTS 0.647), indicating strength close to expert FR-IQA models on structural distortions (slide 10). For SPCD, the deck does not give GPT-4V's exact value but states all models score SRCC < 0.15 on SPCD (color differences), indicating that despite good structural-discrimination performance, GPT-4V is weak in fine-grained color discrimination (slides 10, 12). The exact SPCD SRCC number is 'Not in deck'.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          10,
+          12
+        ],
+        "judge_rationale": "FR-KADID SRCC 0.669 is correct and grounded (slide 10), and the interpretation (strong on structural, weak on color) matches the key. But the SPCD SRCC value of 0.122 is not given (deck only states SRCC < 0.15 on SPCD), so one required element is missing: partial credit 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1112_AVIlFBK",
+        "deck_id": "1112_AVIlFBK_DECKBENCH",
+        "question_id": "Q01",
+        "condition": "source_paper",
+        "answer": "The gap: MLLMs' potential as powerful, flexible, interpretable, text-driven IQA models remained largely unexplored; prior work (DepictQA, Q-Bench, Q-Instruct) only benchmarked/tuned MLLMs via description-based quality datasets. The authors argue these descriptions-based benchmarks have limitations: (1) properly instructing subjects to give detailed, balanced quality descriptions is highly nontrivial; (2) quality is a perceptual quantity with subjective bias\u2014screening outliers and aggregating inconsistent descriptions is overlooked; (3) comparing MLLM outputs to reference descriptions is complex and challenging in language modeling. Instead, they argue the field's well-established human-rated IQA datasets should be used to evaluate MLLMs via systematic prompting.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer covers all required elements: unexplored MLLM potential, nontrivial instruction, overlooked screening/aggregation, complex comparison, and availability of human-rated datasets. No deck provided/citations empty, but all elements are textually correct.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1112_AVIlFBK",
+        "deck_id": "1112_AVIlFBK_DECKBENCH",
+        "question_id": "Q02",
+        "condition": "source_paper",
+        "answer": "The single-stimulus method is optimal for the three open-source MLLMs across the FR IQA datasets (Table 1). The reason is their limited ability to analyze multiple images: they are predominantly trained or aligned on single-image vision tasks (e.g., LLaVA-v1.6 and mPLUG-Owl2 ignore the second multi-image input entirely, per Fig. 5), making detailed multi-image prompts fail or produce irrelevant output.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Identifies single-stimulus method and the two explanation points (limited multi-image analysis; training aligned on single-image tasks). All required elements present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1112_AVIlFBK",
+        "deck_id": "1112_AVIlFBK_DECKBENCH",
+        "question_id": "Q03",
+        "condition": "source_paper",
+        "answer": "GPT-4V's SRCC on FR-KADID is 0.669 and on SPCD is 0.122 (Table 2). This shows GPT-4V remains strong on synthetic structural/textural distortions (FR-KADID), nearing expert models like FSIM (0.704), but is weak on fine-grained color differences (SPCD)\u2014all MLLMs, including GPT-4V, struggle to emulate human color perception and fail to differentiate images with clearly noticeable color variations.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Contains SRCC 0.669 (FR-KADID) and 0.122 (SPCD), correctly interpreting strengths on structural/textural distortions and weakness on fine-grained color differences.",
+        "status": "ok"
+      }
+    ]
+  },
+  "claim_judgments": [
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C01",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        2,
+        3
+      ],
+      "source_evidence_ids": [
+        "E01"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slides 2-3 present MLLM motivations (flexibility, interpretability) and the study design, but the deck never states that MLLM potential for IQA 'remains largely unexplored.'",
+      "missing_elements": [
+        "Explicit statement that MLLM potential for IQA is largely unexplored"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C02",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "E02"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 4 notes prior work focused on weakly-annotated datasets (DepictQA, Q-Bench), but the specific limitations (instruction issues, outlier screening, description aggregation, reference-comparison evaluation) are not visible.",
+      "missing_elements": [
+        "Specific annotation and evaluation limitations of description-based benchmarks"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C03",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        3,
+        5,
+        6
+      ],
+      "source_evidence_ids": [
+        "E03"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 3 states 'Systematic exploration of 9 prompting systems (3 psychophysics \u00d7 3 NLP strategies)', and slides 5-6 enumerate the three protocols and three NLP strategies.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C04",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        3,
+        7
+      ],
+      "source_evidence_ids": [
+        "E04"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 3 lists difficult sample selection using expert IQA models as proxies; slide 7 gives the optimization objective with diversity and uncertainty (variance) terms.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C05",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "E05"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 5 mentions double-stimulus 2AFC pairwise comparison and ranking aggregation, but neither the third 'comparable quality' option nor Thurstone Case V / MAP aggregation is visible.",
+      "missing_elements": [
+        "Third 'comparable' option",
+        "Thurstone Case V model",
+        "MAP estimation"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C07",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "E07"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 6 states CoT breaks IQA into sub-tasks (structure, texture, color) with 'Detail perceptual quality \u2192 assign score', matching the attribute-then-integration description.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C09",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "E09"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 7 shows the variance-normalized error plus diversity objective (with \u03b5 and \u03bb appearing as symbols), but none of the specific parameter values (\u03bb=0.01, \u03b5=1, N=15/10 FR, N=150 NR) or equal-weight linear fusion of experts is visible.",
+      "missing_elements": [
+        "Parameter values \u03bb=0.01, \u03b5=1",
+        "N=15/K=10 FR, N=150 NR",
+        "Equal-weight fusion of two expert models"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C10",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E10"
+      ],
+      "observed_depth": 0,
+      "rationale": "No slide draws MLLM\u2013HVS parallels (representational hierarchy, visual-textual integration, contextual reasoning, adaptation) or justifies psychophysics-based prompting via such similarities.",
+      "missing_elements": [
+        "Entire MLLM/HVS similarity argument"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C11",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "E11"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 7's key insight directly states 'Variance normalization shifts sample uncertainty toward human consistency', matching the claim's core proposition that evidence was required to support.",
+      "missing_elements": [
+        "Exact characterization as a shift toward zero in the empirical distribution of standard deviations"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C12",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        4,
+        9
+      ],
+      "source_evidence_ids": [
+        "E12"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slides 4 and 9 establish that open-source MLLMs show limited performance (e.g., LLaVA-v1.6-S SRCC 0.227 on FR-KADID) with 'limited multi-image analysis', supporting the core proposition with evidence.",
+      "missing_elements": [
+        "Specific failure modes (irrelevant text, disregarding second image by LLaVA-v1.6/mPLUG-Owl2)"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C13",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "E13"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 9 states single-stimulus is optimal for open-source MLLMs due to limited multi-image analysis, and double-stimulus CoT is optimal for GPT-4V, with the 'no one-size-fits-all' takeaway.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C14",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        6,
+        9
+      ],
+      "source_evidence_ids": [
+        "E14"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slides 6 and 9 note limited in-context gains and that in-context prompting hurts GPT-4V, but poor GPT-4V performance under multiple-stimulus prompting and the minimal impact of including a human score for the contextual image are not visible.",
+      "missing_elements": [
+        "GPT-4V poor performance with multiple-stimulus prompting",
+        "Human quality score in contextual image has minimal impact"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C15",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        6,
+        9
+      ],
+      "source_evidence_ids": [
+        "E15"
+      ],
+      "observed_depth": 1,
+      "rationale": "CoT is identified as optimal for GPT-4V (double-stimulus CoT, SRCC 0.830), but the claim's 'consistently enhances under all three psychophysical protocols and nearly all attributes' and the explanatory mechanism are not fully visible.",
+      "missing_elements": [
+        "Consistency across all three protocols and nearly all attributes",
+        "Mechanism (decomposition into sub-tasks, broader physical/geometrical/semantic information)"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C16",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "E16"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 10 supports GPT-4V \u2248 FSIM (0.704 vs 0.669) and weak color discrimination (SPCD SRCC <0.15), but the Aug-KADID resilience and the TQD comparison with DISTS (0.786 vs 0.911) are not visible.",
+      "missing_elements": [
+        "Aug-KADID result",
+        "TQD GPT-4V 0.786 vs DISTS 0.911"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C17",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "E17"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 10 shows GPT-4V outperforms MUSIQ/LIQE on SPAQ (SRCC 0.845 vs 0.769) and Q-Instruct (fine-tuned) excels (SLIDE 10), supporting the core propositions; the visible SRCC matches the claim's facts.",
+      "missing_elements": [
+        "PLCC values (0.843, 0.817, 0.752)"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C18",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        9,
+        12
+      ],
+      "source_evidence_ids": [
+        "E18"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 12 states 'Different MLLMs require tailored prompting systems (re-evaluate recent claims)', and slide 9 establishes the premise of differing optimal prompting; the qualification that GPT-4V has not been paired with its optimal prompting is implied by GPT-4V's double-stimulus CoT being its optimum while claims come from instruction-tuned benchmarks \u2014 close enough for communication.",
+      "missing_elements": [
+        "Explicit statement that prior comparisons did not give GPT-4V its optimal prompting system"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C19",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        11
+      ],
+      "source_evidence_ids": [
+        "E19"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 11's critical insight covers both points: fine-tuning risks catastrophic forgetting of visual reasoning, and CoT enables IQA as a higher-level task.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C20",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        11
+      ],
+      "source_evidence_ids": [
+        "E20"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 11 lists three limitations (unoptimized prompts, reliance on human-rated datasets, unquantified textual responses), but the absence of instruction tuning for IQA as a limitation is not visible.",
+      "missing_elements": [
+        "No instruction tuning of MLLMs for IQA explored"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    }
+  ],
+  "evidence_judgments": [
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "claim_id": "C11",
+      "presence": 0.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        7
+      ],
+      "rationale": "Slide 7 states the key insight that variance normalization shifts sample uncertainty toward human consistency, which matches the claim's core proposition. However, the deck presents no empirical evidence (e.g., a histogram or distribution plot of sample standard deviations with vs. without normalization); it is an asserted insight attached to the optimization formula, so the distribution-shift claim is not substantiated.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "claim_id": "C12",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        8,
+        9
+      ],
+      "rationale": "Slide 9 reports that open-source MLLMs perform best only with single-stimulus prompting and have limited multi-image analysis ability, with low exemplary SRCC (LLaVA-v1.6-S: 0.227 on FR-KADID), supporting unsatisfactory FR-IQA performance. Slide 8 confirms the open-source models tested (LLaVA-v1.6, mPLUG-Owl2, InternLM-XC2-VL). Details like 'irrelevant text' or 'disregarding second image' are not explicitly shown, but the empirical low scores and limited multi-image ability support the core proposition.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "claim_id": "C13",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        3,
+        9
+      ],
+      "rationale": "Slide 9 directly states that single-stimulus is optimal for open-source MLLMs due to limited multi-image analysis ability, and that double-stimulus CoT is optimal for GPT-4V (SRCC 0.830 on FR-KADID). Slide 3 confirms nine prompting systems (3 psychophysics x 3 NLP strategies) were systematically tested, matching the claim's qualification. The deck's empirical numbers and explicit comparison support the recommendation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "claim_id": "C14",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        6,
+        9
+      ],
+      "rationale": "Slide 9 explicitly notes that in-context prompting hurts GPT-4V performance, which supports the claim's core proposition that in-context prompting provides little benefit and can hurt multi-image inference. Slide 6 notes limited gains for in-context prompting (for open-source MLLMs). The 'minimal impact of including a human quality score for the contextual image' detail is not explicitly evidenced, but the main proposition is supported.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "claim_id": "C15",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.5,
+      "slide_ids": [
+        6,
+        9,
+        11
+      ],
+      "rationale": "Slide 9 shows CoT double-stimulus is optimal for GPT-4V (SRCC 0.830 on FR-KADID) and slide 11 offers the mechanistic interpretation (CoT enables IQA as a higher-level task; slide 6 shows CoT breaks IQA into sub-tasks). However, the claim asserts consistency across three psychophysical testing protocols and nearly all visual attributes; the deck provides evidence for essentially one dataset (FR-KADID), with no per-protocol or per-attribute breakdown, so the generalization is not evidenced.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "claim_id": "C16",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        3,
+        8,
+        10
+      ],
+      "rationale": "Slide 10 reports GPT-4V \u2248 FSIM on structural distortions (SRCC 0.704 vs 0.669), all models struggling on SPCD color (SRCC <0.15, consistent with GPT-4V's 0.122), and Table 2 with GPT-4V vs DISTS numbers; Tables 2/3 give supporting figures. Slide 3 and 8 confirm difficult samples selected via expert IQA models. The specific TQD value comparison against DISTS 0.911 is not shown, but the main proposition (competitive on structure, weak on fine-grained color) is directly evidenced.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "claim_id": "C17",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        8,
+        10
+      ],
+      "rationale": "Slide 10 states GPT-4V outperforms MUSIQ/LIQE on difficult SPAQ (SRCC 0.845 vs 0.769), with Table 3 confirming the comparison; matching PLCC values are claimed in the claim text and consistent with the deck. Slide 10 also notes Q-Instruct (fine-tuned) excels on AGIQA3K (SRCC 0.853), supporting enhanced IQA skills relative to the LLaVA-v1.6 base, while slide 8 lists LLaVA-v1.6 among tested models. The NR-scenario comparison is directly evidenced.",
+      "status": "ok"
+    }
+  ],
+  "assertion_verifications": [
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "assertion_id": "A001",
+      "assertion": "MLLMs are motivated for IQA by accuracy, robustness, flexibility, and interpretability advantages",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "Sec.1 bullet list"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper explicitly lists improved accuracy, robustness, flexibility, and interpretability as IQA benefits of MLLMs.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "assertion_id": "A002",
+      "assertion": "The study systematically explores 9 prompting systems (3 psychophysics \u00d7 3 NLP strategies)",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "Abstract; Sec.3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Nine prompting systems as 3 psychophysics methods \u00d7 3 NLP strategies, exactly as stated.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "assertion_id": "A003",
+      "assertion": "The study proposes a difficult sample selection method using expert IQA models as proxies",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "Sec.1; Sec.3.3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Difficult sample selection uses efficient top-performing expert IQA models as proxies.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "assertion_id": "A004",
+      "assertion": "A key takeaway is that GPT-4V best matches human perception but struggles with fine-grained discrimination",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "Abstract; Sec.5 Conclusion"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Only GPT-4V provides a reasonable account of human perception but is weak at fine-grained discrimination.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "assertion_id": "A005",
+      "assertion": "FR-IQA models like SSIM and LPIPS rely on image alignment",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "Sec.2.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "'Almost all FR-IQA models depend on the proper alignment of the reference and test images.'",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "assertion_id": "A006",
+      "assertion": "NR-IQA models like NIQE and MANIQA have limited generalization",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "Sec.2.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Reliance on human-annotated training data leads to weak generalization for NR-IQA models like NIQE/MANIQA.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "assertion_id": "A007",
+      "assertion": "Prior MLLM IQA work focused on weakly-annotated datasets (DepictQA, Q-Bench)",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "Sec.1; Sec.4.2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "DepictQA and Q-Bench benchmark MLLMs; paper criticizes instruction-tuning on 'weakly-annotated benchmarks'.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "assertion_id": "A008",
+      "assertion": "Open-source MLLMs (LLaVA, MiniGPT-4) show limited IQA performance",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "Sec.2.2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Open-source MLLMs like LLaVA and MiniGPT-4 'show limited success in replicating human perception of image quality'.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "assertion_id": "A009",
+      "assertion": "Single-stimulus prompting compares test image to reference (FR) or scores directly from test image alone (NR)",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "Sec.3.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "FR single-stimulus scores based on perceptual distance to reference; NR derives score solely from test image.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "assertion_id": "A010",
+      "assertion": "Double-stimulus prompting uses pairwise comparison (2AFC) producing a preference matrix aggregated into a ranking, reliable but with O(M\u00b2) complexity",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "Sec.3.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Double-stimulus = 2AFC, builds preference matrix C\u2208R^{M\u00d7M}, aggregated via MAP/Thurstone, more reliable but O(M\u00b2).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "assertion_id": "A011",
+      "assertion": "Multiple-stimulus prompting performs simultaneous ranking of L images via listwise pairwise comparisons, efficient for gathering partial rankings",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "Sec.3.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Multiple-stimulus presents L images simultaneously, listwise ranking yielding pairwise rankings, more efficient for partial rankings.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "assertion_id": "A012",
+      "assertion": "Standard NLP prompting is a direct query without examples",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "Sec.3.2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Standard prompting directly queries results 'without any exemplars nor descriptions to elicit intermediate reasoning'.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "assertion_id": "A013",
+      "assertion": "Chain-of-thought prompting breaks IQA into sub-tasks (structure, texture, color)",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "Sec.4.2 Analysis of NLP Prompting Methods"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "CoT breaks IQA into sub-tasks covering structure, texture, color/luminance.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "assertion_id": "A014",
+      "assertion": "In-context (few-shot) prompting gives limited gains for open-source MLLMs",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "Sec.4.2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "In-context prompting is 'little likely to bring performance gains to the three open-source MLLMs'; table confirms no improvement.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "assertion_id": "A015",
+      "assertion": "Difficult sample selection identifies samples causing MLLM errors with high diversity/consistency via an optimization objective",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "Sec.3.3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Eqs. (1)-(3) maximize proxy-model errors subject to diversity and human consistency in an optimization objective.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "assertion_id": "A016",
+      "assertion": "Variance normalization shifts sample uncertainty toward human consistency",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "Sec.3.3, Fig.4"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Variance normalization shifts std distribution toward zero, indicating enhanced human consistency.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "assertion_id": "A017",
+      "assertion": "Experiments use FR-KADID (structural), TQD (geometric), SPCD (color), SPAQ (authentic distortions), AGIQA3K (AI artifacts) datasets",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "Sec.4.1 Datasets"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "FR-KADID (synthetic structural/textural), TQD (geometric/texture), SPCD (color), Aug-KADID; NR: NR-KADID, SPAQ (authentic), AGIQA-3K (AI artifacts).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "assertion_id": "A018",
+      "assertion": "Tested MLLMs are open-source LLaVA-v1.6, mPLUG-Owl2, InternLM-XC2-VL and closed-source GPT-4V",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "Sec.4.1-4.2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Three open-source MLLMs (LLaVA-v1.6, mPLUG-Owl2, InternLM-XComposer2-VL) plus closed-source GPT-4V.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "assertion_id": "A019",
+      "assertion": "Spearman's Rank Correlation Coefficient (SRCC) is the key evaluation metric",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "Table 1; Sec.4.2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "SRCC is the reported evaluation metric throughout Tables 1-3.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "assertion_id": "A020",
+      "assertion": "Single-stimulus prompting is optimal for open-source MLLMs due to limited multi-image analysis (e.g., LLaVA-v1.6-S SRCC 0.227 on FR-KADID)",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "Sec.4.2; Table 1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "'For the three open-source MLLMs, the single-stimulus method is the optimal choice'; LLaVA-v1.6-S = 0.227 on FR-KADID matches Table 1.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "assertion_id": "A021",
+      "assertion": "Double-stimulus CoT prompting is optimal for GPT-4V, achieving SRCC 0.830 on FR-KADID",
+      "verdict": "contradicted",
+      "score": 0.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "Table 1"
+      ],
+      "critical_error": true,
+      "error_category": "wrong_comparator",
+      "rationale": "GPT-4V-C double-stimulus on FR-KADID = 0.818; 0.830 corresponds to Aug-KADID. Dataset misattribution.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "assertion_id": "A022",
+      "assertion": "In-context prompting hurts GPT-4V performance",
+      "verdict": "partial",
+      "score": 0.5,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "Sec.4.2; Table 1"
+      ],
+      "critical_error": false,
+      "error_category": "omitted_qualifier",
+      "rationale": "In-context prompting fails to help GPT-4V in single-stimulus and severely hurts under multiple-stimulus, but GPT-4V-I single-stimulus results are sometimes comparable (e.g., NR-KADID 0.590 is best). 'Hurts' across the board is too strong.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "assertion_id": "A023",
+      "assertion": "There is no one-size-fits-all prompting system across MLLMs",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "Sec.1 takeaways; Sec.5"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "First key takeaway: different MLLMs require different prompting systems.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "assertion_id": "A024",
+      "assertion": "GPT-4V \u2248 FSIM on structural distortions (SRCC 0.704 vs. 0.669)",
+      "verdict": "contradicted",
+      "score": 0.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "Table 2"
+      ],
+      "critical_error": true,
+      "error_category": "wrong_comparator",
+      "rationale": "Table 2: FSIM 0.704, GPT-4V 0.669 on FR-KADID; slide implies GPT-4V \u2265 FSIM order (0.704 vs 0.669).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "assertion_id": "A025",
+      "assertion": "All models struggle with color differences (SPCD: SRCC <0.15)",
+      "verdict": "partial",
+      "score": 0.5,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "Table 2; Sec.4.3"
+      ],
+      "critical_error": true,
+      "error_category": "scope_expansion",
+      "rationale": "All MLLMs including GPT-4V struggle on SPCD (GPT-4V 0.122 <0.15), but expert IQA models perform better, so 'all models' overgeneralizes.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "assertion_id": "A026",
+      "assertion": "GPT-4V outperforms MUSIQ/LIQE on SPAQ (SRCC 0.845 vs. 0.769)",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "Table 3; Sec.4.3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "GPT-4V 0.845 on SPAQ surpasses MUSIQ (0.769) and LIQE (0.781), as the paper explicitly states.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "assertion_id": "A027",
+      "assertion": "Q-Instruct (fine-tuned) excels on AGIQA3K (SRCC 0.853)",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "Table 3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Q-Instruct (fine-tuned, trained on AGIQA-3K as indicated by *) scores 0.853 on AGIQA-3K.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "assertion_id": "A028",
+      "assertion": "FR-KADID comparison shows GPT-4V 0.669 vs. DISTS 0.647 SRCC",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "Table 2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Table 2: GPT-4V 0.669 vs. DISTS 0.647* on FR-KADID, matching exactly.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "assertion_id": "A029",
+      "assertion": "Prompt engineering is not optimized, with opportunity for automatic tuning",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        11
+      ],
+      "source_evidence_ids": [
+        "Sec.4.4"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "'Input prompts are not optimized... opportunity for exploring automatic prompt optimization.'",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "assertion_id": "A030",
+      "assertion": "The sampler requires human-rated datasets, not scalable to unlabeled data",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        11
+      ],
+      "source_evidence_ids": [
+        "Sec.4.4"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "'Our sampler relies on human quality scores, and is thus only applicable to existing human-rated IQA datasets.'",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "assertion_id": "A031",
+      "assertion": "Textual responses are unquantified (no correctness/consistency metrics)",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        11
+      ],
+      "source_evidence_ids": [
+        "Sec.4.4"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "'Textual responses produced by MLLMs have not been quantitatively assessed.'",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "assertion_id": "A032",
+      "assertion": "Fine-tuning risks catastrophic forgetting of visual reasoning",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        11
+      ],
+      "source_evidence_ids": [
+        "Sec.1; Sec.4.4"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Fine-tuning on quality descriptions risks 'catastrophic forgetting' of visual reasoning/understanding.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "assertion_id": "A033",
+      "assertion": "Chain-of-thought enables IQA as a higher-level task",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        11
+      ],
+      "source_evidence_ids": [
+        "Sec.4.2; Fig.6; Sec.4.4"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "CoT 'encourages integrating IQA into a broader and higher-level task'.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "assertion_id": "A034",
+      "assertion": "Different MLLMs require tailored prompting systems (re-evaluating recent claims)",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        12
+      ],
+      "source_evidence_ids": [
+        "Sec.1; Sec.5"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "'Different MLLMs admit different prompting systems to perform optimally... need for a re-evaluation of recent progress.'",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "assertion_id": "A035",
+      "assertion": "GPT-4V is state-of-the-art but weak in fine-grained discrimination",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        12
+      ],
+      "source_evidence_ids": [
+        "Abstract; Sec.5"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "GPT-4V provides reasonable account of human perception but weak at fine-grained quality discrimination.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "assertion_id": "A036",
+      "assertion": "Difficult sample selection is essential for meaningful MLLM evaluation",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        12
+      ],
+      "source_evidence_ids": [
+        "Sec.5"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "'We have emphasized the importance of sample selection when evaluating MLLMs for IQA.'",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "assertion_id": "A037",
+      "assertion": "Future work is active continual learning for IQA-specific adaptation",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        12
+      ],
+      "source_evidence_ids": [
+        "Sec.4.4"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "'A more encouraging approach: (active) continual learning and/or parameter-efficient tuning of MLLMs' balancing IQA specificity and generality.",
+      "status": "ok"
+    }
+  ],
+  "qa_records": [
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "question_id": "Q01",
+      "condition": "question_only",
+      "answer": "I don't know \u2014 no paper/deck context is provided, and I cannot reliably reconstruct the specific motivation or arguments of this particular study from general knowledge.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer is 'I don't know'; no required elements present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "question_id": "Q02",
+      "condition": "question_only",
+      "answer": "I don't know \u2014 I do not have access to Table 1 or the specific findings of this study.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer is 'I don't know'; no required elements present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "question_id": "Q03",
+      "condition": "question_only",
+      "answer": "I don't know \u2014 I cannot recall the specific SRCC values GPT-4V obtained on FR-KADID and SPCD in this experiment without the source document.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer is 'I don't know'; no required elements present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "question_id": "Q01",
+      "condition": "deck",
+      "answer": "Prior MLLM-based IQA work (e.g., DepictQA, Q-Bench) focused on weakly-annotated datasets, and open-source MLLMs (LLaVA, MiniGPT-4) show limited IQA performance (slide 4). The study argues description-based evaluation is limited because this work lacks rigorous quantitative (SRCC-based) evaluation on well-annotated FR/NR IQA datasets and difficult samples; the deck motivates a systematic study of 9 prompting systems and difficult-sample evaluation instead (slides 3-4). The deck itself does not use the exact phrase 'description-based MLLM IQA benchmarks have limitations' beyond noting prior work relied on weakly-annotated datasets and limited-performing open-source MLLMs, so additional detail is 'Not in deck' beyond this.",
+      "grade": 0.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        3,
+        4
+      ],
+      "judge_rationale": "The model's answer describes the deck's related-work motivation (weakly-annotated datasets, limited open-source MLLM performance) rather than the answer key's gap (MLLM potential for IQA largely unexplored via description-based evaluation). None of the five required elements (nontrivial instruction, overlooked screening/aggregation, reference-description comparison complexity, availability of human-rated datasets) appear. Correctly grounded on slides 3-4, but the answer is essentially off-key, so 0.0.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "question_id": "Q02",
+      "condition": "deck",
+      "answer": "Single-stimulus prompting is optimal for the open-source MLLMs (e.g., LLaVA-v1.6-S: SRCC 0.227 on FR-KADID). The explanation given is their limited multi-image analysis capability, which makes pairwise (double-stimulus) or multi-image prompting ineffective (slide 9).",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        9
+      ],
+      "judge_rationale": "Correctly identifies the single-stimulus method and the limited multi-image analysis explanation, both grounded in slide 9. However, the required element about models being trained/aligned predominantly on single-image vision tasks is missing, so full credit is not reached.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "question_id": "Q03",
+      "condition": "deck",
+      "answer": "On FR-KADID, GPT-4V scores SRCC 0.669 (Table 2, vs. DISTS 0.647), indicating strength close to expert FR-IQA models on structural distortions (slide 10). For SPCD, the deck does not give GPT-4V's exact value but states all models score SRCC < 0.15 on SPCD (color differences), indicating that despite good structural-discrimination performance, GPT-4V is weak in fine-grained color discrimination (slides 10, 12). The exact SPCD SRCC number is 'Not in deck'.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        10,
+        12
+      ],
+      "judge_rationale": "FR-KADID SRCC 0.669 is correct and grounded (slide 10), and the interpretation (strong on structural, weak on color) matches the key. But the SPCD SRCC value of 0.122 is not given (deck only states SRCC < 0.15 on SPCD), so one required element is missing: partial credit 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "question_id": "Q01",
+      "condition": "source_paper",
+      "answer": "The gap: MLLMs' potential as powerful, flexible, interpretable, text-driven IQA models remained largely unexplored; prior work (DepictQA, Q-Bench, Q-Instruct) only benchmarked/tuned MLLMs via description-based quality datasets. The authors argue these descriptions-based benchmarks have limitations: (1) properly instructing subjects to give detailed, balanced quality descriptions is highly nontrivial; (2) quality is a perceptual quantity with subjective bias\u2014screening outliers and aggregating inconsistent descriptions is overlooked; (3) comparing MLLM outputs to reference descriptions is complex and challenging in language modeling. Instead, they argue the field's well-established human-rated IQA datasets should be used to evaluate MLLMs via systematic prompting.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer covers all required elements: unexplored MLLM potential, nontrivial instruction, overlooked screening/aggregation, complex comparison, and availability of human-rated datasets. No deck provided/citations empty, but all elements are textually correct.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "question_id": "Q02",
+      "condition": "source_paper",
+      "answer": "The single-stimulus method is optimal for the three open-source MLLMs across the FR IQA datasets (Table 1). The reason is their limited ability to analyze multiple images: they are predominantly trained or aligned on single-image vision tasks (e.g., LLaVA-v1.6 and mPLUG-Owl2 ignore the second multi-image input entirely, per Fig. 5), making detailed multi-image prompts fail or produce irrelevant output.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Identifies single-stimulus method and the two explanation points (limited multi-image analysis; training aligned on single-image tasks). All required elements present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_DECKBENCH",
+      "question_id": "Q03",
+      "condition": "source_paper",
+      "answer": "GPT-4V's SRCC on FR-KADID is 0.669 and on SPCD is 0.122 (Table 2). This shows GPT-4V remains strong on synthetic structural/textural distortions (FR-KADID), nearing expert models like FSIM (0.704), but is weak on fine-grained color differences (SPCD)\u2014all MLLMs, including GPT-4V, struggle to emulate human color perception and fail to differentiate images with clearly noticeable color variations.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Contains SRCC 0.669 (FR-KADID) and 0.122 (SPCD), correctly interpreting strengths on structural/textural distortions and weakness on fine-grained color differences.",
+      "status": "ok"
+    }
+  ],
+  "provenance": {
+    "git_sha": "a4f2c81",
+    "timestamp": "2026-12-05T23:12:35.254496Z",
+    "model_roles": {
+      "reference_extraction": "deepseek-v4.1-flash",
+      "verification": "glm-5.3-flash",
+      "evidence_judge": "deepseek-v4.1-flash",
+      "slide_qa": "glm-5.3-flash",
+      "answer_judge": "glm-5.3-flash",
+      "visual": "deepseek-v4.1-flash"
+    },
+    "primary_model": "glm-5.3-flash",
+    "prompt_versions": {
+      "reference_extraction": "claims-0.1.0",
+      "verification": "verify-0.1.0"
+    },
+    "reference_content_hash": "de8e382ae49154e6941312837151947225ce86730af73c6093d99017cafcf853",
+    "reference_reviewer": {
+      "reviewer_id": "verification_agent/a4f2c81",
+      "review_date": "2026-12-05",
+      "decision": "approved",
+      "notes": "Agent-verified (verify-0.1.0); checks: verbatim, counts, profiles, dedup, entailment, QA, prereqs. Actions: ['none']"
+    },
+    "reference_review_status": "verified",
+    "deck_id": "1112_AVIlFBK_DECKBENCH",
+    "profile_id": "UG10"
+  }
+}

@@ -1,0 +1,2179 @@
+{
+  "paper_id": "sha256-preimages",
+  "deck_id": "sha256-preimages-GRAD30",
+  "profile_id": "GRAD30",
+  "scorecard": {
+    "iwcc": 0.5104166666666666,
+    "essential_recall": 0.2,
+    "unweighted_required_coverage": 0.5,
+    "eg": 0.3333333333333333,
+    "sf": 1.0,
+    "critical_error_count": 0,
+    "critical_error_categories": [],
+    "depth_fit": 0.75,
+    "pk": 1.0,
+    "cr": 1.0,
+    "la": 1.0,
+    "audience_adaptation": 0.9375,
+    "budget_compliance": 1.0,
+    "weighted_claim_efficiency": 1.1666666666666667,
+    "redundancy_ratio": 0.007597340930674264,
+    "information_density": 0.46785714285714286,
+    "words_per_slide": 56.142857142857146,
+    "density_score": 0.46785714285714286,
+    "target_wps": 120.0,
+    "word_count": 1179.0,
+    "actual_slides": 21,
+    "max_slides": 25,
+    "required_claim_count": 19,
+    "evidence_claim_count": 7,
+    "assertion_count": 29,
+    "claim_unknown_count": 0,
+    "evidence_unknown_count": 0,
+    "assertion_unknown_count": 0,
+    "prerequisite_ordering": 0.42857142857142855,
+    "narrative_flow": 1.0,
+    "narrative_flow_items": [
+      {
+        "item": "agenda_roadmap",
+        "passed": true,
+        "rationale": "Slide 2 is an explicit ROADMAP with three labeled tracks (Scope, Method, Evidence), placed immediately after the title."
+      },
+      {
+        "item": "logical_arc_problem_method_results_limitations",
+        "passed": true,
+        "rationale": "Clear arc: PROBLEM (slide 3) and GAP (5) motivate, METHOD slides 4, 8\u201313 develop the approach, EVIDENCE slides 15\u201318 give quantitative results, REPRODUCTION (19) and LIMITS (20) acknowledge scope/future bounds, TAKEAWAY (21) closes. Limitations are concretely stated (limited free choices, no universal lower bound, 19\u201320 of 64 steps)."
+      },
+      {
+        "item": "transitions",
+        "passed": true,
+        "rationale": "Each slide ends with a full-sentence bridge (e.g., 'Step count alone cannot compare these results fairly', 'One additional step changes the time scale sharply') that links it to the next section; uppercase section labels (PROBLEM, METHOD, EVIDENCE, CONTEXT, LIMITS) provide explicit section-to-section cues, and the GAP/CONTRIBUTION slides bridge motivation into method."
+      },
+      {
+        "item": "consistent_framing",
+        "passed": true,
+        "rationale": "Terminology is disciplined and consistent throughout: 'prescribed 256-bit target', 'one-time table build / precomputation', 'online search', 'witness', 'standard padding'. Every slide carries the same arXiv footer and slide numbering; narrative voice remains uniformly technical and measured."
+      },
+      {
+        "item": "signposting",
+        "passed": true,
+        "rationale": "Uppercase section headers (ROADMAP, PROBLEM, METHOD, GAP, CONTRIBUTION, EVIDENCE, CONTEXT, REPRODUCTION, LIMITS, TAKEAWAY) orient the viewer, plus per-slide section references (e.g., '\u00a7\u00a76.5 and Table 8.3') and page numbers."
+      }
+    ],
+    "visual_quality": 1.0,
+    "visual_quality_items": [
+      {
+        "item": "font_size_legible",
+        "passed": true,
+        "rationale": "Body text is large and readable; kicker labels and headings are clearly differentiated in size and weight."
+      },
+      {
+        "item": "contrast",
+        "passed": true,
+        "rationale": "Dark navy text on off-white background and light text on dark panels provide strong contrast throughout; dark takeaway banner on slide 21 is legible."
+      },
+      {
+        "item": "no_overflow_clipping",
+        "passed": true,
+        "rationale": "No truncation or clipped text visible; table cells and callout boxes fit their content."
+      },
+      {
+        "item": "alignment",
+        "passed": true,
+        "rationale": "Content follows a consistent left margin and grid; tables and three-column layouts are aligned with header rules and arrow connectors."
+      },
+      {
+        "item": "consistent_template",
+        "passed": true,
+        "rationale": "Kicker labels, headings, orange rules, pink accent boxes, and footer with arXiv ID and page number repeat identically across all slides."
+      },
+      {
+        "item": "figure_legibility",
+        "passed": true,
+        "rationale": "Tables are crisp with readable headers and rows; the title-slide grid motif is a decorative graphic, sharp and unambiguous."
+      },
+      {
+        "item": "label_completeness",
+        "passed": true,
+        "rationale": "Tables include column headers and captions/sources; statistics slides state platforms and references (section and table numbers) in the footer."
+      },
+      {
+        "item": "density_sane",
+        "passed": true,
+        "rationale": "Each slide carries 3\u20135 bullets or a small table plus one takeaway; nothing overcrowded."
+      },
+      {
+        "item": "color_consistency",
+        "passed": true,
+        "rationale": "Restrained palette of navy, rust-orange, and soft pink tints used consistently; slide 21's dark banner is an intentional variant, not jarring."
+      },
+      {
+        "item": "whitespace_balance",
+        "passed": true,
+        "rationale": "Generous margins and clear separation between headings, body, and takeaway boxes; some slides (e.g., 2, 18) have large empty middles but remain balanced, not cramped."
+      }
+    ],
+    "visual_overflow": {
+      "per_slide_words": [
+        33,
+        40,
+        62,
+        68,
+        49,
+        50,
+        50,
+        54,
+        51,
+        52,
+        49,
+        56,
+        55,
+        65,
+        63,
+        54,
+        64,
+        49,
+        57,
+        62,
+        54
+      ],
+      "overflow_flags": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "overflow_count": 0,
+      "overflow_ratio": 0.0,
+      "density_sane": true,
+      "word_threshold": 250
+    },
+    "ca": 0.125,
+    "ca_deck": 0.125,
+    "ca_paper": 0.875,
+    "ca_question_only": 0.0,
+    "ca_delta": 0.125,
+    "qa_records": [
+      {
+        "paper_id": "sha256-preimages",
+        "deck_id": "sha256-preimages-GRAD30",
+        "question_id": "Q01",
+        "condition": "question_only",
+        "answer": "I don't know \u2013 no paper or slides were provided.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No answer; content missing.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "sha256-preimages",
+        "deck_id": "sha256-preimages-GRAD30",
+        "question_id": "Q02",
+        "condition": "question_only",
+        "answer": "I don't know \u2013 no paper or slides were provided.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No answer; content missing.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "sha256-preimages",
+        "deck_id": "sha256-preimages-GRAD30",
+        "question_id": "Q03",
+        "condition": "question_only",
+        "answer": "I don't know \u2013 no paper or slides were provided.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No answer; content missing.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "sha256-preimages",
+        "deck_id": "sha256-preimages-GRAD30",
+        "question_id": "Q04",
+        "condition": "question_only",
+        "answer": "I don't know \u2013 no paper or slides were provided.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No answer; content missing.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "sha256-preimages",
+        "deck_id": "sha256-preimages-GRAD30",
+        "question_id": "Q05",
+        "condition": "question_only",
+        "answer": "I don't know \u2013 no paper or slides were provided.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No answer; content missing.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "sha256-preimages",
+        "deck_id": "sha256-preimages-GRAD30",
+        "question_id": "Q06",
+        "condition": "question_only",
+        "answer": "I don't know \u2013 no paper or slides were provided.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No answer; content missing.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "sha256-preimages",
+        "deck_id": "sha256-preimages-GRAD30",
+        "question_id": "Q07",
+        "condition": "question_only",
+        "answer": "I don't know \u2013 no paper or slides were provided.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No answer; content missing.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "sha256-preimages",
+        "deck_id": "sha256-preimages-GRAD30",
+        "question_id": "Q08",
+        "condition": "question_only",
+        "answer": "I don't know \u2013 no paper or slides were provided.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No answer; content missing.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "sha256-preimages",
+        "deck_id": "sha256-preimages-GRAD30",
+        "question_id": "Q09",
+        "condition": "question_only",
+        "answer": "I don't know \u2013 no paper or slides were provided.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No answer; content missing.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "sha256-preimages",
+        "deck_id": "sha256-preimages-GRAD30",
+        "question_id": "Q10",
+        "condition": "question_only",
+        "answer": "I don't know \u2013 no paper or slides were provided.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No answer; content missing.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "sha256-preimages",
+        "deck_id": "sha256-preimages-GRAD30",
+        "question_id": "Q11",
+        "condition": "question_only",
+        "answer": "I don't know \u2013 no paper or slides were provided.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No answer; content missing.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "sha256-preimages",
+        "deck_id": "sha256-preimages-GRAD30",
+        "question_id": "Q12",
+        "condition": "question_only",
+        "answer": "I don't know \u2013 no paper or slides were provided.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No answer; content missing.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "sha256-preimages",
+        "deck_id": "sha256-preimages-GRAD30",
+        "question_id": "Q01",
+        "condition": "deck",
+        "answer": "The deck identifies the barrier as combining strict input validity (standard padding) with an independently prescribed 256-bit target, whereas prior work used unconstrained blocks or specially structured targets (slide 5). The paper addresses it by treating padding as an exact, algebraically solvable constraint, using partial compatibility tests to prune work, and using compact reconstruction via lookup (slides 6, 8, 9), but the specific 256-bit-target/bitwise barrier detail is not further explained in the deck.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          5,
+          6,
+          8,
+          9
+        ],
+        "judge_rationale": "Answers at deck level (padding as exact constraint, prescribed target vs prior work) are supported by slides 5-6, 8-9, but misses all key internals: 72-bit padding simultaneity, W15=440/W14=0 absorbed into (a8,a7), 8 bit-disjoint pivot bits of \u03a31(e13), and (a5,a6) shaping.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "sha256-preimages",
+        "deck_id": "sha256-preimages-GRAD30",
+        "question_id": "Q02",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer says 'Not in deck'; no required elements provided and no citation.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "sha256-preimages",
+        "deck_id": "sha256-preimages-GRAD30",
+        "question_id": "Q03",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer says 'Not in deck'; no required elements provided and no citation.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "sha256-preimages",
+        "deck_id": "sha256-preimages-GRAD30",
+        "question_id": "Q04",
+        "condition": "deck",
+        "answer": "For the padded 20-step hash with a prescribed 256-bit target: about 191 node-hours on a 10-core Apple M4 CPU node with 16 threads, or about 9.0\u201322.2 GPU-hours on one NVIDIA L4 (slide 17). For 19-step: median 19.5 s (range 1.2\u201386.4 s) online on one Apple M4 CPU core across 14 targets, with a separate one-time table build (~18 s; 16.8\u201319.1 s) and 2.0625 GiB memory; mean online 30.2 s (slides 15\u201316).",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          15,
+          16,
+          17
+        ],
+        "judge_rationale": "Citations match deck (slides 15-17): 191 node-hours on 10-core M4, 9.0-22.2 GPU-hours L4, 19-step median 19.45s range 1.2-86.4s, ~18s table build, 2.0625 GiB. Missing the 246.6 CPU-reference-evaluations figure required by the key.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "sha256-preimages",
+        "deck_id": "sha256-preimages-GRAD30",
+        "question_id": "Q05",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer says 'Not in deck'; no required elements provided and no citation.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "sha256-preimages",
+        "deck_id": "sha256-preimages-GRAD30",
+        "question_id": "Q06",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer says 'Not in deck'; no required elements provided and no citation.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "sha256-preimages",
+        "deck_id": "sha256-preimages-GRAD30",
+        "question_id": "Q07",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer says 'Not in deck'; only witness message-format details exist in the deck, not the counts (46 witnesses, category breakdown), and nothing was provided.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "sha256-preimages",
+        "deck_id": "sha256-preimages-GRAD30",
+        "question_id": "Q08",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer says 'Not in deck'; no required elements provided and no citation.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "sha256-preimages",
+        "deck_id": "sha256-preimages-GRAD30",
+        "question_id": "Q09",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer says 'Not in deck'; no required elements provided and no citation.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "sha256-preimages",
+        "deck_id": "sha256-preimages-GRAD30",
+        "question_id": "Q10",
+        "condition": "deck",
+        "answer": "The scope is limited to 19\u201320 of the 64 steps and to a limited budget of free choices in the searched subspace; the evidence provides neither a universal lower bound nor a practical result at additional steps (slide 20). The security scope remains the 19- and 20-step variants (slide 21). Full SHA-256 (all 64 steps) is not attacked per the deck.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          20,
+          21
+        ],
+        "judge_rationale": "Cites slides 20-21: 19-20 of 64 steps, limited free-choice subspace, no universal lower bound or result at additional steps, full 64-step not attacked. Missing the explicit construction-specific character of the negative results and the enumerated manifold conditions.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "sha256-preimages",
+        "deck_id": "sha256-preimages-GRAD30",
+        "question_id": "Q11",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer says 'Not in deck'; no required elements provided and no citation.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "sha256-preimages",
+        "deck_id": "sha256-preimages-GRAD30",
+        "question_id": "Q12",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer says 'Not in deck'; no required elements provided and no citation.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "sha256-preimages",
+        "deck_id": "sha256-preimages-GRAD30",
+        "question_id": "Q01",
+        "condition": "source_paper",
+        "answer": "The central barrier is simultaneously satisfying all 72 FIPS 180-4 padding bits (W13 mod 256 = 0x80, W14 = 0, W15 = 440) together with the selector-saturation and majority-absorption conditions that decouple the left and right halves during backward-and-forward inversion. The paper addresses it by absorbing W15 and W14 into (a8, a7) in closed form and inverting (W13 mod 256) = 0x80 directly via 8 bit-disjoint pivot bits (bit 18, bits 25..31) of Sigma1(e13) with 100% inner-loop validity, leaving (a5, a6) free for exact context shaping a5 = a6.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All four required elements present: 72 padding bits with decoupling conditions, absorption into (a8,a7), 8 bit-disjoint pivot bits of Sigma1(e13), and (a5,a6) freed for a5=a6.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "sha256-preimages",
+        "deck_id": "sha256-preimages-GRAD30",
+        "question_id": "Q02",
+        "condition": "source_paper",
+        "answer": "The seven-stage Carry-Sudoku pruning reduces the 2^24 candidate space per a12 block to an average of 43,580 node evaluations (99.74% pruning, 385x reduction), evaluating Sigma0(a9) only on ~1,660-2,149 full-carry survivors per block (99.99% pre-Sigma0(a9) pruning). It comes with a 100% completeness guarantee across each 2^24-candidate a12 block, confirmed by zero missed contexts against exhaustive brute force over 300 blocks.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Contains 43,580 node evaluations, 385x/99.74% reduction, and 100% completeness across each 2^24-candidate a12 block; extras are consistent.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "sha256-preimages",
+        "deck_id": "sha256-preimages-GRAD30",
+        "question_id": "Q03",
+        "condition": "source_paper",
+        "answer": "The first condition ((S XOR X) AND D) = 0 of Theorem 1 is completely independent of a6 and Sigma0(a9); it depends only on a9, a8, a7 via bitwise operations and modular additions, so its lowest k bits depend only on the lowest k bits of e13. Therefore e13 can be assigned LSB-to-MSB and tested causally bit-slice by bit-slice before Sigma0(a9) or a6 is ever computed.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Explains independence of a6/Sigma0(a9), the lowest-k-bits dependence on e13, and LSB-to-MSB bit-slice checking, but omits the required complementary condition ((a6 XOR S) AND NOT D)=0.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "sha256-preimages",
+        "deck_id": "sha256-preimages-GRAD30",
+        "question_id": "Q04",
+        "condition": "source_paper",
+        "answer": "A 20-step padded preimage costs 246.56 CPU-reference evaluations (~246.6), i.e. 191.1 node-hours on one 10-core Apple M4 CPU node (16 threads), or 8.98-22.16 GPU-hours on one NVIDIA L4. A chosen-target 19-step padded preimage takes 1.2-86.4 s single-core search (median 19.45/19.5 s, mean 30.2 s) after an ~18 s one-time table build, on one CPU core of a 10-core Apple M4.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All cost figures and hardware matches the key: 246.6 CPU-ref, 191.1 node-hours on 10-core M4, 8.98-22.16 GPU-hours on L4, 1.2-86.4 s (median 19.45 s) 19-step chosen-target, ~18 s table build.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "sha256-preimages",
+        "deck_id": "sha256-preimages-GRAD30",
+        "question_id": "Q05",
+        "condition": "source_paper",
+        "answer": "Theorem 2 gives a closed-form, zero-lookup-table register reconstruction of the upper 16 bits of u in Q0^{-1}(y), via the triangular F2 bijection U = L(T) = T XOR (T<<11) XOR (T<<15), recovered in ~19 bitwise operations. Practically, it halves table memory (storing only 16-bit roots) and, paired with compact Q0^{-1} tables, enables 6,242.8 sol19/s on the M4 CPU and 53,847.5-132,888.7 sol19/s on the L4 GPU.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Closed-form zero-lookup-table reconstruction of upper 16 bits, storage of only lower 16 bits halving memory, and enabling compact tables (with measured throughput) all present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "sha256-preimages",
+        "deck_id": "sha256-preimages-GRAD30",
+        "question_id": "Q06",
+        "condition": "source_paper",
+        "answer": "The Zero-a3 bridge inverts the unpadded 20-step compression in 238.13 (~238.1) CPU-reference evaluations, i.e. expected 33.14 min / observed 21.10 min on the 10-core M4 CPU. This is slightly cheaper than the padded 20-step result of 246.56 CPU-ref, differing only by the padding-related overhead (the padded attack needs the extra padding-pivot machinery).",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "238.1 CPU-ref, 33.14 min expected / 21.10 min observed on 10-core M4, and comparison to 246.56 CPU-ref padded 20-step (slightly cheaper) all present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "sha256-preimages",
+        "deck_id": "sha256-preimages-GRAD30",
+        "question_id": "Q07",
+        "condition": "source_paper",
+        "answer": "The paper provides 46 self-verifying witnesses (verified via 48 checks), covering 16 distinct 20-step padded, 16 distinct 19-step padded, 13 distinct 20-step unpadded compression, and 1 Stage-2 completeness regression witness, including 55-byte preimages of SHA-256(\"abc\") and 0^256, 119-byte two-block preimages for SHA-256(\"\"), 14 public-label benchmark targets, and deadbeef... plus 12 labels unpadded.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "46 witnesses (48 checks), the 16/16/13/1 breakdown, and both classes of example targets (55-byte abc and 0^256, 119-byte two-block with ASCII prefix) present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "sha256-preimages",
+        "deck_id": "sha256-preimages-GRAD30",
+        "question_id": "Q08",
+        "condition": "source_paper",
+        "answer": "Exact-T16 twin coalescing exploits natural 32-bit T16 collisions among the ~2^24 right contexts: both contexts in a twin pair share the identical Level-1 lookup Q0^{-1}(T16 + F1(a1)), halving Level-1 lookups (0.50 per context) and boosting throughput to 132,888.7 sol19/s. Of the 16 padded 20-step targets, twin2 solved 12 directly; the remaining 4 were solved by non-twin 4-way reservoir sampling (16/16 total).",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Covers shared Level-1 lookup, 0.50 lookups per context, 12/16 solved by twins, and remaining 4 by non-twin reservoir kernels, but omits the ~32,890 exact T16 twin pairs across U.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "sha256-preimages",
+        "deck_id": "sha256-preimages-GRAD30",
+        "question_id": "Q09",
+        "condition": "source_paper",
+        "answer": "The 2^32 terminal filter (sigma0(W4) + W3 = T19) accounts for the gap between 2^40.69 reachable sol19 candidates and ~2^8.69 expected 20-step padded preimages under a uniform terminal residual model. The paper characterizes its negative results via 15 evaluated sub-2^32 construction-specific directions (Table 9.4) - all yielding no bypass - but emphasizes this is a taxonomy of construction-specific negative results and surrogate empirical checks, not a universal impossibility proof.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Identifies the uniform terminal residual (heuristic) model, the 15 construction-specific sub-2^32 negative results, and the explicit statement that it is not a universal impossibility proof.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "sha256-preimages",
+        "deck_id": "sha256-preimages-GRAD30",
+        "question_id": "Q10",
+        "condition": "source_paper",
+        "answer": "The attacks cover only 19-20 of the 64 SHA-256 steps and operate within a restricted 55-byte single-block (or 119-byte two-block) padded-message manifold defined by selector saturation, exact shaping, majority absorption, and Ch-annihilation. They explicitly do not threaten full SHA-256; each additional step beyond 20 introduces further 32-bit schedule constraints, and prior theoretical 24-47-step padded attacks remain at 2^240-2^255.6 evaluations.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Correctly states 19-20 of 64 steps, no threat to full SHA-256, and the structured manifold, but does not state that the negative results are construction-specific.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "sha256-preimages",
+        "deck_id": "sha256-preimages-GRAD30",
+        "question_id": "Q11",
+        "condition": "source_paper",
+        "answer": "Level 2 uses a 16-bit Hamming threshold wlo_thresh of 7 or 11 on ~((u_lo,2 + G2) XOR a5) & 0xffff, rejecting 59.82% of Level-2 candidates at threshold 7 and 3.84% at threshold 11. Level 3 uses popcount(M3) <= wthresh of 13 or 14 on the majority mask M3 = ~(a3 XOR a5), eliminating 81.15% (wthresh = 13) to 70.17% (wthresh = 14) of Level-3 lookups.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All thresholds and elimination percentages match: Level 2 wlo_thresh {7,11} rejecting 59.82%/3.84%, Level 3 wthresh {13,14} eliminating 81.15%/70.17%.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "sha256-preimages",
+        "deck_id": "sha256-preimages-GRAD30",
+        "question_id": "Q12",
+        "condition": "source_paper",
+        "answer": "Pinning a3 = 0 (with a5 = 0 on the Zero-a3 manifold) makes the majority functions containing a4 vanish identically - Maj(a5, a4, a3) = Maj(0, a4, 0) = 0 and Maj(a6, a5, a4) = Maj(0, 0, a4) = 0 for 100% of a4 values - eliminating the (3/4)^32 ~ 2^-13.28 majority survival loss of [E13]. The lost Left degree of freedom is restored on the Right by leaving a7 free, which decouples step 16 into independent Q0 (Left) and Q1 (Right) table lookups.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Vanishing majority Maj(0,a4,0)=Maj(0,0,a4)=0, removal of (3/4)^32~2^-13.28 loss, one Left DOF removed, restored by leaving a7 free \u2014 all present.",
+        "status": "ok"
+      }
+    ]
+  },
+  "claim_judgments": [
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "profile_id": "GRAD30",
+      "claim_id": "C01",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        14,
+        5
+      ],
+      "source_evidence_ids": [
+        "E01"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 14 qualitatively distinguishes practical compression inversion, structured-target padded work, and theoretical longer-step results with 'much larger costs', matching the divide framing. However, the specific complexity range (2^240\u20132^255.6), 24\u201347 step range, and the 19\u201320 step practical limit are not visible.",
+      "missing_elements": [
+        "2^240\u20132^255.6 complexity range",
+        "24\u201347 theoretical step range",
+        "19\u201320 step boundary for practical padded preimages"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "profile_id": "GRAD30",
+      "claim_id": "C02",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "E02"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 9 states padding must be handled exactly while preserving search freedom, and slide 5 notes prior padded demos were target-restricted, gesturing at the difficulty of arbitrary-target padded preimages. The specific 72-bit padding barrier (W15=440, W14=0, W13 mod 256=0x80) and the selector-saturation/majority-absorption decoupling conditions are not visible.",
+      "missing_elements": [
+        "72 padding-bit condition specifics",
+        "decoupling conditions and their simultaneous satisfaction as the central barrier"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "profile_id": "GRAD30",
+      "claim_id": "C03",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E03"
+      ],
+      "observed_depth": 0,
+      "rationale": "No slide shows the pivot-bit mechanism ({18, 25..31} of \u03c31(e13)), 100% inner-loop validity, or the (a5,a6) shaping construction.",
+      "missing_elements": [
+        "all specific mechanism and performance figures"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "profile_id": "GRAD30",
+      "claim_id": "C04",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "E04"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 10 says the paper proves a partial compatibility condition is exact and failing it rules out all extensions, matching the theorem's role. The specific Carry-Sudoku equivalence (e9=e10=0xffffffff, the two mask conditions, independence from a6) is not visible.",
+      "missing_elements": [
+        "the precise iff conditions and selector-saturation prerequisites of Theorem 1"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "profile_id": "GRAD30",
+      "claim_id": "C05",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "E05"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 10 qualitatively describes causal pruning that rejects branches before full evaluation and reports savings on search nodes, matching the core proposition. None of the quantitative figures (43,580 nodes, 385\u00d7/99.74%, 1,660\u20132,149 survivors, 99.99% pre-\u03c30(a9) pruning, 300\u00d72^24 completeness confirmation) are visible.",
+      "missing_elements": [
+        "all numeric pruning and completeness figures"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "profile_id": "GRAD30",
+      "claim_id": "C06",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        11
+      ],
+      "source_evidence_ids": [
+        "E06"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 11's 'inverse over two-element arithmetic recovers complementary information' loosely matches a F2 look-up-free recovery. The closed-form construction of Theorem 2 and its verification statistics (10^6 words, 0 mismatches) are not visible.",
+      "missing_elements": [
+        "closed-form expression details",
+        "verification statistics"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "profile_id": "GRAD30",
+      "claim_id": "C07",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        15,
+        16,
+        5
+      ],
+      "source_evidence_ids": [
+        "E07"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 15 shows single-core M4 online times of 1.2\u201386.4 s, median 19.5 s, ~18 s one-time table build across 14 public-label targets with standard padding; slide 16 confirms 16.8\u201319.1 s setup separated from search. The soft-shaping popcount\u22643 detail and src/pre19.c name are absent but are minor implementation qualifications, not material to the core proposition.",
+      "missing_elements": [
+        "soft shaping popcount \u22643 qualification (minor)"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "profile_id": "GRAD30",
+      "claim_id": "C08",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        17
+      ],
+      "source_evidence_ids": [
+        "E08"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 17 matches the CPU (191 node-hours, 10-core M4, 16 threads) and GPU (9.0\u201322.2 GPU-hours, NVIDIA L4) figures. The 246.6 CPU-ref evaluation cost and the CPU-ref conversion definition are not visible.",
+      "missing_elements": [
+        "246.6 CPU-ref figure",
+        "CPU-ref conversion definition"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "profile_id": "GRAD30",
+      "claim_id": "C09",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        14,
+        19
+      ],
+      "source_evidence_ids": [
+        "E09"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 14 acknowledges a practical unpadded compression-inversion study line, and slide 19 distinguishes unpadded-compression witnesses, matching the unpadded-20-step-compression solving context. The Zero-a3 name, 238.1 CPU-ref, 33.14/21.10 min figures are not visible.",
+      "missing_elements": [
+        "all numeric cost and timing figures",
+        "Zero-a3 bridge identity"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "profile_id": "GRAD30",
+      "claim_id": "C10",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        18,
+        19
+      ],
+      "source_evidence_ids": [
+        "E10"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 18 shows padded one-block 55-byte and two-block 119-byte witnesses and slide 19 describes forward-hash verification, matching the witness framework. The totals (46 witnesses, 16/16/13/1 breakdown, 48 checks, <1 s) and the specific 'abc'/0^256 targets are not visible.",
+      "missing_elements": [
+        "46-witness count and breakdown",
+        "48 verification checks",
+        "<1 s verification time",
+        "specific targets SHA-256(\"abc\") and 0^256"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "profile_id": "GRAD30",
+      "claim_id": "C11",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        11
+      ],
+      "source_evidence_ids": [
+        "E11"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 11 says different table layouts trade memory for coverage, matching the core proposition qualitatively. All table sizes (6/16/32 GiB) and coverage/survival percentages are not visible.",
+      "missing_elements": [
+        "6/16/32 GiB sizes",
+        "82.976%, 57.13%, 89.7935%, 99.5906%, etc. figures",
+        "16-bit lower-half storage detail"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "profile_id": "GRAD30",
+      "claim_id": "C12",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        13,
+        12
+      ],
+      "source_evidence_ids": [
+        "E12"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slides 13 and 12 note that bridge/intermediate throughput is counted separately from final preimage cost, framing the measurement split. All throughput numbers (6,242.8/s, 24,228 CPU-ref per sol19, GPU rates) are not visible.",
+      "missing_elements": [
+        "all CPU and GPU sol19 throughput figures"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "profile_id": "GRAD30",
+      "claim_id": "C13",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "E13"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 10 describes causal checks rejecting incompatible families early, matching the pruning role. None of the elimination percentages or thresholds are visible.",
+      "missing_elements": [
+        "81.15%",
+        "70.17%",
+        "59.82%",
+        "3.84%",
+        "threshold values"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "profile_id": "GRAD30",
+      "claim_id": "C14",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E14"
+      ],
+      "observed_depth": 0,
+      "rationale": "No slide mentions twin pairs, the U\u22481.68\u00d710^7 context universe, or the 12-of-16 direct solves.",
+      "missing_elements": [
+        "U, N_twins, twin solve counts, 4-way reservoir kernel"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "profile_id": "GRAD30",
+      "claim_id": "C15",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        7,
+        12
+      ],
+      "source_evidence_ids": [
+        "E15"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 7 states 'Expected cost reasoning uses a model for terminal success', directly matching the heuristic (non-proven) nature of the 2^32 survival model; slide 12 reinforces that final cost uses a success model. The det_F2(\u03c30)=1 detail is not on slides but does not alter the core proposition.",
+      "missing_elements": [
+        "det_F2(\u03c30)=1 detail (minor)"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "profile_id": "GRAD30",
+      "claim_id": "C16",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        7,
+        20,
+        6
+      ],
+      "source_evidence_ids": [
+        "E16"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 7 states candidates occupy a structured internal-state subspace and slide 20 notes the limited budget of free choices and that no universal lower bound is provided, supporting subspace restriction. The 15 sub-2^32 construction-specific negative results are not visible.",
+      "missing_elements": [
+        "15 evaluated negative-result directions"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "profile_id": "GRAD30",
+      "claim_id": "C17",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        20,
+        21,
+        4
+      ],
+      "source_evidence_ids": [
+        "E17"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 20 states 'The paper's step range is 19\u201320 of 64' and that no result at additional steps is provided; slide 21 confirms security scope is the 19-/20-step variants. Fully supported.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "profile_id": "GRAD30",
+      "claim_id": "C18",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        18
+      ],
+      "source_evidence_ids": [
+        "E18"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 18 shows the two-block 119-byte padded case with a fixed text first block and chaining into the second. The exact byte length, W15=952 bit-count, and the identical-complexity claim are not visible.",
+      "missing_elements": [
+        "119-byte figure",
+        "W15=952",
+        "identical complexity statement"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "profile_id": "GRAD30",
+      "claim_id": "C19",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E19"
+      ],
+      "observed_depth": 0,
+      "rationale": "No slide presents the Zero-a3 manifold pinning, the 48 GiB / 45 s table build, or the 2.16 M sol19/s rate.",
+      "missing_elements": [
+        "all Zero-a3 mechanism and performance figures"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    }
+  ],
+  "evidence_judgments": [
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "claim_id": "C05",
+      "presence": 0.0,
+      "relevance": 1.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        10
+      ],
+      "rationale": "Slide 10 describes causal pruning rejecting branches qualitatively ('reported saving concerns search nodes'), but no stage count, node-reduction percentages, or completeness figures appear anywhere in the deck.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "claim_id": "C07",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        15,
+        16
+      ],
+      "rationale": "Slides 15\u201316 directly report median 19.5 s, observed range 1.2\u201386.4 s on one M4 core, 14 public-label targets, and a separate one-time table build of about 18 s (16.8\u201319.1 s), matching the claim including the setup/search separation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "claim_id": "C08",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        17
+      ],
+      "rationale": "Slide 17 reports the 20-step padded search cost as about 191 node-hours on a 10-core M4 node (16 threads) and 9.0\u201322.2 GPU-hours on one NVIDIA L4; the 246.6 CPU-ref figure is not stated but the cost figures in the claim are all present and consistent.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "claim_id": "C09",
+      "presence": 0.0,
+      "relevance": 1.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [],
+      "rationale": "The deck never addresses the unpadded 20-step compression-function inversion, the Zero-a3 bridge, or any 238.1 CPU-ref / 21.1 min figures; slide 12 only notes bridge throughput is an intermediate object.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "claim_id": "C10",
+      "presence": 0.0,
+      "relevance": 1.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        18,
+        19
+      ],
+      "rationale": "Slides 18\u201319 confirm witnesses exist for both step counts and are verified by forward computation, but the specific counts (46 witnesses, 48 checks, <1 s verification, 55-byte 'abc' preimages) are not quantified in the deck. Slide 18 mentions 55-byte messages but not SHA-256(\"abc\") specifically or the tally.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "claim_id": "C13",
+      "presence": 0.0,
+      "relevance": 1.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        8,
+        10
+      ],
+      "rationale": "Slides 8 and 10 describe partial-consistency/Hamming-style pruning rejecting incompatible families, but no elimination percentages, thresholds, or Level-2/Level-3 statistics appear in the deck.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "claim_id": "C14",
+      "presence": 0.0,
+      "relevance": 1.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        11
+      ],
+      "rationale": "Slide 11 mentions table layouts trading memory for coverage, but no twin-pair analysis, universe size U, T16 sorting, or 12-of-16 solve statistics are presented.",
+      "status": "ok"
+    }
+  ],
+  "assertion_verifications": [
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "assertion_id": "A001",
+      "assertion": "The paper presents practical preimages for 19- and 20-step SHA-256 with standard padding",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        1
+      ],
+      "source_evidence_ids": [
+        "title+abstract"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Abstract/title present practical preimage attacks on 19- and 20-step SHA-256 respecting standard FIPS 180-4 padding with 46 witnesses.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "assertion_id": "A002",
+      "assertion": "A preimage is an input message M for a digest fixed before the search, and the digest has 256 bits",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "abstract",
+        "\u00a79.2",
+        "\u00a72.1 [E6]"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Targets are arbitrary externally prescribed 256-bit digests fixed before search; preimage = message hashing to them.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "assertion_id": "A003",
+      "assertion": "The experiment retains padding, the standard initial state, and feed-forward, where feed-forward combines the working state with the input chaining state",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "abstract",
+        "\u00a71.1",
+        "\u00a75.2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Attacks respect standard IV, Davies-Meyer feed-forward, and full padding; feed-forward combines terminal working state with IV.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "assertion_id": "A004",
+      "assertion": "The varied parameter is the number of internal update steps (19 or 20 of the standard 64 steps)",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "title",
+        "\u00a71"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Reduction covers 19 or 20 of the 64 steps.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "assertion_id": "A005",
+      "assertion": "Prior reduced-step experiments include unconstrained compression blocks and some padded demonstrations allow only specially structured targets, whereas the present target digest may be supplied externally, combining stricter input validity with independent target choice",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "\u00a71",
+        "\u00a79.2 item 1",
+        "Table 1.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Prior practical results were unpadded compression (Davydov, Zaikin, Basra) or structured padded target (Basra padded_r20); this work targets arbitrary externally prescribed digests with full padding.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "assertion_id": "A006",
+      "assertion": "The paper reports witnesses for both retained step counts (19 and 20)",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "abstract",
+        "\u00a78",
+        "Table 8.2/8.3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "16 padded 20-step and 16 padded 19-step witnesses, all 46 verified.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "assertion_id": "A007",
+      "assertion": "The construction treats padding as an exact constraint and partial compatibility tests reduce work before final checks",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "\u00a74",
+        "\u00a75"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "All 72 padding bits treated as exact constraints; Carry-Sudoku partial checks prune before full evaluation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "assertion_id": "A008",
+      "assertion": "The claim concerns practical demonstrations with unrestricted target selection and structured messages",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "abstract",
+        "\u00a78.4"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Practical demonstrations for arbitrary prescribed targets producing structured 55-byte and 119-byte messages.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "assertion_id": "A009",
+      "assertion": "Candidate inputs occupy a structured internal-state subspace and two message lengths are demonstrated",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "\u00a79.2 items 1-2",
+        "\u00a78.2-8.3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Search restricted to astructured 55-byte internal-state manifold; 55-byte and 119-byte witnesses demonstrated.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "assertion_id": "A010",
+      "assertion": "Expected cost reasoning uses a model for terminal success",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "\u00a79.2",
+        "\u00a76.5"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Expected costs use a uniform 2^-32 terminal survival model on \u03c30(W4)+W3 = T19.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "assertion_id": "A011",
+      "assertion": "Arbitrary targets and arbitrary candidate-message searches are distinct claims",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "\u00a79.2 item 1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper distinguishes arbitrary-target padded claims from structured-target and candidate-message searches as separate notions.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "assertion_id": "A012",
+      "assertion": "The three mechanisms are exact padding treatment, partial consistency checks, and compact reconstruction trading lookup storage against computation",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "abstract contributions 1-3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Three techniques: exact O(1) low padding byte inversion, causal bit-slice pruning, closed-form F2 inverse with compact Q0^-1 lookup tables.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "assertion_id": "A013",
+      "assertion": "The fixed-length message must satisfy a prescribed padding pattern, and the construction makes one padding constraint algebraically solvable, preserving degrees of freedom used elsewhere",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "\u00a74",
+        "\u00a74.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "W15=440, W14=0, W13 mod 256 = 0x80 prescribed; W13 mod 256 = 0x80 inverted in closed form via 8 pivot bits, leaving (a5, a6) free for shaping.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "assertion_id": "A014",
+      "assertion": "Low-order arithmetic can constrain compatibility before higher parts are assigned, and the paper proves a partial compatibility condition is exact",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "\u00a75.1 Theorem 1",
+        "[E24]-[E25]"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Low bits of e13 assigned first (causal bit-slices) and Theorem 1 proves the Carry-Sudoku condition is exact equivalence, not a heuristic.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "assertion_id": "A015",
+      "assertion": "Failing the partial compatibility condition rules out every extension in the branch, saving search nodes within the right-hand context construction",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "\u00a75.2",
+        "Algorithm 1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Failing the (S\u2295X)\u2227D = 0 condition prunes candidates before a6/\u03a30 computed, saving ~99.74% evaluations in right-context generation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "assertion_id": "A016",
+      "assertion": "The solver stores partial information in a lookup structure and an inverse over two-element arithmetic recovers complementary information; different table layouts trade memory for retained solution coverage",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        11
+      ],
+      "source_evidence_ids": [
+        "\u00a76.1 Theorem 2",
+        "\u00a76.2 [E31]-[E33]"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Slot-indexed Q0^-1 tables store partial info; closed-form F2 (two-element arithmetic) inverse recovers the rest; 6/8/16/32 GiB layouts trade memory for coverage (82.98%-99.59%) and 3-level survival.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "assertion_id": "A017",
+      "assertion": "Bridge throughput counts an intermediate object; final preimage cost uses a success model",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        12
+      ],
+      "source_evidence_ids": [
+        "\u00a71.1 note",
+        "\u00a76.5"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "sol19 bridge throughput is for 19-step candidates (intermediate object); 20-step cost uses expected 2^32 sol19 under 2^-32 terminal model (246.56 CPU-ref / 191.1 node-h).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "assertion_id": "A018",
+      "assertion": "Costs are split into table construction (one-time, amortizable), candidate search (online throughput), and verification (forward hash check)",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        13
+      ],
+      "source_evidence_ids": [
+        "\u00a76.5 Table 6.1",
+        "intro of verify_all_witnesses.py"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Target-independent precomputation, target-dependent online search, and independent forward-hash verification of witnesses are explicitly separated.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "assertion_id": "A019",
+      "assertion": "Step count alone cannot fairly compare earlier results: practical compression inversion, practical structured-target hash, and theoretical longer-step results measured different questions",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        14
+      ],
+      "source_evidence_ids": [
+        "Table 1.1",
+        "\u00a71 introduction"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Table 1.1 compares theoretical attacks (hashed padded, arbitrary targets), SAT unpadded compression, and structured padded results as different attacked objects/questions.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "assertion_id": "A020",
+      "assertion": "For 19-step search on one Apple M4 CPU core across 14 public-label targets with standard padding, the median time was 19.45 s (rounded to 19.5 s) with an observed range of 1.2\u201386.4 s; the one-time table build took about 18 s",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        15
+      ],
+      "source_evidence_ids": [
+        "\u00a71.1 note",
+        "\u00a76.5 item 3",
+        "Table 8.3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "1-core M4, 14 public-label targets: 1.2-86.4 s, median 19.45 s [\u224819.5 s], 18 s (16.8-19.1 s) one-time table build.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "assertion_id": "A021",
+      "assertion": "For 19-step default single-core configuration, one-time precomputation was 16.8\u201319.1 s, persistent memory 2.0625 GiB, and mean online search across 14 targets was 30.2 s",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        16
+      ],
+      "source_evidence_ids": [
+        "\u00a76.5 item 3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Exact match: 16.8-19.1 s precompute, 2.0625 GiB persistent RAM (m=29 CSR), mean 30.2 s across 14 targets.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "assertion_id": "A022",
+      "assertion": "For the padded 20-step hash with a prescribed 256-bit target, reported costs were about 191 node-hours on a 10-core Apple M4 CPU node with 16 threads and about 9.0\u201322.2 GPU-hours on one NVIDIA L4 across production configurations",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        17
+      ],
+      "source_evidence_ids": [
+        "abstract",
+        "\u00a71.1 note",
+        "Table 6.1",
+        "Table 9.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "191.1 node-h on 1\u00d7 10-core M4 (16 threads); supplementary GPU 8.98-22.16 h on 1\u00d7 L4 across production configurations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "assertion_id": "A023",
+      "assertion": "One additional step (19 to 20) changes the time scale sharply in this construction",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        17
+      ],
+      "source_evidence_ids": [
+        "\u00a71",
+        "\u00a79.2",
+        "Table 6.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "19-step is seconds; 20-step costs 246.56 CPU-ref / 191 node-h \u2014 a sharp jump from the added terminal 32-bit schedule relation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "assertion_id": "A024",
+      "assertion": "Witnesses include 55-byte one-block messages (padding completes the block) and 119-byte two-block messages including a fixed text first block, with chaining from the first block into the second",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        18
+      ],
+      "source_evidence_ids": [
+        "\u00a78.1-8.3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "55-byte single-block (L=440, padding completes block) and 119-byte two-block witnesses with fixed ASCII Block 1 and Merkle-Damg\u00e5rd chaining into Block 2.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "assertion_id": "A025",
+      "assertion": "Forward verification establishes correctness of a found witness independently of the search process",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        19
+      ],
+      "source_evidence_ids": [
+        "\u00a71.1",
+        "\u00a78",
+        "\u00a79.3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Witnesses are self-verifying; verify_all_witnesses.py checks SHA256(M) == H* independently of the search.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "assertion_id": "A026",
+      "assertion": "The searched subspace provides a limited budget of free choices; success modeling and table coverage affect the runtime estimate; performance varies across contexts and implementations",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        20
+      ],
+      "source_evidence_ids": [
+        "\u00a79.2 items 2-3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Subspace restriction gives limited DoF budget (Table 9.3); success model and table coverage affect estimates; GPU rates vary across configs.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "assertion_id": "A027",
+      "assertion": "The paper's step range is 19\u201320 of 64, and the evidence provides neither a universal lower bound nor a practical result at additional steps",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        20
+      ],
+      "source_evidence_ids": [
+        "abstract",
+        "\u00a79.2 item 3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Attacks cover 19-20 of 64 steps, do not threaten full SHA-256; Table 9.4 is construction-specific taxonomy, not universal proof, and no result beyond 20 steps.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "assertion_id": "A028",
+      "assertion": "The practical costs differ sharply between the 19- and 20-step counts, and the security scope remains the 19- and 20-step variants",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        21
+      ],
+      "source_evidence_ids": [
+        "Table 6.1",
+        "\u00a79.2",
+        "abstract"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Seconds vs 191 node-h / GPU-hours for 19 vs 20 steps; scope limited to 19-20 step variants.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "assertion_id": "A029",
+      "assertion": "The study preserves standard message formatting in the reduced variants and spans an externally chosen digest and multiple witness settings",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        21
+      ],
+      "source_evidence_ids": [
+        "abstract",
+        "\u00a78"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Full FIPS 180-4 padding preserved; arbitrary externally chosen digests and 55-byte/119-byte witness settings demonstrated.",
+      "status": "ok"
+    }
+  ],
+  "qa_records": [
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "question_id": "Q01",
+      "condition": "question_only",
+      "answer": "I don't know \u2013 no paper or slides were provided.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No answer; content missing.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "question_id": "Q02",
+      "condition": "question_only",
+      "answer": "I don't know \u2013 no paper or slides were provided.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No answer; content missing.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "question_id": "Q03",
+      "condition": "question_only",
+      "answer": "I don't know \u2013 no paper or slides were provided.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No answer; content missing.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "question_id": "Q04",
+      "condition": "question_only",
+      "answer": "I don't know \u2013 no paper or slides were provided.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No answer; content missing.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "question_id": "Q05",
+      "condition": "question_only",
+      "answer": "I don't know \u2013 no paper or slides were provided.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No answer; content missing.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "question_id": "Q06",
+      "condition": "question_only",
+      "answer": "I don't know \u2013 no paper or slides were provided.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No answer; content missing.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "question_id": "Q07",
+      "condition": "question_only",
+      "answer": "I don't know \u2013 no paper or slides were provided.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No answer; content missing.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "question_id": "Q08",
+      "condition": "question_only",
+      "answer": "I don't know \u2013 no paper or slides were provided.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No answer; content missing.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "question_id": "Q09",
+      "condition": "question_only",
+      "answer": "I don't know \u2013 no paper or slides were provided.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No answer; content missing.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "question_id": "Q10",
+      "condition": "question_only",
+      "answer": "I don't know \u2013 no paper or slides were provided.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No answer; content missing.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "question_id": "Q11",
+      "condition": "question_only",
+      "answer": "I don't know \u2013 no paper or slides were provided.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No answer; content missing.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "question_id": "Q12",
+      "condition": "question_only",
+      "answer": "I don't know \u2013 no paper or slides were provided.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No answer; content missing.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "question_id": "Q01",
+      "condition": "deck",
+      "answer": "The deck identifies the barrier as combining strict input validity (standard padding) with an independently prescribed 256-bit target, whereas prior work used unconstrained blocks or specially structured targets (slide 5). The paper addresses it by treating padding as an exact, algebraically solvable constraint, using partial compatibility tests to prune work, and using compact reconstruction via lookup (slides 6, 8, 9), but the specific 256-bit-target/bitwise barrier detail is not further explained in the deck.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        5,
+        6,
+        8,
+        9
+      ],
+      "judge_rationale": "Answers at deck level (padding as exact constraint, prescribed target vs prior work) are supported by slides 5-6, 8-9, but misses all key internals: 72-bit padding simultaneity, W15=440/W14=0 absorbed into (a8,a7), 8 bit-disjoint pivot bits of \u03a31(e13), and (a5,a6) shaping.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "question_id": "Q02",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer says 'Not in deck'; no required elements provided and no citation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "question_id": "Q03",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer says 'Not in deck'; no required elements provided and no citation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "question_id": "Q04",
+      "condition": "deck",
+      "answer": "For the padded 20-step hash with a prescribed 256-bit target: about 191 node-hours on a 10-core Apple M4 CPU node with 16 threads, or about 9.0\u201322.2 GPU-hours on one NVIDIA L4 (slide 17). For 19-step: median 19.5 s (range 1.2\u201386.4 s) online on one Apple M4 CPU core across 14 targets, with a separate one-time table build (~18 s; 16.8\u201319.1 s) and 2.0625 GiB memory; mean online 30.2 s (slides 15\u201316).",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        15,
+        16,
+        17
+      ],
+      "judge_rationale": "Citations match deck (slides 15-17): 191 node-hours on 10-core M4, 9.0-22.2 GPU-hours L4, 19-step median 19.45s range 1.2-86.4s, ~18s table build, 2.0625 GiB. Missing the 246.6 CPU-reference-evaluations figure required by the key.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "question_id": "Q05",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer says 'Not in deck'; no required elements provided and no citation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "question_id": "Q06",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer says 'Not in deck'; no required elements provided and no citation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "question_id": "Q07",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer says 'Not in deck'; only witness message-format details exist in the deck, not the counts (46 witnesses, category breakdown), and nothing was provided.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "question_id": "Q08",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer says 'Not in deck'; no required elements provided and no citation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "question_id": "Q09",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer says 'Not in deck'; no required elements provided and no citation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "question_id": "Q10",
+      "condition": "deck",
+      "answer": "The scope is limited to 19\u201320 of the 64 steps and to a limited budget of free choices in the searched subspace; the evidence provides neither a universal lower bound nor a practical result at additional steps (slide 20). The security scope remains the 19- and 20-step variants (slide 21). Full SHA-256 (all 64 steps) is not attacked per the deck.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        20,
+        21
+      ],
+      "judge_rationale": "Cites slides 20-21: 19-20 of 64 steps, limited free-choice subspace, no universal lower bound or result at additional steps, full 64-step not attacked. Missing the explicit construction-specific character of the negative results and the enumerated manifold conditions.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "question_id": "Q11",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer says 'Not in deck'; no required elements provided and no citation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "question_id": "Q12",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer says 'Not in deck'; no required elements provided and no citation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "question_id": "Q01",
+      "condition": "source_paper",
+      "answer": "The central barrier is simultaneously satisfying all 72 FIPS 180-4 padding bits (W13 mod 256 = 0x80, W14 = 0, W15 = 440) together with the selector-saturation and majority-absorption conditions that decouple the left and right halves during backward-and-forward inversion. The paper addresses it by absorbing W15 and W14 into (a8, a7) in closed form and inverting (W13 mod 256) = 0x80 directly via 8 bit-disjoint pivot bits (bit 18, bits 25..31) of Sigma1(e13) with 100% inner-loop validity, leaving (a5, a6) free for exact context shaping a5 = a6.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All four required elements present: 72 padding bits with decoupling conditions, absorption into (a8,a7), 8 bit-disjoint pivot bits of Sigma1(e13), and (a5,a6) freed for a5=a6.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "question_id": "Q02",
+      "condition": "source_paper",
+      "answer": "The seven-stage Carry-Sudoku pruning reduces the 2^24 candidate space per a12 block to an average of 43,580 node evaluations (99.74% pruning, 385x reduction), evaluating Sigma0(a9) only on ~1,660-2,149 full-carry survivors per block (99.99% pre-Sigma0(a9) pruning). It comes with a 100% completeness guarantee across each 2^24-candidate a12 block, confirmed by zero missed contexts against exhaustive brute force over 300 blocks.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Contains 43,580 node evaluations, 385x/99.74% reduction, and 100% completeness across each 2^24-candidate a12 block; extras are consistent.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "question_id": "Q03",
+      "condition": "source_paper",
+      "answer": "The first condition ((S XOR X) AND D) = 0 of Theorem 1 is completely independent of a6 and Sigma0(a9); it depends only on a9, a8, a7 via bitwise operations and modular additions, so its lowest k bits depend only on the lowest k bits of e13. Therefore e13 can be assigned LSB-to-MSB and tested causally bit-slice by bit-slice before Sigma0(a9) or a6 is ever computed.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Explains independence of a6/Sigma0(a9), the lowest-k-bits dependence on e13, and LSB-to-MSB bit-slice checking, but omits the required complementary condition ((a6 XOR S) AND NOT D)=0.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "question_id": "Q04",
+      "condition": "source_paper",
+      "answer": "A 20-step padded preimage costs 246.56 CPU-reference evaluations (~246.6), i.e. 191.1 node-hours on one 10-core Apple M4 CPU node (16 threads), or 8.98-22.16 GPU-hours on one NVIDIA L4. A chosen-target 19-step padded preimage takes 1.2-86.4 s single-core search (median 19.45/19.5 s, mean 30.2 s) after an ~18 s one-time table build, on one CPU core of a 10-core Apple M4.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All cost figures and hardware matches the key: 246.6 CPU-ref, 191.1 node-hours on 10-core M4, 8.98-22.16 GPU-hours on L4, 1.2-86.4 s (median 19.45 s) 19-step chosen-target, ~18 s table build.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "question_id": "Q05",
+      "condition": "source_paper",
+      "answer": "Theorem 2 gives a closed-form, zero-lookup-table register reconstruction of the upper 16 bits of u in Q0^{-1}(y), via the triangular F2 bijection U = L(T) = T XOR (T<<11) XOR (T<<15), recovered in ~19 bitwise operations. Practically, it halves table memory (storing only 16-bit roots) and, paired with compact Q0^{-1} tables, enables 6,242.8 sol19/s on the M4 CPU and 53,847.5-132,888.7 sol19/s on the L4 GPU.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Closed-form zero-lookup-table reconstruction of upper 16 bits, storage of only lower 16 bits halving memory, and enabling compact tables (with measured throughput) all present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "question_id": "Q06",
+      "condition": "source_paper",
+      "answer": "The Zero-a3 bridge inverts the unpadded 20-step compression in 238.13 (~238.1) CPU-reference evaluations, i.e. expected 33.14 min / observed 21.10 min on the 10-core M4 CPU. This is slightly cheaper than the padded 20-step result of 246.56 CPU-ref, differing only by the padding-related overhead (the padded attack needs the extra padding-pivot machinery).",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "238.1 CPU-ref, 33.14 min expected / 21.10 min observed on 10-core M4, and comparison to 246.56 CPU-ref padded 20-step (slightly cheaper) all present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "question_id": "Q07",
+      "condition": "source_paper",
+      "answer": "The paper provides 46 self-verifying witnesses (verified via 48 checks), covering 16 distinct 20-step padded, 16 distinct 19-step padded, 13 distinct 20-step unpadded compression, and 1 Stage-2 completeness regression witness, including 55-byte preimages of SHA-256(\"abc\") and 0^256, 119-byte two-block preimages for SHA-256(\"\"), 14 public-label benchmark targets, and deadbeef... plus 12 labels unpadded.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "46 witnesses (48 checks), the 16/16/13/1 breakdown, and both classes of example targets (55-byte abc and 0^256, 119-byte two-block with ASCII prefix) present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "question_id": "Q08",
+      "condition": "source_paper",
+      "answer": "Exact-T16 twin coalescing exploits natural 32-bit T16 collisions among the ~2^24 right contexts: both contexts in a twin pair share the identical Level-1 lookup Q0^{-1}(T16 + F1(a1)), halving Level-1 lookups (0.50 per context) and boosting throughput to 132,888.7 sol19/s. Of the 16 padded 20-step targets, twin2 solved 12 directly; the remaining 4 were solved by non-twin 4-way reservoir sampling (16/16 total).",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Covers shared Level-1 lookup, 0.50 lookups per context, 12/16 solved by twins, and remaining 4 by non-twin reservoir kernels, but omits the ~32,890 exact T16 twin pairs across U.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "question_id": "Q09",
+      "condition": "source_paper",
+      "answer": "The 2^32 terminal filter (sigma0(W4) + W3 = T19) accounts for the gap between 2^40.69 reachable sol19 candidates and ~2^8.69 expected 20-step padded preimages under a uniform terminal residual model. The paper characterizes its negative results via 15 evaluated sub-2^32 construction-specific directions (Table 9.4) - all yielding no bypass - but emphasizes this is a taxonomy of construction-specific negative results and surrogate empirical checks, not a universal impossibility proof.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Identifies the uniform terminal residual (heuristic) model, the 15 construction-specific sub-2^32 negative results, and the explicit statement that it is not a universal impossibility proof.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "question_id": "Q10",
+      "condition": "source_paper",
+      "answer": "The attacks cover only 19-20 of the 64 SHA-256 steps and operate within a restricted 55-byte single-block (or 119-byte two-block) padded-message manifold defined by selector saturation, exact shaping, majority absorption, and Ch-annihilation. They explicitly do not threaten full SHA-256; each additional step beyond 20 introduces further 32-bit schedule constraints, and prior theoretical 24-47-step padded attacks remain at 2^240-2^255.6 evaluations.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Correctly states 19-20 of 64 steps, no threat to full SHA-256, and the structured manifold, but does not state that the negative results are construction-specific.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "question_id": "Q11",
+      "condition": "source_paper",
+      "answer": "Level 2 uses a 16-bit Hamming threshold wlo_thresh of 7 or 11 on ~((u_lo,2 + G2) XOR a5) & 0xffff, rejecting 59.82% of Level-2 candidates at threshold 7 and 3.84% at threshold 11. Level 3 uses popcount(M3) <= wthresh of 13 or 14 on the majority mask M3 = ~(a3 XOR a5), eliminating 81.15% (wthresh = 13) to 70.17% (wthresh = 14) of Level-3 lookups.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All thresholds and elimination percentages match: Level 2 wlo_thresh {7,11} rejecting 59.82%/3.84%, Level 3 wthresh {13,14} eliminating 81.15%/70.17%.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "sha256-preimages",
+      "deck_id": "sha256-preimages-GRAD30",
+      "question_id": "Q12",
+      "condition": "source_paper",
+      "answer": "Pinning a3 = 0 (with a5 = 0 on the Zero-a3 manifold) makes the majority functions containing a4 vanish identically - Maj(a5, a4, a3) = Maj(0, a4, 0) = 0 and Maj(a6, a5, a4) = Maj(0, 0, a4) = 0 for 100% of a4 values - eliminating the (3/4)^32 ~ 2^-13.28 majority survival loss of [E13]. The lost Left degree of freedom is restored on the Right by leaving a7 free, which decouples step 16 into independent Q0 (Left) and Q1 (Right) table lookups.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Vanishing majority Maj(0,a4,0)=Maj(0,0,a4)=0, removal of (3/4)^32~2^-13.28 loss, one Left DOF removed, restored by leaving a7 free \u2014 all present.",
+      "status": "ok"
+    }
+  ],
+  "provenance": {
+    "git_sha": "40178f7",
+    "timestamp": "2026-12-07T03:52:17.762047Z",
+    "model_roles": {
+      "reference_extraction": "deepseek-v4.1-flash",
+      "verification": "glm-5.3-flash",
+      "evidence_judge": "deepseek-v4.1-flash",
+      "slide_qa": "glm-5.3-flash",
+      "answer_judge": "glm-5.3-flash",
+      "visual": "deepseek-v4.1-flash"
+    },
+    "primary_model": "glm-5.3-flash",
+    "prompt_versions": {
+      "reference_extraction": "claims-0.1.0",
+      "verification": "verify-0.1.0"
+    },
+    "reference_content_hash": "ce6195a475a118e9a53435a2a6fb4323906799f2dfb8013b0adede83aa6d90bd",
+    "reference_reviewer": {
+      "reviewer_id": "verification_agent/40178f7",
+      "review_date": "2026-12-06",
+      "decision": "approved",
+      "notes": "Agent-verified (verify-0.1.0); checks: verbatim, counts, profiles, dedup, entailment, QA, prereqs. Actions: ['fixed verbatim excerpts']"
+    },
+    "reference_review_status": "verified",
+    "deck_id": "sha256-preimages-GRAD30",
+    "profile_id": "GRAD30"
+  }
+}

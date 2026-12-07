@@ -1,0 +1,2161 @@
+{
+  "paper_id": "24659",
+  "deck_id": "24659_DECKBENCH",
+  "profile_id": "RES30",
+  "scorecard": {
+    "iwcc": 0.775,
+    "essential_recall": 0.5714285714285714,
+    "unweighted_required_coverage": 0.7647058823529411,
+    "eg": 0.8928571428571429,
+    "sf": 0.9285714285714286,
+    "critical_error_count": 1,
+    "critical_error_categories": [
+      "reversed_result"
+    ],
+    "depth_fit": 0.9802631578947368,
+    "pk": 1.0,
+    "cr": 1.0,
+    "la": 1.0,
+    "audience_adaptation": 0.9950657894736842,
+    "budget_compliance": 1.0,
+    "weighted_claim_efficiency": 2.8181818181818183,
+    "redundancy_ratio": 0.0037735849056603774,
+    "information_density": 0.5,
+    "words_per_slide": 60.0,
+    "density_score": 0.5,
+    "target_wps": 120.0,
+    "word_count": 660.0,
+    "actual_slides": 11,
+    "max_slides": 25,
+    "required_claim_count": 17,
+    "evidence_claim_count": 12,
+    "assertion_count": 28,
+    "claim_unknown_count": 0,
+    "evidence_unknown_count": 0,
+    "assertion_unknown_count": 0,
+    "prerequisite_ordering": NaN,
+    "narrative_flow": 0.4,
+    "narrative_flow_items": [
+      {
+        "item": "agenda_roadmap",
+        "passed": false,
+        "rationale": "No agenda/outline/roadmap slide; slide 2 jumps straight to motivation. Key Contributions (slide 3) is a contributions list, not a roadmap of the talk."
+      },
+      {
+        "item": "logical_arc_problem_method_results_limitations",
+        "passed": true,
+        "rationale": "Clear arc: motivation (slide 2), contributions (3), hardness results (4-5), parameterized algorithms (6-10), conclusion with limitations ('too restrictive') and open questions/future work (10-11)."
+      },
+      {
+        "item": "transitions",
+        "passed": false,
+        "rationale": "Slides are self-contained topic lists with no bridging sentences or explicit connections between sections (e.g., no link explaining why treewidth follows combined conciseness). Slide 4 'Complexity Landscape' is essentially empty and provides no transition."
+      },
+      {
+        "item": "consistent_framing",
+        "passed": true,
+        "rationale": "Terminology (BHC, EC-BHC, dcon, econ, FPT, tw) is used consistently throughout; narrative voice stays uniform."
+      },
+      {
+        "item": "signposting",
+        "passed": false,
+        "rationale": "Only bare topic titles as headers; no progress indicators, numbered sections, or recurring section markers to orient the viewer."
+      }
+    ],
+    "visual_quality": 0.7,
+    "visual_quality_items": [
+      {
+        "item": "font_size_legible",
+        "passed": true,
+        "rationale": "No images provided; text content suggests standard bullet hierarchies with headings, presumably legible."
+      },
+      {
+        "item": "contrast",
+        "passed": true,
+        "rationale": "No images or color details indicate contrast issues; assume normal text/background contrast."
+      },
+      {
+        "item": "no_overflow_clipping",
+        "passed": true,
+        "rationale": "Content per slide is moderate; no evidence of truncation in the text."
+      },
+      {
+        "item": "alignment",
+        "passed": false,
+        "rationale": "Slides 3\u00e2\u0080\u009310 show duplicated sub-bullets (list items repeated after their parent), suggesting broken nested-list formatting and misaligned indentation."
+      },
+      {
+        "item": "consistent_template",
+        "passed": true,
+        "rationale": "Slides follow a consistent heading-plus-bullets structure; no conflicting templates evident."
+      },
+      {
+        "item": "figure_legibility",
+        "passed": false,
+        "rationale": "Slide 4 is titled 'Complexity Landscape' and references 'Table 1' on Slide 3, but no table or figure content appears; the key visual is missing or empty."
+      },
+      {
+        "item": "label_completeness",
+        "passed": false,
+        "rationale": "The promised complexity table (Table 1 / Slide 4) is absent entirely, so labels/axes/captions for it cannot be present; Slide 1 has placeholder text '[Authors' institutions]' and '[Current Date]'."
+      },
+      {
+        "item": "density_sane",
+        "passed": true,
+        "rationale": "Each slide has roughly 4\u00e2\u0080\u00936 top-level points; moderate density, though duplicated sub-bullets reduce readability."
+      },
+      {
+        "item": "color_consistency",
+        "passed": true,
+        "rationale": "No color information or conflicting palette signals in the content."
+      },
+      {
+        "item": "whitespace_balance",
+        "passed": true,
+        "rationale": "Content amounts per slide are reasonable; no signs of cramping."
+      }
+    ],
+    "visual_overflow": {
+      "per_slide_words": [
+        24,
+        29,
+        57,
+        2,
+        62,
+        55,
+        90,
+        65,
+        96,
+        101,
+        57
+      ],
+      "overflow_flags": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "overflow_count": 0,
+      "overflow_ratio": 0.0,
+      "density_sane": true,
+      "word_threshold": 250
+    },
+    "ca": 0.7083333333333334,
+    "ca_deck": 0.7083333333333334,
+    "ca_paper": 0.9166666666666666,
+    "ca_question_only": 0.0,
+    "ca_delta": 0.7083333333333334,
+    "qa_records": [
+      {
+        "paper_id": "24659",
+        "deck_id": "24659_DECKBENCH",
+        "question_id": "Q01",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No answer given.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24659",
+        "deck_id": "24659_DECKBENCH",
+        "question_id": "Q02",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No answer given.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24659",
+        "deck_id": "24659_DECKBENCH",
+        "question_id": "Q03",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No answer given.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24659",
+        "deck_id": "24659_DECKBENCH",
+        "question_id": "Q04",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No answer given.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24659",
+        "deck_id": "24659_DECKBENCH",
+        "question_id": "Q05",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No answer given.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24659",
+        "deck_id": "24659_DECKBENCH",
+        "question_id": "Q06",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No answer given.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24659",
+        "deck_id": "24659_DECKBENCH",
+        "question_id": "Q07",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No answer given.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24659",
+        "deck_id": "24659_DECKBENCH",
+        "question_id": "Q08",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No answer given.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24659",
+        "deck_id": "24659_DECKBENCH",
+        "question_id": "Q09",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No answer given.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24659",
+        "deck_id": "24659_DECKBENCH",
+        "question_id": "Q10",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No answer given.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24659",
+        "deck_id": "24659_DECKBENCH",
+        "question_id": "Q11",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No answer given.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24659",
+        "deck_id": "24659_DECKBENCH",
+        "question_id": "Q12",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No answer given.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24659",
+        "deck_id": "24659_DECKBENCH",
+        "question_id": "Q01",
+        "condition": "deck",
+        "answer": "Input is a set of binary vectors partitioned into a red set and a blue set; one must find a center vector c (binary) and radius r such that all red vectors lie within distance r of c while no blue vector does (red vectors are covered by the hypersphere, blue vectors are not).",
+        "grade": 0.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          5
+        ],
+        "judge_rationale": "Model swaps red and blue: says red covered and blue outside, contradicting the definition (blue inside ball, red outside).",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24659",
+        "deck_id": "24659_DECKBENCH",
+        "question_id": "Q02",
+        "condition": "deck",
+        "answer": "The research gap: prior complexity-theoretic work did not study hypersphere classification for binary data, although it is more challenging than the real-valued case. Main contribution: the first complexity-theoretic study of hypersphere classification for binary data, including NP-hardness results, FPT algorithms, and a comprehensive complexity landscape (Table 1).",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          2,
+          3,
+          4
+        ],
+        "judge_rationale": "Gap and 'first complexity-theoretic study' plus NP-hardness, FPT algorithms, and landscape match slides 2-3.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24659",
+        "deck_id": "24659_DECKBENCH",
+        "question_id": "Q03",
+        "condition": "deck",
+        "answer": "Not in deck (the deck states binary data is more challenging but does not discuss the polynomial-time LP approach for real-valued data or its failure).",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Honest 'not in deck'; no answer content to credit but correct that LP discussion is absent.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24659",
+        "deck_id": "24659_DECKBENCH",
+        "question_id": "Q04",
+        "condition": "deck",
+        "answer": "BHC is fixed-parameter tractable parameterized by the dimension d (trivially enumerating 2^d possible centers) and by the total number of vectors |V| (via reduction to an ILP with 2^{k+1} variables solved by Lenstra's algorithm). NP-hardness persists even when |V_R|=2 or |V_B|=2, so these small side parameters do not help; both basic parameterizations are too restrictive for explainability.",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          3,
+          5,
+          6
+        ],
+        "judge_rationale": "FPT by d (2^d centers) and by |V| via ILP/Lenstra, NP-hard for |V_R|=2 or |V_B|=2; all match slides 5-6 (dcon threshold not asked).",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24659",
+        "deck_id": "24659_DECKBENCH",
+        "question_id": "Q05",
+        "condition": "deck",
+        "answer": "The threshold is dcon = 3: BHC is polynomial-time solvable when dcon \u2264 3 (Thm 6, via case analysis of minimum red distance and reduction to a CSP with a majority operation), and NP-hard when dcon \u2265 4 (Thm 7, reduction from CSP(\u0393\u2084)).",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          7
+        ],
+        "judge_rationale": "Polynomial for dcon \u2264 3 via CSP majority, NP-hard at dcon \u2265 4; matches slide 7. Missing O(|V|d) detail but answers correct.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24659",
+        "deck_id": "24659_DECKBENCH",
+        "question_id": "Q06",
+        "condition": "deck",
+        "answer": "Not in deck (the deck mentions Thm 9 gives FPT by dcon + min(|V_B|,|V_R|) but does not describe the key observation bounding candidate centers for that algorithm).",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "'Not in deck' claim; key observation details absent from slides.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24659",
+        "deck_id": "24659_DECKBENCH",
+        "question_id": "Q07",
+        "condition": "deck",
+        "answer": "EC-BHC is in XP for parameter econ via brute-force enumeration in O(d^{econ}\u00b7|V|\u00b7d) time (Obs 10). It is not FPT by econ alone: it is W[2]-hard by econ even with |V_R|=1 (Thm 11, from Uniform Hitting Set) and W[1]-hard even with |V_B|=1 (Thm 12, from Multi-Colored Independent Set).",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          8
+        ],
+        "judge_rationale": "XP via O(d^{econ}|V|d), W[2]-hard with |V_R|=1, W[1]-hard with |V_B|=1; matches slide 8.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24659",
+        "deck_id": "24659_DECKBENCH",
+        "question_id": "Q08",
+        "condition": "deck",
+        "answer": "Initialize c as the all-zero vector; when the current candidate center is not a solution, branch on the coordinates in B = 1(b) \\ (1(r) \u222a 1(c)), where 1(b) has size at most dcon; thus each branch adds at most dcon coordinates, giving O(dcon^{econ}\u00b7|V|\u00b7d) time, branching until a solution is found or econ is exceeded.",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          9
+        ],
+        "judge_rationale": "Branch on B = 1(b)\\(1(r)\u222a1(c)), |B| \u2264 dcon, O(dcon^{econ}|V|d), init all-zero; matches slide 9.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24659",
+        "deck_id": "24659_DECKBENCH",
+        "question_id": "Q09",
+        "condition": "deck",
+        "answer": "Combination of treewidth with the conciseness parameters yields FPT results: tw + econ (Corollary 16) and tw + dcon (Corollary 17) via dynamic programming on a nice tree-decomposition in time (2\u00b7min{econ_min, dcon})^{2w+2}\u00b7(|V|+d)^{O(1)}. However, tw alone is not shown to give FPT (only Corollaries 16\u201317 for tw + conciseness are cited; the deck lists Cor 15\u201317 only implicitly).",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          10,
+          11
+        ],
+        "judge_rationale": "Tw+econ and tw+dcon FPT correct (slide 10), but fails to state XP for tw alone; the deck slide 10 does list the open question.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24659",
+        "deck_id": "24659_DECKBENCH",
+        "question_id": "Q10",
+        "condition": "deck",
+        "answer": "The single open/non-tight spot: whether BHC is fixed-parameter tractable by the incidence graph treewidth tw alone. The paper leaves this question open.",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          10,
+          11
+        ],
+        "judge_rationale": "Open question: FPT by tw alone, only XP known (slide 10 open question). Model omits 'only XP' nuance but covers open tw-alone case.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24659",
+        "deck_id": "24659_DECKBENCH",
+        "question_id": "Q11",
+        "condition": "deck",
+        "answer": "The reduction: given an instance V of the Rest-MR (minimum radius) problem, construct V\u207a with exactly |V_R| = 2 red vectors; the two red vectors encode the Minimum Radius constraint so that V is a Yes-instance of Rest-MR if and only if V\u207a is a Yes-instance of 2RED-BHC.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          5
+        ],
+        "judge_rationale": "Covers the two-red-vector reduction and equivalence, but omits structural details (two extra coordinates 0/1, red all-zero and all-one vectors); slide 5 also lacks these details.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24659",
+        "deck_id": "24659_DECKBENCH",
+        "question_id": "Q12",
+        "condition": "deck",
+        "answer": "The paper states that its results extend to the minimum-radius hypersphere problem (results extend/converge to the minimum-radius version of hypersphere classification).",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          11
+        ],
+        "judge_rationale": "States results extend to minimum-radius version (slide 11) but lacks details of what that involves.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24659",
+        "deck_id": "24659_DECKBENCH",
+        "question_id": "Q01",
+        "condition": "source_paper",
+        "answer": "Input: a set V = VR \u222a VB of d-dimensional vectors over D = {0,1} with VR \u2229 VB = \u2205 (VR red, VB blue). Question: is there a vector c \u2208 D^d and r \u2208 N such that VB \u2286 B(c,r) and VR \u2229 B(c,r) = \u2205, i.e., all blue vectors lie inside the hypersphere centered at c of radius r (under Hamming distance) and no red vector lies inside it.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Correctly states binary domain {0,1}^d, disjoint VR/VB, binary center c, all blue inside ball and red outside; no citations (non-deck condition, so full grade allowed).",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24659",
+        "deck_id": "24659_DECKBENCH",
+        "question_id": "Q02",
+        "condition": "source_paper",
+        "answer": "Research gap: hypersphere classification is a classical interpretable classifier, but its computational complexity\u2014for binary data\u2014had remained surprisingly unexplored, contrasting with detailed complexity studies of other ML problems. Main contribution: the paper performs the first complexity-theoretic study of hypersphere classification for binary data, closing the gap by laying bare a detailed complexity map via new fixed-parameter algorithms and computational lower bounds, analyzing structural properties (dimension, number of points, incidence treewidth) and conciseness constraints (econ, dcon).",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Identifies the gap (no prior complexity analysis for binary data), the first complexity-theoretic study, and FPT algorithms plus lower bounds mapping the complexity landscape.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24659",
+        "deck_id": "24659_DECKBENCH",
+        "question_id": "Q03",
+        "condition": "source_paper",
+        "answer": "For real-valued data, hypersphere classification can be encoded via linear programming and is polynomial-time solvable (Proposition 1). This LP approach completely fails for binary data (the paper does not give an analogous LP encoding for the binary domain). Consequence: BHC is NP-hard in general, and remains NP-hard even with only two red vectors or two blue vectors (Theorem 3), warranting a parameterized complexity study.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Covers LP-based polynomial-time real-valued case, failure for discrete binary domain, NP-hardness in general and even with two red or two blue vectors.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24659",
+        "deck_id": "24659_DECKBENCH",
+        "question_id": "Q04",
+        "condition": "source_paper",
+        "answer": "The two basic parameterizations that make BHC FPT are: the dimension d (trivial, Observation 4, since there are at most 2^d candidate centers) and the total number of feature points |VR \u222a VB| (Theorem 5, via reduction to Integer Linear Programming with 2^{k+1} variables). NP-hardness persists when parameterizing by |VR| or |VB| alone at values \u22652: the problem remains NP-hard even with only two red vectors or two blue vectors (Theorem 3; Table 1: NP-h\u22652 for both).",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Both FPT parameterizations (d trivially with 2^d centers; |VR\u222aVB| via ILP) and NP-hardness for |VR|\u22652 / |VB|\u22652 and dcon\u22654 are present and correct.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24659",
+        "deck_id": "24659_DECKBENCH",
+        "question_id": "Q05",
+        "condition": "source_paper",
+        "answer": "The tight threshold is dcon = 3 vs 4: BHC is polynomial-time solvable for instances with dcon(I) \u2264 3 (Theorem 6, via case analysis and reduction to a tractable Boolean CSP whose language is closed under a majority operation, in time O(|V|^d)), and NP-complete already at dcon(I) = 4 (Theorem 7, via a reduction from CSP(\u03934), where \u03934 is NP-hard by Schaefer's theorem).",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Threshold (poly for dcon\u22643, NP-complete at dcon=4, between 3 and 4) is correct, but the required runtime element O(|V|d) is stated as O(|V|^d), a mismatch with the answer key.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24659",
+        "deck_id": "24659_DECKBENCH",
+        "question_id": "Q06",
+        "condition": "source_paper",
+        "answer": "Key observation: the total number of coordinates where any blue vector can be 1 is at most |VB|\u00b7dcon(I); let B be the union of 1(b) over blue vectors b. Any solution c can be assumed to be 0 at all coordinates outside B, so the candidate centers are vectors that are 1 exactly on some subset B' \u2286 B (at most 2^{dcon(I)\u00b7|VB|} subsets). The algorithm enumerates all such subsets and, for each, checks in time O(|V|^d) whether the vector c that is 1 exactly at B' is a solution, giving FPT time O(2^{dcon(I)\u00b7|VB|}|V|^d) (Theorem 9). Symmetrically for dcon + |VR|, any solution can be assumed 1 at every coordinate in R = \u222a 1(r), bounding the search space to 2^{dcon(I)\u00b7|VR|} candidates.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Key structural observation (B of size \u2264 |VB|\u00b7dcon(I)), zero outside B, and 2^|B| subset enumeration are correct, but the required per-candidate test time O(|V|d) is given as O(|V|^d), mismatching the key.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24659",
+        "deck_id": "24659_DECKBENCH",
+        "question_id": "Q07",
+        "condition": "source_paper",
+        "answer": "Brute-force enumeration of all candidate centers c with at most econ ones gives an XP algorithm: EC-BHC is solvable in O(d^{econ}|V|^d) time (Observation 10), so it is in XP parameterized by econ but not shown to be FPT. Fixed-parameter tractability is ruled out by W-hardness even with a single point in one class: EC-BHC is W[2]-hard parameterized by econ even when |VR| = 1 (Theorem 11, via reduction from UNIFORM HITTING SET), and W[1]-hard even when |VB| = 1 (Theorem 12, via reduction from MULTICOLORED INDEPENDENT SET).",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "XP via O(d^{econ}|V|^d) enumeration, W[2]-hard with |VR|=1, W[1]-hard with |VB|=1, and implied unlikeliness of FPT are all correctly stated.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24659",
+        "deck_id": "24659_DECKBENCH",
+        "question_id": "Q08",
+        "condition": "source_paper",
+        "answer": "The algorithm starts with the all-zero vector c. If c is not a solution, there exist a red vector r and blue vector b with \u03b4(r,c) \u2264 \u03b4(b,c), i.e., |1(r)| \u2212 2|1(r)\u22291(c)| \u2264 |1(b)| \u2212 2|1(b)\u22291(c)|. Then any super-vector c' (with 1(c) \u2286 1(c')) fixing the violation must flip at least one coordinate in B = 1(b) \\ (1(r) \u222a 1(c)) from 0 to 1, where |B| \u2264 dcon(I). The algorithm branches on each coordinate of B (at most dcon(I) branches, each flipping one coordinate to 1), guaranteeing progress toward a solution, and stops when c becomes a solution or exceeds econ ones; total time O(dcon(I)^{econ}|V|^d), which is FPT for econ + dcon (Theorem 13).",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All required elements present: conflicting red/blue pair with distance inequality, flip in 1(b)\\(1(r)\u222a1(c)) with |B|\u2264dcon(I), branching factor dcon(I), depth econ, runtime O(dcon^{econ}|V|d).",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24659",
+        "deck_id": "24659_DECKBENCH",
+        "question_id": "Q09",
+        "condition": "source_paper",
+        "answer": "Corollary 15: both BHC and EC-BHC are in XP parameterized by the incidence treewidth tw(G_I) alone (via Theorem 14's dynamic programming). Corollary 16: EC-BHC is fixed-parameter tractable parameterized by tw(G_I) + econ. Corollary 17: both BHC and EC-BHC are fixed-parameter tractable parameterized by tw(G_I) + dcon(I). Combined with Theorem 14 and the complexity table, treewidth alone gives XP; adding either conciseness measure yields FPT.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Correctly maps XP for tw alone, FPT for tw+econ, and FPT for tw+dcon for BHC/EC-BHC per Corollaries 15\u201317.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24659",
+        "deck_id": "24659_DECKBENCH",
+        "question_id": "Q10",
+        "condition": "source_paper",
+        "answer": "The single exception: hypersphere classification without conciseness restrictions parameterized by incidence treewidth alone. The paper shows it is XP-tractable, but leaves open whether it is fixed-parameter tractable or W[1]-hard under this parameterization (Section 7). All other upper and lower bounds in the complexity map are essentially tight.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Correctly identifies the single non-tight case (tw alone, with only XP known) and leaves open FPT vs W[1]-hard.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24659",
+        "deck_id": "24659_DECKBENCH",
+        "question_id": "Q11",
+        "condition": "source_paper",
+        "answer": "Given a Rest-MR instance V (over dimensions 2n, containing the all-zero vector, seeking a center with exactly n ones within radius n), each vector v is extended by two new coordinates q_{2n+1} and q_{2n+2} set to 0 and 1 respectively, yielding V_b of blue vectors. The two red vectors are the all-zero vector 0^{2n+2} and the all-one vector 1^{2n+2}. The all-one red vector forces the center to not be too close to 1^{2n+2} (bounding the number of ones the center can use), while the all-zero red vector enforces a minimum distance from the origin\u2014these constraints together encode the minimum-radius n and exact-n-ones requirement of Rest-MR, so V is a Yes-instance of Rest-MR iff V^+ is a Yes-instance of 2RED-BHC.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Reduction details match: extending each vector with two coordinates (0 and 1), adding red all-zero and all-one vectors, encoding the Rest-MR constraint, and the yes-instance equivalence.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24659",
+        "deck_id": "24659_DECKBENCH",
+        "question_id": "Q12",
+        "condition": "source_paper",
+        "answer": "All the lower and upper complexity results carry over to the optimization version where one seeks a minimum-radius separating hypersphere (instead of merely deciding whether one exists) that classifies the training data (Section 7). The paper notes this minimum-radius version has been extensively studied for real-valued data (Cooper 1962; Wang et al. 2005, 2007; Astorino & Gaudioso 2009; Astorino et al. 2016), and Theorem 14's algorithm can output a center with minimum radius among centers of minimum conciseness.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "States that all lower/upper bounds carry over to the minimum-radius optimization version classifying the training data; extra context does not contradict the key.",
+        "status": "ok"
+      }
+    ]
+  },
+  "claim_judgments": [
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "profile_id": "RES30",
+      "claim_id": "C01",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        2,
+        3,
+        5
+      ],
+      "source_evidence_ids": [
+        "E01"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slides treat BHC as a decision problem (NP-hardness with Yes/No reduction 'V Yes \u21d4 V\u207a Yes'), but no slide visibly defines BHC in terms of a binary center vector, radius r, Hamming distance, or blue/red inclusion-exclusion structure.",
+      "missing_elements": [
+        "formal problem definition: binary center c, radius r, Hamming distance",
+        "explicit blue-inside / red-outside condition"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "profile_id": "RES30",
+      "claim_id": "C02",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "E02"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 2 states binary data is more challenging and this is the first complexity-theoretic study, supporting a research-gap claim, but does not explicitly mention that hyperplane separation/real-valued variants have been extensively studied while the binary hypersphere case remained unexplored.",
+      "missing_elements": [
+        "contrast with extensive study of hyperplane separation and real-valued variants"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "profile_id": "RES30",
+      "claim_id": "C03",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        2,
+        3
+      ],
+      "source_evidence_ids": [
+        "E03"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 2 claims 'first complexity-theoretic study of hypersphere classification for binary data' and slides cover parameterized results and conciseness, but fine-grained framing and 'stronger lower bounds' as a contribution are not visible.",
+      "missing_elements": [
+        "fine-grained parameterized complexity framing",
+        "yielding stronger lower bounds"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "profile_id": "RES30",
+      "claim_id": "C04",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        3,
+        7,
+        8,
+        10
+      ],
+      "source_evidence_ids": [
+        "E04"
+      ],
+      "observed_depth": 4,
+      "rationale": "Slides show parameters econ, dcon (conciseness constraints) and incidence graph G_I (structural), with parameterized tractability/hardness boundaries (XP, W-hard, FPT results), matching the claim that parameterized complexity maps tractability boundaries.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "profile_id": "RES30",
+      "claim_id": "C05",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "E05"
+      ],
+      "observed_depth": 2,
+      "rationale": "Evidence required; slide 2 only says hypersphere classification is 'more challenging for binary data than real-valued data', which hints real-valued is easier but does not explicitly state a polynomial-time algorithm for the real-valued case.",
+      "missing_elements": [
+        "explicit statement that real-valued hypersphere classification is solvable in polynomial time (\u2208P)"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "profile_id": "RES30",
+      "claim_id": "C06",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        3,
+        5
+      ],
+      "source_evidence_ids": [
+        "E06"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slides 3 and 5 explicitly state 2RED-BHC and 2BLUE-BHC are NP-complete, supported by the reduction construction and the key insight that hardness persists with 2 red/blue vectors.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "profile_id": "RES30",
+      "claim_id": "C08",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        3,
+        6
+      ],
+      "source_evidence_ids": [
+        "E08"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 6 states FPT by |V| via reduction to ILP with 2^{k+1} variables (k=|V|) solved by Lenstra's algorithm; slide 3 lists FPT by total vectors.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "profile_id": "RES30",
+      "claim_id": "C09",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "E09"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 7 states polynomial-time solvability for dcon \u2264 3 (Thm 6) via case analysis and reduction to a tractable CSP (majority operation), but the specific runtime bound O(|V|d) is not visible.",
+      "missing_elements": [
+        "explicit runtime O(|V|d)"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "profile_id": "RES30",
+      "claim_id": "C10",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "E10"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 7 states NP-hardness for dcon \u2265 4 (Thm 7) via reduction from NP-hard CSP(\u0393\u2084); hardness already at conciseness 4 is accurately conveyed (membership in NP implied by decision formulation is harmless compression).",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "profile_id": "RES30",
+      "claim_id": "C11",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "E11"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 7 lists 'FPT by dcon + min(|V_B|, |V_R|)' (Thm 9), matching the claim; the branching detail is a method detail not required at this depth.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "profile_id": "RES30",
+      "claim_id": "C13",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "E13"
+      ],
+      "observed_depth": 4,
+      "rationale": "Slide 8 states EC-BHC is W[2]-hard by econ (Thm 11) via reduction from Uniform Hitting Set with |V_R|=1, exactly matching the claim.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "profile_id": "RES30",
+      "claim_id": "C14",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "E14"
+      ],
+      "observed_depth": 4,
+      "rationale": "Slide 8 states W[1]-hardness by econ (Thm 12) via reduction from Multi-Colored Independent Set with |V_B|=1, matching the claim.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "profile_id": "RES30",
+      "claim_id": "C15",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "E15"
+      ],
+      "observed_depth": 4,
+      "rationale": "Slide 9 states EC-BHC is FPT by econ + dcon (Thm 13) with the runtime O(dcon^{econ} |V|d) and a branching algorithm on coordinates, matching all required facts.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "profile_id": "RES30",
+      "claim_id": "C16",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "E16"
+      ],
+      "observed_depth": 0,
+      "rationale": "Slide 10 lists only FPT results for tw + econ and tw + dcon and an open question about FPT by tw alone; no XP result parameterized by incidence treewidth alone is stated.",
+      "missing_elements": [
+        "XP membership for BHC and EC-BHC parameterized by tw(G_I)"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "profile_id": "RES30",
+      "claim_id": "C17",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        10,
+        11
+      ],
+      "source_evidence_ids": [
+        "E17"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 10 lists FPT by tw + econ (Cor 16) with the dynamic programming algorithm; slide 11 reiterates FPT by treewidth + conciseness.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "profile_id": "RES30",
+      "claim_id": "C18",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        10,
+        11
+      ],
+      "source_evidence_ids": [
+        "E18"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 10 lists FPT by tw + dcon (Cor 17); slide 11 reiterates FPT by treewidth + conciseness.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "profile_id": "RES30",
+      "claim_id": "C19",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        10,
+        11
+      ],
+      "source_evidence_ids": [
+        "E19"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slides 10 and 11 both state the open question 'Is BHC FPT by tw alone?', supporting the core proposition, but the remark that all other bounds are tight is not visible.",
+      "missing_elements": [
+        "statement that all other bounds are tight"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    }
+  ],
+  "evidence_judgments": [
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "claim_id": "C05",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        2
+      ],
+      "rationale": "The deck only notes qualitatively that real-valued data is easier than binary; no claim or evidence that real-valued hypersphere classification is solvable in polynomial time (in P) is presented.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "claim_id": "C06",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        3,
+        5
+      ],
+      "rationale": "Slides 3 and 5 state NP-completeness of 2RED-BHC/2BLUE-BHC and sketch the reduction from Minimum Radius (Rest-MR), constructing V+ with |V_R|=2 and the correctness equivalence, supporting the hardness claim.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "claim_id": "C08",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        3,
+        6
+      ],
+      "rationale": "Slide 6 explicitly presents the ILP reduction with 2^{k+1} variables (k=|V|) solved via Lenstra's algorithm, matching the claimed FPT result parameterized by total vectors.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "claim_id": "C09",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "rationale": "Slide 7 gives polynomial-time tractability for dcon<=3 with the supporting methods: case analysis on minimum red distance and reduction to a tractable CSP fragment (majority operation), supporting the claim.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "claim_id": "C10",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "rationale": "Slide 7 states NP-hardness for dcon>=4 via reduction from NP-hard CSP(\u0393\u2084) and describes the relation \u0393\u2084 (4-ary, \u22642 ones red, \u22653 ones blue), supporting the dcon=4 hardness claim.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "claim_id": "C11",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.5,
+      "slide_ids": [
+        3,
+        7
+      ],
+      "rationale": "The result FPT by dcon + min(|V_B|,|V_R|) (Thm 9) is asserted, but no supporting mechanism (e.g., branching on coordinates where blue/red vectors have 1s) is communicated; it appears only as a bare theorem reference, so interpretation is not supported.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "claim_id": "C13",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        3,
+        8
+      ],
+      "rationale": "Slide 8 states W[2]-hardness of EC-BHC by econ with the reduction from Uniform Hitting Set under |V_R|=1, matching the claim's construction and condition.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "claim_id": "C14",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        3,
+        8
+      ],
+      "rationale": "Slide 8 states W[1]-hardness of EC-BHC by econ with the reduction from Multi-Colored Independent Set under |V_B|=1, matching the claim.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "claim_id": "C15",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        9
+      ],
+      "rationale": "Slide 9 details the FPT algorithm for econ+dcon with the runtime O(dcon^{econ}|V|d), the branching set B = 1(b) \\ (1(r) \u222a 1(c)), |B| \u2264 dcon per branch, and the algorithm sketch, fully supporting the claim.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "claim_id": "C16",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "rationale": "Slide 10 presents the dynamic programming on nice tree decompositions of the incidence graph G_I with runtime (2 min{econ_min,dcon})^{2w+2}\u00b7(|V|+d)^{O(1)}, which is polynomial for fixed tw, supporting XP membership parameterized by tw for both problems.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "claim_id": "C17",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "rationale": "Slide 10 states FPT by tw + econ (Cor 16) with the DP runtime whose base depends on econ and exponent on tw, supporting the claimed FPT result.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "claim_id": "C18",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "rationale": "Slide 10 states FPT by tw + dcon (Cor 17) for BHC and EC-BHC with supporting DP runtime, supporting the claim.",
+      "status": "ok"
+    }
+  ],
+  "assertion_verifications": [
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "assertion_id": "A001",
+      "assertion": "BHC is NP-hard for binary data, even with |V_R|=2 or |V_B|=2",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "Thm 3",
+        "Contributions"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper: BHC remains NP-hard even when only two red vectors, with analogous hardness for two blue vectors.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "assertion_id": "A002",
+      "assertion": "BHC admits FPT algorithms parameterized by dimension d and by total number of vectors |V|",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "Obs 4",
+        "Thm 5"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "FPT by d (trivial, 2^d centers) and by |V| via ILP/Lenstra.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "assertion_id": "A003",
+      "assertion": "There exist FPT algorithms for BHC parameterized by dcon (data conciseness) and by econ (explanation conciseness)",
+      "verdict": "contradicted",
+      "score": 0.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "Thm 7",
+        "Thm 11",
+        "Thm 12",
+        "Table 1"
+      ],
+      "critical_error": true,
+      "error_category": "reversed_result",
+      "rationale": "NEITHER dcon nor econ alone yields FPT: dcon>=4 is NP-hard (Thm 7) and econ is W[2]-/W[1]-hard (Thms 11/12); only combinations (or with |V_R|/|V_B|, tw) give FPT.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "assertion_id": "A004",
+      "assertion": "A comprehensive complexity landscape for BHC is given in Table 1",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "Table 1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Table 1 is presented as the complexity landscape across structural and conciseness parameters.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "assertion_id": "A005",
+      "assertion": "Hypersphere classification provides interpretable explanations for ML decisions",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "Abstract"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Hypersphere classification provides easy-to-process/interpretable explanations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "assertion_id": "A006",
+      "assertion": "Hypersphere classification is more challenging for binary data than real-valued data",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "Abstract",
+        "Introduction"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Obtaining (concise) explanations via hypersphere classification is much more difficult for binary data than real-valued data.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "assertion_id": "A007",
+      "assertion": "This is the first complexity-theoretic study of hypersphere classification for binary data",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "Abstract",
+        "Related Work"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper explicitly states it performs the first complexity-theoretic study for binary data.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "assertion_id": "A008",
+      "assertion": "2RED-BHC and 2BLUE-BHC are NP-complete",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "Thm 3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Theorem 3 states 2RED-BHC and 2BLUE-BHC are NP-complete.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "assertion_id": "A009",
+      "assertion": "NP-hardness of 2RED-BHC/2BLUE-BHC is proven via reduction from the Minimum Radius (Rest-MR) problem, constructing V+ with |V_R|=2 such that V is a Yes-instance iff V+ is a Yes-instance",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "Thm 3 proof"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Reduction from Rest-MR to 2RED-BHC constructs V+ with |V_R|=2 preserving Yes-instances; analogous reduction for 2BLUE-BHC.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "assertion_id": "A010",
+      "assertion": "Even with 2 red/blue vectors, BHC remains NP-hard",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "Thm 3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Direct restatement of Theorem 3.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "assertion_id": "A011",
+      "assertion": "BHC is FPT by dimension d (trivially, since there are 2^d possible centers)",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "Obs 4",
+        "Introduction"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Trivially FPT by d since at most 2^d possible centers.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "assertion_id": "A012",
+      "assertion": "BHC is FPT by |V| via reduction to an ILP with 2^{k+1} variables (k=|V|) solved using Lenstra's algorithm",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "Thm 5 proof sketch"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "ILP with 2^{k+1} variables (k=red+blue vectors) solved via Lenstra.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "assertion_id": "A013",
+      "assertion": "The parameterizations by dimension d and |V| are too restrictive for explainability",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "Introduction"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper calls these parameterizations unsatisfying: highly restrictive and they ignore conciseness/explainability.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "assertion_id": "A014",
+      "assertion": "BHC is polynomial-time solvable when dcon \u2264 3 (Thm 6), via case analysis on minimum red distance and reduction to CSP with a majority operation",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "Thm 6",
+        "Thm 6 proof sketch"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "O(|V|d) algorithm for dcon<=3 via case analysis on minimum red distance and CSP with majority operation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "assertion_id": "A015",
+      "assertion": "BHC is NP-hard when dcon \u2265 4 (Thm 7), via reduction from NP-hard CSP(\u03934), where \u03934 consists of Boolean 4-ary relations with \u22642 ones (red) and \u22653 ones (blue)",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "Thm 7",
+        "Lemma 8"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "NP-complete for dcon=4 via reduction from NP-hard CSP(\u03934) (red tuples \u22642 ones, blue tuples \u22653 ones).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "assertion_id": "A016",
+      "assertion": "BHC is FPT by dcon + min(|V_B|, |V_R|) (Thm 9)",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "Thm 9"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Theorem 9: FPT by dcon + min{|V_B|,|V_R|}.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "assertion_id": "A017",
+      "assertion": "EC-BHC is in XP by econ (Obs 10), with O(d^{econ}|V|d) brute force",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "Obs 10"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Observation 10: XP via brute force in O(d^{econ}|V|d).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "assertion_id": "A018",
+      "assertion": "EC-BHC is W[2]-hard parameterized by econ (Thm 11), via reduction from Uniform Hitting Set with |V_R|=1",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "Thm 11"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "W[2]-hard parameterized by econ even with |V_R|=1, via Uniform Hitting Set.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "assertion_id": "A019",
+      "assertion": "EC-BHC is W[1]-hard parameterized by econ (Thm 12), via reduction from Multi-Colored Independent Set with |V_B|=1",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "Thm 12"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "W[1]-hard parameterized by econ even with |V_B|=1, via Multi-Colored Independent Set.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "assertion_id": "A020",
+      "assertion": "econ alone cannot achieve fixed-parameter tractability for BHC",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "Introduction",
+        "Concluding Remarks"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper: lower bounds imply neither econ nor dcon suffices for FPT on its own.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "assertion_id": "A021",
+      "assertion": "EC-BHC is FPT by econ + dcon (Thm 13), with an O(dcon^{econ}|V|d) branching algorithm that branches on coordinates in B = 1(b) \\ (1(r) \u222a 1(c)), where |B| \u2264 dcon per branch",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "Thm 13",
+        "Thm 13 proof"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "O(dcon^{econ}|V|d) branching algorithm branching on coordinates in B=1(b)\\(1(r)\u222a1(c)) with |B|<=dcon per branch.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "assertion_id": "A022",
+      "assertion": "The econ+dcon branching algorithm is the most practical tractability result",
+      "verdict": "unsupported",
+      "score": 0.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [],
+      "critical_error": false,
+      "error_category": "unsupported_causality",
+      "rationale": "The paper does not claim this branching algorithm is the most practical result; the practicality comparison is not in the paper.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "assertion_id": "A023",
+      "assertion": "The incidence graph G_I is a bipartite graph with vectors and coordinates, with an edge if a vector has 1 in a coordinate",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "Section 6 definition"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "GI is bipartite on vectors and coordinates with edges when the coordinate is 1 in the vector.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "assertion_id": "A024",
+      "assertion": "BHC is FPT by tw + econ (Cor 16) and by tw + dcon (Cor 17)",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "Cor 16",
+        "Cor 17"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Corollaries 16 and 17 give FPT for tw+econ and tw+dcon.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "assertion_id": "A025",
+      "assertion": "The treewidth-based dynamic programming on a nice tree-decomposition has runtime (2 min{econ_min, dcon})^{2w+2} \u00b7 (|V|+d)^{O(1)}",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "Thm 14",
+        "Prop 2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Theorem 14 states runtime (2 min{econ_min, dcon})^{2w+2} \u00b7 (|V|+d)^{O(1)} on a nice tree-decomposition of width w.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "assertion_id": "A026",
+      "assertion": "Conciseness measures (econ, dcon) are key to tractability of hypersphere classification",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        11
+      ],
+      "source_evidence_ids": [
+        "Abstract",
+        "Concluding Remarks"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "The paper's central theme: conciseness constraints can be exploited to cope with NP-hardness (jointly with structure), drawing the complexity map.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "assertion_id": "A027",
+      "assertion": "Results extend to the minimum-radius hypersphere problem",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        11
+      ],
+      "source_evidence_ids": [
+        "Concluding Remarks"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "All results carry over to finding a minimum-radius separating hypersphere.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "assertion_id": "A028",
+      "assertion": "Open question: Is BHC fixed-parameter tractable by treewidth alone?",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        11
+      ],
+      "source_evidence_ids": [
+        "Concluding Remarks"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper leaves open whether BHC is FPT or W[1]-hard parameterized by treewidth alone.",
+      "status": "ok"
+    }
+  ],
+  "qa_records": [
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "question_id": "Q01",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No answer given.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "question_id": "Q02",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No answer given.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "question_id": "Q03",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No answer given.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "question_id": "Q04",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No answer given.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "question_id": "Q05",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No answer given.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "question_id": "Q06",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No answer given.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "question_id": "Q07",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No answer given.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "question_id": "Q08",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No answer given.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "question_id": "Q09",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No answer given.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "question_id": "Q10",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No answer given.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "question_id": "Q11",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No answer given.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "question_id": "Q12",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No answer given.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "question_id": "Q01",
+      "condition": "deck",
+      "answer": "Input is a set of binary vectors partitioned into a red set and a blue set; one must find a center vector c (binary) and radius r such that all red vectors lie within distance r of c while no blue vector does (red vectors are covered by the hypersphere, blue vectors are not).",
+      "grade": 0.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        5
+      ],
+      "judge_rationale": "Model swaps red and blue: says red covered and blue outside, contradicting the definition (blue inside ball, red outside).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "question_id": "Q02",
+      "condition": "deck",
+      "answer": "The research gap: prior complexity-theoretic work did not study hypersphere classification for binary data, although it is more challenging than the real-valued case. Main contribution: the first complexity-theoretic study of hypersphere classification for binary data, including NP-hardness results, FPT algorithms, and a comprehensive complexity landscape (Table 1).",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        2,
+        3,
+        4
+      ],
+      "judge_rationale": "Gap and 'first complexity-theoretic study' plus NP-hardness, FPT algorithms, and landscape match slides 2-3.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "question_id": "Q03",
+      "condition": "deck",
+      "answer": "Not in deck (the deck states binary data is more challenging but does not discuss the polynomial-time LP approach for real-valued data or its failure).",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Honest 'not in deck'; no answer content to credit but correct that LP discussion is absent.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "question_id": "Q04",
+      "condition": "deck",
+      "answer": "BHC is fixed-parameter tractable parameterized by the dimension d (trivially enumerating 2^d possible centers) and by the total number of vectors |V| (via reduction to an ILP with 2^{k+1} variables solved by Lenstra's algorithm). NP-hardness persists even when |V_R|=2 or |V_B|=2, so these small side parameters do not help; both basic parameterizations are too restrictive for explainability.",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        3,
+        5,
+        6
+      ],
+      "judge_rationale": "FPT by d (2^d centers) and by |V| via ILP/Lenstra, NP-hard for |V_R|=2 or |V_B|=2; all match slides 5-6 (dcon threshold not asked).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "question_id": "Q05",
+      "condition": "deck",
+      "answer": "The threshold is dcon = 3: BHC is polynomial-time solvable when dcon \u2264 3 (Thm 6, via case analysis of minimum red distance and reduction to a CSP with a majority operation), and NP-hard when dcon \u2265 4 (Thm 7, reduction from CSP(\u0393\u2084)).",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        7
+      ],
+      "judge_rationale": "Polynomial for dcon \u2264 3 via CSP majority, NP-hard at dcon \u2265 4; matches slide 7. Missing O(|V|d) detail but answers correct.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "question_id": "Q06",
+      "condition": "deck",
+      "answer": "Not in deck (the deck mentions Thm 9 gives FPT by dcon + min(|V_B|,|V_R|) but does not describe the key observation bounding candidate centers for that algorithm).",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "'Not in deck' claim; key observation details absent from slides.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "question_id": "Q07",
+      "condition": "deck",
+      "answer": "EC-BHC is in XP for parameter econ via brute-force enumeration in O(d^{econ}\u00b7|V|\u00b7d) time (Obs 10). It is not FPT by econ alone: it is W[2]-hard by econ even with |V_R|=1 (Thm 11, from Uniform Hitting Set) and W[1]-hard even with |V_B|=1 (Thm 12, from Multi-Colored Independent Set).",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        8
+      ],
+      "judge_rationale": "XP via O(d^{econ}|V|d), W[2]-hard with |V_R|=1, W[1]-hard with |V_B|=1; matches slide 8.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "question_id": "Q08",
+      "condition": "deck",
+      "answer": "Initialize c as the all-zero vector; when the current candidate center is not a solution, branch on the coordinates in B = 1(b) \\ (1(r) \u222a 1(c)), where 1(b) has size at most dcon; thus each branch adds at most dcon coordinates, giving O(dcon^{econ}\u00b7|V|\u00b7d) time, branching until a solution is found or econ is exceeded.",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        9
+      ],
+      "judge_rationale": "Branch on B = 1(b)\\(1(r)\u222a1(c)), |B| \u2264 dcon, O(dcon^{econ}|V|d), init all-zero; matches slide 9.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "question_id": "Q09",
+      "condition": "deck",
+      "answer": "Combination of treewidth with the conciseness parameters yields FPT results: tw + econ (Corollary 16) and tw + dcon (Corollary 17) via dynamic programming on a nice tree-decomposition in time (2\u00b7min{econ_min, dcon})^{2w+2}\u00b7(|V|+d)^{O(1)}. However, tw alone is not shown to give FPT (only Corollaries 16\u201317 for tw + conciseness are cited; the deck lists Cor 15\u201317 only implicitly).",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        10,
+        11
+      ],
+      "judge_rationale": "Tw+econ and tw+dcon FPT correct (slide 10), but fails to state XP for tw alone; the deck slide 10 does list the open question.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "question_id": "Q10",
+      "condition": "deck",
+      "answer": "The single open/non-tight spot: whether BHC is fixed-parameter tractable by the incidence graph treewidth tw alone. The paper leaves this question open.",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        10,
+        11
+      ],
+      "judge_rationale": "Open question: FPT by tw alone, only XP known (slide 10 open question). Model omits 'only XP' nuance but covers open tw-alone case.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "question_id": "Q11",
+      "condition": "deck",
+      "answer": "The reduction: given an instance V of the Rest-MR (minimum radius) problem, construct V\u207a with exactly |V_R| = 2 red vectors; the two red vectors encode the Minimum Radius constraint so that V is a Yes-instance of Rest-MR if and only if V\u207a is a Yes-instance of 2RED-BHC.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        5
+      ],
+      "judge_rationale": "Covers the two-red-vector reduction and equivalence, but omits structural details (two extra coordinates 0/1, red all-zero and all-one vectors); slide 5 also lacks these details.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "question_id": "Q12",
+      "condition": "deck",
+      "answer": "The paper states that its results extend to the minimum-radius hypersphere problem (results extend/converge to the minimum-radius version of hypersphere classification).",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        11
+      ],
+      "judge_rationale": "States results extend to minimum-radius version (slide 11) but lacks details of what that involves.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "question_id": "Q01",
+      "condition": "source_paper",
+      "answer": "Input: a set V = VR \u222a VB of d-dimensional vectors over D = {0,1} with VR \u2229 VB = \u2205 (VR red, VB blue). Question: is there a vector c \u2208 D^d and r \u2208 N such that VB \u2286 B(c,r) and VR \u2229 B(c,r) = \u2205, i.e., all blue vectors lie inside the hypersphere centered at c of radius r (under Hamming distance) and no red vector lies inside it.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Correctly states binary domain {0,1}^d, disjoint VR/VB, binary center c, all blue inside ball and red outside; no citations (non-deck condition, so full grade allowed).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "question_id": "Q02",
+      "condition": "source_paper",
+      "answer": "Research gap: hypersphere classification is a classical interpretable classifier, but its computational complexity\u2014for binary data\u2014had remained surprisingly unexplored, contrasting with detailed complexity studies of other ML problems. Main contribution: the paper performs the first complexity-theoretic study of hypersphere classification for binary data, closing the gap by laying bare a detailed complexity map via new fixed-parameter algorithms and computational lower bounds, analyzing structural properties (dimension, number of points, incidence treewidth) and conciseness constraints (econ, dcon).",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Identifies the gap (no prior complexity analysis for binary data), the first complexity-theoretic study, and FPT algorithms plus lower bounds mapping the complexity landscape.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "question_id": "Q03",
+      "condition": "source_paper",
+      "answer": "For real-valued data, hypersphere classification can be encoded via linear programming and is polynomial-time solvable (Proposition 1). This LP approach completely fails for binary data (the paper does not give an analogous LP encoding for the binary domain). Consequence: BHC is NP-hard in general, and remains NP-hard even with only two red vectors or two blue vectors (Theorem 3), warranting a parameterized complexity study.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Covers LP-based polynomial-time real-valued case, failure for discrete binary domain, NP-hardness in general and even with two red or two blue vectors.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "question_id": "Q04",
+      "condition": "source_paper",
+      "answer": "The two basic parameterizations that make BHC FPT are: the dimension d (trivial, Observation 4, since there are at most 2^d candidate centers) and the total number of feature points |VR \u222a VB| (Theorem 5, via reduction to Integer Linear Programming with 2^{k+1} variables). NP-hardness persists when parameterizing by |VR| or |VB| alone at values \u22652: the problem remains NP-hard even with only two red vectors or two blue vectors (Theorem 3; Table 1: NP-h\u22652 for both).",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Both FPT parameterizations (d trivially with 2^d centers; |VR\u222aVB| via ILP) and NP-hardness for |VR|\u22652 / |VB|\u22652 and dcon\u22654 are present and correct.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "question_id": "Q05",
+      "condition": "source_paper",
+      "answer": "The tight threshold is dcon = 3 vs 4: BHC is polynomial-time solvable for instances with dcon(I) \u2264 3 (Theorem 6, via case analysis and reduction to a tractable Boolean CSP whose language is closed under a majority operation, in time O(|V|^d)), and NP-complete already at dcon(I) = 4 (Theorem 7, via a reduction from CSP(\u03934), where \u03934 is NP-hard by Schaefer's theorem).",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Threshold (poly for dcon\u22643, NP-complete at dcon=4, between 3 and 4) is correct, but the required runtime element O(|V|d) is stated as O(|V|^d), a mismatch with the answer key.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "question_id": "Q06",
+      "condition": "source_paper",
+      "answer": "Key observation: the total number of coordinates where any blue vector can be 1 is at most |VB|\u00b7dcon(I); let B be the union of 1(b) over blue vectors b. Any solution c can be assumed to be 0 at all coordinates outside B, so the candidate centers are vectors that are 1 exactly on some subset B' \u2286 B (at most 2^{dcon(I)\u00b7|VB|} subsets). The algorithm enumerates all such subsets and, for each, checks in time O(|V|^d) whether the vector c that is 1 exactly at B' is a solution, giving FPT time O(2^{dcon(I)\u00b7|VB|}|V|^d) (Theorem 9). Symmetrically for dcon + |VR|, any solution can be assumed 1 at every coordinate in R = \u222a 1(r), bounding the search space to 2^{dcon(I)\u00b7|VR|} candidates.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Key structural observation (B of size \u2264 |VB|\u00b7dcon(I)), zero outside B, and 2^|B| subset enumeration are correct, but the required per-candidate test time O(|V|d) is given as O(|V|^d), mismatching the key.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "question_id": "Q07",
+      "condition": "source_paper",
+      "answer": "Brute-force enumeration of all candidate centers c with at most econ ones gives an XP algorithm: EC-BHC is solvable in O(d^{econ}|V|^d) time (Observation 10), so it is in XP parameterized by econ but not shown to be FPT. Fixed-parameter tractability is ruled out by W-hardness even with a single point in one class: EC-BHC is W[2]-hard parameterized by econ even when |VR| = 1 (Theorem 11, via reduction from UNIFORM HITTING SET), and W[1]-hard even when |VB| = 1 (Theorem 12, via reduction from MULTICOLORED INDEPENDENT SET).",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "XP via O(d^{econ}|V|^d) enumeration, W[2]-hard with |VR|=1, W[1]-hard with |VB|=1, and implied unlikeliness of FPT are all correctly stated.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "question_id": "Q08",
+      "condition": "source_paper",
+      "answer": "The algorithm starts with the all-zero vector c. If c is not a solution, there exist a red vector r and blue vector b with \u03b4(r,c) \u2264 \u03b4(b,c), i.e., |1(r)| \u2212 2|1(r)\u22291(c)| \u2264 |1(b)| \u2212 2|1(b)\u22291(c)|. Then any super-vector c' (with 1(c) \u2286 1(c')) fixing the violation must flip at least one coordinate in B = 1(b) \\ (1(r) \u222a 1(c)) from 0 to 1, where |B| \u2264 dcon(I). The algorithm branches on each coordinate of B (at most dcon(I) branches, each flipping one coordinate to 1), guaranteeing progress toward a solution, and stops when c becomes a solution or exceeds econ ones; total time O(dcon(I)^{econ}|V|^d), which is FPT for econ + dcon (Theorem 13).",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All required elements present: conflicting red/blue pair with distance inequality, flip in 1(b)\\(1(r)\u222a1(c)) with |B|\u2264dcon(I), branching factor dcon(I), depth econ, runtime O(dcon^{econ}|V|d).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "question_id": "Q09",
+      "condition": "source_paper",
+      "answer": "Corollary 15: both BHC and EC-BHC are in XP parameterized by the incidence treewidth tw(G_I) alone (via Theorem 14's dynamic programming). Corollary 16: EC-BHC is fixed-parameter tractable parameterized by tw(G_I) + econ. Corollary 17: both BHC and EC-BHC are fixed-parameter tractable parameterized by tw(G_I) + dcon(I). Combined with Theorem 14 and the complexity table, treewidth alone gives XP; adding either conciseness measure yields FPT.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Correctly maps XP for tw alone, FPT for tw+econ, and FPT for tw+dcon for BHC/EC-BHC per Corollaries 15\u201317.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "question_id": "Q10",
+      "condition": "source_paper",
+      "answer": "The single exception: hypersphere classification without conciseness restrictions parameterized by incidence treewidth alone. The paper shows it is XP-tractable, but leaves open whether it is fixed-parameter tractable or W[1]-hard under this parameterization (Section 7). All other upper and lower bounds in the complexity map are essentially tight.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Correctly identifies the single non-tight case (tw alone, with only XP known) and leaves open FPT vs W[1]-hard.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "question_id": "Q11",
+      "condition": "source_paper",
+      "answer": "Given a Rest-MR instance V (over dimensions 2n, containing the all-zero vector, seeking a center with exactly n ones within radius n), each vector v is extended by two new coordinates q_{2n+1} and q_{2n+2} set to 0 and 1 respectively, yielding V_b of blue vectors. The two red vectors are the all-zero vector 0^{2n+2} and the all-one vector 1^{2n+2}. The all-one red vector forces the center to not be too close to 1^{2n+2} (bounding the number of ones the center can use), while the all-zero red vector enforces a minimum distance from the origin\u2014these constraints together encode the minimum-radius n and exact-n-ones requirement of Rest-MR, so V is a Yes-instance of Rest-MR iff V^+ is a Yes-instance of 2RED-BHC.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Reduction details match: extending each vector with two coordinates (0 and 1), adding red all-zero and all-one vectors, encoding the Rest-MR constraint, and the yes-instance equivalence.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24659",
+      "deck_id": "24659_DECKBENCH",
+      "question_id": "Q12",
+      "condition": "source_paper",
+      "answer": "All the lower and upper complexity results carry over to the optimization version where one seeks a minimum-radius separating hypersphere (instead of merely deciding whether one exists) that classifies the training data (Section 7). The paper notes this minimum-radius version has been extensively studied for real-valued data (Cooper 1962; Wang et al. 2005, 2007; Astorino & Gaudioso 2009; Astorino et al. 2016), and Theorem 14's algorithm can output a center with minimum radius among centers of minimum conciseness.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "States that all lower/upper bounds carry over to the minimum-radius optimization version classifying the training data; extra context does not contradict the key.",
+      "status": "ok"
+    }
+  ],
+  "provenance": {
+    "git_sha": "a4f2c81",
+    "timestamp": "2026-12-06T16:37:26.750155Z",
+    "model_roles": {
+      "reference_extraction": "deepseek-v4.1-flash",
+      "verification": "glm-5.3-flash",
+      "evidence_judge": "deepseek-v4.1-flash",
+      "slide_qa": "glm-5.3-flash",
+      "answer_judge": "glm-5.3-flash",
+      "visual": "deepseek-v4.1-flash"
+    },
+    "primary_model": "glm-5.3-flash",
+    "prompt_versions": {
+      "reference_extraction": "claims-0.1.0",
+      "verification": "verify-0.1.0"
+    },
+    "reference_content_hash": "f8579d9479a701478cd66c6ce20f65749534f27b465398e37a93ff31f01f1dbf",
+    "reference_reviewer": {
+      "reviewer_id": "verification_agent/a4f2c81",
+      "review_date": "2026-12-05",
+      "decision": "approved",
+      "notes": "Agent-verified (verify-0.1.0); checks: verbatim, counts, profiles, dedup, entailment, QA, prereqs. Actions: ['none']"
+    },
+    "reference_review_status": "verified",
+    "deck_id": "24659_DECKBENCH",
+    "profile_id": "RES30"
+  }
+}

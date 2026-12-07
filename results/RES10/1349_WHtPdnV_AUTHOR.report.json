@@ -1,0 +1,1956 @@
+{
+  "paper_id": "1349_WHtPdnV",
+  "deck_id": "1349_WHtPdnV_AUTHOR",
+  "profile_id": "RES10",
+  "scorecard": {
+    "iwcc": 0.5666666666666667,
+    "essential_recall": 0.25,
+    "unweighted_required_coverage": 0.5526315789473685,
+    "eg": 0.0,
+    "sf": 0.875,
+    "critical_error_count": 1,
+    "critical_error_categories": [
+      "method_misrepresentation"
+    ],
+    "depth_fit": 0.9024390243902439,
+    "pk": 1.0,
+    "cr": 1.0,
+    "la": 1.0,
+    "audience_adaptation": 0.975609756097561,
+    "budget_compliance": 0.3333333333333333,
+    "weighted_claim_efficiency": 0.85,
+    "redundancy_ratio": 0.3273657289002558,
+    "information_density": 0.12644444444444447,
+    "words_per_slide": 18.966666666666665,
+    "density_score": 0.12644444444444447,
+    "target_wps": 150.0,
+    "word_count": 569.0,
+    "actual_slides": 30,
+    "max_slides": 10,
+    "required_claim_count": 19,
+    "evidence_claim_count": 7,
+    "assertion_count": 21,
+    "claim_unknown_count": 0,
+    "evidence_unknown_count": 0,
+    "assertion_unknown_count": 0,
+    "prerequisite_ordering": NaN,
+    "narrative_flow": 0.6,
+    "narrative_flow_items": [
+      {
+        "item": "agenda_roadmap",
+        "passed": false,
+        "rationale": "No agenda, outline, or roadmap slide exists near the start; the deck moves directly from the title to background content."
+      },
+      {
+        "item": "logical_arc_problem_method_results_limitations",
+        "passed": true,
+        "rationale": "Clear arc: motivation (slides 2-5), limitations of existing classical and learning methods (8-11), proposed method (12-19), results (22-29), and a summary of strengths (30). Limitations of the deck's own method are not explicitly discussed, but the arc problem\u2192method\u2192results is solidly present; future work/limitations are only weakly absent, which is acceptable for the demonstrated arc."
+      },
+      {
+        "item": "transitions",
+        "passed": true,
+        "rationale": "Repeated architecture diagrams (slides 16-19, 23-27) are progressively extended, providing visual continuity; section-level slides like 'Practical benefits' and 'Existing algorithms' bridge between topics."
+      },
+      {
+        "item": "consistent_framing",
+        "passed": true,
+        "rationale": "Terminology (gravity, intrinsics, latitude, up-vector, confidence, LM solver) and the Learning+Geometry framing introduced on slide 12 and restated on slide 30 are consistent throughout."
+      },
+      {
+        "item": "signposting",
+        "passed": false,
+        "rationale": "There are no explicit section headers, section-break slides, or progress indicators; titles like 'GeoCalib \u2013 Architecture' exist only for one section, and the evaluation and practical-benefits sections lack clear directional cues. No agenda slide reinforces navigation."
+      }
+    ],
+    "visual_quality": 1.0,
+    "visual_quality_items": null,
+    "visual_overflow": {
+      "per_slide_words": [
+        18,
+        14,
+        2,
+        4,
+        10,
+        9,
+        7,
+        11,
+        10,
+        10,
+        7,
+        11,
+        8,
+        8,
+        11,
+        22,
+        14,
+        26,
+        29,
+        4,
+        21,
+        42,
+        30,
+        13,
+        36,
+        23,
+        33,
+        26,
+        18,
+        32
+      ],
+      "overflow_flags": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "overflow_count": 0,
+      "overflow_ratio": 0.0,
+      "density_sane": true,
+      "word_threshold": 250
+    },
+    "ca": 0.5454545454545454,
+    "ca_deck": 0.5454545454545454,
+    "ca_paper": 1.0,
+    "ca_question_only": 0.5909090909090909,
+    "ca_delta": -0.045454545454545525,
+    "qa_records": [
+      {
+        "paper_id": "1349_WHtPdnV",
+        "deck_id": "1349_WHtPdnV_AUTHOR",
+        "question_id": "Q01",
+        "condition": "question_only",
+        "answer": "Classical geometric methods require specific scene cues (e.g., detected lines/vanishing points) and fail or become unreliable when those cues are absent, in low-texture scenes, or under noise/motion blur; their performance is limited by the detection of ambiguous or insufficient visual evidence.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Mentions lines/vanishing points only as examples and covers failure without cues, but misses the key point that these cues occur mainly in man-made environments and the 'accurate but not robust' framing tied to natural scenes.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1349_WHtPdnV",
+        "deck_id": "1349_WHtPdnV_AUTHOR",
+        "question_id": "Q02",
+        "condition": "question_only",
+        "answer": "GeoCalib uses a neural network to learn pixel-wise estimates of the Perspective Field (up-vector and latitude) with uncertainties from a single image, then refines camera parameters (gravity/focal/distortion) by optimizing a geometric objective that fits the predicted field, combining learned robustness to hard scenes with the precision of optimization.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Covers Perspective Field prediction with uncertainties and fitting parameters to it, but omits Levenberg-Marquardt optimization, explicit 3D geometry constraints, and end-to-end training.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1349_WHtPdnV",
+        "deck_id": "1349_WHtPdnV_AUTHOR",
+        "question_id": "Q03",
+        "condition": "question_only",
+        "answer": "The two components are the up-vector field, which encodes the direction of gravity (the direction pointing toward zenith) at each pixel, and the latitude field, which encodes the angle between a pixel's ray direction and the gravity axis (position relative to the horizon/epipolar-like latitude lines of the camera).",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Up-vector description (up/gravity direction) is acceptable, but latitude is described as angle to the gravity axis rather than the angle between the ray and the horizontal plane, which is technically off.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1349_WHtPdnV",
+        "deck_id": "1349_WHtPdnV_AUTHOR",
+        "question_id": "Q04",
+        "condition": "question_only",
+        "answer": "Confidences indicate which pixels have reliable geometric cues (e.g., straight lines, strong texture), allowing the optimization to down-weight ambiguous or unreliable regions like textureless or dynamic areas, making calibration more robust.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Covers reliability of predictions, use as weights (down-weighting unreliable regions), and focusing the optimization on confident pixels.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1349_WHtPdnV",
+        "deck_id": "1349_WHtPdnV_AUTHOR",
+        "question_id": "Q05",
+        "condition": "question_only",
+        "answer": "On indoor/outdoor benchmarks (e.g., ScanNet, Generic, Outdoor) GeoCalib achieves accuracy on par with or better than purely classical optimization baselines (e.g., when optimizing DeepCalib orPersNet predictions) yet fails much less often (lower failure rates) on challenging images, showing deep learning no longer sacrifices accuracy\u2014unlike prior deep methods which were faster but less accurate.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Discusses different baselines and datasets than the answer key; misses UVP, SVA robustness comparison, and FoV threshold nuance.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1349_WHtPdnV",
+        "deck_id": "1349_WHtPdnV_AUTHOR",
+        "question_id": "Q06",
+        "condition": "question_only",
+        "answer": "Even when trained only on undistorted (pinhole) images, GeoCalib estimates radial distortion reasonably well via its distortion-aware latitude model, demonstrating that its learned representation generalizes to unseen camera models and can serve as a good initialization for distortion estimation.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Correctly notes pinhole-only training and generalization to unseen distortion, but does not claim outperformance of baselines on FoV error, k1 error, or distortion recall.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1349_WHtPdnV",
+        "deck_id": "1349_WHtPdnV_AUTHOR",
+        "question_id": "Q07",
+        "condition": "question_only",
+        "answer": "Fixing a known parameter removes its degeneracy from the optimization, so the remaining degrees of freedom (e.g., gravity) are better constrained, yielding a lower-dimensional, better-conditioned objective with fewer ambiguities and thus more accurate estimates of the remaining parameters.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Covers fewer unknowns (lower-dimensional), better constrained, reduced ambiguity, and improved accuracy of remaining parameters.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1349_WHtPdnV",
+        "deck_id": "1349_WHtPdnV_AUTHOR",
+        "question_id": "Q08",
+        "condition": "question_only",
+        "answer": "Joint optimization shares the Perspective Field predictions across a common set of camera parameters, letting the objective jointly balance errors from all images; this resolves degeneracies/ambiguities that individual images have (since averaging estimates cannot recover from per-image errors), leading to more accurate and robust results.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Covers shared parameters, simultaneous optimization, and superiority over averaging, but does not explicitly state that joint optimization enforces consistency of intrinsics.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1349_WHtPdnV",
+        "deck_id": "1349_WHtPdnV_AUTHOR",
+        "question_id": "Q09",
+        "condition": "question_only",
+        "answer": "GeoCalib predicts the direction of gravity, which constrains the rotation of the camera relative to the ground; providing this prior to the visual localization pipeline reduces the search space for camera poses, improving pose accuracy and the number of successfully localized queries on the InLoc dataset.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Explains the gravity prior constraining rotation and improved localization, but omits its use in RANSAC and pose refinement and the comparison showing it is better than UVP's prior.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1349_WHtPdnV",
+        "deck_id": "1349_WHtPdnV_AUTHOR",
+        "question_id": "Q10",
+        "condition": "question_only",
+        "answer": "FOV (focal length) is coupled to the radial distortion model and the latitude field, so errors in distortion or the field prediction directly affect it, making it less constrained; gravity/up-vectors are more directly and robustly observable from the scene, so gravity is more accurate than FOV.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Gives a plausible reason FoV is less constrained/accurate but misses the key explanation that latitude is harder to predict, yielding a weaker constraint.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1349_WHtPdnV",
+        "deck_id": "1349_WHtPdnV_AUTHOR",
+        "question_id": "Q11",
+        "condition": "question_only",
+        "answer": "GeoCalib assumes the Perspective Field is observable from the image\u2014i.e., the scene contains enough cues (lines, structure, texture) to uniquely determine gravity and latitude. If violated (e.g., a featureless or fully ambiguous image), the predictions become unreliable/confidently wrong, and calibration may fail or be biased, so GeoCalib flags low-confidence cases or produces poor parameters.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Covers the observability assumption, low confidence when violated, poor constraints, and inaccurate/biased calibration, with an example of violation.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1349_WHtPdnV",
+        "deck_id": "1349_WHtPdnV_AUTHOR",
+        "question_id": "Q01",
+        "condition": "deck",
+        "answer": "Classical geometric approaches rely on detecting lines in the image; they are accurate when many lines are available but fail when there are few lines, making them brittle under uncontrolled conditions.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          8,
+          9,
+          11
+        ],
+        "judge_rationale": "Covers reliance on lines, accuracy/failure and brittleness, but omits that lines/vanishing points are found mainly in man-made environments and fails in 'natural scenes' framing; only partial.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1349_WHtPdnV",
+        "deck_id": "1349_WHtPdnV_AUTHOR",
+        "question_id": "Q02",
+        "condition": "deck",
+        "answer": "GeoCalib uses a deep network to predict visual cues (up-vector and latitude fields with confidences) from the image, then runs a geometric optimization (LM solver) over camera parameters (gravity and intrinsics) to match a rendered Perspective Field to the predicted one. This makes it both more robust and more accurate.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          12,
+          15,
+          16,
+          18
+        ],
+        "judge_rationale": "Covers Perspective Field prediction with confidences and LM optimization, but misses the 3D geometry constraint and end-to-end training elements.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1349_WHtPdnV",
+        "deck_id": "1349_WHtPdnV_AUTHOR",
+        "question_id": "Q03",
+        "condition": "deck",
+        "answer": "The two components are the Up-vector and the Latitude. The up-vector encodes the direction of gravity/up at each pixel, and latitude encodes the angular elevation of each pixel relative to the horizon.",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          13,
+          14,
+          15
+        ],
+        "judge_rationale": "Both components described correctly: up-vector as gravity/up direction per pixel and latitude as elevation angle relative to horizon; citations (13,14) match deck.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1349_WHtPdnV",
+        "deck_id": "1349_WHtPdnV_AUTHOR",
+        "question_id": "Q04",
+        "condition": "deck",
+        "answer": "The network also predicts per-pixel confidences for the up-vector and latitude fields; these weight the comparison between the rendered and predicted fields during the LM optimization, emphasizing reliable cues and down-weighting unreliable regions.",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          17,
+          18
+        ],
+        "judge_rationale": "Covers confidences indicating reliability and their use as weights in the LM objective, down-weighting unreliable regions; supported by slides 17-18.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1349_WHtPdnV",
+        "deck_id": "1349_WHtPdnV_AUTHOR",
+        "question_id": "Q05",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer is 'Not in deck'; no content, no citations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1349_WHtPdnV",
+        "deck_id": "1349_WHtPdnV_AUTHOR",
+        "question_id": "Q06",
+        "condition": "deck",
+        "answer": "GeoCalib handles lens distortion well even though it was trained only on pinhole images: it achieves low pixel distortion errors (AUC values around +3 to +9) and successfully undistorts inputs. This demonstrates the flexibility of the geometric optimization, which supports any camera model without requiring retraining for distortion.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          25,
+          26
+        ],
+        "judge_rationale": "States pinhole-only training and good distortion performance with plausible slides, but does not explicitly claim it outperforms all baselines or name zero-shot generalization.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1349_WHtPdnV",
+        "deck_id": "1349_WHtPdnV_AUTHOR",
+        "question_id": "Q07",
+        "condition": "deck",
+        "answer": "The optimization accepts optional partial priors, such as a known calibration parameter. Fixing a known parameter (e.g., FoV or gravity) constrains the problem, letting the LM solver estimate the remaining parameters more accurately, as shown by improved accuracy curves when gravity or FoV is known.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          27,
+          28
+        ],
+        "judge_rationale": "Captures constraining the problem and improved accuracy of remaining parameters, but does not mention fewer unknowns or reduced ambiguity; citations 27-28 support.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1349_WHtPdnV",
+        "deck_id": "1349_WHtPdnV_AUTHOR",
+        "question_id": "Q08",
+        "condition": "deck",
+        "answer": "Because the parameters (e.g., focal length) are shared across images of the same camera while the gravity directions differ, the optimization couples the estimates: errors that are inconsistent across images cannot be reconciled by simple averaging, and all constraints are enforced simultaneously, yielding higher accuracy as the number of images increases.",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          29
+        ],
+        "judge_rationale": "Covers shared intrinsics, simultaneous/joint constraints, failure of averaging, and improved accuracy with more images (slide 29).",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1349_WHtPdnV",
+        "deck_id": "1349_WHtPdnV_AUTHOR",
+        "question_id": "Q09",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer is 'Not in deck'; no content or citations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1349_WHtPdnV",
+        "deck_id": "1349_WHtPdnV_AUTHOR",
+        "question_id": "Q10",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer is 'Not in deck'; no content or citations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1349_WHtPdnV",
+        "deck_id": "1349_WHtPdnV_AUTHOR",
+        "question_id": "Q11",
+        "condition": "deck",
+        "answer": "The Perspective Field approach assumes the latitude/up-vector field is observable from the image content (e.g., sufficient visual cues like lines/structure). Where the field is poorly observable, the predicted confidences are low so those pixels contribute less to the optimization; if observability is violated broadly, calibration becomes unreliable.",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          13,
+          14,
+          17,
+          20
+        ],
+        "judge_rationale": "Covers the observability assumption, low confidences when unobservable, reduced pixel contribution, and unreliable/inaccurate calibration if broadly violated; consistent with slides 13-17.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1349_WHtPdnV",
+        "deck_id": "1349_WHtPdnV_AUTHOR",
+        "question_id": "Q01",
+        "condition": "source_paper",
+        "answer": "They rely on straight lines and vanishing points, so they are limited to man-made environments with visible lines and catastrophically fail when lines are absent (e.g., natural environments), making them not robust.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Covers all elements: reliance on lines/vanishing points, man-made environments, non-robustness, catastrophic failure in natural scenes.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1349_WHtPdnV",
+        "deck_id": "1349_WHtPdnV_AUTHOR",
+        "question_id": "Q02",
+        "condition": "source_paper",
+        "answer": "A DNN predicts a Perspective Field (up-vectors and latitudes) with pixel-wise confidences from the input image; a differentiable Levenberg\u2013Marquardt optimization then fits the camera parameters to these cues. The whole system is trained end-to-end by supervising the optimized parameters, so the network learns useful geometric and semantic cues while the actual parameter estimation is performed by explicit 3D geometry rules rather than being relearned\u2014yielding the accuracy of classical methods and the robustness of learned ones.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All required elements present: Perspective Field with confidences, LM optimization, 3D geometry constraints via explicit rules, end-to-end training.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1349_WHtPdnV",
+        "deck_id": "1349_WHtPdnV_AUTHOR",
+        "question_id": "Q03",
+        "condition": "source_paper",
+        "answer": "(1) A unit up-vector per pixel: the projection of the up direction at the 3D point, corresponding to the direction of vertical lines / upright objects. (2) A latitude per pixel: the angle between the ray through the pixel and the horizontal plane (0\u00b0 on the horizon).",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Both components correctly defined: up-vector as projection of up direction, latitude as angle between ray and horizontal plane.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1349_WHtPdnV",
+        "deck_id": "1349_WHtPdnV_AUTHOR",
+        "question_id": "Q04",
+        "condition": "source_paper",
+        "answer": "Because predicting the Perspective Field is easy near the horizon or vertical lines but difficult in texture-less areas, and only a subset of pixels is needed to constrain the parameters. Confidences weight the residuals in the LM objective, allowing the optimization to focus on informative, well-constrained pixels; they are learned implicitly end-to-end (their gradients are detached in the field loss), and they cancel supervision in uninformative regions so network capacity is not wasted.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Covers reliability/informativeness, weights in LM objective, focus on confident/well-constrained pixels.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1349_WHtPdnV",
+        "deck_id": "1349_WHtPdnV_AUTHOR",
+        "question_id": "Q05",
+        "condition": "source_paper",
+        "answer": "GeoCalib achieves lower gravity (roll/pitch) and FoV errors and higher AUC than all deep baselines across all four datasets, and outperforms classical methods (SVA, UVP) in all metrics except a few finest FoV thresholds, where UVP relies on a strong Manhattan-world assumption and completely fails on hard scenes. Thus it is the first deep method to consistently match classical accuracy without scene assumptions, e.g. 0.40\u00b0/0.93\u00b0/3.21\u00b0 errors on Stanford2D3D.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Includes outperforming most metrics, robustness vs SVA (fails on hard scenes), slight lag only on finest FoV thresholds, consistency across all four datasets.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1349_WHtPdnV",
+        "deck_id": "1349_WHtPdnV_AUTHOR",
+        "question_id": "Q06",
+        "condition": "source_paper",
+        "answer": "A GeoCalib variant trained only on pinhole images already outperforms all baselines on radial distortion estimation (FoV error 4.55\u00b0, k1 error 0.07, better pixel distortion recall than SVA, DeepCalib, ParamNet), since the optimization allows zero-shot generalization to distortion; training on distorted images (4.38\u00b0/0.06) improves further. This demonstrates the flexibility of the formulation: the distortion model at inference need not match the training model.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Pinhole-only training, outperforms all baselines, and zero-shot generalization via optimization all present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1349_WHtPdnV",
+        "deck_id": "1349_WHtPdnV_AUTHOR",
+        "question_id": "Q07",
+        "condition": "source_paper",
+        "answer": "Known parameters are imposed as hard constraints (fixed) or soft priors in the objective, which better constrains the optimization problem; with fewer degrees of freedom the residuals more strongly determine the remaining parameters. Table 3 shows this consistently improves accuracy, e.g. fixing FoV improves gravity by up to 13.1% AUC@1\u00b0 on TartanAir, and fixing gravity improves intrinsics across all thresholds.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Covers better constrained problem, fewer degrees of freedom, stronger determination of remaining parameters, improved accuracy with Table 3 evidence.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1349_WHtPdnV",
+        "deck_id": "1349_WHtPdnV_AUTHOR",
+        "question_id": "Q08",
+        "condition": "source_paper",
+        "answer": "Joint optimization couples constraints: images from the same camera share identical intrinsics, so the shared parameters are fit by all images simultaneously, which progressively improves the FoV estimate as more images are used and even improves each image's gravity estimate. Simply averaging independent estimates is less effective and cannot benefit gravity, since no cross-image geometric constraints are leveraged\u2014yet joint optimization requires no visual overlap between views.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Shared intrinsics, simultaneous fitting, less effective averaging, consistency via cross-image constraints all addressed.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1349_WHtPdnV",
+        "deck_id": "1349_WHtPdnV_AUTHOR",
+        "question_id": "Q09",
+        "condition": "source_paper",
+        "answer": "GeoCalib's gravity and its uncertainty are used as soft constraints: a regularization on the rotation toward the estimated gravity in LM pose refinement, and a constant MSAC score reward in RANSAC when the estimated pose's gravity is within 2\u03c3 of the estimated gravity uncertainty. This improves pose recall at all thresholds on DUC1/DUC2 and outperforms using UVP's gravity, since GeoCalib's priors are more accurate.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Pose recall improvement at all thresholds, use in RANSAC and LM refinement, and better accuracy than UVP prior all present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1349_WHtPdnV",
+        "deck_id": "1349_WHtPdnV_AUTHOR",
+        "question_id": "Q10",
+        "condition": "source_paper",
+        "answer": "Because FoV estimation relies on the latitude component, which provides a weaker constraint than the up-vector and is generally harder to predict; hence gravity (driven mainly by the up-vector) is more accurately estimated than FoV.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Latitude harder to predict, weaker constraint than up-vector, hence FoV less accurate than gravity.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1349_WHtPdnV",
+        "deck_id": "1349_WHtPdnV_AUTHOR",
+        "question_id": "Q11",
+        "condition": "source_paper",
+        "answer": "GeoCalib assumes the Perspective Field (up-vectors and latitudes) is observable in the image\u2014i.e., the scene contains sufficient informative cues (vertical structures, horizons, etc.) to constrain the parameters. If it is violated (occlusion, motion blur, texture-less views, lack of constraints), the estimates can be wrong, which is why the method outputs parameter uncertainties via \u03a3\u03b8 = H\u207b\u00b9 to flag such failure cases.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Assumes observability of Perspective Field; violation leads to wrong/poor-constrained estimates; mentions uncertainty output as consequence. All required elements essentially covered.",
+        "status": "ok"
+      }
+    ]
+  },
+  "claim_judgments": [
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C01",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "source_evidence_ids": [
+        "E01"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slides 8-9 show classical methods accurate with many lines but failing with few; slide 10-11 show deep learning robust (black-box) but less accurate. Applications like image editing/3D mapping per se not shown, but motivation framing (SfM/photogrammetry, slide 4-5) is present; core proposition well communicated.",
+      "missing_elements": [
+        "Explicit application examples (image editing, 3D mapping) not visible"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C02",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        10,
+        11
+      ],
+      "source_evidence_ids": [
+        "E02"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slides show deep learning as black-box, robust but less accurate. The causal explanation\u2014lack of geometric constraints\u2014is not stated; 'black-box' hints at it but does not articulate missing geometric constraints or poor generalization.",
+      "missing_elements": [
+        "Explicit statement that learned approaches lack 3D geometric constraints",
+        "poor generalization claim"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C03",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        12,
+        15,
+        18,
+        19
+      ],
+      "source_evidence_ids": [
+        "E03"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 12 'GeoCalib = Learning + Geometry' with 'both more robust and more accurate'; slides 15/18/19 show deep network predicting cues and optimization/loss with GT, conveying the combination of learning and geometric optimization trained end-to-end.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C04",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        15,
+        17,
+        18
+      ],
+      "source_evidence_ids": [
+        "E04"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slides 15/17 show deep network predicting up-vector, latitude, confidences (visual cues); slide 18 shows LM solver fitting parameters (\u03b8, g, f, k) to cues. Exact pipeline matches.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C05",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        13,
+        14,
+        15,
+        26
+      ],
+      "source_evidence_ids": [
+        "E05"
+      ],
+      "observed_depth": 3,
+      "rationale": "Up-vector and latitude as visual cues are visible (slides 13-15); slide 26 shows handling lens distortion trained on pinhole. Observability from geometry/semantics and the qualification about prior work focusing on perspective projection not visible.",
+      "missing_elements": [
+        "Observability from geometry and semantics",
+        "arbitrary camera models generality statement",
+        "prior-work perspective-projection qualification"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C06",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        17,
+        20
+      ],
+      "source_evidence_ids": [
+        "E06"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 17 shows predicted confidences as part of the cues; slide 20 emphasizes learned confidences. However, that they are not directly supervised but learned implicitly to aid optimization convergence is not visible.",
+      "missing_elements": [
+        "Not directly supervised / learned implicitly",
+        "role in optimization convergence"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C07",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        18,
+        19
+      ],
+      "source_evidence_ids": [
+        "E07"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slides 18-19 depict LM solver optimizing camera parameters against the visual cues with a loss; confidences appear as separate predicted quantities that plausibly weight cues, but the weighted least-squares form (residuals, confidence weighting) is not explicitly stated.",
+      "missing_elements": [
+        "Explicit weighted least-squares objective formulation",
+        "residual minimization between predicted and rendered cues"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C08",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        18,
+        19
+      ],
+      "source_evidence_ids": [
+        "E08"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 19 shows LM solver plus 'loss with GT', suggesting end-to-end training through optimization, but differentiability (unrolling/implicit derivatives) and the loss on intermediate Perspective Field are not stated.",
+      "missing_elements": [
+        "Differentiability of LM optimization",
+        "unrolling vs implicit derivatives",
+        "loss on intermediate Perspective Field"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C09",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        21
+      ],
+      "source_evidence_ids": [
+        "E09"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 21 introduces OpenPano (public sources, reproducibility) but no statistics: 2.9k panoramas, splits, or 16 square images per panorama / 42k training images are not visible.",
+      "missing_elements": [
+        "Number of panoramas",
+        "train/val/test splits",
+        "16 crops per panorama",
+        "42k training images"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C11",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        22,
+        26,
+        29
+      ],
+      "source_evidence_ids": [
+        "E11"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 22 shows qualitative rankings on Stanford2D3D, MegaDepth, LaMAR with learning methods above classical, but no specific numbers (median errors, AUC values), no TartanAir, no second-best/exception qualifications. Evidence required (numbers) not visible.",
+      "missing_elements": [
+        "Quantitative AUC/median error values",
+        "UVP baseline comparison",
+        "TartanAir results",
+        "exceptions where UVP slightly better"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C12",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        12,
+        22
+      ],
+      "source_evidence_ids": [
+        "E12"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 12 claims 'both more robust and more accurate'; slide 22 supports outperforming classical methods across datasets. But 'first deep method' to consistently match/supersede classical accuracy without scene assumption is not claimed, and quantitative evidence is absent.",
+      "missing_elements": [
+        "'First deep method' novelty claim",
+        "no scene assumption statement",
+        "quantitative support"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C13",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        26
+      ],
+      "source_evidence_ids": [
+        "E13"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 26 shows GeoCalib handles lens distortion trained only on pinhole images with Pixel Distortion Error AUC, qualitatively supporting zero-shot distortion estimation. None of the specific numbers (FoV 4.55\u00b0, k1 0.07, recall 37.10%/40.28%, 4.38\u00b0 distorted-trained, DeepCalib* baselines) are visible; evidence required not met.",
+      "missing_elements": [
+        "All numeric values",
+        "distorted-trained comparison",
+        "k1 error",
+        "baseline comparison numbers"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C14",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        27,
+        28
+      ],
+      "source_evidence_ids": [
+        "E14"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 27 shows 'optional prior calibration'; slide 28 shows partial priors (known gravity / known FoV) improving accuracy vs no prior across three datasets. Qualitatively correct, but the 13.1% AUC@1\u00b0 improvement on TartanAir figure is not visible (TartanAir absent) \u2014 evidence required not met.",
+      "missing_elements": [
+        "13.1% gravity AUC@1\u00b0 improvement value",
+        "TartanAir results"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C15",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        29
+      ],
+      "source_evidence_ids": [
+        "E15"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 29 shows joint optimization vs averaging, same camera, improvements increasing with number of images for FoV and gravity accuracy \u2014 core proposition visible. Evaluated on TartanAir (dataset name) not visible; evidence (numbers) required.",
+      "missing_elements": [
+        "TartanAir label",
+        "quantitative values"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C16",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E16"
+      ],
+      "observed_depth": 0,
+      "rationale": "No visible slide addresses visual localization / InLoc / RANSAC gravity-prior experiments.",
+      "missing_elements": [
+        "InLoc/DUC1/DUC2 evaluation",
+        "comparison with UVP gravity",
+        "pose recall results"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C17",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [
+        18,
+        19,
+        21
+      ],
+      "source_evidence_ids": [
+        "E17"
+      ],
+      "observed_depth": 0,
+      "rationale": "The components (OpenPano dataset, LM optimization, end-to-end training) appear as slides, but no ablation study with results demonstrating each component's contribution is visible. Required evidence absent.",
+      "missing_elements": [
+        "Ablation study results",
+        "architecture/backbone (SegNeXt) ablation",
+        "uncertainty ablation"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C18",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        22
+      ],
+      "source_evidence_ids": [
+        "E18"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 22 shows gravity vs FoV accuracy plots per dataset but no numeric values; the causal explanation (latitude constraint weaker/harder to predict) not visible.",
+      "missing_elements": [
+        "Explanation via weaker latitude constraint",
+        "quantitative comparison"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C19",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        13,
+        14,
+        25
+      ],
+      "source_evidence_ids": [
+        "E19"
+      ],
+      "observed_depth": 2,
+      "rationale": "Perspective Field (up-vector, latitude) is visible; slide 25 says 'Any camera model: pinhole, distorted, etc.'. But the derivability of up-vector from the projection derivative and the sufficiency assumption are not stated.",
+      "missing_elements": [
+        "Up-vector derived from directional derivative of projection",
+        "sufficiency to constrain parameters"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C20",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        23,
+        25,
+        27,
+        29,
+        30
+      ],
+      "source_evidence_ids": [
+        "E20"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 30 explicitly lists practical benefits: flexible camera models, optional partial priors, multi-image optimization, uncertainties. These match all listed benefits.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    }
+  ],
+  "evidence_judgments": [
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "claim_id": "C11",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 0.0,
+      "interpretation": 1.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        22,
+        12
+      ],
+      "rationale": "Slide 22 shows comparative FoV/gravity accuracy curves across Stanford2D3D, MegaDepth, and LaMAR with learning/classical baselines, and the deck frames GeoCalib as more accurate and robust (slide 12). However, no numeric AUC values or UVP comparisons are communicated, TartanAir is absent, and the best/second-best rankings cannot be verified from the deck.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "claim_id": "C12",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [],
+      "rationale": "The deck claims GeoCalib is 'both more robust and more accurate' (slides 11-12), but provides no evidence for the novelty claim of being the 'first deep method' to match classical accuracy without scene assumptions; no prior-work comparison supports firstness.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "claim_id": "C13",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        26
+      ],
+      "rationale": "Slide 26 shows GeoCalib handles lens distortion trained only on pinhole images, with a Pixel Distortion Error plot (AUC, higher=better) plus some values (+3,+6,+5,+9). But the specific baseline comparisons (FoV 4.55 vs 10.80, k1 errors, recall percentages, distortion-trained improvements) are not communicated in the deck, so the quantitative superiority claim and its interpretation as excelling beyond baselines is unsupported.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "claim_id": "C14",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 0.0,
+      "interpretation": 1.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        28,
+        27
+      ],
+      "rationale": "Slide 28 ('Leveraging partial priors') directly addresses the claim, comparing no prior vs known gravity vs known FoV across MegaDepth, Stanford2D3D, and LaMAR, supporting the qualitative proposition. However the specific 13.1% improvement on TartanAir is not quantified in the deck, so accuracy of the numeric fact cannot be confirmed.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "claim_id": "C15",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 0.0,
+      "interpretation": 1.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        29
+      ],
+      "rationale": "Slide 29 directly shows joint optimization vs averaging of FoV and gravity accuracy as a function of number of images, matching the claim's structure and trend. The plots support the interpretation, but no numeric values are extractable, so accuracy cannot be verified quantitatively.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "claim_id": "C16",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [],
+      "rationale": "The deck contains no content about visual localization, InLoc, DUC1/DUC2, RANSAC, or comparing gravity priors against UVP for pose recall. This experiment is entirely absent.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "claim_id": "C17",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        21
+      ],
+      "rationale": "While individual components are mentioned in the deck (OpenPano dataset slide 21, architecture, LM optimizer, learned uncertainties slides 17-24), there is no ablation study showing the contribution of each component to accuracy. Assertions of components existing are not evidence that ablations validated each design choice.",
+      "status": "ok"
+    }
+  ],
+  "assertion_verifications": [
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "assertion_id": "A001",
+      "assertion": "Camera calibration involves estimating intrinsic parameters such as focal length and lens distortion from a 2D image of a 3D object.",
+      "verdict": "external_context",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "Sec.1: Camera calibration consists of estimating the intrinsic and extrinsic parameters of a camera"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "General background definition; the paper defines calibration as estimating intrinsic and extrinsic parameters, but the 'from a 2D image of a 3D object' framing is generic audience background, not a specific paper claim.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "assertion_id": "A002",
+      "assertion": "Camera calibration includes estimating extrinsic parameters such as roll and pitch, related to the gravity direction.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "Sec.3: The gravity direction ... can be decomposed into two Euler angles, the roll, and the pitch"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper states gravity (an extrinsic) decomposes into roll and pitch.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "assertion_id": "A003",
+      "assertion": "Single-image camera calibration estimates gravity and intrinsic parameters from one image.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "Title/Abstract: Learning Single-image Calibration... estimate the vertical direction and the camera intrinsics given a single image"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Matches the paper's definition of the task.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "assertion_id": "A004",
+      "assertion": "Existing line-based calibration algorithms are accurate when there are many lines in the image.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "Sec.1: these approaches are extremely accurate... limited to man-made environments in which straight lines are visible"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Classical line-based methods are accurate (given sufficient lines).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "assertion_id": "A005",
+      "assertion": "Existing line-based calibration algorithms fail when there are few lines in the image.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "Sec.1: catastrophically fail when this condition is not met"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "They fail in environments devoid of lines (Fig. 1).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "assertion_id": "A006",
+      "assertion": "Deep learning approaches to calibration use a black-box deep neural network to predict gravity and intrinsic parameters.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "Sec.1: deep networks trained in a supervised manner... black-box learning end-to-end training"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Matches Fig. 1 and description of deep approaches.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "assertion_id": "A007",
+      "assertion": "Deep learning calibration methods are more robust but less accurate than existing algorithms.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        11
+      ],
+      "source_evidence_ids": [
+        "Abstract: The learned approaches are more robust... and are less accurate than their classical counterparts"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Directly stated.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "assertion_id": "A008",
+      "assertion": "GeoCalib combines learning with geometric optimization to be both more robust and more accurate.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        12
+      ],
+      "source_evidence_ids": [
+        "Abstract: GeoCalib... leverages universal rules of 3D geometry through an optimization process; more robust and more accurate than existing classical and learned approaches"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Matches the paper's central claim.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "assertion_id": "A009",
+      "assertion": "GeoCalib builds on the Perspective Field of Jin et al, CVPR 2023, which predicts latitude and up-vector.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        13
+      ],
+      "source_evidence_ids": [
+        "Sec.3.1: We choose the Perspective Field [37] as visual cues; Jin et al., CVPR 2023"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Builds on Perspective Fields predicting up-vector and latitude.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "assertion_id": "A010",
+      "assertion": "GeoCalib's architecture uses a deep network to predict latitude, up-vector, and confidences from visual cues in the input image, and a LM solver to optimize gravity and intrinsics parameters through rendering, comparison, and a loss with ground truth.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        15
+      ],
+      "source_evidence_ids": [
+        "Fig.2: A DNN predicts a Perspective Field with confidences, fitted with a Levenberg-Marquardt optimization; trained end-to-end by supervising the optimized parameters"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Architecture with DNN predicting latitude, up-vector, confidences, LM solver optimizing gravity and intrinsics, end-to-end trained with loss vs. ground truth.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "assertion_id": "A011",
+      "assertion": "Learned confidences are output for up-vector and latitude predictions.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        20
+      ],
+      "source_evidence_ids": [
+        "Sec.3.1: The neural network thus also predicts a pixel-wise confidence (\u03c3up, \u03c3\u03c6p) for each component of the Perspective Field"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Learned confidences are output for both up and latitude.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "assertion_id": "A012",
+      "assertion": "Previous research on calibration is based on proprietary datasets (SUN360, 360Cities); the new OpenPano dataset is built from public sources, making GeoCalib fully reproducible.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        21
+      ],
+      "source_evidence_ids": [
+        "Sec.4: As prior works relied on proprietary datasets, reproducing them has been difficult. We have therefore assembled OpenPano, of panoramas publicly available"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Matches; prior datasets (e.g., 360 Cities) proprietary, OpenPano public, code/models released.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "assertion_id": "A013",
+      "assertion": "GeoCalib was evaluated on MegaDepth (outdoor), Stanford2D3D (indoor), and LaMAR (phones) in terms of field-of-view and gravity accuracy, compared against learning and classical baselines (DeepCalib, ParamNet, MSCC, CTRL-C, VP, Perceptual).",
+      "verdict": "partial",
+      "score": 0.5,
+      "slide_ids": [
+        22
+      ],
+      "source_evidence_ids": [
+        "Sec.5.1: four real-world datasets... Stanford2D3D, TartanAir, MegaDepth, LaMAR; Baselines: DeepCalib, CTRL-C, Perceptual, MSCC, ParamNet, SVA, UVP"
+      ],
+      "critical_error": false,
+      "error_category": "omitted_qualifier",
+      "rationale": "Correct datasets and baselines (VP methods = SVA/UVP), but the paper also evaluates on TartanAir, which is omitted.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "assertion_id": "A014",
+      "assertion": "GeoCalib estimates reliable uncertainties: true gravity error correlates with predicted uncertainty, with larger errors on more difficult examples.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        24
+      ],
+      "source_evidence_ids": [
+        "Fig.4: The estimated uncertainty correlates well with the ground truth error"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Matches uncertainty/error correlation claim.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "assertion_id": "A015",
+      "assertion": "GeoCalib supports any camera model, e.g., pinhole or distorted.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        25
+      ],
+      "source_evidence_ids": [
+        "Sec.3.2: makes it possible to handle different camera models, such as pinhole and fisheye, without any retraining"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Flexible distortion/camera models.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "assertion_id": "A016",
+      "assertion": "GeoCalib can handle lens distortion despite being trained only on pinhole images, as measured by pixel distortion error (AUC, higher = better; values shown: +3, +6, +5, +9).",
+      "verdict": "contradicted",
+      "score": 0.0,
+      "slide_ids": [
+        26
+      ],
+      "source_evidence_ids": [
+        "Table 2: recall \u25b7 0.5/1/3/5px \u2191; GeoCalib-pinhole 25.92/37.10/60.40/72.01; DeepCalib* 23.89/34.32/55.82/67.06"
+      ],
+      "critical_error": true,
+      "error_category": "method_misrepresentation",
+      "rationale": "The metric is the recall of pixel distortion error (higher recall = better), not an 'AUC'; the reported values (+3, +6, +5, +9) do not match the actual gains over baselines (+2.0/+2.8/+4.6/+5.0 vs. DeepCalib; larger vs. others). The qualitative conclusion (generalizes to distortion despite pinhole training) is correct, but the metric name and numbers are wrong.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "assertion_id": "A017",
+      "assertion": "GeoCalib supports optional prior calibration as input.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        27
+      ],
+      "source_evidence_ids": [
+        "Sec.3.2: Partial calibration: A subset of the camera parameters might sometimes be already available... Our optimization can leverage this information"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Optional prior calibration supported (Fig. 2 'optional prior calibration').",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "assertion_id": "A018",
+      "assertion": "Leveraging partial priors (known gravity or known field-of-view) improves field-of-view and gravity accuracy across MegaDepth, Stanford2D3D, and LaMAR.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        28
+      ],
+      "source_evidence_ids": [
+        "Sec.5.3 / Table 3: Partial calibration consistently improves the accuracy... fixing the FoV improves gravity estimation; fixing gravity improves intrinsics"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Matches Table 3 and the discussion (e.g., 13.1% AUC@1\u00b0 on TartanAir).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "assertion_id": "A019",
+      "assertion": "Multi-image optimization with joint optimization over images from the same camera but different gravity directions yields better FoV and gravity accuracy than averaging as the number of images increases.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        29
+      ],
+      "source_evidence_ids": [
+        "Sec.5.3 / Fig.8: joint optimization estimates progressively more accurate FoVs... averaging independently-estimated FoVs is less effective and cannot benefit the gravity estimation"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Matches multi-image optimization results (shared intrinsics, per-image gravity).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "assertion_id": "A020",
+      "assertion": "GeoCalib achieves more accurate and robust single-view calibration, and geometric optimization provides multiple benefits: interpretable uncertainties, flexible camera models, optional partial priors, and multi-image optimization.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        30
+      ],
+      "source_evidence_ids": [
+        "Conclusion: more accurate and more robust... flexibility in terms of camera models, priors, and uncertainties; interpretable uncertainties, multi-image optimization"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Matches conclusion and Sec.3.2 practical benefits.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "assertion_id": "A021",
+      "assertion": "Under uncontrolled conditions, COLMAP fails while GeoCalib succeeds in estimating field-of-view compared to the true field-of-view.",
+      "verdict": "unsupported",
+      "score": 0.0,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "Fig.1: classical approaches struggle..., GeoCalib accurate & robust"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "The paper never mentions COLMAP or a comparison failing under uncontrolled conditions for FoV estimation; this specific claim is not supported.",
+      "status": "ok"
+    }
+  ],
+  "qa_records": [
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "question_id": "Q01",
+      "condition": "question_only",
+      "answer": "Classical geometric methods require specific scene cues (e.g., detected lines/vanishing points) and fail or become unreliable when those cues are absent, in low-texture scenes, or under noise/motion blur; their performance is limited by the detection of ambiguous or insufficient visual evidence.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Mentions lines/vanishing points only as examples and covers failure without cues, but misses the key point that these cues occur mainly in man-made environments and the 'accurate but not robust' framing tied to natural scenes.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "question_id": "Q02",
+      "condition": "question_only",
+      "answer": "GeoCalib uses a neural network to learn pixel-wise estimates of the Perspective Field (up-vector and latitude) with uncertainties from a single image, then refines camera parameters (gravity/focal/distortion) by optimizing a geometric objective that fits the predicted field, combining learned robustness to hard scenes with the precision of optimization.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Covers Perspective Field prediction with uncertainties and fitting parameters to it, but omits Levenberg-Marquardt optimization, explicit 3D geometry constraints, and end-to-end training.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "question_id": "Q03",
+      "condition": "question_only",
+      "answer": "The two components are the up-vector field, which encodes the direction of gravity (the direction pointing toward zenith) at each pixel, and the latitude field, which encodes the angle between a pixel's ray direction and the gravity axis (position relative to the horizon/epipolar-like latitude lines of the camera).",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Up-vector description (up/gravity direction) is acceptable, but latitude is described as angle to the gravity axis rather than the angle between the ray and the horizontal plane, which is technically off.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "question_id": "Q04",
+      "condition": "question_only",
+      "answer": "Confidences indicate which pixels have reliable geometric cues (e.g., straight lines, strong texture), allowing the optimization to down-weight ambiguous or unreliable regions like textureless or dynamic areas, making calibration more robust.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Covers reliability of predictions, use as weights (down-weighting unreliable regions), and focusing the optimization on confident pixels.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "question_id": "Q05",
+      "condition": "question_only",
+      "answer": "On indoor/outdoor benchmarks (e.g., ScanNet, Generic, Outdoor) GeoCalib achieves accuracy on par with or better than purely classical optimization baselines (e.g., when optimizing DeepCalib orPersNet predictions) yet fails much less often (lower failure rates) on challenging images, showing deep learning no longer sacrifices accuracy\u2014unlike prior deep methods which were faster but less accurate.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Discusses different baselines and datasets than the answer key; misses UVP, SVA robustness comparison, and FoV threshold nuance.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "question_id": "Q06",
+      "condition": "question_only",
+      "answer": "Even when trained only on undistorted (pinhole) images, GeoCalib estimates radial distortion reasonably well via its distortion-aware latitude model, demonstrating that its learned representation generalizes to unseen camera models and can serve as a good initialization for distortion estimation.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Correctly notes pinhole-only training and generalization to unseen distortion, but does not claim outperformance of baselines on FoV error, k1 error, or distortion recall.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "question_id": "Q07",
+      "condition": "question_only",
+      "answer": "Fixing a known parameter removes its degeneracy from the optimization, so the remaining degrees of freedom (e.g., gravity) are better constrained, yielding a lower-dimensional, better-conditioned objective with fewer ambiguities and thus more accurate estimates of the remaining parameters.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Covers fewer unknowns (lower-dimensional), better constrained, reduced ambiguity, and improved accuracy of remaining parameters.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "question_id": "Q08",
+      "condition": "question_only",
+      "answer": "Joint optimization shares the Perspective Field predictions across a common set of camera parameters, letting the objective jointly balance errors from all images; this resolves degeneracies/ambiguities that individual images have (since averaging estimates cannot recover from per-image errors), leading to more accurate and robust results.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Covers shared parameters, simultaneous optimization, and superiority over averaging, but does not explicitly state that joint optimization enforces consistency of intrinsics.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "question_id": "Q09",
+      "condition": "question_only",
+      "answer": "GeoCalib predicts the direction of gravity, which constrains the rotation of the camera relative to the ground; providing this prior to the visual localization pipeline reduces the search space for camera poses, improving pose accuracy and the number of successfully localized queries on the InLoc dataset.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Explains the gravity prior constraining rotation and improved localization, but omits its use in RANSAC and pose refinement and the comparison showing it is better than UVP's prior.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "question_id": "Q10",
+      "condition": "question_only",
+      "answer": "FOV (focal length) is coupled to the radial distortion model and the latitude field, so errors in distortion or the field prediction directly affect it, making it less constrained; gravity/up-vectors are more directly and robustly observable from the scene, so gravity is more accurate than FOV.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Gives a plausible reason FoV is less constrained/accurate but misses the key explanation that latitude is harder to predict, yielding a weaker constraint.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "question_id": "Q11",
+      "condition": "question_only",
+      "answer": "GeoCalib assumes the Perspective Field is observable from the image\u2014i.e., the scene contains enough cues (lines, structure, texture) to uniquely determine gravity and latitude. If violated (e.g., a featureless or fully ambiguous image), the predictions become unreliable/confidently wrong, and calibration may fail or be biased, so GeoCalib flags low-confidence cases or produces poor parameters.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Covers the observability assumption, low confidence when violated, poor constraints, and inaccurate/biased calibration, with an example of violation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "question_id": "Q01",
+      "condition": "deck",
+      "answer": "Classical geometric approaches rely on detecting lines in the image; they are accurate when many lines are available but fail when there are few lines, making them brittle under uncontrolled conditions.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        8,
+        9,
+        11
+      ],
+      "judge_rationale": "Covers reliance on lines, accuracy/failure and brittleness, but omits that lines/vanishing points are found mainly in man-made environments and fails in 'natural scenes' framing; only partial.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "question_id": "Q02",
+      "condition": "deck",
+      "answer": "GeoCalib uses a deep network to predict visual cues (up-vector and latitude fields with confidences) from the image, then runs a geometric optimization (LM solver) over camera parameters (gravity and intrinsics) to match a rendered Perspective Field to the predicted one. This makes it both more robust and more accurate.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        12,
+        15,
+        16,
+        18
+      ],
+      "judge_rationale": "Covers Perspective Field prediction with confidences and LM optimization, but misses the 3D geometry constraint and end-to-end training elements.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "question_id": "Q03",
+      "condition": "deck",
+      "answer": "The two components are the Up-vector and the Latitude. The up-vector encodes the direction of gravity/up at each pixel, and latitude encodes the angular elevation of each pixel relative to the horizon.",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        13,
+        14,
+        15
+      ],
+      "judge_rationale": "Both components described correctly: up-vector as gravity/up direction per pixel and latitude as elevation angle relative to horizon; citations (13,14) match deck.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "question_id": "Q04",
+      "condition": "deck",
+      "answer": "The network also predicts per-pixel confidences for the up-vector and latitude fields; these weight the comparison between the rendered and predicted fields during the LM optimization, emphasizing reliable cues and down-weighting unreliable regions.",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        17,
+        18
+      ],
+      "judge_rationale": "Covers confidences indicating reliability and their use as weights in the LM objective, down-weighting unreliable regions; supported by slides 17-18.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "question_id": "Q05",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer is 'Not in deck'; no content, no citations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "question_id": "Q06",
+      "condition": "deck",
+      "answer": "GeoCalib handles lens distortion well even though it was trained only on pinhole images: it achieves low pixel distortion errors (AUC values around +3 to +9) and successfully undistorts inputs. This demonstrates the flexibility of the geometric optimization, which supports any camera model without requiring retraining for distortion.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        25,
+        26
+      ],
+      "judge_rationale": "States pinhole-only training and good distortion performance with plausible slides, but does not explicitly claim it outperforms all baselines or name zero-shot generalization.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "question_id": "Q07",
+      "condition": "deck",
+      "answer": "The optimization accepts optional partial priors, such as a known calibration parameter. Fixing a known parameter (e.g., FoV or gravity) constrains the problem, letting the LM solver estimate the remaining parameters more accurately, as shown by improved accuracy curves when gravity or FoV is known.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        27,
+        28
+      ],
+      "judge_rationale": "Captures constraining the problem and improved accuracy of remaining parameters, but does not mention fewer unknowns or reduced ambiguity; citations 27-28 support.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "question_id": "Q08",
+      "condition": "deck",
+      "answer": "Because the parameters (e.g., focal length) are shared across images of the same camera while the gravity directions differ, the optimization couples the estimates: errors that are inconsistent across images cannot be reconciled by simple averaging, and all constraints are enforced simultaneously, yielding higher accuracy as the number of images increases.",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        29
+      ],
+      "judge_rationale": "Covers shared intrinsics, simultaneous/joint constraints, failure of averaging, and improved accuracy with more images (slide 29).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "question_id": "Q09",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer is 'Not in deck'; no content or citations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "question_id": "Q10",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer is 'Not in deck'; no content or citations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "question_id": "Q11",
+      "condition": "deck",
+      "answer": "The Perspective Field approach assumes the latitude/up-vector field is observable from the image content (e.g., sufficient visual cues like lines/structure). Where the field is poorly observable, the predicted confidences are low so those pixels contribute less to the optimization; if observability is violated broadly, calibration becomes unreliable.",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        13,
+        14,
+        17,
+        20
+      ],
+      "judge_rationale": "Covers the observability assumption, low confidences when unobservable, reduced pixel contribution, and unreliable/inaccurate calibration if broadly violated; consistent with slides 13-17.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "question_id": "Q01",
+      "condition": "source_paper",
+      "answer": "They rely on straight lines and vanishing points, so they are limited to man-made environments with visible lines and catastrophically fail when lines are absent (e.g., natural environments), making them not robust.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Covers all elements: reliance on lines/vanishing points, man-made environments, non-robustness, catastrophic failure in natural scenes.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "question_id": "Q02",
+      "condition": "source_paper",
+      "answer": "A DNN predicts a Perspective Field (up-vectors and latitudes) with pixel-wise confidences from the input image; a differentiable Levenberg\u2013Marquardt optimization then fits the camera parameters to these cues. The whole system is trained end-to-end by supervising the optimized parameters, so the network learns useful geometric and semantic cues while the actual parameter estimation is performed by explicit 3D geometry rules rather than being relearned\u2014yielding the accuracy of classical methods and the robustness of learned ones.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All required elements present: Perspective Field with confidences, LM optimization, 3D geometry constraints via explicit rules, end-to-end training.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "question_id": "Q03",
+      "condition": "source_paper",
+      "answer": "(1) A unit up-vector per pixel: the projection of the up direction at the 3D point, corresponding to the direction of vertical lines / upright objects. (2) A latitude per pixel: the angle between the ray through the pixel and the horizontal plane (0\u00b0 on the horizon).",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Both components correctly defined: up-vector as projection of up direction, latitude as angle between ray and horizontal plane.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "question_id": "Q04",
+      "condition": "source_paper",
+      "answer": "Because predicting the Perspective Field is easy near the horizon or vertical lines but difficult in texture-less areas, and only a subset of pixels is needed to constrain the parameters. Confidences weight the residuals in the LM objective, allowing the optimization to focus on informative, well-constrained pixels; they are learned implicitly end-to-end (their gradients are detached in the field loss), and they cancel supervision in uninformative regions so network capacity is not wasted.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Covers reliability/informativeness, weights in LM objective, focus on confident/well-constrained pixels.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "question_id": "Q05",
+      "condition": "source_paper",
+      "answer": "GeoCalib achieves lower gravity (roll/pitch) and FoV errors and higher AUC than all deep baselines across all four datasets, and outperforms classical methods (SVA, UVP) in all metrics except a few finest FoV thresholds, where UVP relies on a strong Manhattan-world assumption and completely fails on hard scenes. Thus it is the first deep method to consistently match classical accuracy without scene assumptions, e.g. 0.40\u00b0/0.93\u00b0/3.21\u00b0 errors on Stanford2D3D.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Includes outperforming most metrics, robustness vs SVA (fails on hard scenes), slight lag only on finest FoV thresholds, consistency across all four datasets.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "question_id": "Q06",
+      "condition": "source_paper",
+      "answer": "A GeoCalib variant trained only on pinhole images already outperforms all baselines on radial distortion estimation (FoV error 4.55\u00b0, k1 error 0.07, better pixel distortion recall than SVA, DeepCalib, ParamNet), since the optimization allows zero-shot generalization to distortion; training on distorted images (4.38\u00b0/0.06) improves further. This demonstrates the flexibility of the formulation: the distortion model at inference need not match the training model.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Pinhole-only training, outperforms all baselines, and zero-shot generalization via optimization all present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "question_id": "Q07",
+      "condition": "source_paper",
+      "answer": "Known parameters are imposed as hard constraints (fixed) or soft priors in the objective, which better constrains the optimization problem; with fewer degrees of freedom the residuals more strongly determine the remaining parameters. Table 3 shows this consistently improves accuracy, e.g. fixing FoV improves gravity by up to 13.1% AUC@1\u00b0 on TartanAir, and fixing gravity improves intrinsics across all thresholds.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Covers better constrained problem, fewer degrees of freedom, stronger determination of remaining parameters, improved accuracy with Table 3 evidence.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "question_id": "Q08",
+      "condition": "source_paper",
+      "answer": "Joint optimization couples constraints: images from the same camera share identical intrinsics, so the shared parameters are fit by all images simultaneously, which progressively improves the FoV estimate as more images are used and even improves each image's gravity estimate. Simply averaging independent estimates is less effective and cannot benefit gravity, since no cross-image geometric constraints are leveraged\u2014yet joint optimization requires no visual overlap between views.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Shared intrinsics, simultaneous fitting, less effective averaging, consistency via cross-image constraints all addressed.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "question_id": "Q09",
+      "condition": "source_paper",
+      "answer": "GeoCalib's gravity and its uncertainty are used as soft constraints: a regularization on the rotation toward the estimated gravity in LM pose refinement, and a constant MSAC score reward in RANSAC when the estimated pose's gravity is within 2\u03c3 of the estimated gravity uncertainty. This improves pose recall at all thresholds on DUC1/DUC2 and outperforms using UVP's gravity, since GeoCalib's priors are more accurate.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Pose recall improvement at all thresholds, use in RANSAC and LM refinement, and better accuracy than UVP prior all present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "question_id": "Q10",
+      "condition": "source_paper",
+      "answer": "Because FoV estimation relies on the latitude component, which provides a weaker constraint than the up-vector and is generally harder to predict; hence gravity (driven mainly by the up-vector) is more accurately estimated than FoV.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Latitude harder to predict, weaker constraint than up-vector, hence FoV less accurate than gravity.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1349_WHtPdnV",
+      "deck_id": "1349_WHtPdnV_AUTHOR",
+      "question_id": "Q11",
+      "condition": "source_paper",
+      "answer": "GeoCalib assumes the Perspective Field (up-vectors and latitudes) is observable in the image\u2014i.e., the scene contains sufficient informative cues (vertical structures, horizons, etc.) to constrain the parameters. If it is violated (occlusion, motion blur, texture-less views, lack of constraints), the estimates can be wrong, which is why the method outputs parameter uncertainties via \u03a3\u03b8 = H\u207b\u00b9 to flag such failure cases.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Assumes observability of Perspective Field; violation leads to wrong/poor-constrained estimates; mentions uncertainty output as consequence. All required elements essentially covered.",
+      "status": "ok"
+    }
+  ],
+  "provenance": {
+    "git_sha": "a4f2c81",
+    "timestamp": "2026-12-05T22:50:07.726757Z",
+    "model_roles": {
+      "reference_extraction": "deepseek-v4.1-flash",
+      "verification": "glm-5.3-flash",
+      "evidence_judge": "deepseek-v4.1-flash",
+      "slide_qa": "glm-5.3-flash",
+      "answer_judge": "glm-5.3-flash",
+      "visual": "deepseek-v4.1-flash"
+    },
+    "primary_model": "glm-5.3-flash",
+    "prompt_versions": {
+      "reference_extraction": "claims-0.1.0",
+      "verification": "verify-0.1.0"
+    },
+    "reference_content_hash": "27497237f6409a02fb049821d5e46fefdc78f711cb109c6f826b38d830f71ed9",
+    "reference_reviewer": {
+      "reviewer_id": "verification_agent/a4f2c81",
+      "review_date": "2026-12-05",
+      "decision": "approved",
+      "notes": "Agent-verified (verify-0.1.0); checks: verbatim, counts, profiles, dedup, entailment, QA, prereqs. Actions: ['none']"
+    },
+    "reference_review_status": "verified",
+    "deck_id": "1349_WHtPdnV_AUTHOR",
+    "profile_id": "RES10"
+  }
+}

@@ -1,0 +1,2109 @@
+{
+  "paper_id": "1227",
+  "deck_id": "1227_DECKBENCH",
+  "profile_id": "GRAD30",
+  "scorecard": {
+    "iwcc": 0.6020408163265306,
+    "essential_recall": 0.36363636363636365,
+    "unweighted_required_coverage": 0.6052631578947368,
+    "eg": 0.5294117647058824,
+    "sf": 0.972972972972973,
+    "critical_error_count": 1,
+    "critical_error_categories": [
+      "scope_expansion"
+    ],
+    "depth_fit": 1.0,
+    "pk": 1.0,
+    "cr": 1.0,
+    "la": 1.0,
+    "audience_adaptation": 1.0,
+    "budget_compliance": 1.0,
+    "weighted_claim_efficiency": 2.4583333333333335,
+    "redundancy_ratio": 0.0038240917782026767,
+    "information_density": 0.41319444444444453,
+    "words_per_slide": 49.583333333333336,
+    "density_score": 0.41319444444444453,
+    "target_wps": 120.0,
+    "word_count": 595.0,
+    "actual_slides": 12,
+    "max_slides": 25,
+    "required_claim_count": 19,
+    "evidence_claim_count": 6,
+    "assertion_count": 37,
+    "claim_unknown_count": 0,
+    "evidence_unknown_count": 0,
+    "assertion_unknown_count": 0,
+    "prerequisite_ordering": NaN,
+    "narrative_flow": 0.2,
+    "narrative_flow_items": [
+      {
+        "item": "agenda_roadmap",
+        "passed": false,
+        "rationale": "No agenda/outline/roadmap slide appears near the start. Slide 2 jumps directly into the NeRF challenge; the three capabilities on Slide 3 function as a vision statement, not an explicit preview of the talk's structure."
+      },
+      {
+        "item": "logical_arc_problem_method_results_limitations",
+        "passed": false,
+        "rationale": "Problem (Slide 2), method (Slides 3-6), and results (Slides 7-11) form a mostly sensible progression. However, there is no limitations discussion or future work anywhere; the deck ends with a pure wins summary, and the results slides (7-11) feel like a list of demos rather than a coherently sequenced narrative (e.g., editing in Slide 11 lacks results metrics)."
+      },
+      {
+        "item": "transitions",
+        "passed": false,
+        "rationale": "Slides are standalone bullet blocks with no bridging sentences or visual continuity. Section shifts (e.g., from architecture in Slide 6 to benchmarks in Slide 7, or from reconstruction to scene understanding in Slide 8) occur without connecting cues."
+      },
+      {
+        "item": "consistent_framing",
+        "passed": true,
+        "rationale": "Terminology (omni-recon, image-based rendering, blending weights, geometry/appearance branches, 'three essential capabilities') is used consistently; Slide 12 ties back to the Slide 3 capability framing, and the narrative voice is uniform."
+      },
+      {
+        "item": "signposting",
+        "passed": false,
+        "rationale": "Titles label the topic of each slide but there are no section headers, numbered sections, or progress indicators to orient the viewer across the three capabilities or the method/results phases."
+      }
+    ],
+    "visual_quality": 0.8,
+    "visual_quality_items": [
+      {
+        "item": "font_size_legible",
+        "passed": true,
+        "rationale": "Bulleted body text with distinct slide titles; no indication of tiny text. Content volumes are moderate."
+      },
+      {
+        "item": "contrast",
+        "passed": true,
+        "rationale": "No text/background contrast problems reported or implied; text-only slides with standard dark-on-light styling are adequate."
+      },
+      {
+        "item": "no_overflow_clipping",
+        "passed": true,
+        "rationale": "Slide 1's title is long but no other slide shows signs of truncation or overflow; each slide's content appears bounded."
+      },
+      {
+        "item": "alignment",
+        "passed": true,
+        "rationale": "Slides follow a consistent title + bullet-list structure, suggesting a clean grid alignment."
+      },
+      {
+        "item": "consistent_template",
+        "passed": true,
+        "rationale": "All slides use a uniform pattern: title, bullets, similar heading styles, no inconsistent footers or styles across slides 1-12."
+      },
+      {
+        "item": "figure_legibility",
+        "passed": false,
+        "rationale": "Slide 7 explicitly contains a 'Visualization:' placeholder with no actual figure; no supporting visuals exist despite the deck describing visual results (mesh quality, edited scenes), leaving key content unillustrated."
+      },
+      {
+        "item": "label_completeness",
+        "passed": false,
+        "rationale": "Raw LaTeX markup leaks into slide text on slides 5, 7, 8, 9 (e.g., '$N$', '$\\hat{\\mathbf{c}}$', '2458$\\times$') rather than rendered symbols; plus slide 7 references a 'Visualization:' with no image/caption provided."
+      },
+      {
+        "item": "density_sane",
+        "passed": true,
+        "rationale": "Each slide carries 3-6 bullets of reasonable length; no slide is overcrowded despite technical density."
+      },
+      {
+        "item": "color_consistency",
+        "passed": true,
+        "rationale": "No clashing or random color usage reported; the text-only deck implies a coherent, minimal palette."
+      },
+      {
+        "item": "whitespace_balance",
+        "passed": true,
+        "rationale": "Slides have moderate bullet counts with implicit breathing room; margins appear adequate, nothing cramped."
+      }
+    ],
+    "visual_overflow": {
+      "per_slide_words": [
+        32,
+        43,
+        45,
+        43,
+        58,
+        54,
+        44,
+        51,
+        58,
+        58,
+        39,
+        46
+      ],
+      "overflow_flags": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "overflow_count": 0,
+      "overflow_ratio": 0.0,
+      "density_sane": true,
+      "word_threshold": 250
+    },
+    "ca": 0.6,
+    "ca_deck": 0.6,
+    "ca_paper": 0.9,
+    "ca_question_only": 0.0,
+    "ca_delta": 0.6,
+    "qa_records": [
+      {
+        "paper_id": "1227",
+        "deck_id": "1227_DECKBENCH",
+        "question_id": "Q01",
+        "condition": "question_only",
+        "answer": "I don't know the specific paper Omni-Recon without the deck context. Generally, such pipelines aim to overcome NeRF's slow per-scene optimization and limited generalization, achieving one-shot feed-forward reconstruction spanning geometry, appearance, and 3D understanding.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer states it does not know and gives only generic speculation; no required elements present; no citations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1227",
+        "deck_id": "1227_DECKBENCH",
+        "question_id": "Q02",
+        "condition": "question_only",
+        "answer": "I don't know \u2014 the deck is needed for the specific branch design.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No content addressing the two branches; required elements missing.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1227",
+        "deck_id": "1227_DECKBENCH",
+        "question_id": "Q03",
+        "condition": "question_only",
+        "answer": "I don't know the specific losses or training settings without the deck.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No losses or training settings provided.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1227",
+        "deck_id": "1227_DECKBENCH",
+        "question_id": "Q04",
+        "condition": "question_only",
+        "answer": "I don't know the specific Chamfer distances.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No Chamfer distances or comparison provided.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1227",
+        "deck_id": "1227_DECKBENCH",
+        "question_id": "Q05",
+        "condition": "question_only",
+        "answer": "I don't know the specific PSNR values.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No PSNR values provided.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1227",
+        "deck_id": "1227_DECKBENCH",
+        "question_id": "Q06",
+        "condition": "question_only",
+        "answer": "I don't know the specific strategy details or evidence without the deck.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No strategy description or quantitative evidence provided.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1227",
+        "deck_id": "1227_DECKBENCH",
+        "question_id": "Q07",
+        "condition": "question_only",
+        "answer": "I don't know the specific speed or quality metrics.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No rendering mechanism or speed/quality metrics provided.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1227",
+        "deck_id": "1227_DECKBENCH",
+        "question_id": "Q08",
+        "condition": "question_only",
+        "answer": "I don't know \u2014 likely some parameter-efficient adaptation, but the specific method and results require the deck.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No PET method or ScanNet results provided.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1227",
+        "deck_id": "1227_DECKBENCH",
+        "question_id": "Q09",
+        "condition": "question_only",
+        "answer": "I don't know the specifics of the editing pipeline described in this paper.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No explanation of the editing pipeline provided.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1227",
+        "deck_id": "1227_DECKBENCH",
+        "question_id": "Q10",
+        "condition": "question_only",
+        "answer": "I don't know the specific synthetic-scene evidence.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No evidence regarding synthetic scene generalization provided.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1227",
+        "deck_id": "1227_DECKBENCH",
+        "question_id": "Q01",
+        "condition": "deck",
+        "answer": "Existing NeRF pipelines require per-task training for diverse 3D applications: per-scene optimization prevents generalization, generalizable NeRFs lack real-time rendering, and zero-shot scene understanding is unexplored. Omni-Recon achieves three capabilities: generalizable 3D reconstruction (instant surface reconstruction), zero-shot multitask scene understanding (semantics, edges), and adaptability to downstream tasks (real-time rendering, editing).",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          2,
+          3
+        ],
+        "judge_rationale": "Covers all required elements: limitations (per-task training, no generalization, no real-time rendering, zero-shot understanding unexplored), method (image-based rendering / decoupled geometry and appearance), and capabilities (generalizable reconstruction, zero-shot understanding, real-time rendering, editing). Slides 2-3 fully support.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1227",
+        "deck_id": "1227_DECKBENCH",
+        "question_id": "Q02",
+        "condition": "deck",
+        "answer": "Omni-Recon's backbone has two decoupled branches: a complex transformer branch that estimates geometry via SDF prediction with progressive fusion of geometry/appearance features, and a lightweight branch predicting appearance blending weights for color composition. The decoupling lets geometry be baked into a mesh for real-time rendering while the lightweight, reusable blending weights enable accurate appearance/geometry across diverse tasks.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          4,
+          5,
+          9
+        ],
+        "judge_rationale": "Correctly describes the two branches (transformer SDF branch, lightweight blending-weights branch), mesh baking for real-time rendering, and reuse of blending weights. However, it omits that the geometry branch has two transformer blocks each with geometry/appearance/occlusion transformers, and doesn't clearly state the appearance branch's three-MLP structure, so required element 1 is only partially present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1227",
+        "deck_id": "1227_DECKBENCH",
+        "question_id": "Q03",
+        "condition": "deck",
+        "answer": "Not in deck (the deck does not specify loss functions or training settings for DTU; it only gives architecture and benchmark results).",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "The model correctly states that the deck does not specify losses or DTU training settings, which is accurate \u2014 slides contain no such details. However, none of the required elements (Lrgb, Ldepth beta=1, N=4, 640x512, 1024 rays, batch size 2) can be verified, and no slide supports the answer. Capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1227",
+        "deck_id": "1227_DECKBENCH",
+        "question_id": "Q04",
+        "condition": "deck",
+        "answer": "Not in deck (the deck reports a SOTA Chamfer distance of 1.13 mean, best in 10/15 scenes on DTU, but does not give ReTR's Chamfer number or a direct Chamfer comparison to ReTR).",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          7
+        ],
+        "judge_rationale": "Provides 1.13 mean Chamfer and best in 10/15 scenes (supported by slide 7), but omits ReTR's Chamfer distance (1.17) and the direct comparison, so not all required elements are present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1227",
+        "deck_id": "1227_DECKBENCH",
+        "question_id": "Q05",
+        "condition": "deck",
+        "answer": "Not in deck (no mean PSNR value is given; the deck only states 0.73 PSNR improvement over ReTR and 1.74 over VolRecon on DTU).",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          7
+        ],
+        "judge_rationale": "States +0.73 over ReTR and +1.74 over VolRecon (supported by slide 7) but omits the absolute mean PSNR (26.32), which the deck also lacks. Only partial credit.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1227",
+        "deck_id": "1227_DECKBENCH",
+        "question_id": "Q06",
+        "condition": "deck",
+        "answer": "Predict-then-blend repurposes the predicted blending weights to blend 2D monocular predictions of scene properties (p_hat = sum_i omega_i p_i). Evidence: on Replica/ScanNet it achieves 19.79% higher mIoU than render-then-predict, and 32.11 mIoU (vs. 15.64 baseline) on ScanNet semantic segmentation, because it avoids noisy inputs from rendering errors.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          8
+        ],
+        "judge_rationale": "Mechanism (blending 2D predictions with formula p_hat = sum omega_i p_i) and ScanNet evidence (19.79% higher mIoU; 32.11 vs 15.64, consistent with 61.11 vs 41.32 differences) are correct and supported by slide 8. But it omits the explanation in terms of 61.11 vs 41.32 mIoU and lacks explicit mention of edge/keypoint task superiority, so the third required element is missing.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1227",
+        "deck_id": "1227_DECKBENCH",
+        "question_id": "Q07",
+        "condition": "deck",
+        "answer": "Real-time rendering is achieved by baking the geometry branch into a mesh via TSDF fusion, using the appearance branch as a shader, and jointly finetuning mesh + shader with Nvdiffrast. Result: 71.3 FPS (2458x speedup over baselines); 10-second finetuning matches ReTR quality and 3-minute finetuning achieves +3.36 PSNR over ReTR.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          9
+        ],
+        "judge_rationale": "Mechanism (TSDF fusion baking, appearance branch as shader, Nvdiffrast) and 71.3 FPS with 10-second finetuning matching ReTR are correct and supported by slide 9. However, the no-finetuning PSNR (22.96), 40.82 FPS, 1-minute (+2.75 dB) and 5-minute (29.02) results are missing; the 3-minute +3.36 claim differs from the key's finetuning schedule figures.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1227",
+        "deck_id": "1227_DECKBENCH",
+        "question_id": "Q08",
+        "condition": "deck",
+        "answer": "Parameter-efficient tuning (PET): low-rank adapters are added to transformer layers while the backbone stays frozen, tuning only adapters. On ScanNet this yields +5.20% mIoU over SRay (SOTA generalizable semantic segmentation) and +7.34% accuracy improvement.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          10
+        ],
+        "judge_rationale": "Correctly describes PET (LoRA adapters in transformer layers, frozen backbone) and the ScanNet improvements over SRay (+5.20% mIoU, consistent with 62.35 vs 57.15, supported by slide 10). But it lacks the absolute mIoU numbers (62.35, 57.15, 61.11) required by the answer key.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1227",
+        "deck_id": "1227_DECKBENCH",
+        "question_id": "Q09",
+        "condition": "deck",
+        "answer": "2D diffusion edits of source views are inconsistent, so iterative editing is needed. The pipeline: edit source views with InstructPix2Pix, reconstruct the edited views to ensure 3D consistency, and repeat until fidelity, consistency, and instruction adherence improve\u2014resolving inconsistent edits from 2D diffusion models.",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          11
+        ],
+        "judge_rationale": "Covers all required elements: inconsistency of naive 2D edits, iterative editing with InstructPix2Pix plus reconstruction loop, and the goal of improving 3D consistency, fidelity, and instruction adherence. Slide 11 fully supports.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1227",
+        "deck_id": "1227_DECKBENCH",
+        "question_id": "Q10",
+        "condition": "deck",
+        "answer": "Not in deck (the deck claims generalizable reconstruction and superior mesh quality on DTU with smooth surfaces and fewer holes, but does not provide evidence specifically about synthetic scenes).",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          7
+        ],
+        "judge_rationale": "The model correctly notes the deck does not provide synthetic-scene evidence (slide 7 only covers DTU), which is accurate, but none of the required elements (Fig. 2 rows on NeRF-Synthetic/NSVF-Synthetic vs ReTR/VolRecon, specific quality observations, attribution to feature decoupling) are present. Capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1227",
+        "deck_id": "1227_DECKBENCH",
+        "question_id": "Q01",
+        "condition": "source_paper",
+        "answer": "Existing NeRF pipelines require distinct models/training per task: per-scene optimized NeRFs lack cross-scene generalization; generalizable NeRFs are too computationally heavy for real-time rendering; generalizable surface reconstruction methods still need costly volumetric rendering independent of extracted meshes; zero-shot scene understanding and scene editing remain unexplored. Omni-Recon achieves: (1) generalizable 3D reconstruction (instant surface reconstruction and novel view synthesis), (2) zero-shot multitask scene understanding by lifting 2D priors to 3D via reusable blending weights, and (3) adaptability to downstream tasks including real-time rendering, parameter-efficient tuning, and text-guided 3D editing.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No deck provided; non-deck condition. All three required elements present: simultaneous lack of generalization/real-time/understanding/editing in existing pipelines, IBR backbone with decoupled geometry and appearance branches, and achieved capabilities including reconstruction, zero-shot understanding, real-time rendering and editing.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1227",
+        "deck_id": "1227_DECKBENCH",
+        "question_id": "Q02",
+        "condition": "source_paper",
+        "answer": "Omni-Recon's image-based rendering backbone has two decoupled branches: (1) a complex transformer-based geometry branch that progressively fuses geometry and appearance features (via geometry, appearance, and occlusion transformers across sampled points and source views) to accurately predict an SDF for high-quality 3D reconstruction; and (2) a lightweight appearance branch (three MLP layers) that predicts blending weights of projected source-view colors for radiance. The decoupling means the complex geometry branch can be baked into meshes, while the lightweight appearance branch serves as a shader\u2014enabling real-time mesh-based rasterization rendering without sacrificing reconstruction accuracy.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Covers geometry branch transformer blocks with geometry/appearance/occlusion transformers producing SDF, lightweight 3-MLP appearance branch predicting blending weights, and mesh baking + shader for real-time rendering with accurate geometry. All elements correct.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1227",
+        "deck_id": "1227_DECKBENCH",
+        "question_id": "Q03",
+        "condition": "source_paper",
+        "answer": "Training uses two losses: a photometric (RGB) loss L_rgb between rendered and ground-truth images and a depth loss L_depth between rendered and ground-truth depth, combined as L = L_color + \u03b2 L_depth with \u03b2=1. On DTU, training uses N=4 source views at 640\u00d7512 resolution, 1024 rays per batch, batch size 2, with 15 test scenes and the remaining scenes for training; meshes are extracted via TSDF fusion from predicted source view depths, following ReTR and VolRecon settings.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Both losses with beta=1, N=4 source views, 640x512 resolution, 1024 rays, batch size 2 all present and correct with extra consistent details.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1227",
+        "deck_id": "1227_DECKBENCH",
+        "question_id": "Q04",
+        "condition": "source_paper",
+        "answer": "Omni-Recon achieves a mean Chamfer distance of 1.13 on DTU sparse-view reconstruction (3 source views), the lowest among all baselines, compared to ReTR's 1.17 (the strongest baseline). It achieves best reconstruction performance in 10 out of 15 scenes, indicating general effectiveness across diverse scenes.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All required numbers present: Omni-Recon 1.13, ReTR 1.17, best in 10/15 scenes, correctly framed.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1227",
+        "deck_id": "1227_DECKBENCH",
+        "question_id": "Q05",
+        "condition": "source_paper",
+        "answer": "Omni-Recon achieves 26.32 mean PSNR for novel view rendering on DTU, a +0.73 PSNR improvement over ReTR (25.59) and +1.74 over VolRecon (24.58). The paper notes this PSNR can be further boosted with super-fast Nvdiffrast-based finetuning.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "26.32 PSNR, +0.73 over ReTR (25.59), +1.74 over VolRecon (24.58) all correct; extra note is consistent.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1227",
+        "deck_id": "1227_DECKBENCH",
+        "question_id": "Q06",
+        "condition": "source_paper",
+        "answer": "Predict-then-blend: pretrained 2D monocular models first generate predictions (e.g., semantic logits) on each source view; each sampled 3D point's property is then obtained by blending the projected source-view predictions using the same RGB blending weights (p\u0302 = \u03a3 \u03c9\u1d62p\u1d62), followed by volumetric rendering to get pixel-wise predictions. The hypothesis is that regions with similar appearance share similar properties, so appearance blending weights can weight other properties. Evidence: on ScanNet zero-shot evaluation, predict-then-blend outperforms render-then-predict by 19.79% mIoU (61.11 vs 41.32), with better edge detection (0.0434 vs 0.0471 \u21131) and keypoint errors, and consistently better visual quality. Benefits: avoids feeding noisy rendering errors into 2D models, and multiview aggregation helps on objects with limited monocular observations.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Strategy correctly described (2D models on source views, blending with RGB weights), evidence given: 61.11 vs 41.32 mIoU on ScanNet, plus edge and keypoint improvements.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1227",
+        "deck_id": "1227_DECKBENCH",
+        "question_id": "Q07",
+        "condition": "source_paper",
+        "answer": "Real-time rendering is achieved via a Nvdiffrast-based pipeline: camera pose is transformed to clip space, rays are rasterized against the extracted mesh (from TSDF fusion), and intersection points are fed to the lightweight shader (appearance branch) that predicts color by blending projected source-view colors. After finetuning: without finetuning 71.3 FPS but degraded quality; with just 10s finetuning it matches ReTR's quality (25.68 vs 25.59); with 3-min finetuning it reaches 28.95 mean PSNR (surpassing ReTR by +3.36) at ~29 FPS\u2014a >2458\u00d7 speed-up over baselines, easily real-time.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Mesh baking via TSDF fusion, Nvdiffrast shader, 71.3 FPS and 10s finetuning matching ReTR (25.68 vs 25.59) are present; but the no-finetune PSNR (22.96) and 40.82 FPS are missing, and the answer reports 3-min (28.95, +3.36) instead of the required 1-min (+2.75/28.34) and 5-min (29.02) results\u2014several required elements missing/incorrect.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1227",
+        "deck_id": "1227_DECKBENCH",
+        "question_id": "Q08",
+        "condition": "source_paper",
+        "answer": "PET uses low-rank adapters (LoRA) incorporated into the linear layers of the transformer modules; only adapters are tuned while the pretrained backbone remains frozen. LoRA adapters are finetuned per task on training scenes and evaluated on non-overlapping test scenes (generalizable setting). On ScanNet semantic segmentation, PET-tuned Omni-Recon outperforms the SOTA SRay with a +5.20% mIoU (62.35 vs 57.15) and +7.34% accuracy (81.84 vs 78.24 total acc), also improving edge/keypoint tasks and challenging cases.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "LoRA in transformer linear layers with frozen backbone and 62.35 vs SRay 57.15 are correct, but the required zero-shot Omni-Recon baseline (61.11 mIoU) is missing.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1227",
+        "deck_id": "1227_DECKBENCH",
+        "question_id": "Q09",
+        "condition": "source_paper",
+        "answer": "Naively editing all source views with 2D diffusion models yields inconsistent source views (the same instruction gives different visualizations), degrading reconstruction quality. The iterative pipeline alternates: (1) edit each source view with InstructPix2Pix guided by text and the original image to maintain fidelity; (2) reconstruct each source view conditioned on nearby source views to improve 3D consistency (at the cost of fidelity/instruction adherence). Iterating between editing and reconstruction progressively enhances image fidelity, 3D consistency, and instruction adherence; final source views are used to reconstruct the whole scene.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All elements present: naive editing causes view inconsistency, iteration between InstructPix2Pix editing and reconstruction from nearby views, and balance of 3D consistency, fidelity, and instruction adherence.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1227",
+        "deck_id": "1227_DECKBENCH",
+        "question_id": "Q10",
+        "condition": "source_paper",
+        "answer": "On NeRF-Synthetic and NSVF-Synthetic in a full-view setting (source-view depths fused into meshes via TSDF fusion), which have larger domain shifts from the DTU training scenes, Omni-Recon delivers notably higher-quality meshes with better-maintained structures, fewer holes, and smoother surfaces compared to the strongest baselines ReTR and VolRecon (visualized in Fig. 2, Rows 2-4). This generalization is attributed to proper decoupling and fusion of geometry and appearance features in the backbone.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Cites Fig. 2 Rows 2-4 comparisons on synthetic datasets, better-maintained structures/fewer holes/smoother surfaces vs ReTR and VolRecon, and attributes generalization to decoupling and fusion of geometry and appearance features.",
+        "status": "ok"
+      }
+    ]
+  },
+  "claim_judgments": [
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "profile_id": "GRAD30",
+      "claim_id": "C01",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "E01"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 2 states per-task training for diverse applications and key limitations, matching the claim's core proposition and framing.",
+      "missing_elements": [
+        "Explicit 'trial-and-error experiments' wording (minor, within compression tolerance)"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "profile_id": "GRAD30",
+      "claim_id": "C02",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "E02"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 2 covers per-scene optimization, lack of real-time rendering, and unexplored zero-shot understanding, but omits the costly volumetric rendering limitation of generalizable surface reconstruction and unexplored editing.",
+      "missing_elements": [
+        "Generalizable surface reconstruction's expensive volumetric rendering limitation",
+        "Scene editing unexplored"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "profile_id": "GRAD30",
+      "claim_id": "C03",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "E03"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 3 presents all three capabilities: generalizable 3D reconstruction, zero-shot multitask understanding, adaptability (real-time rendering, editing).",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "profile_id": "GRAD30",
+      "claim_id": "C04",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "E04"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 3 states the core insight: image-based rendering lifts 2D features to 3D via accurate geometry/appearance estimation, matching the claim.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "profile_id": "GRAD30",
+      "claim_id": "C05",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "E05"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 4 describes two decoupled branches: complex transformer geometry branch with progressive fusion for SDF, and lightweight appearance blending branch.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "profile_id": "GRAD30",
+      "claim_id": "C06",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "E06"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 6 explicitly states B=2 blocks with geometry, appearance, and occlusion transformers and per-point SDF output.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "profile_id": "GRAD30",
+      "claim_id": "C07",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        5,
+        6
+      ],
+      "source_evidence_ids": [
+        "E07"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slides 5-6 show SDF prediction, weighted blending of source colors, and volumetric rendering, but do not state NeuS-style density as a function of SDF or the NeuS formulation.",
+      "missing_elements": [
+        "Density modeled from SDF following NeuS",
+        "NeuS volumetric rendering formulation",
+        "Module names Msdf/Mcolor"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "profile_id": "GRAD30",
+      "claim_id": "C08",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E08"
+      ],
+      "observed_depth": 0,
+      "rationale": "No slide shows the training objective (L = Lcolor + beta*Ldepth, beta=1) or training hyperparameters (4 views, 640x512, 1024 rays, batch size 2).",
+      "missing_elements": [
+        "Loss combination and beta=1",
+        "All training hyperparameters"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "profile_id": "GRAD30",
+      "claim_id": "C09",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "E09"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 7 reports Chamfer 1.13, best in 10/15 scenes, DTU 15 test scenes, and SOTA, but omits baseline Chamfer values (ReTR 1.17, VolRecon 1.38) and the 3-view sparse-view setting.",
+      "missing_elements": [
+        "Chamfer baselines ReTR 1.17 and VolRecon 1.38",
+        "3-view sparse-view condition"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "profile_id": "GRAD30",
+      "claim_id": "C10",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "E10"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 7 reports +0.73 PSNR over ReTR and +1.74 over VolRecon, implying SOTA, but omits the absolute mean PSNR (26.32) and baseline PSNR values (25.59, 24.58).",
+      "missing_elements": [
+        "Mean PSNR 26.32",
+        "ReTR 25.59 and VolRecon 24.58"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "profile_id": "GRAD30",
+      "claim_id": "C11",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "E11"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 8 shows predict-then-blend with 2D monocular predictions blended via the RGB blending weights, but omits that final pixel-wise predictions are derived via volumetric rendering.",
+      "missing_elements": [
+        "Final predictions obtained via volumetric rendering along rays"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "profile_id": "GRAD30",
+      "claim_id": "C12",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        4,
+        8
+      ],
+      "source_evidence_ids": [
+        "E12"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slides state blending weights can be repurposed/reused for scene properties, but do not convey the hypothesized rationale (similar appearance implies similar semantics/edges).",
+      "missing_elements": [
+        "Hypothesized appearance-property similarity rationale"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "profile_id": "GRAD30",
+      "claim_id": "C13",
+      "verdict": "misrepresented",
+      "coverage_score": 0.0,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "E13"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 8 misattributes the numbers: it states 32.11 vs 15.64 on ScanNet, but per the claim 32.11/15.64 is Replica and 61.11/41.32 is ScanNet (whose 19.79 difference the slide also cites). This dataset mix-up is a factual misrepresentation.",
+      "missing_elements": [
+        "Correct Replica numbers (32.11 vs 15.64)",
+        "ScanNet numbers 61.11 vs 41.32",
+        "Edge/keypoint detection lower errors"
+      ],
+      "critical_error": true,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "profile_id": "GRAD30",
+      "claim_id": "C14",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "E14"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 9 matches: TSDF-fusion mesh baking, appearance branch as shader, joint finetuning of mesh + shader with Nvdiffrast (differentiable rendering).",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "profile_id": "GRAD30",
+      "claim_id": "C15",
+      "verdict": "misrepresented",
+      "coverage_score": 0.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "E15"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 9 reports 71.3 FPS and 2458x speedup and 10-second finetuning matching ReTR, but states '3-minute finetuning achieves +3.36 PSNR' whereas the claim specifies +3.36 at 2 minutes (and +2.75 at 1 minute); the finetuning duration mismatch changes the stated fact, and PSNR values (22.96, 25.68) are absent.",
+      "missing_elements": [
+        "+2.75 PSNR at 1 minute",
+        "PSNR values 22.96 / 25.68",
+        "without-finetuning condition"
+      ],
+      "critical_error": true,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "profile_id": "GRAD30",
+      "claim_id": "C16",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "E16"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 10 reports +5.20% mIoU over SRay, +7.34% accuracy, and frozen backbone with low-rank adapters, but omits absolute values (62.35 vs 57.15, 69.89 vs 62.55), the zero-shot 61.11/69.17 result, and the non-overlapping test scenes qualification.",
+      "missing_elements": [
+        "Absolute mIoU/Acc values for Omni-Recon and SRay",
+        "Zero-shot 61.11 mIoU / 69.17 Acc",
+        "Non-overlapping test scene qualification"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "profile_id": "GRAD30",
+      "claim_id": "C17",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        11
+      ],
+      "source_evidence_ids": [
+        "E17"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 11 describes the iterative InstructPix2Pix editing plus reconstruction pipeline and progressive improvement of fidelity, 3D consistency, and instruction adherence; simplifications are faithful.",
+      "missing_elements": [
+        "Detail that editing is guided by the original image and reconstruction conditions on nearby views (minor)"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "profile_id": "GRAD30",
+      "claim_id": "C18",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        12
+      ],
+      "source_evidence_ids": [
+        "E18"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 12's impact statement ('Unlocks broad applicability of image-based rendering') matches the claim's core proposition at the appropriate depth.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "profile_id": "GRAD30",
+      "claim_id": "C19",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E19"
+      ],
+      "observed_depth": 0,
+      "rationale": "No visible slide presents full-view reconstruction on NeRF-Synthetic or NSVF-Synthetic, nor comparisons to ReTR/VolRecon on synthetic scenes.",
+      "missing_elements": [
+        "NeRF-Synthetic/NSVF-Synthetic results",
+        "Mesh quality comparison and attribution to geometry/appearance decoupling"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    }
+  ],
+  "evidence_judgments": [
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "claim_id": "C09",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "rationale": "Slide 7 explicitly reports SOTA Chamfer distance (1.13 mean, best in 10/15 scenes) on DTU with 15 test scenes, directly matching the claim's quantitative facts and supporting the SOTA reconstruction proposition with concrete results, not just a citation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "claim_id": "C10",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "rationale": "Slide 7 reports the exact improvements (+0.73 PSNR over ReTR, +1.74 over VolRecon) on DTU generalizable novel view rendering; relative improvements imply the claimed mean values and support the SOTA PSNR proposition.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "claim_id": "C13",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 0.0,
+      "interpretation": 1.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        8
+      ],
+      "rationale": "Slide 8 reports quantified predict-then-blend vs render-then-predict results on Replica/ScanNet (32.11 vs 15.64 mIoU, 19.79% higher), supporting the proposition. However, the slide attributes '32.11 mIoU (vs. 15.64)' to ScanNet, whereas the claim's facts identify that pairing as Replica; this dataset misattribution is an accuracy error. Also keypoint/edge error comparisons are not numerically evidenced.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "claim_id": "C15",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 0.0,
+      "interpretation": 1.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        9
+      ],
+      "rationale": "Slide 9 reports 71.3 FPS, 2458x speedup, and finetuning results (+3.36 PSNR over ReTR), relevant real evidence. But accuracy fails: the slide says '3-minute finetuning achieves +3.36' while the claim attributes +3.36 to 2-minute finetuning, and the deck omits the no-finetuning PSNR (22.96) and the 10-second PSNR value (25.68), so parts of the claim are unsupported.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "claim_id": "C16",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "rationale": "Slide 10 reports the exact numbers (+5.20% mIoU and +7.34% accuracy over SRay on ScanNet) and describes the LoRA PET setup (frozen backbone, low-rank adapters), directly supporting the claim's quantitative comparison and the PET proposition.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "claim_id": "C19",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [],
+      "rationale": "The deck only discusses DTU reconstruction (slide 7) and DTU-based rendering (slide 9). There is no content on full-view reconstruction of NeRF-Synthetic or NSVF-Synthetic, nor qualitative mesh-quality comparisons (structures, holes, smoothness) against ReTR/VolRecon on those synthetic datasets. No supporting evidence communicated.",
+      "status": "ok"
+    }
+  ],
+  "assertion_verifications": [
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "assertion_id": "A001",
+      "assertion": "Current NeRF pipelines require per-task training for diverse 3D applications",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "Intro: 'necessitate diverse NeRF models ... tedious NeRF training for each target task'"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper states different 3D applications demand distinct NeRF models, leading to per-task training.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "assertion_id": "A002",
+      "assertion": "Per-scene optimization prevents generalization",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "Intro: 'per-scene optimized NeRFs rely on costly per-scene training, thus precluding generalization capabilities'"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Direct match.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "assertion_id": "A003",
+      "assertion": "Generalizable NeRFs lack real-time rendering capability",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "Intro: 'huge computational complexity limits their suitability ... where real-time rendering is crucial'"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Generalizable NeRFs' complexity limits real-time rendering.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "assertion_id": "A004",
+      "assertion": "Zero-shot scene understanding is unexplored",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "Intro/Related Work: 'their potential for zero-shot scene understanding and scene editing remains unexplored'"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Direct match.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "assertion_id": "A005",
+      "assertion": "Foundation model principles can enable general-purpose NeRFs",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "Abstract: 'Drawing inspiration from the generalization capability and adaptability of emerging foundation models, our work aims to develop one general-purpose NeRF'"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Direct match.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "assertion_id": "A006",
+      "assertion": "General-purpose NeRFs need generalizable 3D reconstruction, zero-shot multitask scene understanding, and adaptability to downstream tasks",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "Intro: 'three essential capabilities, including (1) generalizable 3D reconstruction ... (2) zero-shot multitask scene understanding ... (3) adaptability to diverse downstream tasks'"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Direct match.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "assertion_id": "A007",
+      "assertion": "Image-based rendering lifts 2D features to 3D via accurate geometry/appearance estimation",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "Key insight: 'an image-based rendering pipeline, when equipped with accurate geometry and appearance estimation, can lift 2D image features into their 3D counterparts'"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Direct match.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "assertion_id": "A008",
+      "assertion": "Omni-Recon has two decoupled branches: a complex transformer branch for geometry estimation (SDF prediction) with progressive fusion of geometry/appearance features, and a lightweight branch for appearance blending weights prediction",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "Abstract/Sec 3.1: 'two decoupled branches: one complex transformer-based branch ... for accurate geometry estimation [SDF], and one lightweight branch for predicting blending weights'"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Matches architecture description.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "assertion_id": "A009",
+      "assertion": "Omni-Recon enables real-time rendering after mesh baking",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "Abstract: 'enable real-time rendering after baking the complex geometry branch into meshes'"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Direct match.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "assertion_id": "A010",
+      "assertion": "Blending weights are reusable across diverse tasks",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "Abstract: 'blending weights reusable across diverse tasks for zero-shot multitask scene understanding'"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Direct match.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "assertion_id": "A011",
+      "assertion": "A CNN encoder extracts features from N source views and a 3D feature volume V of size M\u00d7M\u00d7M\u00d7C aggregates geometry",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "Sec 3.2: 'CNN encoder ... {Fi}N; construct a 3D feature volume V \u2208 R^{M\u00d7M\u00d7M\u00d7C} ... to aggregate geometry information'"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Exactly matches dimensions and role.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "assertion_id": "A012",
+      "assertion": "Sampled 3D points are projected to source views and blending weights are predicted for color composition",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "Sec 3.2: 'for each sampled 3D point ... we project it on the source views ... predicting blending weights ... to compose the per-point color'"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Direct match.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "assertion_id": "A013",
+      "assertion": "Color is composed as a weighted sum of source view colors",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "Eq. 1: '\u02c6c = \u03a3 \u03c9i ci across N source views'"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Color is weighted sum of source-view colors.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "assertion_id": "A014",
+      "assertion": "Progressive feature fusion occurs across B=2 blocks",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "Sec 3.3: 'sequentially processed through B blocks (B=2 in our design)'"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "B=2 matches.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "assertion_id": "A015",
+      "assertion": "A geometry transformer with cross-attention across sampled points models occlusion effects along rays",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "Sec 3.3: 'geometry transformer ... cross-attention scheme ... across the sampled points along the same ray to model their occlusion effects'"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Direct match.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "assertion_id": "A016",
+      "assertion": "An appearance transformer uses subtraction attention for geometric reasoning and integrates appearance features with occlusion awareness",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "Sec 3.3: 'appearance transformer integrates the appearance features ... considering potential occlusions ... using subtraction attention ... more effective for geometric relationship reasoning'"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Direct match.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "assertion_id": "A017",
+      "assertion": "An occlusion transformer uses self-attention for explicit occlusion modeling",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "Sec 3.3: 'occlusion transformer that performs self-attention across sampled points ... to model their occlusion effects explicitly'"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Direct match.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "assertion_id": "A018",
+      "assertion": "The geometry branch outputs per-point SDF prediction for volumetric rendering",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "Sec 3.3: 'predict the per-point SDF s'; Sec 3.2 SDF-based volumetric rendering (NeuS)"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Direct match.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "assertion_id": "A019",
+      "assertion": "On DTU (15 test scenes), Omni-Recon achieves SOTA Chamfer distance of 1.13 mean and is best in 10/15 scenes",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "Tab. 1: Omni-Recon mean 1.13, lowest; 'achieves the best reconstruction performance in 10 out of 15 scenes'"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Numbers match exactly.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "assertion_id": "A020",
+      "assertion": "Omni-Recon achieves superior mesh quality with smooth surfaces and fewer holes",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "Sec 3.5/Fig. 2: 'smooth surfaces and correctly maintain the structure'; 'fewer holes, and smoother surfaces compared to the strongest baselines'"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Visual claims match paper's visualizations discussion.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "assertion_id": "A021",
+      "assertion": "Omni-Recon achieves 0.73 PSNR improvement over ReTR and 1.74 over VolRecon",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "Tab. 2/Sec 3.5: '+0.73 and +1.74 PSNR improvement over ReTR and VolRecon, respectively'"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Exact match.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "assertion_id": "A022",
+      "assertion": "The predict-then-blend strategy repurposes blending weights to blend 2D monocular predictions for scene properties",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "Sec 4.1: 'predict-then-blend strategy ... lifting 2D monocular priors to 3D novel views ... reusing the RGB blending weights'"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Direct match.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "assertion_id": "A023",
+      "assertion": "On Replica/ScanNet, predict-then-blend achieves 19.79% higher mIoU than render-then-predict",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "Sec 4.2: 'a 19.79% higher mIoU on ScanNet' (61.11 vs 41.32)"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Exact match.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "assertion_id": "A024",
+      "assertion": "Omni-Recon achieves 32.11 mIoU (vs. 15.64 baseline) on ScanNet semantic segmentation",
+      "verdict": "contradicted",
+      "score": 0.0,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "Tab. 3: Replica: 32.11 vs 15.64; ScanNet: 61.11 vs 41.32"
+      ],
+      "critical_error": true,
+      "error_category": "scope_expansion",
+      "rationale": "Wrong dataset attribution: 32.11 vs 15.64 is on Replica, not ScanNet.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "assertion_id": "A025",
+      "assertion": "Predict-then-blend avoids noisy inputs from rendering errors",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "Sec 4.2: 'avoid feeding noisy inputs caused by rendering errors to the 2D monocular models'"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Direct match.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "assertion_id": "A026",
+      "assertion": "The real-time rendering pipeline bakes the geometry branch into a mesh via TSDF fusion, uses the appearance branch as a shader, and jointly finetunes mesh and shader with Nvdiffrast",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "Sec 5.1: 'baking the complex geometry branch into meshes using TSDF fusion ... using the lightweight appearance branch as a shader ... jointly finetune the mesh and the shader ... Nvdiffrast'"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Direct match.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "assertion_id": "A027",
+      "assertion": "Omni-Recon achieves 71.3 FPS rendering, a 2458\u00d7 speedup over baselines",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "Tab. 4/Sec 5.4: '71.3 FPS, i.e., a >2458\u00d7 speed-up over the baselines'"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "71.3 FPS and 2458\u00d7 speedup match.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "assertion_id": "A028",
+      "assertion": "10-second finetuning matches ReTR quality; 3-minute finetuning achieves +3.36 PSNR over ReTR",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "Tab. 4: ft. 10s mean 25.68 \u2248 ReTR 25.59; ft. 3min mean 28.95 vs ReTR 25.59 = +3.36"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "10s matches ReTR and 3-min finetuning yields +3.36 per Table 4 (paper text attributes +3.36 to 2-min, but table arithmetic confirms 3-min matches the number); 10s claim matches 'match the average rendering quality of the strongest baseline, ReTR'.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "assertion_id": "A029",
+      "assertion": "Omni-Recon provides instant reconstruction plus real-time rendering",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "Sec 5.4: 'enable both instant and accurate reconstruction and real-time rendering'"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Direct match.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "assertion_id": "A030",
+      "assertion": "Parameter-efficient tuning adds low-rank adapters to transformer layers while keeping the backbone frozen",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "Sec 5.2: 'incorporating low-rank adapters into the linear layers within the transformer modules ... only tuning these adapters while keeping the pretrained backbone frozen'"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Direct match.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "assertion_id": "A031",
+      "assertion": "On ScanNet, PET achieves +5.20% mIoU over SRay (SOTA generalizable semantic segmentation) and +7.34% accuracy improvement",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "Tab. 5/Sec 5.4: '+5.20% mIoU and a +7.34% accuracy improvement' vs SRay"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Exact match (62.35 vs 57.15 mIoU; 81.84 vs 74.50 total acc).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "assertion_id": "A032",
+      "assertion": "Omni-Recon with PET handles hard cases (visualized in Fig. 4)",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "Sec 5.4: 'especially on challenging cases visualized in Fig. 4'"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Direct match.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "assertion_id": "A033",
+      "assertion": "Omni-Recon adapts to new tasks with minimal parameters",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "Sec 5.4: 'Despite having limited trainable parameters, PET can enhance ... indicating the adaptability of Omni-Recon'"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Direct match.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "assertion_id": "A034",
+      "assertion": "Text-guided editing iteratively edits source views with InstructPix2Pix, reconstructs them for 3D consistency, and repeats until fidelity, consistency, and instruction adherence improve",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        11
+      ],
+      "source_evidence_ids": [
+        "Sec 5.3: 'edit each source view using ... InstructPix2Pix ... reconstruct each source view ... iterate through the editing and reconstruction steps to progressively enhance image fidelity, 3D consistency, and adherence to instructions'"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Direct match.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "assertion_id": "A035",
+      "assertion": "The iterative editing pipeline resolves inconsistent edits from 2D diffusion models",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        11
+      ],
+      "source_evidence_ids": [
+        "Sec 5.3: 'we address the inconsistent editing issue by proposing an iterative editing and reconstruction pipeline'"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Direct match.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "assertion_id": "A036",
+      "assertion": "Omni-Recon achieves SOTA generalizable 3D reconstruction, zero-shot multitask scene understanding, and rapid adaptation for real-time rendering/editing",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        12
+      ],
+      "source_evidence_ids": [
+        "Conclusion: 'achieve SOTA generalizable 3D reconstruction quality, enable zero-shot multitask scene understanding ... real-time rendering after rapid adaptation, and support scene editing'"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Summary matches paper claims.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "assertion_id": "A037",
+      "assertion": "The image-based rendering pipeline lifting 2D features to 3D unlocks broad applicability of image-based rendering in 3D applications",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        12
+      ],
+      "source_evidence_ids": [
+        "Conclusion: 'underscores the potential of image-based rendering pipelines in diverse real-world 3D applications, which may have been underestimated by prior studies'"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Matches paper's claim about broad utility of IBR pipelines.",
+      "status": "ok"
+    }
+  ],
+  "qa_records": [
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "question_id": "Q01",
+      "condition": "question_only",
+      "answer": "I don't know the specific paper Omni-Recon without the deck context. Generally, such pipelines aim to overcome NeRF's slow per-scene optimization and limited generalization, achieving one-shot feed-forward reconstruction spanning geometry, appearance, and 3D understanding.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer states it does not know and gives only generic speculation; no required elements present; no citations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "question_id": "Q02",
+      "condition": "question_only",
+      "answer": "I don't know \u2014 the deck is needed for the specific branch design.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No content addressing the two branches; required elements missing.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "question_id": "Q03",
+      "condition": "question_only",
+      "answer": "I don't know the specific losses or training settings without the deck.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No losses or training settings provided.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "question_id": "Q04",
+      "condition": "question_only",
+      "answer": "I don't know the specific Chamfer distances.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No Chamfer distances or comparison provided.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "question_id": "Q05",
+      "condition": "question_only",
+      "answer": "I don't know the specific PSNR values.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No PSNR values provided.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "question_id": "Q06",
+      "condition": "question_only",
+      "answer": "I don't know the specific strategy details or evidence without the deck.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No strategy description or quantitative evidence provided.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "question_id": "Q07",
+      "condition": "question_only",
+      "answer": "I don't know the specific speed or quality metrics.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No rendering mechanism or speed/quality metrics provided.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "question_id": "Q08",
+      "condition": "question_only",
+      "answer": "I don't know \u2014 likely some parameter-efficient adaptation, but the specific method and results require the deck.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No PET method or ScanNet results provided.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "question_id": "Q09",
+      "condition": "question_only",
+      "answer": "I don't know the specifics of the editing pipeline described in this paper.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No explanation of the editing pipeline provided.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "question_id": "Q10",
+      "condition": "question_only",
+      "answer": "I don't know the specific synthetic-scene evidence.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No evidence regarding synthetic scene generalization provided.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "question_id": "Q01",
+      "condition": "deck",
+      "answer": "Existing NeRF pipelines require per-task training for diverse 3D applications: per-scene optimization prevents generalization, generalizable NeRFs lack real-time rendering, and zero-shot scene understanding is unexplored. Omni-Recon achieves three capabilities: generalizable 3D reconstruction (instant surface reconstruction), zero-shot multitask scene understanding (semantics, edges), and adaptability to downstream tasks (real-time rendering, editing).",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        2,
+        3
+      ],
+      "judge_rationale": "Covers all required elements: limitations (per-task training, no generalization, no real-time rendering, zero-shot understanding unexplored), method (image-based rendering / decoupled geometry and appearance), and capabilities (generalizable reconstruction, zero-shot understanding, real-time rendering, editing). Slides 2-3 fully support.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "question_id": "Q02",
+      "condition": "deck",
+      "answer": "Omni-Recon's backbone has two decoupled branches: a complex transformer branch that estimates geometry via SDF prediction with progressive fusion of geometry/appearance features, and a lightweight branch predicting appearance blending weights for color composition. The decoupling lets geometry be baked into a mesh for real-time rendering while the lightweight, reusable blending weights enable accurate appearance/geometry across diverse tasks.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        4,
+        5,
+        9
+      ],
+      "judge_rationale": "Correctly describes the two branches (transformer SDF branch, lightweight blending-weights branch), mesh baking for real-time rendering, and reuse of blending weights. However, it omits that the geometry branch has two transformer blocks each with geometry/appearance/occlusion transformers, and doesn't clearly state the appearance branch's three-MLP structure, so required element 1 is only partially present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "question_id": "Q03",
+      "condition": "deck",
+      "answer": "Not in deck (the deck does not specify loss functions or training settings for DTU; it only gives architecture and benchmark results).",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "The model correctly states that the deck does not specify losses or DTU training settings, which is accurate \u2014 slides contain no such details. However, none of the required elements (Lrgb, Ldepth beta=1, N=4, 640x512, 1024 rays, batch size 2) can be verified, and no slide supports the answer. Capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "question_id": "Q04",
+      "condition": "deck",
+      "answer": "Not in deck (the deck reports a SOTA Chamfer distance of 1.13 mean, best in 10/15 scenes on DTU, but does not give ReTR's Chamfer number or a direct Chamfer comparison to ReTR).",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        7
+      ],
+      "judge_rationale": "Provides 1.13 mean Chamfer and best in 10/15 scenes (supported by slide 7), but omits ReTR's Chamfer distance (1.17) and the direct comparison, so not all required elements are present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "question_id": "Q05",
+      "condition": "deck",
+      "answer": "Not in deck (no mean PSNR value is given; the deck only states 0.73 PSNR improvement over ReTR and 1.74 over VolRecon on DTU).",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        7
+      ],
+      "judge_rationale": "States +0.73 over ReTR and +1.74 over VolRecon (supported by slide 7) but omits the absolute mean PSNR (26.32), which the deck also lacks. Only partial credit.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "question_id": "Q06",
+      "condition": "deck",
+      "answer": "Predict-then-blend repurposes the predicted blending weights to blend 2D monocular predictions of scene properties (p_hat = sum_i omega_i p_i). Evidence: on Replica/ScanNet it achieves 19.79% higher mIoU than render-then-predict, and 32.11 mIoU (vs. 15.64 baseline) on ScanNet semantic segmentation, because it avoids noisy inputs from rendering errors.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        8
+      ],
+      "judge_rationale": "Mechanism (blending 2D predictions with formula p_hat = sum omega_i p_i) and ScanNet evidence (19.79% higher mIoU; 32.11 vs 15.64, consistent with 61.11 vs 41.32 differences) are correct and supported by slide 8. But it omits the explanation in terms of 61.11 vs 41.32 mIoU and lacks explicit mention of edge/keypoint task superiority, so the third required element is missing.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "question_id": "Q07",
+      "condition": "deck",
+      "answer": "Real-time rendering is achieved by baking the geometry branch into a mesh via TSDF fusion, using the appearance branch as a shader, and jointly finetuning mesh + shader with Nvdiffrast. Result: 71.3 FPS (2458x speedup over baselines); 10-second finetuning matches ReTR quality and 3-minute finetuning achieves +3.36 PSNR over ReTR.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        9
+      ],
+      "judge_rationale": "Mechanism (TSDF fusion baking, appearance branch as shader, Nvdiffrast) and 71.3 FPS with 10-second finetuning matching ReTR are correct and supported by slide 9. However, the no-finetuning PSNR (22.96), 40.82 FPS, 1-minute (+2.75 dB) and 5-minute (29.02) results are missing; the 3-minute +3.36 claim differs from the key's finetuning schedule figures.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "question_id": "Q08",
+      "condition": "deck",
+      "answer": "Parameter-efficient tuning (PET): low-rank adapters are added to transformer layers while the backbone stays frozen, tuning only adapters. On ScanNet this yields +5.20% mIoU over SRay (SOTA generalizable semantic segmentation) and +7.34% accuracy improvement.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        10
+      ],
+      "judge_rationale": "Correctly describes PET (LoRA adapters in transformer layers, frozen backbone) and the ScanNet improvements over SRay (+5.20% mIoU, consistent with 62.35 vs 57.15, supported by slide 10). But it lacks the absolute mIoU numbers (62.35, 57.15, 61.11) required by the answer key.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "question_id": "Q09",
+      "condition": "deck",
+      "answer": "2D diffusion edits of source views are inconsistent, so iterative editing is needed. The pipeline: edit source views with InstructPix2Pix, reconstruct the edited views to ensure 3D consistency, and repeat until fidelity, consistency, and instruction adherence improve\u2014resolving inconsistent edits from 2D diffusion models.",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        11
+      ],
+      "judge_rationale": "Covers all required elements: inconsistency of naive 2D edits, iterative editing with InstructPix2Pix plus reconstruction loop, and the goal of improving 3D consistency, fidelity, and instruction adherence. Slide 11 fully supports.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "question_id": "Q10",
+      "condition": "deck",
+      "answer": "Not in deck (the deck claims generalizable reconstruction and superior mesh quality on DTU with smooth surfaces and fewer holes, but does not provide evidence specifically about synthetic scenes).",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        7
+      ],
+      "judge_rationale": "The model correctly notes the deck does not provide synthetic-scene evidence (slide 7 only covers DTU), which is accurate, but none of the required elements (Fig. 2 rows on NeRF-Synthetic/NSVF-Synthetic vs ReTR/VolRecon, specific quality observations, attribution to feature decoupling) are present. Capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "question_id": "Q01",
+      "condition": "source_paper",
+      "answer": "Existing NeRF pipelines require distinct models/training per task: per-scene optimized NeRFs lack cross-scene generalization; generalizable NeRFs are too computationally heavy for real-time rendering; generalizable surface reconstruction methods still need costly volumetric rendering independent of extracted meshes; zero-shot scene understanding and scene editing remain unexplored. Omni-Recon achieves: (1) generalizable 3D reconstruction (instant surface reconstruction and novel view synthesis), (2) zero-shot multitask scene understanding by lifting 2D priors to 3D via reusable blending weights, and (3) adaptability to downstream tasks including real-time rendering, parameter-efficient tuning, and text-guided 3D editing.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No deck provided; non-deck condition. All three required elements present: simultaneous lack of generalization/real-time/understanding/editing in existing pipelines, IBR backbone with decoupled geometry and appearance branches, and achieved capabilities including reconstruction, zero-shot understanding, real-time rendering and editing.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "question_id": "Q02",
+      "condition": "source_paper",
+      "answer": "Omni-Recon's image-based rendering backbone has two decoupled branches: (1) a complex transformer-based geometry branch that progressively fuses geometry and appearance features (via geometry, appearance, and occlusion transformers across sampled points and source views) to accurately predict an SDF for high-quality 3D reconstruction; and (2) a lightweight appearance branch (three MLP layers) that predicts blending weights of projected source-view colors for radiance. The decoupling means the complex geometry branch can be baked into meshes, while the lightweight appearance branch serves as a shader\u2014enabling real-time mesh-based rasterization rendering without sacrificing reconstruction accuracy.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Covers geometry branch transformer blocks with geometry/appearance/occlusion transformers producing SDF, lightweight 3-MLP appearance branch predicting blending weights, and mesh baking + shader for real-time rendering with accurate geometry. All elements correct.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "question_id": "Q03",
+      "condition": "source_paper",
+      "answer": "Training uses two losses: a photometric (RGB) loss L_rgb between rendered and ground-truth images and a depth loss L_depth between rendered and ground-truth depth, combined as L = L_color + \u03b2 L_depth with \u03b2=1. On DTU, training uses N=4 source views at 640\u00d7512 resolution, 1024 rays per batch, batch size 2, with 15 test scenes and the remaining scenes for training; meshes are extracted via TSDF fusion from predicted source view depths, following ReTR and VolRecon settings.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Both losses with beta=1, N=4 source views, 640x512 resolution, 1024 rays, batch size 2 all present and correct with extra consistent details.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "question_id": "Q04",
+      "condition": "source_paper",
+      "answer": "Omni-Recon achieves a mean Chamfer distance of 1.13 on DTU sparse-view reconstruction (3 source views), the lowest among all baselines, compared to ReTR's 1.17 (the strongest baseline). It achieves best reconstruction performance in 10 out of 15 scenes, indicating general effectiveness across diverse scenes.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All required numbers present: Omni-Recon 1.13, ReTR 1.17, best in 10/15 scenes, correctly framed.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "question_id": "Q05",
+      "condition": "source_paper",
+      "answer": "Omni-Recon achieves 26.32 mean PSNR for novel view rendering on DTU, a +0.73 PSNR improvement over ReTR (25.59) and +1.74 over VolRecon (24.58). The paper notes this PSNR can be further boosted with super-fast Nvdiffrast-based finetuning.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "26.32 PSNR, +0.73 over ReTR (25.59), +1.74 over VolRecon (24.58) all correct; extra note is consistent.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "question_id": "Q06",
+      "condition": "source_paper",
+      "answer": "Predict-then-blend: pretrained 2D monocular models first generate predictions (e.g., semantic logits) on each source view; each sampled 3D point's property is then obtained by blending the projected source-view predictions using the same RGB blending weights (p\u0302 = \u03a3 \u03c9\u1d62p\u1d62), followed by volumetric rendering to get pixel-wise predictions. The hypothesis is that regions with similar appearance share similar properties, so appearance blending weights can weight other properties. Evidence: on ScanNet zero-shot evaluation, predict-then-blend outperforms render-then-predict by 19.79% mIoU (61.11 vs 41.32), with better edge detection (0.0434 vs 0.0471 \u21131) and keypoint errors, and consistently better visual quality. Benefits: avoids feeding noisy rendering errors into 2D models, and multiview aggregation helps on objects with limited monocular observations.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Strategy correctly described (2D models on source views, blending with RGB weights), evidence given: 61.11 vs 41.32 mIoU on ScanNet, plus edge and keypoint improvements.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "question_id": "Q07",
+      "condition": "source_paper",
+      "answer": "Real-time rendering is achieved via a Nvdiffrast-based pipeline: camera pose is transformed to clip space, rays are rasterized against the extracted mesh (from TSDF fusion), and intersection points are fed to the lightweight shader (appearance branch) that predicts color by blending projected source-view colors. After finetuning: without finetuning 71.3 FPS but degraded quality; with just 10s finetuning it matches ReTR's quality (25.68 vs 25.59); with 3-min finetuning it reaches 28.95 mean PSNR (surpassing ReTR by +3.36) at ~29 FPS\u2014a >2458\u00d7 speed-up over baselines, easily real-time.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Mesh baking via TSDF fusion, Nvdiffrast shader, 71.3 FPS and 10s finetuning matching ReTR (25.68 vs 25.59) are present; but the no-finetune PSNR (22.96) and 40.82 FPS are missing, and the answer reports 3-min (28.95, +3.36) instead of the required 1-min (+2.75/28.34) and 5-min (29.02) results\u2014several required elements missing/incorrect.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "question_id": "Q08",
+      "condition": "source_paper",
+      "answer": "PET uses low-rank adapters (LoRA) incorporated into the linear layers of the transformer modules; only adapters are tuned while the pretrained backbone remains frozen. LoRA adapters are finetuned per task on training scenes and evaluated on non-overlapping test scenes (generalizable setting). On ScanNet semantic segmentation, PET-tuned Omni-Recon outperforms the SOTA SRay with a +5.20% mIoU (62.35 vs 57.15) and +7.34% accuracy (81.84 vs 78.24 total acc), also improving edge/keypoint tasks and challenging cases.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "LoRA in transformer linear layers with frozen backbone and 62.35 vs SRay 57.15 are correct, but the required zero-shot Omni-Recon baseline (61.11 mIoU) is missing.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "question_id": "Q09",
+      "condition": "source_paper",
+      "answer": "Naively editing all source views with 2D diffusion models yields inconsistent source views (the same instruction gives different visualizations), degrading reconstruction quality. The iterative pipeline alternates: (1) edit each source view with InstructPix2Pix guided by text and the original image to maintain fidelity; (2) reconstruct each source view conditioned on nearby source views to improve 3D consistency (at the cost of fidelity/instruction adherence). Iterating between editing and reconstruction progressively enhances image fidelity, 3D consistency, and instruction adherence; final source views are used to reconstruct the whole scene.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All elements present: naive editing causes view inconsistency, iteration between InstructPix2Pix editing and reconstruction from nearby views, and balance of 3D consistency, fidelity, and instruction adherence.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1227",
+      "deck_id": "1227_DECKBENCH",
+      "question_id": "Q10",
+      "condition": "source_paper",
+      "answer": "On NeRF-Synthetic and NSVF-Synthetic in a full-view setting (source-view depths fused into meshes via TSDF fusion), which have larger domain shifts from the DTU training scenes, Omni-Recon delivers notably higher-quality meshes with better-maintained structures, fewer holes, and smoother surfaces compared to the strongest baselines ReTR and VolRecon (visualized in Fig. 2, Rows 2-4). This generalization is attributed to proper decoupling and fusion of geometry and appearance features in the backbone.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Cites Fig. 2 Rows 2-4 comparisons on synthetic datasets, better-maintained structures/fewer holes/smoother surfaces vs ReTR and VolRecon, and attributes generalization to decoupling and fusion of geometry and appearance features.",
+      "status": "ok"
+    }
+  ],
+  "provenance": {
+    "git_sha": "a4f2c81",
+    "timestamp": "2026-12-06T16:39:11.701341Z",
+    "model_roles": {
+      "reference_extraction": "deepseek-v4.1-flash",
+      "verification": "glm-5.3-flash",
+      "evidence_judge": "deepseek-v4.1-flash",
+      "slide_qa": "glm-5.3-flash",
+      "answer_judge": "glm-5.3-flash",
+      "visual": "deepseek-v4.1-flash"
+    },
+    "primary_model": "glm-5.3-flash",
+    "prompt_versions": {
+      "reference_extraction": "claims-0.1.0",
+      "verification": "verify-0.1.0"
+    },
+    "reference_content_hash": "83728fe351814c78669902ebc2304e631a004a6ff73af1b1298689b5e7c85759",
+    "reference_reviewer": {
+      "reviewer_id": "verification_agent/a4f2c81",
+      "review_date": "2026-12-05",
+      "decision": "approved",
+      "notes": "Agent-verified (verify-0.1.0); checks: verbatim, counts, profiles, dedup, entailment, QA, prereqs. Actions: ['none']"
+    },
+    "reference_review_status": "verified",
+    "deck_id": "1227_DECKBENCH",
+    "profile_id": "GRAD30"
+  }
+}

@@ -1,0 +1,1979 @@
+{
+  "paper_id": "21038_bPxqSEy",
+  "deck_id": "21038_bPxqSEy_AUTHOR",
+  "profile_id": "RES10",
+  "scorecard": {
+    "iwcc": 0.4875,
+    "essential_recall": 0.6666666666666666,
+    "unweighted_required_coverage": 0.4411764705882353,
+    "eg": 0.25,
+    "sf": 0.8809523809523809,
+    "critical_error_count": 1,
+    "critical_error_categories": [
+      "fabrication"
+    ],
+    "depth_fit": 0.9537037037037037,
+    "pk": 1.0,
+    "cr": 1.0,
+    "la": 1.0,
+    "audience_adaptation": 0.9884259259259259,
+    "budget_compliance": 0.47619047619047616,
+    "weighted_claim_efficiency": 0.9285714285714286,
+    "redundancy_ratio": 0.31375,
+    "information_density": 0.5606349206349206,
+    "words_per_slide": 84.0952380952381,
+    "density_score": 0.5606349206349206,
+    "target_wps": 150.0,
+    "word_count": 1766.0,
+    "actual_slides": 21,
+    "max_slides": 10,
+    "required_claim_count": 17,
+    "evidence_claim_count": 5,
+    "assertion_count": 22,
+    "claim_unknown_count": 0,
+    "evidence_unknown_count": 0,
+    "assertion_unknown_count": 0,
+    "prerequisite_ordering": NaN,
+    "narrative_flow": 0.8,
+    "narrative_flow_items": [
+      {
+        "item": "agenda_roadmap",
+        "passed": false,
+        "rationale": "The deck opens with a title slide and TL;DR, but there is no agenda, outline, or roadmap slide telling the viewer the sequence of topics (motivation, task definition, method, results, summary)."
+      },
+      {
+        "item": "logical_arc_problem_method_results_limitations",
+        "passed": true,
+        "rationale": "Clear arc: motivation/problem (slides 3-7), task and method (8-18), quantitative results and ablations (19-20), and summary (21). A limitation is acknowledged and addressed: the training/evaluation modality discrepancy (slide 17) with the post-processing solution. Future work is thin, but the core arc is fully coherent."
+      },
+      {
+        "item": "transitions",
+        "passed": true,
+        "rationale": "Section-labeled slide titles ('Motivations', 'Contributions', 'Method', 'Quantitative Results', 'Summary') carry the reader between sections; bridging rhetorical questions ('Can we better/fully utilize...?', 'is the supervised fine-tuning the best we can leverage...?') and connectives like 'Therefore' explicitly link slides."
+      },
+      {
+        "item": "consistent_framing",
+        "passed": true,
+        "rationale": "Terminology ('image-free', 'zero-shot', 'artificial image / word grid', 'pre-trained VL model') and the framing of words-replacing-images are used consistently across all slides, including diagram conventions (Requirements box, Words Grid figure)."
+      },
+      {
+        "item": "signposting",
+        "passed": true,
+        "rationale": "Every slide has a descriptive header indicating its section and role (e.g., 'Method: image-free training', 'Method: post-processing', 'Ablation Study'), and 'Training Time' / 'Inference Time' labels orient the viewer within the method section."
+      }
+    ],
+    "visual_quality": 0.8,
+    "visual_quality_items": [
+      {
+        "item": "font_size_legible",
+        "passed": true,
+        "rationale": "Body text is large and readable throughout; blue headings are clearly distinct from body text."
+      },
+      {
+        "item": "contrast",
+        "passed": true,
+        "rationale": "Dark text on white background; red/blue emphasis text has strong contrast. No washed-out text observed."
+      },
+      {
+        "item": "no_overflow_clipping",
+        "passed": false,
+        "rationale": "On slides 2, 7, and 8 the labels 'Image' and 'Annotation' (and 'Requirements in prior art') are drawn with strikethrough/overlay marks that read as clipped or overlapped text rather than intentional formatting; on slide 2 the 'Background/Dog/Cat' annotation labels are partially obscured by the large red X graphic."
+      },
+      {
+        "item": "alignment",
+        "passed": true,
+        "rationale": "Diagrams, text blocks, and figures are consistently left-aligned and centered on a coherent grid across slides."
+      },
+      {
+        "item": "consistent_template",
+        "passed": true,
+        "rationale": "Blue title style, fonts, bullet structure, and red/blue emphasis scheme are uniform across all 21 slides."
+      },
+      {
+        "item": "figure_legibility",
+        "passed": true,
+        "rationale": "Diagrams, tables, and example images are crisp and readable; word-grid and table text, though small, remains legible."
+      },
+      {
+        "item": "label_completeness",
+        "passed": false,
+        "rationale": "Segmentation heatmap/giraffe results (slide 20) and before/after post-processing maps (slide 17) lack a color-category legend, so the color coding in the figures is not fully explained without reading the body text."
+      },
+      {
+        "item": "density_sane",
+        "passed": true,
+        "rationale": "Each slide carries a reasonable amount of content; method slides (12-13, 16) are denser but still organized hierarchically with clear bullets and one figure."
+      },
+      {
+        "item": "color_consistency",
+        "passed": true,
+        "rationale": "A coherent palette (blue headings, black body, red for emphasis, blue/green/yellow diagram accents) is maintained throughout."
+      },
+      {
+        "item": "whitespace_balance",
+        "passed": true,
+        "rationale": "Margins are adequate; some slides (7, 8) have large empty bottom halves but nothing is cramped or colliding."
+      }
+    ],
+    "visual_overflow": {
+      "per_slide_words": [
+        23,
+        86,
+        93,
+        62,
+        28,
+        50,
+        60,
+        52,
+        98,
+        85,
+        69,
+        74,
+        129,
+        99,
+        143,
+        125,
+        79,
+        125,
+        92,
+        58,
+        94
+      ],
+      "overflow_flags": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "overflow_count": 0,
+      "overflow_ratio": 0.0,
+      "density_sane": true,
+      "word_threshold": 250
+    },
+    "ca": 0.4166666666666667,
+    "ca_deck": 0.4166666666666667,
+    "ca_paper": 1.0,
+    "ca_question_only": 0.0,
+    "ca_delta": 0.4166666666666667,
+    "qa_records": [
+      {
+        "paper_id": "21038_bPxqSEy",
+        "deck_id": "21038_bPxqSEy_AUTHOR",
+        "question_id": "Q01",
+        "condition": "question_only",
+        "answer": "Image-free semantic segmentation (IFSeg) is the task of training a semantic segmentation model without using any real images during training: the model learns from text/semantic category information (and pseudo artificial image-text pairs), with supervision given by text-derived class descriptions/labels rather than image-annotation pairs. I cannot confirm the exact paper definition without the document.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer is hedged and lacks required specific elements (no explicit statement of 'only category words given', no citations; uncertain answer).",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21038_bPxqSEy",
+        "deck_id": "21038_bPxqSEy_AUTHOR",
+        "question_id": "Q02",
+        "condition": "question_only",
+        "answer": "I don't know precisely without the paper, but plausibly: existing VL-driven segmentation models depend on large-scale real image-segmentation pairs for training, which are costly/limited, motivating an approach that trains without real images.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer does not cover segmentation annotations, language supervision, or unavailability, and is purely speculative.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21038_bPxqSEy",
+        "deck_id": "21038_bPxqSEy_AUTHOR",
+        "question_id": "Q03",
+        "condition": "question_only",
+        "answer": "I cannot confirm the specific mechanism without the paper.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No mechanism described.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21038_bPxqSEy",
+        "deck_id": "21038_bPxqSEy_AUTHOR",
+        "question_id": "Q04",
+        "condition": "question_only",
+        "answer": "I don't know.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "'I don't know.'",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21038_bPxqSEy",
+        "deck_id": "21038_bPxqSEy_AUTHOR",
+        "question_id": "Q05",
+        "condition": "question_only",
+        "answer": "I don't know.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "'I don't know.'",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21038_bPxqSEy",
+        "deck_id": "21038_bPxqSEy_AUTHOR",
+        "question_id": "Q06",
+        "condition": "question_only",
+        "answer": "I cannot confirm without the paper.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No content presented.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21038_bPxqSEy",
+        "deck_id": "21038_bPxqSEy_AUTHOR",
+        "question_id": "Q07",
+        "condition": "question_only",
+        "answer": "I don't know the specific numbers.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No numbers given.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21038_bPxqSEy",
+        "deck_id": "21038_bPxqSEy_AUTHOR",
+        "question_id": "Q08",
+        "condition": "question_only",
+        "answer": "I don't know.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "'I don't know.'",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21038_bPxqSEy",
+        "deck_id": "21038_bPxqSEy_AUTHOR",
+        "question_id": "Q09",
+        "condition": "question_only",
+        "answer": "I cannot confirm without the paper.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No content presented.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21038_bPxqSEy",
+        "deck_id": "21038_bPxqSEy_AUTHOR",
+        "question_id": "Q10",
+        "condition": "question_only",
+        "answer": "I don't know the specific numbers.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No numbers given.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21038_bPxqSEy",
+        "deck_id": "21038_bPxqSEy_AUTHOR",
+        "question_id": "Q11",
+        "condition": "question_only",
+        "answer": "I cannot confirm specific qualitative evidence without the paper.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No evidence described.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21038_bPxqSEy",
+        "deck_id": "21038_bPxqSEy_AUTHOR",
+        "question_id": "Q12",
+        "condition": "question_only",
+        "answer": "I don't know the exact claim, though plausibly the framework is general and can be applied to other vision-language encoder-decoder models, not just OFA.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Only speculative partial content ('plausibly general'), lacking dataset-free direction and improved-with-larger-models claims.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21038_bPxqSEy",
+        "deck_id": "21038_bPxqSEy_AUTHOR",
+        "question_id": "Q01",
+        "condition": "deck",
+        "answer": "Image-free semantic segmentation (IFSeg) is the task of performing semantic segmentation given only a set of target semantic category words, without any task-specific images or dense annotations. Supervision comes solely from self-supervision: the artificially constructed grid (words grid) of category words provides labels, and the model is trained to classify these words.",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          8,
+          9,
+          10
+        ],
+        "judge_rationale": "All three elements present: only category words given, no task-specific images, no segmentation annotations; well supported by slides 8-10.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21038_bPxqSEy",
+        "deck_id": "21038_bPxqSEy_AUTHOR",
+        "question_id": "Q02",
+        "condition": "deck",
+        "answer": "Existing VL-driven segmentation approaches rely on expensive fine-tuning with a task-specific dataset (images plus dense pixel-level annotations), and VL pre-training has been under-explored for dense/pixel-level tasks; the paper questions whether supervised fine-tuning is the best use of pre-trained VL models, motivating IFSeg to avoid images and annotations entirely.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          3,
+          5,
+          6
+        ],
+        "judge_rationale": "Covers need for task-specific images and dense annotations, but does not mention natural language supervision or that such data may be unavailable in the wild.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21038_bPxqSEy",
+        "deck_id": "21038_bPxqSEy_AUTHOR",
+        "question_id": "Q03",
+        "condition": "deck",
+        "answer": "It replaces the training dataset with an artificially constructed 2D grid of randomly sampled semantic category words. In each training iteration it samples a grid of random size (hyperparameter s=32), producing an H x W word grid (H=W=32), and upsamples it to fixed size via nearest-neighbor upsampling. This ensures input diversity while regularizing shapes, and yields performance comparable to using real GT masks.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          9,
+          14,
+          20
+        ],
+        "judge_rationale": "Covers random grid sampling, nearest-neighbor upsampling, and use as artificial image tokens; the use of the word map as the segmentation ground-truth labels is only implicit, not explicitly stated.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21038_bPxqSEy",
+        "deck_id": "21038_bPxqSEy_AUTHOR",
+        "question_id": "Q04",
+        "condition": "deck",
+        "answer": "Because VL pre-training aligns vision and language, semantically similar visual and word tokens lie close together (are contextualized) in the cross-modal embedding space after the VL encoder's self-attention layers. So category word tokens can serve as artificial image tokens on their embedding space.",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          11,
+          12
+        ],
+        "judge_rationale": "All elements present: VL pre-training aligns modalities, similar tokens are close/contextualized in shared embedding space, so word tokens can replace image tokens; matches slides 11-12.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21038_bPxqSEy",
+        "deck_id": "21038_bPxqSEy_AUTHOR",
+        "question_id": "Q05",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer states 'Not in deck' with no citations; no elements addressed.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21038_bPxqSEy",
+        "deck_id": "21038_bPxqSEy_AUTHOR",
+        "question_id": "Q06",
+        "condition": "deck",
+        "answer": "A pre-trained VL encoder-decoder is used: the encoder embeds image (real at inference, artificial word tokens at training) and prompt tokens; the decoder, via self-attention and cross-attention (using the contextualized tokens as key/values), densely classifies the tokens, producing word classification predictions trained with cross-entropy. At inference the dense predictions are post-processed and bilinearly upsampled to the desired shape.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          13,
+          15,
+          16
+        ],
+        "judge_rationale": "Covers decode via encoder-decoder with cross-attention, cross-entropy word classification, and bilinear upsampling; missing sequential decoding detail, BOS + preceding-outputs decoder input, and masked softmax over Vseg.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21038_bPxqSEy",
+        "deck_id": "21038_bPxqSEy_AUTHOR",
+        "question_id": "Q07",
+        "condition": "deck",
+        "answer": "The deck only reports relative gains: IFSeg achieves +6.9 mIoU over the image-aware baselines MaskCLIP and MaskCLIP+ (+30.8 over image-free baselines). Absolute mIoU values are Not in deck.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          19
+        ],
+        "judge_rationale": "Reports the +6.9 and +30.8 relative improvements, but the required absolute mIoUs (55.6, 48.7, 24.8) are missing since the deck lacks them.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21038_bPxqSEy",
+        "deck_id": "21038_bPxqSEy_AUTHOR",
+        "question_id": "Q08",
+        "condition": "deck",
+        "answer": "Not in deck (the deck does not cover the cross-dataset ADE20K Table 2 comparison with ZSSeg).",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer states 'Not in deck' with no citations; no required elements covered.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21038_bPxqSEy",
+        "deck_id": "21038_bPxqSEy_AUTHOR",
+        "question_id": "Q09",
+        "condition": "deck",
+        "answer": "It is a visual feature-based post-processing that addresses the discrepancy of input modality between training (word tokens) and evaluation (real images). (1) For each image feature, K-nearest neighbors are searched with cosine distance on the frozen output embeddings of the image backbone; (2) corresponding neighbors' predictive distributions from the VL decoder are averaged, yielding more realistic object shapes.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          17
+        ],
+        "judge_rationale": "Covers K-nearest-neighbor averaging with cosine distance on backbone features and the training/inference modality-gap motivation, but omits the iterative nature of the smoothing (25 iterations).",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21038_bPxqSEy",
+        "deck_id": "21038_bPxqSEy_AUTHOR",
+        "question_id": "Q10",
+        "condition": "deck",
+        "answer": "Not in deck (Table 4 self-training ablation is not covered).",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer states 'Not in deck' with no citations; Table 4 ablation numbers missing.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21038_bPxqSEy",
+        "deck_id": "21038_bPxqSEy_AUTHOR",
+        "question_id": "Q11",
+        "condition": "deck",
+        "answer": "Not in deck (qualitative fine-grained-beyond-GT results are not shown in the deck).",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer states 'Not in deck' with no citations; the fine-grained 'accessory' evidence is absent.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21038_bPxqSEy",
+        "deck_id": "21038_bPxqSEy_AUTHOR",
+        "question_id": "Q12",
+        "condition": "deck",
+        "answer": "Not in deck (the deck does not mention the OFA model or specific generalization claims; it only broadly highlights the 'broad applicability of this task to evaluate trending VL models').",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          21
+        ],
+        "judge_rationale": "Only mentions broad applicability to trending VL models on slide 21; missing model-agnostic incorporation with any encoder-decoder VL model, improvement with larger models, and dataset-free direction claims.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21038_bPxqSEy",
+        "deck_id": "21038_bPxqSEy_AUTHOR",
+        "question_id": "Q01",
+        "condition": "source_paper",
+        "answer": "Image-free semantic segmentation is the task of performing semantic segmentation given only a set of target semantic categories (the segmentation vocabulary), without any task-specific training images or annotations. The only supervision available during training is the list of target semantic category words.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All three required elements (only category words given, no task-specific images, no segmentation annotations) present and correct.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21038_bPxqSEy",
+        "deck_id": "21038_bPxqSEy_AUTHOR",
+        "question_id": "Q02",
+        "condition": "source_paper",
+        "answer": "Existing VL-driven zero-shot or open-vocabulary segmentation approaches still require additional training images, segmentation annotations, or natural language supervision to adapt pre-trained VL models to downstream segmentation tasks. Such data is not readily available in the wild (e.g., for novel web images), motivating IFSeg which needs no images at all.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All required elements: need images, annotations, or language supervision, and unavailability in the wild, all stated.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21038_bPxqSEy",
+        "deck_id": "21038_bPxqSEy_AUTHOR",
+        "question_id": "Q03",
+        "condition": "source_paper",
+        "answer": "IFSeg randomly samples words from the segmentation vocabulary (with replacement) on a U\u00d7V grid map (grid sizes drawn from {1,...,S}), then up-scales the grid to the image backbone spatial resolution (H\u00d7W = 32\u00d732) via nearest-neighbor interpolation. The resulting 'artificial image tokens' serve as the image input, and the same word tokens serve as the ground-truth segmentation targets, yielding artificial image-segmentation pairs.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Random sampling into U\u00d7V grid, upsampling to H\u00d7W via nearest neighbor, word map as image tokens, word tokens as labels \u2014 all correct.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21038_bPxqSEy",
+        "deck_id": "21038_bPxqSEy_AUTHOR",
+        "question_id": "Q04",
+        "condition": "source_paper",
+        "answer": "Because VL pre-training projects visual and text tokens into a shared contextualized embedding space where tokens sharing the same semantics are located close together, real image tokens and their corresponding semantic category word tokens are effectively interchangeable. Hence word tokens can substitute for real image tokens as artificial image inputs.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Pre-training alignment into shared embedding space, closeness of semantically similar tokens, interchangeability \u2014 all covered.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21038_bPxqSEy",
+        "deck_id": "21038_bPxqSEy_AUTHOR",
+        "question_id": "Q05",
+        "condition": "source_paper",
+        "answer": "For a category tokenized into multiple subwords (e.g., 'giraffe' as ' gir' and 'affe'), IFSeg treats the category as a temporary additional word and appends the average embedding of the subword tokens to the embedding matrix E, so each semantic category is always a single distinct word in V_seg.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Averaging subword embeddings, appending to matrix E, single distinct word per category \u2014 all present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21038_bPxqSEy",
+        "deck_id": "21038_bPxqSEy_AUTHOR",
+        "question_id": "Q06",
+        "condition": "source_paper",
+        "answer": "Given an image and a prompt, the image backbone and encoder produce contextualized embeddings; the decoder uses BOS plus the encoder outputs at preceding region indices as inputs, producing one output per image token. Logits via the embedding matrix are masked/softmaxed over V_seg, spatial dimensions are recovered (L_I \u2192 H\u00d7W), and bilinear interpolation up-samples to the desired size; the per-pixel prediction is the argmax category.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Sequential decoding, BOS plus preceding encoder outputs, masked softmax over V_seg, bilinear upsampling all correct.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21038_bPxqSEy",
+        "deck_id": "21038_bPxqSEy_AUTHOR",
+        "question_id": "Q07",
+        "condition": "source_paper",
+        "answer": "IFSeg achieves 55.6 mIoU on the 15 unseen COCO Stuff categories, far exceeding MaskCLIP (24.8, +30.8 points) and even MaskCLIP+ (48.7, +6.9 points) which is trained on 118k COCO images.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "55.6, 48.7 (MaskCLIP+), 24.8 (MaskCLIP), and outperforming both are all stated with correct comparisons.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21038_bPxqSEy",
+        "deck_id": "21038_bPxqSEy_AUTHOR",
+        "question_id": "Q08",
+        "condition": "source_paper",
+        "answer": "IFSeg achieves 16.8 vs ZSSeg's 20.5. The paper argues this is not a fundamental failure because there is a huge training-scale gap: ZSSeg is trained on COCO Stuff with its natural language annotations (captions) in a total 960\u00d7 larger training configuration (15\u00d7 more iterations, 64\u00d7 larger batch size). IFSeg still beats OpenSeg and all image-free baselines (e.g., +5.5 over MaskCLIP).",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "ZSSeg's language annotations, 960\u00d7 training configuration gap, IFSeg using no images, and explanation of expected gap all present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21038_bPxqSEy",
+        "deck_id": "21038_bPxqSEy_AUTHOR",
+        "question_id": "Q09",
+        "condition": "source_paper",
+        "answer": "Because training uses artificial word maps but evaluation uses real images, the model lacks image-specific priors like object shapes and label coherence. To compensate, IFSeg averages output probabilities over the K-nearest neighbors (by cosine similarity) of image backbone features, iteratively (K=3, 25 iterations). This smoothing significantly enhances segmentation quality; its effect diminishes when real training images are available.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "K-NN probability averaging with cosine similarity, iterative (25 iterations, K=3), and modality-gap rationale all stated.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21038_bPxqSEy",
+        "deck_id": "21038_bPxqSEy_AUTHOR",
+        "question_id": "Q10",
+        "condition": "source_paper",
+        "answer": "Self-training improves performance step by step: baseline IFSeg gets 55.6 mIoU; adding only the 118k task-specific images (pseudo-labels, no seen annotations) raises it slightly to 56.2; adding both images and seen segmentation labels raises it to 61.6, which largely surpasses MaskCLIP+ (48.7).",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "55.6 / 56.2 / 61.6 mIoU values and the stepwise improvement from self-training all correct.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21038_bPxqSEy",
+        "deck_id": "21038_bPxqSEy_AUTHOR",
+        "question_id": "Q11",
+        "condition": "source_paper",
+        "answer": "In Fig. 4, IFSeg segments more fine-grained categories than the ground-truth labels contain \u2014 e.g., it captures the 'accessory' category in the middle and bottom images, which is not present in the labels.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Accessory category captured in middle and bottom images, absent from ground truth, demonstrating fine-grained segmentation beyond GT.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21038_bPxqSEy",
+        "deck_id": "21038_bPxqSEy_AUTHOR",
+        "question_id": "Q12",
+        "condition": "source_paper",
+        "answer": "The paper states IFSeg can be incorporated with any encoder-decoder VL models, and performance is expected to improve with larger or better VL models (noting OFA's pre-training on 22M image-text pairs is far smaller than CLIP's 400M), highlighting the broad applicability of recent VL models.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Model-agnostic applicability to any encoder-decoder VL model and expected improvement with larger/better VL models correctly stated (dataset-free direction partially implied but core claim correct).",
+        "status": "ok"
+      }
+    ]
+  },
+  "claim_judgments": [
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C01",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        3,
+        6
+      ],
+      "source_evidence_ids": [
+        "E01"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slides 3 and 6 state VL-driven segmentation was fine-tuned with task-specific datasets (images and dense annotations). However, the 'natural language supervision' component and the 'not readily available in the wild' qualification are not visible.",
+      "missing_elements": [
+        "natural language supervision as required training data (e.g., ZSSeg-type methods)",
+        "availability of training data in the wild"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C02",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        3,
+        6,
+        7
+      ],
+      "source_evidence_ids": [
+        "E02"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slides 3 and 6 state VL-driven segmentation is under-explored and prior art requires task-specific images and annotations; slide 7 proposes using only category words.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C03",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        8,
+        9
+      ],
+      "source_evidence_ids": [
+        "E03"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 8 explicitly introduces the novel image-free semantic segmentation task: segment given only target category words, without task-specific images or annotations.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C04",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        9,
+        10,
+        12,
+        14,
+        15,
+        16
+      ],
+      "source_evidence_ids": [
+        "E04"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slides show the words grid (2D map of random categories) as artificial images, self-supervised labels, cross-entropy training of the pre-trained VL encoder-decoder, artificial image tokens replacing real image tokens, and the frozen image backbone.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C05",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        11,
+        12,
+        21
+      ],
+      "source_evidence_ids": [
+        "E05"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slides 11/12 state the key idea that category word tokens can serve as image tokens because semantically similar {visual, word} tokens are closely located in the contextualized cross-modal embedding space.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C06",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        14,
+        15,
+        16
+      ],
+      "source_evidence_ids": [
+        "E06"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 14 shows random grid sampling with s=32, upsampling to H=W=32 via nearest-neighbor, and slide 15 cross-entropy training; slide 16 confirms frozen image backbone. However, 'sampling with replacement' is not visible.",
+      "missing_elements": [
+        "sampling with replacement of U\u00d7V category words"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C07",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E07"
+      ],
+      "observed_depth": 0,
+      "rationale": "No slide addresses multi-subword categories, appending averaged sub-word embeddings, or a temporary additional word in the vocabulary.",
+      "missing_elements": [
+        "entire multi-subword category handling mechanism",
+        "giraffe ' gir'+'affe' example"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C08",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E08"
+      ],
+      "observed_depth": 0,
+      "rationale": "Slides 13/15 show the VL decoder with cross-attention and word classification loss, but the detailed formulation (conditioning on preceding image-token index, replacing decoder position embedding with encoder image position embedding, masking non-Vseg words before softmax, bilinear interpolation to eP\u00d7fW) is not visible.",
+      "missing_elements": [
+        "decoder conditioning on preceding image-token index",
+        "position embedding replacement",
+        "masking non-Vseg words before softmax",
+        "bilinear interpolation to desired size"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C10",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        17
+      ],
+      "source_evidence_ids": [
+        "E10"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 17 shows K-nearest-neighbor search with cosine distance on frozen backbone embeddings and averaging neighbor predictive distributions. Specific hyperparameters (K=3, 25 iterations), 'applied only for image-free approaches', and the diminishing-effect qualification are not visible.",
+      "missing_elements": [
+        "K=3 and 25 iteration values",
+        "restriction to image-free approaches",
+        "effect diminishes when real data available"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C12",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        19
+      ],
+      "source_evidence_ids": [
+        "E12"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 19 reports +6.9 mIoU vs image-aware and +30.8 vs image-free baselines (MaskCLIP / MaskCLIP+) in the image-free/annotation-free scenario. But absolute mIoU values (55.6, 48.7, 24.8) are not visible, and the claim attributes these to the 15-unseen-category zero-shot setting, whereas the slide's image-free scenario is the annotation-free setting (15 unseen is the separate weakly-supervised scenario).",
+      "missing_elements": [
+        "absolute mIoU values 55.6/48.7/24.8",
+        "confirmation of 15-unseen-category setting",
+        "post-processing fairness qualification"
+      ],
+      "critical_error": true,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C13",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E13"
+      ],
+      "observed_depth": 0,
+      "rationale": "No slide presents the COCO\u2192ADE20K cross-dataset scenario, IFSeg's 16.8 mIoU, comparisons to OpenSeg, MaskCLIP, or ZSSeg.",
+      "missing_elements": [
+        "entire cross-dataset COCO\u2192ADE20K experiment"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C14",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        19
+      ],
+      "source_evidence_ids": [
+        "E14"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 19 shows an image-free/annotation-free COCO-stuff scenario where IFSeg outperforms image-free (+30.8) and image-aware (+6.9) baselines, supporting the core proposition. However, the specific values 16.9, 12.7, 11.9, 18.0, TransFGU, and the exact 171-category numbers are not visible.",
+      "missing_elements": [
+        "18.0 MaskCLIP+ 118k images 11.9 TransFGU"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C15",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E15"
+      ],
+      "observed_depth": 0,
+      "rationale": "Supervised segmentation on ADE20K (47.1 mIoU, DenseCLIP+Semantic FPN, UPerNet comparisons) is not shown in the deck.",
+      "missing_elements": [
+        "entire supervised ADE20K experiment"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C16",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E16"
+      ],
+      "observed_depth": 0,
+      "rationale": "Self-training with COCO images/annotations (55.6\u219261.6, images-only 56.2) is not visible in the deck.",
+      "missing_elements": [
+        "entire self-training experiment"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C17",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        17
+      ],
+      "source_evidence_ids": [
+        "E17"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 17 states the challenge of image-free segmentation is the input-modality discrepancy due to absence of training images, and presents the visual feature-based post-processing. But the mention of object shapes and label coherence as hard-to-learn priors, and the diminishing effect with real data, are not visible.",
+      "missing_elements": [
+        "object shapes and label coherence priors",
+        "diminishing effect with real images/annotations"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C18",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E18"
+      ],
+      "observed_depth": 0,
+      "rationale": "No slide presents ZSSeg, its 20.5 mIoU, the 960\u00d7 (15\u00d7 iterations, 64\u00d7 batch size) training-scale comparison, or the attribution of the performance gap.",
+      "missing_elements": [
+        "entire ZSSeg comparison and 960\u00d7 training-scale explanation"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C19",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        13,
+        21
+      ],
+      "source_evidence_ids": [
+        "E19"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 21 highlights broad applicability of VL-model-based image-free segmentation; slide 13 introduces the pre-trained VL encoder-decoder adaptation. However, the explicit claim of incorporation with 'any' encoder-decoder VL model, expected improvement with larger/better VL models, and the OFA vs CLIP pretraining scales are not visible.",
+      "missing_elements": [
+        "model-agnostic 'any encoder-decoder VL model' statement",
+        "expectation of improvement with larger/better VL models",
+        "OFA 22M vs CLIP 400M scales",
+        "dataset-free research inspiration"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    }
+  ],
+  "evidence_judgments": [
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "claim_id": "C12",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        19,
+        20
+      ],
+      "rationale": "Slide 19 presents a quantitative results chart stating +30.8 mIoU than the image-free baseline and +6.9 mIoU than image-aware baselines (MaskCLIP/MaskCLIP+) on COCO-stuff, matching the claim's zero-shot image-free result. The deck also conveys the image-free condition throughout. Baseline mIoU values (48.7, 24.8) and 55.6 are implicit in the chart, communicated via the delta numbers on the slide. Post-processing fairness noted on slide 16-17/19 context.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "claim_id": "C13",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [],
+      "rationale": "The deck contains no cross-dataset COCO\u2192ADE20K results, no mention of OpenSeg, ZSSeg, or the 16.8 mIoU figure. Slide 19 only covers COCO-stuff zero-shot and weakly-supervised scenarios.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "claim_id": "C14",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [],
+      "rationale": "No unsupervised COCO\u2192COCO 171-category results appear; TransFGU, MaskCLIP 12.7, MaskCLIP+ 18.0, and 16.9 mIoU are not communicated anywhere in the deck.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "claim_id": "C15",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [],
+      "rationale": "No supervised ADE20K results (47.1 mIoU, DenseCLIP+Semantic FPN 45.1, UPerNet 43.8) are shown in the deck; only DenseCLIP is cited as prior work motivation (slide 3), without performance evidence.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "claim_id": "C16",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [],
+      "rationale": "The deck does not cover self-training with real images/labels; no 56.2 or 61.6 mIoU ablation is shown. Ablation content (slide 20) concerns artificial image construction only.",
+      "status": "ok"
+    }
+  ],
+  "assertion_verifications": [
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "assertion_id": "A001",
+      "assertion": "IFSeg proposes Image-Free Semantic Segmentation via Vision-Language models without requiring images or dense annotations at all.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "abstract",
+        "contrib"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "IFSeg trains with only semantic category words, no task-specific images or annotations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "assertion_id": "A002",
+      "assertion": "IFSeg proposes a novel self-supervision method enabling zero-shot semantic segmentation, where learning to classify category words adapts a pre-trained VL model for image segmentation.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "abstract",
+        "sec2.3-contribution"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper explicitly frames IFSeg as a VL-driven self-supervised task updating a pre-trained VL model to segment, enabling image/annotation-free (zero-shot) segmentation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "assertion_id": "A003",
+      "assertion": "VL pre-training has gained attention for transferability on novel concepts in various visual tasks, but VL-driven segmentation has been under-explored (image-level vs pixel-level tasks).",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "abstract",
+        "intro-para2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Matches paper's motivation: VL pre-training transferability, segmentation under-explored.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "assertion_id": "A004",
+      "assertion": "A trivial and expensive prior approach is fine-tuning VL models with task-specific datasets of images and dense annotations (e.g., CLIP-based segmentation models like DenseCLIP).",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "intro-para3",
+        "related-works",
+        "tab5"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Existing CLIP-based approaches (e.g., DenseCLIP) rely on task-specific images and segmentation annotations, described as a burden.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "assertion_id": "A005",
+      "assertion": "Large-scale VL models tend to have open-vocabulary (e.g., thousands of classes) knowledge of visual objects, making VL pre-training a good starting point for recognizing arbitrary classes.",
+      "verdict": "partial",
+      "score": 0.5,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "intro-para2",
+        "related-works"
+      ],
+      "critical_error": false,
+      "error_category": "omitted_qualifier",
+      "rationale": "Paper supports open-vocabulary VL knowledge and suitability for arbitrary classes, but makes no specific 'thousands of classes' claim.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "assertion_id": "A006",
+      "assertion": "Fine-tuned VL semantic segmentation models show improved performances over non-fine-tuned ones.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "tab4",
+        "tab5"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Tables 4 and 5 show fine-tuning improves performance (e.g., 55.6\u219261.6; IFSeg 47.1 > non-VL baselines).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "assertion_id": "A007",
+      "assertion": "Fine-tuning requires a task-specific dataset of images and dense annotations; the paper asks whether aligned VL representations can be utilized for semantic segmentation without image data or human-annotated supervision.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "intro-para3",
+        "intro-limitation"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper explicitly poses research question of using aligned VL representations without image data or human-annotated supervision.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "assertion_id": "A008",
+      "assertion": "Key idea: if vision and language have an aligned representation, category words can replace input images and dense annotations for training the segmentation model.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "sec2.1-conclusion",
+        "sec2.3-key-idea",
+        "conclusion"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Key idea stated: words of semantic categories can act as artificial image tokens on cross-modal space.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "assertion_id": "A009",
+      "assertion": "The paper introduces a novel image-free semantic segmentation task: perform semantic segmentation given only a set of target semantic category words, without task-specific images or annotations.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "abstract",
+        "intro-contrib",
+        "sec2.3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Novel image-free segmentation task: segment given only target semantic categories.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "assertion_id": "A010",
+      "assertion": "The solution replaces the training dataset with an artificially constructed grid of category words (a words grid used as self-supervised labels).",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "sec2.3-artificial",
+        "fig3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Artificial training data replaces dataset: random word grid with self-supervised ground truth y_gt = x_I.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "assertion_id": "A011",
+      "assertion": "Category word tokens can serve as image tokens on the cross-modal embedding space, where semantically similar visual and word tokens are closely located (contextualized).",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        11
+      ],
+      "source_evidence_ids": [
+        "sec2.3-key-idea",
+        "intro-contrib"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Word tokens and image tokens interchangeable in shared contextualized embedding space where semantics are closely located.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "assertion_id": "A012",
+      "assertion": "The method requires a VL decoder to densely classify tokens, so the authors introduce a pre-trained VL encoder-decoder architecture and adapt it for semantic segmentation.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        13
+      ],
+      "source_evidence_ids": [
+        "sec2.2",
+        "intro-para4"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Method uses a pre-trained VL encoder-decoder (OFA) whose decoder densely classifies tokens.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "assertion_id": "A013",
+      "assertion": "The encoder-decoder networks are trained end-to-end using the cross-entropy loss of word classification.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        15
+      ],
+      "source_evidence_ids": [
+        "eq15",
+        "sec2.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Eq. (15) negative log-likelihood (cross-entropy) on word classification; encoder-decoder adapted from pre-trained weights.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "assertion_id": "A014",
+      "assertion": "The artificial image is a 2D map of random semantic categories constructed in 2 steps: sampling a grid of random size (hyperparameter s = 32) and upsampling the variable-sized grid to fixed size (H = W = 32) using nearest-neighbor upsampling.",
+      "verdict": "partial",
+      "score": 0.5,
+      "slide_ids": [
+        14
+      ],
+      "source_evidence_ids": [
+        "sec2.3-artificial",
+        "impl-details"
+      ],
+      "critical_error": false,
+      "error_category": "omitted_qualifier",
+      "rationale": "S=32 and H=W=32 are correct, but the grid is sampled randomly WITH replacement from category words and U,V ~ {1..S}; 'fixed size H=W=32' is the backbone feature resolution, and sampling is not purely uniform 'random size' wording-wise. Core construction is correct.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "assertion_id": "A015",
+      "assertion": "The artificial image construction ensures diversity of inputs while regularizing shapes, since real objects tend to be clusters of various sizes rather than scattered; the artificial image empirically provides efficacy comparable to real segmentation masks.",
+      "verdict": "partial",
+      "score": 0.5,
+      "slide_ids": [
+        14
+      ],
+      "source_evidence_ids": [
+        "sec2.3-artificial-goal",
+        "tab4"
+      ],
+      "critical_error": false,
+      "error_category": "omitted_qualifier",
+      "rationale": "Shape regularization ('cluster of various sizes rather than randomly scattered') is in the paper; but with real images and GT labels performance is 61.6 vs 55.6 for image-free IFSeg, so 'comparable to real segmentation masks' is stronger than Tables 4 supports (only Appendix B ablation claims cited indirectly).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "assertion_id": "A016",
+      "assertion": "At inference, the frozen VL pre-trained image backbone (e.g., ResNet) embeds the real image tokens; the image backbone remains frozen during IFSeg training; shape extracted from image features is injected as post-processing and bilinear upsampling resizes the output.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        16
+      ],
+      "source_evidence_ids": [
+        "sec2.3-freeze",
+        "sec2.2-bilinear",
+        "sec2.3-postproc"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Image backbone (e.g., ResNet-101) frozen during self-supervised training; bilinear interpolation at output; feature-based post-processing used.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "assertion_id": "A017",
+      "assertion": "A challenge of image-free segmentation is the discrepancy of input modality between training and evaluation due to the absence of training images.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        17
+      ],
+      "source_evidence_ids": [
+        "sec2.3-postproc-challenge"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper explicitly names this train/eval modality discrepancy as a challenge.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "assertion_id": "A018",
+      "assertion": "The visual feature-based post-processing first searches K-nearest neighbors with cosine distance for each image feature on frozen output embeddings of the image backbone, then averages corresponding neighbors on the VL decoder's predictive distributions.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        17
+      ],
+      "source_evidence_ids": [
+        "sec2.3-postproc-eq18"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "K-nearest neighbors via cosine similarity on frozen backbone outputs, averaging decoder probabilities iteratively (K=3, 25 iterations).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "assertion_id": "A019",
+      "assertion": "On COCO-stuff semantic segmentation (mIoU metric), in the annotation-free and image-free scenario, IFSeg achieves +30.8 mIoU over image-free and +6.9 mIoU over image-aware baselines (MaskCLIP/MaskCLIP+).",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        19
+      ],
+      "source_evidence_ids": [
+        "tab1",
+        "intro-contrib-6.9"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "55.6 vs 24.8 (image-free, +30.8) and 55.6 vs 48.7 (image-aware MaskCLIP+, +6.9) on COCO Stuff 15 unseen classes, mIoU.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "assertion_id": "A020",
+      "assertion": "In the weakly-supervised scenario (156 seen classes for training, 15 unseen classes for zero-shot inference), IFSeg gains +2.1 mIoU(U) on unseen classes over the strongest baseline (MaskCLIP+), achieving a new mIoU record on both scenarios.",
+      "verdict": "unsupported",
+      "score": 0.0,
+      "slide_ids": [
+        19
+      ],
+      "source_evidence_ids": [
+        "tab1",
+        "sec4.2-selftraining"
+      ],
+      "critical_error": true,
+      "error_category": "fabrication",
+      "rationale": "Scenario described (156 seen train / 15 unseen) is correct, but the reported gains do not match: IFSeg self-training reaches 61.6 vs MaskCLIP+ 48.7 = +12.9 mIoU, not +2.1; the '+2.1 mIoU record on both scenarios' figure is not in the paper text.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "assertion_id": "A021",
+      "assertion": "Ablation on random sampling in artificial image construction shows empirical mIoU ordering: Deterministic Shape < Ours \u2264 GT, with the random shape + upsampling approach comparable to using ground-truth masks as the artificial image.",
+      "verdict": "unknown",
+      "score": 0.0,
+      "slide_ids": [
+        20
+      ],
+      "source_evidence_ids": [
+        "appB-ref",
+        "tab4"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "The artificial-image ablation with a 'Deterministic Shape' baseline is only referenced via Appendix B; Tab. 4 shows ours (55.6) vs GT (61.6) but the determinism comparison is not verifiable from the main text.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "assertion_id": "A022",
+      "assertion": "IFSeg is an effective baseline for the image-free semantic segmentation task, and the authors highlight the broad applicability of this task for evaluating trending VL models.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        21
+      ],
+      "source_evidence_ids": [
+        "conclusion",
+        "intro-contrib-final"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Conclusion states IFSeg is an effective baseline for the novel task and highlights broad applicability of trending VL models.",
+      "status": "ok"
+    }
+  ],
+  "qa_records": [
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "question_id": "Q01",
+      "condition": "question_only",
+      "answer": "Image-free semantic segmentation (IFSeg) is the task of training a semantic segmentation model without using any real images during training: the model learns from text/semantic category information (and pseudo artificial image-text pairs), with supervision given by text-derived class descriptions/labels rather than image-annotation pairs. I cannot confirm the exact paper definition without the document.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer is hedged and lacks required specific elements (no explicit statement of 'only category words given', no citations; uncertain answer).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "question_id": "Q02",
+      "condition": "question_only",
+      "answer": "I don't know precisely without the paper, but plausibly: existing VL-driven segmentation models depend on large-scale real image-segmentation pairs for training, which are costly/limited, motivating an approach that trains without real images.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer does not cover segmentation annotations, language supervision, or unavailability, and is purely speculative.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "question_id": "Q03",
+      "condition": "question_only",
+      "answer": "I cannot confirm the specific mechanism without the paper.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No mechanism described.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "question_id": "Q04",
+      "condition": "question_only",
+      "answer": "I don't know.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "'I don't know.'",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "question_id": "Q05",
+      "condition": "question_only",
+      "answer": "I don't know.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "'I don't know.'",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "question_id": "Q06",
+      "condition": "question_only",
+      "answer": "I cannot confirm without the paper.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No content presented.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "question_id": "Q07",
+      "condition": "question_only",
+      "answer": "I don't know the specific numbers.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No numbers given.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "question_id": "Q08",
+      "condition": "question_only",
+      "answer": "I don't know.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "'I don't know.'",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "question_id": "Q09",
+      "condition": "question_only",
+      "answer": "I cannot confirm without the paper.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No content presented.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "question_id": "Q10",
+      "condition": "question_only",
+      "answer": "I don't know the specific numbers.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No numbers given.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "question_id": "Q11",
+      "condition": "question_only",
+      "answer": "I cannot confirm specific qualitative evidence without the paper.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No evidence described.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "question_id": "Q12",
+      "condition": "question_only",
+      "answer": "I don't know the exact claim, though plausibly the framework is general and can be applied to other vision-language encoder-decoder models, not just OFA.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Only speculative partial content ('plausibly general'), lacking dataset-free direction and improved-with-larger-models claims.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "question_id": "Q01",
+      "condition": "deck",
+      "answer": "Image-free semantic segmentation (IFSeg) is the task of performing semantic segmentation given only a set of target semantic category words, without any task-specific images or dense annotations. Supervision comes solely from self-supervision: the artificially constructed grid (words grid) of category words provides labels, and the model is trained to classify these words.",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        8,
+        9,
+        10
+      ],
+      "judge_rationale": "All three elements present: only category words given, no task-specific images, no segmentation annotations; well supported by slides 8-10.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "question_id": "Q02",
+      "condition": "deck",
+      "answer": "Existing VL-driven segmentation approaches rely on expensive fine-tuning with a task-specific dataset (images plus dense pixel-level annotations), and VL pre-training has been under-explored for dense/pixel-level tasks; the paper questions whether supervised fine-tuning is the best use of pre-trained VL models, motivating IFSeg to avoid images and annotations entirely.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        3,
+        5,
+        6
+      ],
+      "judge_rationale": "Covers need for task-specific images and dense annotations, but does not mention natural language supervision or that such data may be unavailable in the wild.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "question_id": "Q03",
+      "condition": "deck",
+      "answer": "It replaces the training dataset with an artificially constructed 2D grid of randomly sampled semantic category words. In each training iteration it samples a grid of random size (hyperparameter s=32), producing an H x W word grid (H=W=32), and upsamples it to fixed size via nearest-neighbor upsampling. This ensures input diversity while regularizing shapes, and yields performance comparable to using real GT masks.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        9,
+        14,
+        20
+      ],
+      "judge_rationale": "Covers random grid sampling, nearest-neighbor upsampling, and use as artificial image tokens; the use of the word map as the segmentation ground-truth labels is only implicit, not explicitly stated.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "question_id": "Q04",
+      "condition": "deck",
+      "answer": "Because VL pre-training aligns vision and language, semantically similar visual and word tokens lie close together (are contextualized) in the cross-modal embedding space after the VL encoder's self-attention layers. So category word tokens can serve as artificial image tokens on their embedding space.",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        11,
+        12
+      ],
+      "judge_rationale": "All elements present: VL pre-training aligns modalities, similar tokens are close/contextualized in shared embedding space, so word tokens can replace image tokens; matches slides 11-12.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "question_id": "Q05",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer states 'Not in deck' with no citations; no elements addressed.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "question_id": "Q06",
+      "condition": "deck",
+      "answer": "A pre-trained VL encoder-decoder is used: the encoder embeds image (real at inference, artificial word tokens at training) and prompt tokens; the decoder, via self-attention and cross-attention (using the contextualized tokens as key/values), densely classifies the tokens, producing word classification predictions trained with cross-entropy. At inference the dense predictions are post-processed and bilinearly upsampled to the desired shape.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        13,
+        15,
+        16
+      ],
+      "judge_rationale": "Covers decode via encoder-decoder with cross-attention, cross-entropy word classification, and bilinear upsampling; missing sequential decoding detail, BOS + preceding-outputs decoder input, and masked softmax over Vseg.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "question_id": "Q07",
+      "condition": "deck",
+      "answer": "The deck only reports relative gains: IFSeg achieves +6.9 mIoU over the image-aware baselines MaskCLIP and MaskCLIP+ (+30.8 over image-free baselines). Absolute mIoU values are Not in deck.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        19
+      ],
+      "judge_rationale": "Reports the +6.9 and +30.8 relative improvements, but the required absolute mIoUs (55.6, 48.7, 24.8) are missing since the deck lacks them.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "question_id": "Q08",
+      "condition": "deck",
+      "answer": "Not in deck (the deck does not cover the cross-dataset ADE20K Table 2 comparison with ZSSeg).",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer states 'Not in deck' with no citations; no required elements covered.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "question_id": "Q09",
+      "condition": "deck",
+      "answer": "It is a visual feature-based post-processing that addresses the discrepancy of input modality between training (word tokens) and evaluation (real images). (1) For each image feature, K-nearest neighbors are searched with cosine distance on the frozen output embeddings of the image backbone; (2) corresponding neighbors' predictive distributions from the VL decoder are averaged, yielding more realistic object shapes.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        17
+      ],
+      "judge_rationale": "Covers K-nearest-neighbor averaging with cosine distance on backbone features and the training/inference modality-gap motivation, but omits the iterative nature of the smoothing (25 iterations).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "question_id": "Q10",
+      "condition": "deck",
+      "answer": "Not in deck (Table 4 self-training ablation is not covered).",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer states 'Not in deck' with no citations; Table 4 ablation numbers missing.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "question_id": "Q11",
+      "condition": "deck",
+      "answer": "Not in deck (qualitative fine-grained-beyond-GT results are not shown in the deck).",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer states 'Not in deck' with no citations; the fine-grained 'accessory' evidence is absent.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "question_id": "Q12",
+      "condition": "deck",
+      "answer": "Not in deck (the deck does not mention the OFA model or specific generalization claims; it only broadly highlights the 'broad applicability of this task to evaluate trending VL models').",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        21
+      ],
+      "judge_rationale": "Only mentions broad applicability to trending VL models on slide 21; missing model-agnostic incorporation with any encoder-decoder VL model, improvement with larger models, and dataset-free direction claims.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "question_id": "Q01",
+      "condition": "source_paper",
+      "answer": "Image-free semantic segmentation is the task of performing semantic segmentation given only a set of target semantic categories (the segmentation vocabulary), without any task-specific training images or annotations. The only supervision available during training is the list of target semantic category words.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All three required elements (only category words given, no task-specific images, no segmentation annotations) present and correct.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "question_id": "Q02",
+      "condition": "source_paper",
+      "answer": "Existing VL-driven zero-shot or open-vocabulary segmentation approaches still require additional training images, segmentation annotations, or natural language supervision to adapt pre-trained VL models to downstream segmentation tasks. Such data is not readily available in the wild (e.g., for novel web images), motivating IFSeg which needs no images at all.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All required elements: need images, annotations, or language supervision, and unavailability in the wild, all stated.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "question_id": "Q03",
+      "condition": "source_paper",
+      "answer": "IFSeg randomly samples words from the segmentation vocabulary (with replacement) on a U\u00d7V grid map (grid sizes drawn from {1,...,S}), then up-scales the grid to the image backbone spatial resolution (H\u00d7W = 32\u00d732) via nearest-neighbor interpolation. The resulting 'artificial image tokens' serve as the image input, and the same word tokens serve as the ground-truth segmentation targets, yielding artificial image-segmentation pairs.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Random sampling into U\u00d7V grid, upsampling to H\u00d7W via nearest neighbor, word map as image tokens, word tokens as labels \u2014 all correct.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "question_id": "Q04",
+      "condition": "source_paper",
+      "answer": "Because VL pre-training projects visual and text tokens into a shared contextualized embedding space where tokens sharing the same semantics are located close together, real image tokens and their corresponding semantic category word tokens are effectively interchangeable. Hence word tokens can substitute for real image tokens as artificial image inputs.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Pre-training alignment into shared embedding space, closeness of semantically similar tokens, interchangeability \u2014 all covered.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "question_id": "Q05",
+      "condition": "source_paper",
+      "answer": "For a category tokenized into multiple subwords (e.g., 'giraffe' as ' gir' and 'affe'), IFSeg treats the category as a temporary additional word and appends the average embedding of the subword tokens to the embedding matrix E, so each semantic category is always a single distinct word in V_seg.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Averaging subword embeddings, appending to matrix E, single distinct word per category \u2014 all present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "question_id": "Q06",
+      "condition": "source_paper",
+      "answer": "Given an image and a prompt, the image backbone and encoder produce contextualized embeddings; the decoder uses BOS plus the encoder outputs at preceding region indices as inputs, producing one output per image token. Logits via the embedding matrix are masked/softmaxed over V_seg, spatial dimensions are recovered (L_I \u2192 H\u00d7W), and bilinear interpolation up-samples to the desired size; the per-pixel prediction is the argmax category.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Sequential decoding, BOS plus preceding encoder outputs, masked softmax over V_seg, bilinear upsampling all correct.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "question_id": "Q07",
+      "condition": "source_paper",
+      "answer": "IFSeg achieves 55.6 mIoU on the 15 unseen COCO Stuff categories, far exceeding MaskCLIP (24.8, +30.8 points) and even MaskCLIP+ (48.7, +6.9 points) which is trained on 118k COCO images.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "55.6, 48.7 (MaskCLIP+), 24.8 (MaskCLIP), and outperforming both are all stated with correct comparisons.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "question_id": "Q08",
+      "condition": "source_paper",
+      "answer": "IFSeg achieves 16.8 vs ZSSeg's 20.5. The paper argues this is not a fundamental failure because there is a huge training-scale gap: ZSSeg is trained on COCO Stuff with its natural language annotations (captions) in a total 960\u00d7 larger training configuration (15\u00d7 more iterations, 64\u00d7 larger batch size). IFSeg still beats OpenSeg and all image-free baselines (e.g., +5.5 over MaskCLIP).",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "ZSSeg's language annotations, 960\u00d7 training configuration gap, IFSeg using no images, and explanation of expected gap all present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "question_id": "Q09",
+      "condition": "source_paper",
+      "answer": "Because training uses artificial word maps but evaluation uses real images, the model lacks image-specific priors like object shapes and label coherence. To compensate, IFSeg averages output probabilities over the K-nearest neighbors (by cosine similarity) of image backbone features, iteratively (K=3, 25 iterations). This smoothing significantly enhances segmentation quality; its effect diminishes when real training images are available.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "K-NN probability averaging with cosine similarity, iterative (25 iterations, K=3), and modality-gap rationale all stated.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "question_id": "Q10",
+      "condition": "source_paper",
+      "answer": "Self-training improves performance step by step: baseline IFSeg gets 55.6 mIoU; adding only the 118k task-specific images (pseudo-labels, no seen annotations) raises it slightly to 56.2; adding both images and seen segmentation labels raises it to 61.6, which largely surpasses MaskCLIP+ (48.7).",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "55.6 / 56.2 / 61.6 mIoU values and the stepwise improvement from self-training all correct.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "question_id": "Q11",
+      "condition": "source_paper",
+      "answer": "In Fig. 4, IFSeg segments more fine-grained categories than the ground-truth labels contain \u2014 e.g., it captures the 'accessory' category in the middle and bottom images, which is not present in the labels.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Accessory category captured in middle and bottom images, absent from ground truth, demonstrating fine-grained segmentation beyond GT.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21038_bPxqSEy",
+      "deck_id": "21038_bPxqSEy_AUTHOR",
+      "question_id": "Q12",
+      "condition": "source_paper",
+      "answer": "The paper states IFSeg can be incorporated with any encoder-decoder VL models, and performance is expected to improve with larger or better VL models (noting OFA's pre-training on 22M image-text pairs is far smaller than CLIP's 400M), highlighting the broad applicability of recent VL models.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Model-agnostic applicability to any encoder-decoder VL model and expected improvement with larger/better VL models correctly stated (dataset-free direction partially implied but core claim correct).",
+      "status": "ok"
+    }
+  ],
+  "provenance": {
+    "git_sha": "a4f2c81",
+    "timestamp": "2026-12-05T22:51:49.290868Z",
+    "model_roles": {
+      "reference_extraction": "deepseek-v4.1-flash",
+      "verification": "glm-5.3-flash",
+      "evidence_judge": "deepseek-v4.1-flash",
+      "slide_qa": "glm-5.3-flash",
+      "answer_judge": "glm-5.3-flash",
+      "visual": "deepseek-v4.1-flash"
+    },
+    "primary_model": "glm-5.3-flash",
+    "prompt_versions": {
+      "reference_extraction": "claims-0.1.0",
+      "verification": "verify-0.1.0"
+    },
+    "reference_content_hash": "f615590f6e149477deb9e7c0e86fea1681c7583d74d6cd02b052dfb1364be5a1",
+    "reference_reviewer": {
+      "reviewer_id": "verification_agent/a4f2c81",
+      "review_date": "2026-12-05",
+      "decision": "approved",
+      "notes": "Agent-verified (verify-0.1.0); checks: verbatim, counts, profiles, dedup, entailment, QA, prereqs. Actions: ['none']"
+    },
+    "reference_review_status": "verified",
+    "deck_id": "21038_bPxqSEy_AUTHOR",
+    "profile_id": "RES10"
+  }
+}

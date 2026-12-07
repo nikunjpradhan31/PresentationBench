@@ -1,0 +1,1588 @@
+{
+  "paper_id": "1498",
+  "deck_id": "1498_AUTHOR",
+  "profile_id": "UG10",
+  "scorecard": {
+    "iwcc": 0.1,
+    "essential_recall": 0.0,
+    "unweighted_required_coverage": 0.1,
+    "eg": 0.0,
+    "sf": 0.8333333333333334,
+    "critical_error_count": 1,
+    "critical_error_categories": [
+      "wrong_comparator"
+    ],
+    "depth_fit": 1.0,
+    "pk": 1.0,
+    "cr": 0.25,
+    "la": 0.0,
+    "audience_adaptation": 0.5625,
+    "budget_compliance": 0.625,
+    "weighted_claim_efficiency": 0.21875,
+    "redundancy_ratio": 0.18435754189944134,
+    "information_density": 0.10791666666666666,
+    "words_per_slide": 16.1875,
+    "density_score": 0.10791666666666666,
+    "target_wps": 150.0,
+    "word_count": 259.0,
+    "actual_slides": 16,
+    "max_slides": 10,
+    "required_claim_count": 15,
+    "evidence_claim_count": 7,
+    "assertion_count": 6,
+    "claim_unknown_count": 0,
+    "evidence_unknown_count": 0,
+    "assertion_unknown_count": 0,
+    "prerequisite_ordering": NaN,
+    "narrative_flow": 0.6,
+    "narrative_flow_items": [
+      {
+        "item": "agenda_roadmap",
+        "passed": false,
+        "rationale": "The deck opens with a title slide followed directly by Introduction slides. There is no agenda, outline, or roadmap slide telling the viewer what sections are coming or in what order. Repeated section titles after the fact do not substitute for a forward-looking roadmap near the start."
+      },
+      {
+        "item": "logical_arc_problem_method_results_limitations",
+        "passed": true,
+        "rationale": "The deck follows a clear arc: Introduction slides (2-3) motivate real-world scene understanding, Proposed Method slides (4-8) present the Compressor/Mixer approach exploiting external CV models, Experiments slides (9-14) present results, and Slide 15 is explicitly 'Discussion and Limitation'. The section sequence covers problem, method, results, and limitations."
+      },
+      {
+        "item": "transitions",
+        "passed": false,
+        "rationale": "Beyond bare section labels ('Proposed Method', 'Experiments'), there is no evidence of bridging sentences or deliberate hand-offs between sections. Slides 6-8 and 9-14 have titles that give no hint of what each transitions to or from, and many slides (6-8) appear to contain only a title with no connective text. Visual continuity between sections is not demonstrated."
+      },
+      {
+        "item": "consistent_framing",
+        "passed": true,
+        "rationale": "A consistent visual/verbal template is maintained: every slide carries the \u03a8 mark plus a section label, terminology introduced in the method ('Compressor', 'Mixer', 'external CV models', multimodal LM) is consistent, and the title framing 'MoAI: Mixture of All Intelligence' recurs on slide 5, reinforcing the core concept."
+      },
+      {
+        "item": "signposting",
+        "passed": true,
+        "rationale": "Every slide is headed with a section name (Introduction, Proposed Method, Experiments, Discussion and Limitation), so viewers can always tell which part of the talk they are in. This is a minimal but genuine signpost; however, there are no numbered progress indicators, which prevents a stronger signal."
+      }
+    ],
+    "visual_quality": 0.9,
+    "visual_quality_items": [
+      {
+        "item": "font_size_legible",
+        "passed": true,
+        "rationale": "Headings are large and bold; body text and figure labels appear legible throughout."
+      },
+      {
+        "item": "contrast",
+        "passed": true,
+        "rationale": "Dark text on white/light backgrounds throughout; yellow-highlighted text on the discussion slide remains readable."
+      },
+      {
+        "item": "no_overflow_clipping",
+        "passed": false,
+        "rationale": "Slide 8: bottom-right diagram collides with/overlaps the KAIST EE footer logo ('EE' partially covered by figure edge). Slide 11: the large results table extends past the right edge, clipping the KAIST EE footer to 'EE'. Slide 6: figure content touches slide edges."
+      },
+      {
+        "item": "alignment",
+        "passed": true,
+        "rationale": "Bullets, arrows, tables, and figure panels are consistently aligned to a clear grid across slides."
+      },
+      {
+        "item": "consistent_template",
+        "passed": true,
+        "rationale": "Headers with \u03a8 logo, ECCV mark top-right, KAIST EE footer, and title placement are uniform on all content slides."
+      },
+      {
+        "item": "figure_legibility",
+        "passed": true,
+        "rationale": "Figures, tables, and radar/bar charts are crisp and readable; embedded paper tables are high-resolution."
+      },
+      {
+        "item": "label_completeness",
+        "passed": true,
+        "rationale": "Charts include axis labels, legends, captions (e.g., '(a) MME', '(b) SEED'), and radar plots list all benchmark values."
+      },
+      {
+        "item": "density_sane",
+        "passed": true,
+        "rationale": "Each slide carries a reasonable amount; most slides use one main figure/table or a short bullet set."
+      },
+      {
+        "item": "color_consistency",
+        "passed": true,
+        "rationale": "Coherent palette of dark blue highlights plus warm multi-color figures; footers/headers consistent in color use."
+      },
+      {
+        "item": "whitespace_balance",
+        "passed": true,
+        "rationale": "Slides have adequate margins; slide 3 uses generous vertical spacing without feeling empty, and no slide is cramped."
+      }
+    ],
+    "visual_overflow": {
+      "per_slide_words": [
+        23,
+        38,
+        46,
+        78,
+        14,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4,
+        3
+      ],
+      "overflow_flags": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "overflow_count": 0,
+      "overflow_ratio": 0.0,
+      "density_sane": true,
+      "word_threshold": 250
+    },
+    "ca": 0.16666666666666666,
+    "ca_deck": 0.16666666666666666,
+    "ca_paper": 0.5,
+    "ca_question_only": 0.2916666666666667,
+    "ca_delta": -0.12500000000000003,
+    "qa_records": [
+      {
+        "paper_id": "1498",
+        "deck_id": "1498_AUTHOR",
+        "question_id": "Q01",
+        "condition": "question_only",
+        "answer": "Existing LLVMs struggle with real-world scene understanding\u2014retrieving, reasoning about, and answering questions about numerous small objects and their relations in complex scenes\u2014because their single visual encoder cannot capture such fine-grained, dense information.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Describes fine-grained scene understanding failure but omits the key element about ignoring CV model knowledge; no slide citations (deck empty).",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1498",
+        "deck_id": "1498_AUTHOR",
+        "question_id": "Q02",
+        "condition": "question_only",
+        "answer": "(1) MoAI-Compressor: compresses the auxiliary visual information from multiple external CV models into a small set of learnable tokens for the language model; (2) MoAI-Mixer: blends the visual, auxiliary visual, and linguistic intelligence via learned gating to feed the appropriate information to the LLVM.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Both required elements present and correct, but no slide citations so capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1498",
+        "deck_id": "1498_AUTHOR",
+        "question_id": "Q03",
+        "condition": "question_only",
+        "answer": "The outputs (panoptic masks, detected objects, scene graph triples, OCR text) are verbalized/converted into auxiliary visual text descriptions, which are then embedded by a PLM and compressed by MoAI-Compressor into a small number of learnable tokens usable by the language model.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Covers verbalization and embedding (PLM), but omits token concatenation; no citations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1498",
+        "deck_id": "1498_AUTHOR",
+        "question_id": "Q04",
+        "condition": "question_only",
+        "answer": "I don't know the exact number from memory; it is a small fixed set of learnable query tokens defined to compress all auxiliary visual text.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Does not provide 64 tokens; admits ignorance of the exact number.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1498",
+        "deck_id": "1498_AUTHOR",
+        "question_id": "Q05",
+        "condition": "question_only",
+        "answer": "Visual intelligence (from the LLVM's visual encoder), auxiliary visual intelligence (from the external CV models), and linguistic intelligence (from the language model).",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All three intelligences correctly identified; no citations so capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1498",
+        "deck_id": "1498_AUTHOR",
+        "question_id": "Q06",
+        "condition": "question_only",
+        "answer": "I don't know the specific numbers from Table 2 from memory.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Fails to provide the required scores (187, 77.6) or interpretation.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1498",
+        "deck_id": "1498_AUTHOR",
+        "question_id": "Q07",
+        "condition": "question_only",
+        "answer": "Because LLVMs (even with larger LLM backbones and more instruction-tuning data) fail mainly on perception of real-world, dense scenes\u2014small objects and their relations\u2014rather than lacking language reasoning; adding more parameters or instruction data won't fix this missing visual perception, whereas retrieving auxiliary visual knowledge from CV models can.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Provides the general argument but does not reference MoAI-7B outperforming larger models as evidence; no citations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1498",
+        "deck_id": "1498_AUTHOR",
+        "question_id": "Q08",
+        "condition": "question_only",
+        "answer": "I don't know the exact total from memory.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No total or individual parameter counts provided.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1498",
+        "deck_id": "1498_AUTHOR",
+        "question_id": "Q09",
+        "condition": "question_only",
+        "answer": "In the first step, MoAI is trained to align and integrate the auxiliary visual intelligence (compressor and mixer are trained, e.g., with gating learned) on multimodal data; in the second step, end-to-end visual instruction tuning is performed on the entire model so it follows diverse instructions while blending the three intelligences.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Mischaracterizes the two steps (claims gating learned in first step; second step description wrong; missing random-sampling detail).",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1498",
+        "deck_id": "1498_AUTHOR",
+        "question_id": "Q10",
+        "condition": "question_only",
+        "answer": "I don't know the exact numbers from Table 3(c) from memory, but learned gating weights reportedly outperform both random and fixed (uniform) mixing weights on benchmarks.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No specific numbers from Table 3(c) provided.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1498",
+        "deck_id": "1498_AUTHOR",
+        "question_id": "Q11",
+        "condition": "question_only",
+        "answer": "The authors acknowledge reliance on external CV models adds computational overhead and dependence on those models' quality/coverage (limited to their predefined capabilities), and that MoAI's gains focus on scene understanding with off-the-shelf CV models rather than end-to-end learned perception.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Partially covers CV model quality limitations but omits the list of missing capabilities and dataset-bias point; no citations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1498",
+        "deck_id": "1498_AUTHOR",
+        "question_id": "Q12",
+        "condition": "question_only",
+        "answer": "Because it retrieves explicit relational information via scene graph generation and textual information via OCR from external CV models, providing auxiliary visual details (object relations, text content) that other LLVMs' visual encoders cannot capture.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Correctly cites SGG for relations and OCR for text and notes other LLVMs lack this, but no slide citations so capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1498",
+        "deck_id": "1498_AUTHOR",
+        "question_id": "Q01",
+        "condition": "deck",
+        "answer": "Existing LLVMs lack real-world scene understanding\u2014recognizing object presences, positions, states, relationships, spatial layouts, and non-object notions.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          2,
+          3
+        ],
+        "judge_rationale": "Describes real-world scene understanding elements (supported by slides 2-3) but misses both required elements: that existing LLVMs ignore this understanding from CV models and rely on LLM capacity instead.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1498",
+        "deck_id": "1498_AUTHOR",
+        "question_id": "Q02",
+        "condition": "deck",
+        "answer": "Compressor: compresses auxiliary visual information from external CV models; Mixer (MoAI-Mixer): blends auxiliary features with visual and language features in the multimodal LM (MLM).",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          4
+        ],
+        "judge_rationale": "Correctly identifies Compressor (compressing auxiliary visual info from external CV models) and Mixer (blending aux with visual and language features in MLM); matches slide 4 exactly.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1498",
+        "deck_id": "1498_AUTHOR",
+        "question_id": "Q03",
+        "condition": "deck",
+        "answer": "They are compressed by the MoAI-Compressor into a compact form usable by the MLM.",
+        "grade": 0.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          4
+        ],
+        "judge_rationale": "Mentions only compression by MoAI-Compressor; missing required elements of verbalization to natural language, word embeddings creating tokens, and token concatenation.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1498",
+        "deck_id": "1498_AUTHOR",
+        "question_id": "Q04",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer states information is not in deck; no citation; 64 tokens not provided.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1498",
+        "deck_id": "1498_AUTHOR",
+        "question_id": "Q05",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer states information is not in deck; no citation; three intelligence types not listed.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1498",
+        "deck_id": "1498_AUTHOR",
+        "question_id": "Q06",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer states information is not in deck; no citation.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1498",
+        "deck_id": "1498_AUTHOR",
+        "question_id": "Q07",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer states information is not in deck; no citation.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1498",
+        "deck_id": "1498_AUTHOR",
+        "question_id": "Q08",
+        "condition": "deck",
+        "answer": "106M (panoptic segmentation) + 44M (SGG) + 14M (OCR) + 154M (OWOD) = 318M parameters.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          4
+        ],
+        "judge_rationale": "Lists all four model sizes grounded in slide 4, but OCR size (14M) differs from key (18M), giving total 318M instead of ~332M.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1498",
+        "deck_id": "1498_AUTHOR",
+        "question_id": "Q09",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer states information is not in deck; no citation.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1498",
+        "deck_id": "1498_AUTHOR",
+        "question_id": "Q10",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer states information is not in deck; no citation.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1498",
+        "deck_id": "1498_AUTHOR",
+        "question_id": "Q11",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer states information is not in deck; no citation.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1498",
+        "deck_id": "1498_AUTHOR",
+        "question_id": "Q12",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer states information is not in deck; no citation.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1498",
+        "deck_id": "1498_AUTHOR",
+        "question_id": "Q01",
+        "condition": "source_paper",
+        "answer": "Existing LLVMs overlook the detailed, comprehensive real-world scene understanding obtainable from specialized CV models (segmentation, detection, SGG, OCR), relying mainly on the large capacity and emergent capabilities of their LLM backbones (plus scaling up models or curating more instruction data).",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Correctly covers both required elements, but no slide citation, so capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1498",
+        "deck_id": "1498_AUTHOR",
+        "question_id": "Q02",
+        "condition": "source_paper",
+        "answer": "(1) MoAI-Compressor: aligns and condenses the verbalized outputs of the external CV models into compressed auxiliary visual information (64 tokens). (2) MoAI-Mixer: blends three types of intelligence (visual, auxiliary, and language features) using six cross-/self-attention expert modules and gating networks, embedded in each MLM layer.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Both modules and functions described correctly, but no citation, capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1498",
+        "deck_id": "1498_AUTHOR",
+        "question_id": "Q03",
+        "condition": "source_paper",
+        "answer": "Their outputs are verbalized into natural-language templates (e.g., 'The image includes bounding box coordinates and their objects: ...', relationships for SGG, text descriptions for OCR) and converted into auxiliary tokens via the MLM's word embeddings; additionally, the panoptic segmentation map is processed by the vision encoder and MLP to make locality-preserving auxiliary tokens, which are flattened and concatenated with the serialized bounding-box tokens (forming A_PS). All four token sets are then concatenated for the MoAI-Compressor.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All three required elements (verbalization, word embeddings, concatenation) present, but no citation, capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1498",
+        "deck_id": "1498_AUTHOR",
+        "question_id": "Q04",
+        "condition": "source_paper",
+        "answer": "64 learnable tokens (A_input \u2208 R^4096\u00d764).",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Correctly states 64 learnable tokens with fixed size, but no citation, capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1498",
+        "deck_id": "1498_AUTHOR",
+        "question_id": "Q05",
+        "condition": "source_paper",
+        "answer": "(1) Visual features, (2) auxiliary features from the external CV models, and (3) language features.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All three intelligence types listed, but no citation, capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1498",
+        "deck_id": "1498_AUTHOR",
+        "question_id": "Q06",
+        "condition": "source_paper",
+        "answer": "They drop to MME 'Existence' = 187 and MM-Bench 'Recognition' = 77.6 (vs. 200 and 92.9 with all four CV models).",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Both numbers correct, but interpretation that PS/OWOD are crucial is only implied, not stated; missing citation caps at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1498",
+        "deck_id": "1498_AUTHOR",
+        "question_id": "Q07",
+        "condition": "source_paper",
+        "answer": "Because MoAI-7B, a relatively small model trained without extra visual instruction data, surpasses considerably larger open-source (e.g., LLaVA1.6-13B/34B) and closed-source (GPT-4V, Gemini-Pro, Qwen-VL-Plus) models; accurate recognition of objects and their relationships also improves hallucination benchmarks (POPE, HallusionBench), showing scene understanding matters more than scale or data curation.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Both required elements present, but no citation, capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1498",
+        "deck_id": "1498_AUTHOR",
+        "question_id": "Q08",
+        "condition": "source_paper",
+        "answer": "About 332M parameters (Mask2Former 106M + OWLv2 154M + panoptic SGG 44M + PaddleOCRv2 18M).",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "332M total with correct breakdown, but no citation, capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1498",
+        "deck_id": "1498_AUTHOR",
+        "question_id": "Q09",
+        "condition": "source_paper",
+        "answer": "In the first step, A_input, MoAI-Compressor, and the six expert modules are trained, and expert outputs are randomly sampled (one of three per modality) so each expert produces meaningful features independently. In the second step, two gating networks (linear + softmax) are additionally learned to output optimal combination weights (w_AUX, w_LANG/IMG, w_SELF) that blend the three expert outputs.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Both required elements described correctly, but no citation, capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1498",
+        "deck_id": "1498_AUTHOR",
+        "question_id": "Q10",
+        "condition": "source_paper",
+        "answer": "Trained gating weights: MME-P 1714, MME-C 561; uniform (fixed) weights: 1617/485; random weights: 1520/348 \u2014 trained weights clearly outperform both.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All specific numbers from Table 3(c) correct, but no citation, capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1498",
+        "deck_id": "1498_AUTHOR",
+        "question_id": "Q11",
+        "condition": "source_paper",
+        "answer": "External CV models are imperfect (erroneous predictions and dataset biases are inevitable); MoAI currently lacks low-level vision understanding, commonsense knowledge, and non-object notions beyond text (charts, diagrams, signs, symbols) and advanced math; open-world segmentation could replace separate PS and OWOD but currently has complicated, larger structures, so the two are used independently.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Both required elements (CV model errors/biases, missing capabilities list) present, but no citation, capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1498",
+        "deck_id": "1498_AUTHOR",
+        "question_id": "Q12",
+        "condition": "source_paper",
+        "answer": "Because MoAI explicitly leverages auxiliary information from CV models that other LLVMs struggle to fully comprehend \u2014 SGG provides object relationships and OCR provides text understanding \u2014 so it excels at relation and text-related dimensions of the perception benchmarks.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All three required elements present, but no citation, capped at 0.5.",
+        "status": "ok"
+      }
+    ]
+  },
+  "claim_judgments": [
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "profile_id": "UG10",
+      "claim_id": "C01",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [
+        2,
+        3
+      ],
+      "source_evidence_ids": [
+        "E01"
+      ],
+      "observed_depth": 0,
+      "rationale": "Slides 2-3 list scene understanding capabilities mapped to CV models, but the motivation that current LLVMs have disregarded/ignored such understanding is nowhere visible.",
+      "missing_elements": [
+        "Statement that LLVMs ignore or fail to leverage CV model knowledge",
+        "Mention of LLVMs' reliance on LLM capacity"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "profile_id": "UG10",
+      "claim_id": "C02",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E02"
+      ],
+      "observed_depth": 0,
+      "rationale": "No visible slide discusses open-source LLVMs' reliance on LLM backbones or lack of explicit CV knowledge.",
+      "missing_elements": [
+        "Any statement about open-source LLVMs relying on LLM capacity"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "profile_id": "UG10",
+      "claim_id": "C03",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        1,
+        4
+      ],
+      "source_evidence_ids": [
+        "E03"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 1 gives the MoAI title and slide 4 shows Compressor ('Compressing Auxiliary Visual Information from external CV models') and Mixer ('Blending Aux with Visual and Language Features'), and external CV models for segmentation, detection, SGG, OCR. However, the full module names 'MoAI-Compressor'/'MoAI-Mixer' and framing as a new LLVM are not explicit.",
+      "missing_elements": [
+        "Explicit 'MoAI-Compressor' and 'MoAI-Mixer' module names",
+        "Framing as a new LLVM leveraging auxiliary visual information from CV model outputs"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "profile_id": "UG10",
+      "claim_id": "C04",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E04"
+      ],
+      "observed_depth": 0,
+      "rationale": "The verbalization of CV outputs, the Perceiver Resampler, and the fixed 64 auxiliary tokens are not visible on any slide.",
+      "missing_elements": [
+        "Verbalization to natural language",
+        "64-token compression"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "profile_id": "UG10",
+      "claim_id": "C05",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "E05"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 4 states the Mixer blends auxiliary, visual, and language features, but the MoE inspiration, the six expert modules, and gating networks are not visible.",
+      "missing_elements": [
+        "Mixture of Experts inspiration",
+        "Six expert modules (IAUX, ILANG, ISELF, LAUX, LIMG, LSELF)",
+        "Gating networks"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "profile_id": "UG10",
+      "claim_id": "C06",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E06"
+      ],
+      "observed_depth": 0,
+      "rationale": "Despite 'Experiments' slide titles (slides 9-14), no benchmark numbers or comparisons are visible in the deck content.",
+      "missing_elements": [
+        "All nine benchmark names and scores",
+        "LLaVA1.5-7B baseline numbers"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "profile_id": "UG10",
+      "claim_id": "C07",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E07"
+      ],
+      "observed_depth": 0,
+      "rationale": "No figures or text showing MoAI vs GPT-4V/Gemini-Pro/Qwen-VL-Plus comparisons are visible.",
+      "missing_elements": [
+        "Fig 1(b) comparison with closed-source LLVMs"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "profile_id": "UG10",
+      "claim_id": "C08",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E08"
+      ],
+      "observed_depth": 0,
+      "rationale": "No Fig. 2 content, no relation/text dimension analysis visible.",
+      "missing_elements": [
+        "Fig. 2 breakdown by relation and text dimensions"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "profile_id": "UG10",
+      "claim_id": "C09",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E09"
+      ],
+      "observed_depth": 0,
+      "rationale": "No ablation results from Table 2 or associated scores are visible.",
+      "missing_elements": [
+        "Ablation removing individual CV models",
+        "Existence/Position/OCR score values"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "profile_id": "UG10",
+      "claim_id": "C10",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E10"
+      ],
+      "observed_depth": 0,
+      "rationale": "Table 3a two-stage training ablation numbers are not visible.",
+      "missing_elements": [
+        "MME-P/MME-C values for first-only, second-only, and combined training"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "profile_id": "UG10",
+      "claim_id": "C11",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E11"
+      ],
+      "observed_depth": 0,
+      "rationale": "Table 3b top-k expert selection results are not visible.",
+      "missing_elements": [
+        "Top-1/top-2/top-3 MME-P and MME-C values"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "profile_id": "UG10",
+      "claim_id": "C12",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E12"
+      ],
+      "observed_depth": 0,
+      "rationale": "Table 3c gating weight (random/uniform/trained) results are not visible.",
+      "missing_elements": [
+        "Random and uniform gating weight baseline scores"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "profile_id": "UG10",
+      "claim_id": "C14",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "E14"
+      ],
+      "observed_depth": 0,
+      "rationale": "Slide 4 lists the specific model names with parameter counts (Mask2Former 106M, OWLv2 154M, Panoptic SGG 44M), matching the claim's models. However, the slide shows PaddleOCRv2 at 14M while the claim states 18M, and the resulting implied total on the slide is 318M, not 332M.",
+      "missing_elements": [],
+      "critical_error": true,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "profile_id": "UG10",
+      "claim_id": "C17",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E17"
+      ],
+      "observed_depth": 0,
+      "rationale": "No training data, learning rates, quantization, or beam search configuration visible.",
+      "missing_elements": [
+        "LLaVA-Instruct-665K/ShareGPT4V data",
+        "Learning rates 1e-4 to 1e-6 and 2e-5 to 1e-6",
+        "4-bit nf4 quantization",
+        "Beam search n=3"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "profile_id": "UG10",
+      "claim_id": "C19",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E19"
+      ],
+      "observed_depth": 0,
+      "rationale": "Slide 15 only has a 'Discussion and Limitation' header; no content about scene understanding vs dataset curation/scaling or hallucination benchmark performance is visible.",
+      "missing_elements": [
+        "Discussion that scene understanding matters more than data curation/model scale",
+        "Hallucination benchmark (POPE, HallusionBench) results"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    }
+  ],
+  "evidence_judgments": [
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "claim_id": "C06",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [],
+      "rationale": "Experiment slides (9-14) contain only section titles with no benchmark numbers or table figures; comparison metrics are not communicated.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "claim_id": "C07",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [],
+      "rationale": "No Fig. 1(b) content or closed-source comparison results appear in the deck; experiment slides are empty placeholders.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "claim_id": "C08",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [],
+      "rationale": "No Fig. 2 or per-dimension results are shown; nothing supports strength in relation/text dimensions.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "claim_id": "C09",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [],
+      "rationale": "Ablation results (Table 2) are not presented anywhere; slides 9-14 have no content.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "claim_id": "C10",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [],
+      "rationale": "Two-stage training comparison numbers (Table 3a) absent from the deck.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "claim_id": "C11",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [],
+      "rationale": "Top-k expert selection results (Table 3b) not communicated.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "claim_id": "C12",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [],
+      "rationale": "Gating weight comparison results (Table 3c) not communicated; no experimental evidence in deck.",
+      "status": "ok"
+    }
+  ],
+  "assertion_verifications": [
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "assertion_id": "A001",
+      "assertion": "Real-world scene understanding involves recognizing object presences, determining positions, identifying states, understanding relationships, extracting spatial scene layouts, and grasping non-object notions.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "intro: 'recognizing object presence, determining their positions, identifying their states, understanding their relationships, extracting spatial scene layouts, and grasping non-object notions'"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Matches the paper's enumeration of cognitive scene-perception functions.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "assertion_id": "A002",
+      "assertion": "The CV tasks used include segmentation/detection, scene graph generation, OCR, and open-world object detection, derived from rich CV models.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "abstract: 'segmentation, detection, scene graph generation (SGG), and optical character recognition (OCR)'; intro: 'open-world object detection'"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper lists segmentation/detection, SGG, OCR, and open-world object detection from external CV models.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "assertion_id": "A003",
+      "assertion": "Compositional reasoning connects cognitive science to machine learning.",
+      "verdict": "partial",
+      "score": 0.5,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "intro: 'Several studies in cognitive science and machine learning [6,22,25]...' ; 'compositional reasoning [22]'"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "The paper cites cognitive science and ML studies together and references a ML paper on compositional reasoning, but does not explicitly assert that compositional reasoning connects the two fields; the linkage is implicit.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "assertion_id": "A004",
+      "assertion": "The proposal uses external CV models: panoptic segmentation (Mask2Former, CVPR 2022, Swin-B/4 106M), scene graph generation (Panoptic SGG, ECCV 2022, ResNet-50 44M), OCR (PaddleOCRv2, 14M, Chinese & English, rotated text), and open-world object detection (OWLv2, NeurIPS 2023, CLIP-B/16 154M with ADE20K-847+ImageNet).",
+      "verdict": "partial",
+      "score": 0.5,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "implementation details: 'PaddleOCRv2 (model size: 18M)'"
+      ],
+      "critical_error": true,
+      "error_category": "wrong_comparator",
+      "rationale": "Other details match (Mask2Former CVPR 2022 Swin-B 106M; panoptic SGG ECCV 2022 ResNet-50 44M; OWLv2 NeurIPS 2023 CLIP-B/16 154M with 1847 categories from ADE20K-847+ImageNet; Chinese & English, rotated text), but PaddleOCRv2 size is stated as 18M, not 14M.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "assertion_id": "A005",
+      "assertion": "The proposed MoAI includes a Compressor that compresses auxiliary visual information from external CV models and a Mixer that blends auxiliary with visual and language features in a Multimodal LM (MLM).",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "abstract: 'MoAI-Compressor and MoAI-Mixer... aligns and condenses them... MoAI-Mixer blends three types of intelligence\u2014(1) visual features, (2) auxiliary features... and (3) language features'"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Correctly describes the two modules and their roles within the MLM.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "assertion_id": "A006",
+      "assertion": "MoAI is a Mixture of All Intelligence for large language and vision models.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "title: 'MoAI: Mixture of All Intelligence for Large Language and Vision Models'"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Direct match to the paper's title.",
+      "status": "ok"
+    }
+  ],
+  "qa_records": [
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "question_id": "Q01",
+      "condition": "question_only",
+      "answer": "Existing LLVMs struggle with real-world scene understanding\u2014retrieving, reasoning about, and answering questions about numerous small objects and their relations in complex scenes\u2014because their single visual encoder cannot capture such fine-grained, dense information.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Describes fine-grained scene understanding failure but omits the key element about ignoring CV model knowledge; no slide citations (deck empty).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "question_id": "Q02",
+      "condition": "question_only",
+      "answer": "(1) MoAI-Compressor: compresses the auxiliary visual information from multiple external CV models into a small set of learnable tokens for the language model; (2) MoAI-Mixer: blends the visual, auxiliary visual, and linguistic intelligence via learned gating to feed the appropriate information to the LLVM.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Both required elements present and correct, but no slide citations so capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "question_id": "Q03",
+      "condition": "question_only",
+      "answer": "The outputs (panoptic masks, detected objects, scene graph triples, OCR text) are verbalized/converted into auxiliary visual text descriptions, which are then embedded by a PLM and compressed by MoAI-Compressor into a small number of learnable tokens usable by the language model.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Covers verbalization and embedding (PLM), but omits token concatenation; no citations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "question_id": "Q04",
+      "condition": "question_only",
+      "answer": "I don't know the exact number from memory; it is a small fixed set of learnable query tokens defined to compress all auxiliary visual text.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Does not provide 64 tokens; admits ignorance of the exact number.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "question_id": "Q05",
+      "condition": "question_only",
+      "answer": "Visual intelligence (from the LLVM's visual encoder), auxiliary visual intelligence (from the external CV models), and linguistic intelligence (from the language model).",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All three intelligences correctly identified; no citations so capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "question_id": "Q06",
+      "condition": "question_only",
+      "answer": "I don't know the specific numbers from Table 2 from memory.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Fails to provide the required scores (187, 77.6) or interpretation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "question_id": "Q07",
+      "condition": "question_only",
+      "answer": "Because LLVMs (even with larger LLM backbones and more instruction-tuning data) fail mainly on perception of real-world, dense scenes\u2014small objects and their relations\u2014rather than lacking language reasoning; adding more parameters or instruction data won't fix this missing visual perception, whereas retrieving auxiliary visual knowledge from CV models can.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Provides the general argument but does not reference MoAI-7B outperforming larger models as evidence; no citations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "question_id": "Q08",
+      "condition": "question_only",
+      "answer": "I don't know the exact total from memory.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No total or individual parameter counts provided.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "question_id": "Q09",
+      "condition": "question_only",
+      "answer": "In the first step, MoAI is trained to align and integrate the auxiliary visual intelligence (compressor and mixer are trained, e.g., with gating learned) on multimodal data; in the second step, end-to-end visual instruction tuning is performed on the entire model so it follows diverse instructions while blending the three intelligences.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Mischaracterizes the two steps (claims gating learned in first step; second step description wrong; missing random-sampling detail).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "question_id": "Q10",
+      "condition": "question_only",
+      "answer": "I don't know the exact numbers from Table 3(c) from memory, but learned gating weights reportedly outperform both random and fixed (uniform) mixing weights on benchmarks.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No specific numbers from Table 3(c) provided.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "question_id": "Q11",
+      "condition": "question_only",
+      "answer": "The authors acknowledge reliance on external CV models adds computational overhead and dependence on those models' quality/coverage (limited to their predefined capabilities), and that MoAI's gains focus on scene understanding with off-the-shelf CV models rather than end-to-end learned perception.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Partially covers CV model quality limitations but omits the list of missing capabilities and dataset-bias point; no citations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "question_id": "Q12",
+      "condition": "question_only",
+      "answer": "Because it retrieves explicit relational information via scene graph generation and textual information via OCR from external CV models, providing auxiliary visual details (object relations, text content) that other LLVMs' visual encoders cannot capture.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Correctly cites SGG for relations and OCR for text and notes other LLVMs lack this, but no slide citations so capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "question_id": "Q01",
+      "condition": "deck",
+      "answer": "Existing LLVMs lack real-world scene understanding\u2014recognizing object presences, positions, states, relationships, spatial layouts, and non-object notions.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        2,
+        3
+      ],
+      "judge_rationale": "Describes real-world scene understanding elements (supported by slides 2-3) but misses both required elements: that existing LLVMs ignore this understanding from CV models and rely on LLM capacity instead.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "question_id": "Q02",
+      "condition": "deck",
+      "answer": "Compressor: compresses auxiliary visual information from external CV models; Mixer (MoAI-Mixer): blends auxiliary features with visual and language features in the multimodal LM (MLM).",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        4
+      ],
+      "judge_rationale": "Correctly identifies Compressor (compressing auxiliary visual info from external CV models) and Mixer (blending aux with visual and language features in MLM); matches slide 4 exactly.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "question_id": "Q03",
+      "condition": "deck",
+      "answer": "They are compressed by the MoAI-Compressor into a compact form usable by the MLM.",
+      "grade": 0.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        4
+      ],
+      "judge_rationale": "Mentions only compression by MoAI-Compressor; missing required elements of verbalization to natural language, word embeddings creating tokens, and token concatenation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "question_id": "Q04",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer states information is not in deck; no citation; 64 tokens not provided.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "question_id": "Q05",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer states information is not in deck; no citation; three intelligence types not listed.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "question_id": "Q06",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer states information is not in deck; no citation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "question_id": "Q07",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer states information is not in deck; no citation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "question_id": "Q08",
+      "condition": "deck",
+      "answer": "106M (panoptic segmentation) + 44M (SGG) + 14M (OCR) + 154M (OWOD) = 318M parameters.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        4
+      ],
+      "judge_rationale": "Lists all four model sizes grounded in slide 4, but OCR size (14M) differs from key (18M), giving total 318M instead of ~332M.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "question_id": "Q09",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer states information is not in deck; no citation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "question_id": "Q10",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer states information is not in deck; no citation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "question_id": "Q11",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer states information is not in deck; no citation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "question_id": "Q12",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer states information is not in deck; no citation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "question_id": "Q01",
+      "condition": "source_paper",
+      "answer": "Existing LLVMs overlook the detailed, comprehensive real-world scene understanding obtainable from specialized CV models (segmentation, detection, SGG, OCR), relying mainly on the large capacity and emergent capabilities of their LLM backbones (plus scaling up models or curating more instruction data).",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Correctly covers both required elements, but no slide citation, so capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "question_id": "Q02",
+      "condition": "source_paper",
+      "answer": "(1) MoAI-Compressor: aligns and condenses the verbalized outputs of the external CV models into compressed auxiliary visual information (64 tokens). (2) MoAI-Mixer: blends three types of intelligence (visual, auxiliary, and language features) using six cross-/self-attention expert modules and gating networks, embedded in each MLM layer.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Both modules and functions described correctly, but no citation, capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "question_id": "Q03",
+      "condition": "source_paper",
+      "answer": "Their outputs are verbalized into natural-language templates (e.g., 'The image includes bounding box coordinates and their objects: ...', relationships for SGG, text descriptions for OCR) and converted into auxiliary tokens via the MLM's word embeddings; additionally, the panoptic segmentation map is processed by the vision encoder and MLP to make locality-preserving auxiliary tokens, which are flattened and concatenated with the serialized bounding-box tokens (forming A_PS). All four token sets are then concatenated for the MoAI-Compressor.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All three required elements (verbalization, word embeddings, concatenation) present, but no citation, capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "question_id": "Q04",
+      "condition": "source_paper",
+      "answer": "64 learnable tokens (A_input \u2208 R^4096\u00d764).",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Correctly states 64 learnable tokens with fixed size, but no citation, capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "question_id": "Q05",
+      "condition": "source_paper",
+      "answer": "(1) Visual features, (2) auxiliary features from the external CV models, and (3) language features.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All three intelligence types listed, but no citation, capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "question_id": "Q06",
+      "condition": "source_paper",
+      "answer": "They drop to MME 'Existence' = 187 and MM-Bench 'Recognition' = 77.6 (vs. 200 and 92.9 with all four CV models).",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Both numbers correct, but interpretation that PS/OWOD are crucial is only implied, not stated; missing citation caps at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "question_id": "Q07",
+      "condition": "source_paper",
+      "answer": "Because MoAI-7B, a relatively small model trained without extra visual instruction data, surpasses considerably larger open-source (e.g., LLaVA1.6-13B/34B) and closed-source (GPT-4V, Gemini-Pro, Qwen-VL-Plus) models; accurate recognition of objects and their relationships also improves hallucination benchmarks (POPE, HallusionBench), showing scene understanding matters more than scale or data curation.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Both required elements present, but no citation, capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "question_id": "Q08",
+      "condition": "source_paper",
+      "answer": "About 332M parameters (Mask2Former 106M + OWLv2 154M + panoptic SGG 44M + PaddleOCRv2 18M).",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "332M total with correct breakdown, but no citation, capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "question_id": "Q09",
+      "condition": "source_paper",
+      "answer": "In the first step, A_input, MoAI-Compressor, and the six expert modules are trained, and expert outputs are randomly sampled (one of three per modality) so each expert produces meaningful features independently. In the second step, two gating networks (linear + softmax) are additionally learned to output optimal combination weights (w_AUX, w_LANG/IMG, w_SELF) that blend the three expert outputs.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Both required elements described correctly, but no citation, capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "question_id": "Q10",
+      "condition": "source_paper",
+      "answer": "Trained gating weights: MME-P 1714, MME-C 561; uniform (fixed) weights: 1617/485; random weights: 1520/348 \u2014 trained weights clearly outperform both.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All specific numbers from Table 3(c) correct, but no citation, capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "question_id": "Q11",
+      "condition": "source_paper",
+      "answer": "External CV models are imperfect (erroneous predictions and dataset biases are inevitable); MoAI currently lacks low-level vision understanding, commonsense knowledge, and non-object notions beyond text (charts, diagrams, signs, symbols) and advanced math; open-world segmentation could replace separate PS and OWOD but currently has complicated, larger structures, so the two are used independently.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Both required elements (CV model errors/biases, missing capabilities list) present, but no citation, capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1498",
+      "deck_id": "1498_AUTHOR",
+      "question_id": "Q12",
+      "condition": "source_paper",
+      "answer": "Because MoAI explicitly leverages auxiliary information from CV models that other LLVMs struggle to fully comprehend \u2014 SGG provides object relationships and OCR provides text understanding \u2014 so it excels at relation and text-related dimensions of the perception benchmarks.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All three required elements present, but no citation, capped at 0.5.",
+      "status": "ok"
+    }
+  ],
+  "provenance": {
+    "git_sha": "a4f2c81",
+    "timestamp": "2026-12-05T22:24:35.030452Z",
+    "model_roles": {
+      "reference_extraction": "deepseek-v4.1-flash",
+      "verification": "glm-5.3-flash",
+      "evidence_judge": "deepseek-v4.1-flash",
+      "slide_qa": "glm-5.3-flash",
+      "answer_judge": "glm-5.3-flash",
+      "visual": "deepseek-v4.1-flash"
+    },
+    "primary_model": "glm-5.3-flash",
+    "prompt_versions": {
+      "reference_extraction": "claims-0.1.0",
+      "verification": "verify-0.1.0"
+    },
+    "reference_content_hash": "3aa8371803d318ff34b0df5ecdca801dfd8b856c8d2910fd6cd326ba5fca2e46",
+    "reference_reviewer": {
+      "reviewer_id": "verification_agent/a4f2c81",
+      "review_date": "2026-12-05",
+      "decision": "approved",
+      "notes": "Agent-verified (verify-0.1.0); checks: verbatim, counts, profiles, dedup, entailment, QA, prereqs. Actions: ['none']"
+    },
+    "reference_review_status": "verified",
+    "deck_id": "1498_AUTHOR",
+    "profile_id": "UG10"
+  }
+}

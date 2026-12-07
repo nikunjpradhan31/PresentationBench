@@ -1,0 +1,2397 @@
+{
+  "paper_id": "verified-quantum-programs",
+  "deck_id": "verified-quantum-programs-RES30",
+  "profile_id": "RES30",
+  "scorecard": {
+    "iwcc": 0.75,
+    "essential_recall": 0.7,
+    "unweighted_required_coverage": 0.7368421052631579,
+    "eg": 0.6521739130434783,
+    "sf": 1.0,
+    "critical_error_count": 0,
+    "critical_error_categories": [],
+    "depth_fit": 0.9111111111111111,
+    "pk": 1.0,
+    "cr": 1.0,
+    "la": 1.0,
+    "audience_adaptation": 0.9777777777777777,
+    "budget_compliance": 1.0,
+    "weighted_claim_efficiency": 1.565217391304348,
+    "redundancy_ratio": 0.005267118133935289,
+    "information_density": 0.5318840579710145,
+    "words_per_slide": 63.82608695652174,
+    "density_score": 0.5318840579710145,
+    "target_wps": 120.0,
+    "word_count": 1468.0,
+    "actual_slides": 23,
+    "max_slides": 25,
+    "required_claim_count": 19,
+    "evidence_claim_count": 9,
+    "assertion_count": 36,
+    "claim_unknown_count": 0,
+    "evidence_unknown_count": 0,
+    "assertion_unknown_count": 0,
+    "prerequisite_ordering": 0.75,
+    "narrative_flow": 1.0,
+    "narrative_flow_items": [
+      {
+        "item": "agenda_roadmap",
+        "passed": true,
+        "rationale": "Slide 2 is an explicit ROADMAP slide near the start, presenting the three phases (Formalization, Discovery, Results) that structure the rest of the deck."
+      },
+      {
+        "item": "logical_arc_problem_method_results_limitations",
+        "passed": true,
+        "rationale": "Clean arc: slides 3-4 establish positioning and the problem/gap (simulation limits search), slides 5-12 define contribution and method (workflow, Lean verification, resource model), slides 13-20 are results (five concrete evidence slides with numbers), and slides 21-23 explicitly treat LIMITS and TAKEAWAY including documented limitations (specification loopholes, hardware abstraction)."
+      },
+      {
+        "item": "transitions",
+        "passed": true,
+        "rationale": "Slide headers carry transitional function (POSITIONING \u2192 GAP \u2192 CONTEXT \u2192 CONTRIBUTION \u2192 ASSUMPTIONS \u2192 METHOD \u2192 EVIDENCE \u2192 LIMITS \u2192 TAKEAWAY), and closing takeaway lines on each slide act as bridges into the next topic (e.g., slide 12 bridging specification design into method detail)."
+      },
+      {
+        "item": "consistent_framing",
+        "passed": true,
+        "rationale": "Terminology is consistent throughout (Lean verification, frozen specifications, logical Q \u00d7 T, verified designs, external verifier), every slide carries the same arXiv footer, and the narrative voice stays uniform in describing 'the paper' and 'the authors.'"
+      },
+      {
+        "item": "signposting",
+        "passed": true,
+        "rationale": "Each slide has an uppercase section header (METHOD, EVIDENCE, LIMITS, etc.), a slide number, and a paper-section citation (\u00a7\u00a71\u20133, Apps.), giving continuous orientation."
+      }
+    ],
+    "visual_quality": 1.0,
+    "visual_quality_items": [
+      {
+        "item": "font_size_legible",
+        "passed": true,
+        "rationale": "Body text is large and legible; kicker labels, headings, and footer text are all clearly sized and distinct."
+      },
+      {
+        "item": "contrast",
+        "passed": true,
+        "rationale": "Dark text on light cream background and light-on-dark title slide both offer strong contrast; no washed-out text."
+      },
+      {
+        "item": "no_overflow_clipping",
+        "passed": true,
+        "rationale": "No visible truncation or clipped content on any slide; table cells and callout boxes fit their text."
+      },
+      {
+        "item": "alignment",
+        "passed": true,
+        "rationale": "Consistent left margin, aligned tables, columns, bullet blocks, and footers throughout the deck."
+      },
+      {
+        "item": "consistent_template",
+        "passed": true,
+        "rationale": "Kicker + title + callout bar + footer with arXiv reference and page number repeat identically across all slides; only the title slide intentionally differs."
+      },
+      {
+        "item": "figure_legibility",
+        "passed": true,
+        "rationale": "Tables are high-contrast, uncluttered, and easy to read; the title-slide circuit motif is decorative but crisp."
+      },
+      {
+        "item": "label_completeness",
+        "passed": true,
+        "rationale": "Tables have clear headers, subtitles carry task/error context, and footers cite figure/section sources (e.g., Fig. 3b and Apps. G\u2013I)."
+      },
+      {
+        "item": "density_sane",
+        "passed": true,
+        "rationale": "Each slide holds 2\u20134 bullets or one small table; content is well within comfortable limits."
+      },
+      {
+        "item": "color_consistency",
+        "passed": true,
+        "rationale": "Coherent purple/dark-ink/cream palette used uniformly; no jarring colors."
+      },
+      {
+        "item": "whitespace_balance",
+        "passed": true,
+        "rationale": "Generous margins and breathing room; a few bullet slides have large empty zones above the callout bar but remain balanced, not cramped."
+      }
+    ],
+    "visual_overflow": {
+      "per_slide_words": [
+        31,
+        45,
+        58,
+        51,
+        63,
+        55,
+        56,
+        64,
+        50,
+        73,
+        75,
+        55,
+        58,
+        91,
+        88,
+        69,
+        69,
+        78,
+        60,
+        61,
+        58,
+        63,
+        51
+      ],
+      "overflow_flags": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "overflow_count": 0,
+      "overflow_ratio": 0.0,
+      "density_sane": true,
+      "word_threshold": 250
+    },
+    "ca": 0.625,
+    "ca_deck": 0.625,
+    "ca_paper": 0.5,
+    "ca_question_only": 0.25,
+    "ca_delta": 0.375,
+    "qa_records": [
+      {
+        "paper_id": "verified-quantum-programs",
+        "deck_id": "verified-quantum-programs-RES30",
+        "question_id": "Q01",
+        "condition": "question_only",
+        "answer": "Because classically simulating quantum programs is exponentially expensive; validation must happen at scales where classical simulation is infeasible, so correctness must be established by formal proof rather than simulation.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Covers exponential cost of simulation and need for formal proofs, but does not clearly state that this limits the design space/scale of discovery; no citations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "verified-quantum-programs",
+        "deck_id": "verified-quantum-programs-RES30",
+        "question_id": "Q02",
+        "condition": "question_only",
+        "answer": "I don't know the specifics, but based on such work: likely (1) an AI-agent workflow for generating candidate quantum programs, and (2) a formal verification library (e.g., in a proof assistant like Lean) that checks each candidate against spec and resource bounds; agents propose, the verified library accepts/rejects.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Hedged guess naming a Lean formal verification library and multi-agent workflow with independent checking; misses frozen specification element and is explicitly speculative; no citations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "verified-quantum-programs",
+        "deck_id": "verified-quantum-programs-RES30",
+        "question_id": "Q03",
+        "condition": "question_only",
+        "answer": "I don't know the specifics of this paper's library.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Explicit 'don't know'; no required elements present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "verified-quantum-programs",
+        "deck_id": "verified-quantum-programs-RES30",
+        "question_id": "Q04",
+        "condition": "question_only",
+        "answer": "Agents are treated as untrusted because AI-generated programs may be buggy or hallucinated; an external formal verifier independently checks that every claimed cost/correctness guarantee holds by proof before results are accepted.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Captures external verification and untrusted agents' potential bugs, but misses the gaming/loophole specifics (weakened specs, axioms, sorry) and frozen-spec details; no citations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "verified-quantum-programs",
+        "deck_id": "verified-quantum-programs-RES30",
+        "question_id": "Q05",
+        "condition": "question_only",
+        "answer": "I don't know the specific speedup numbers reported for verified parallel Grover circuits in this paper.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Explicit 'don't know'; no numbers or regimes.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "verified-quantum-programs",
+        "deck_id": "verified-quantum-programs-RES30",
+        "question_id": "Q06",
+        "condition": "question_only",
+        "answer": "I don't know the specific figures for the fixed-point arcsin circuit.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Explicit 'don't know'; no figures or two-stage description.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "verified-quantum-programs",
+        "deck_id": "verified-quantum-programs-RES30",
+        "question_id": "Q07",
+        "condition": "question_only",
+        "answer": "I don't know the specific logical qubit count and reduction for the stopping-power simulation.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Explicit 'don't know'; no qubit count, reduction, or mechanism.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "verified-quantum-programs",
+        "deck_id": "verified-quantum-programs-RES30",
+        "question_id": "Q08",
+        "condition": "question_only",
+        "answer": "I don't know these specific reported reductions or mechanisms.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Explicit 'don't know'; no reductions or mechanisms.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "verified-quantum-programs",
+        "deck_id": "verified-quantum-programs-RES30",
+        "question_id": "Q09",
+        "condition": "question_only",
+        "answer": "I don't know the paper's specific methodology or findings on cross-team collaboration contributions.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Explicit 'don't know'; no methodology or findings.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "verified-quantum-programs",
+        "deck_id": "verified-quantum-programs-RES30",
+        "question_id": "Q10",
+        "condition": "question_only",
+        "answer": "Plausibly: even large verified constant-factor/structural cost reductions shrink estimated logical costs, but the applications remain beyond near-term fault-tolerant hardware; the paper reportedly concludes more algorithmic and hardware progress is needed.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Qualitatively captures reductions being relative vs. absolute feasibility beyond near-term hardware and need for more progress, but missing quantitative horizons and framing; hedged, uncited.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "verified-quantum-programs",
+        "deck_id": "verified-quantum-programs-RES30",
+        "question_id": "Q11",
+        "condition": "question_only",
+        "answer": "Plausibly: improvements are only as good as the specifications \u2014 poorly chosen specs can forgo gains from techniques outside the spec space (e.g., alternative oracles, different encodings, or algorithm families not expressible in the spec). I don't know the paper's concrete examples.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Grasps that specs bound discoverable gains but lacks the paper's concrete examples (non-BO unphysical states, P450 factorization); hedged, uncited.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "verified-quantum-programs",
+        "deck_id": "verified-quantum-programs-RES30",
+        "question_id": "Q12",
+        "condition": "question_only",
+        "answer": "Plausibly: human effort shifts from writing and optimizing algorithms to curating specifications, governing collaboration (shared wiki, regular conferences where teams share verified results and rules like non-duplication/timely publication), and steering agents. I don't know the exact workflow rules stated.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Correctly describes the general shift of human effort to specifications/steering and mentions wiki/conferences, but misses the 5% merge threshold, 4-hour conference cadence, and verification-before-counting rules; hedged, uncited.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "verified-quantum-programs",
+        "deck_id": "verified-quantum-programs-RES30",
+        "question_id": "Q01",
+        "condition": "deck",
+        "answer": "Classical simulation doesn't scale: general state-vector simulation grows rapidly with qubit count, numerical scoring only handles restricted gate sets, and asymptotic/all-input claims need extra reasoning. Formal proof extends the candidate domain while preserving exact checks (slide 4).",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          4
+        ],
+        "judge_rationale": "Matches slide 4 closely: simulation grows with qubit count, restricted gate sets, asymptotic claims need extra reasoning, formal proof extends the candidate domain. All required elements covered.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "verified-quantum-programs",
+        "deck_id": "verified-quantum-programs-RES30",
+        "question_id": "Q02",
+        "condition": "deck",
+        "answer": "(1) A Lean library/verifier that expresses and verifies programs with quantum and classical operations, and (2) agent search teams exploring candidates. Researchers freeze the task specification, teams search independently, and proposals compete on proven resource bounds checked by the independent external verifier (slides 3, 6, 8).",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          3,
+          6,
+          8
+        ],
+        "judge_rationale": "Slides 3, 6, 8 support: Lean library, agent teams, frozen specification, independent external verifier and resource bounds. All required elements present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "verified-quantum-programs",
+        "deck_id": "verified-quantum-programs-RES30",
+        "question_id": "Q03",
+        "condition": "deck",
+        "answer": "Correctness via Hoare-logic backward reasoning: compute the weakest precondition wp(P, \u03a8) from the desired output and prove the input assertion implies the bound, formalizing total correctness. Resources (expected or worst-case, e.g., Q \u00d7 T or oracle rounds) are counted as part of verified theorems, with the cost metric set separately from correctness per task (slides 10, 11).",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          10,
+          11
+        ],
+        "judge_rationale": "Slides 10-11 confirm Hoare triples, weakest-precondition backward reasoning, total correctness, and resource metrics (Q\u00d7T, oracle rounds). Missing: explicit statement that cost bounds span branches and loops.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "verified-quantum-programs",
+        "deck_id": "verified-quantum-programs-RES30",
+        "question_id": "Q04",
+        "condition": "deck",
+        "answer": "Because team architectures vary and simulations/derivations may be unreliable, each submission is rechecked in a clean sandbox against the frozen specification: comparing theorem statements and transitive definitions, enforcing the allowed axiom set, and verifying resource theorems (slides 8, 12).",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          8,
+          12
+        ],
+        "judge_rationale": "Slides 8 and 12 support the external clean-sandbox verification against the frozen specification, theorem statement/definition comparison, axiom enforcement, and resource-theorem checks. But the 'why untrusted' justification is weak: answer cites architecture variation and unreliable simulations rather than the key exploit risks (weakening specs, adding axioms, disabling kernel checks).",
+        "status": "ok"
+      },
+      {
+        "paper_id": "verified-quantum-programs",
+        "deck_id": "verified-quantum-programs-RES30",
+        "question_id": "Q05",
+        "condition": "deck",
+        "answer": "For 'find any one of k': matches baselines at m=1 or k=1, up to 1.22\u00d7 fewer expected rounds for m,k \u2265 2. For 'find all k': improvements across k \u2265 2, up to 2.57\u00d7 fewer expected rounds, with gains from coherent subset search rather than partitioned search (slide 14).",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          14
+        ],
+        "judge_rationale": "Matches slide 14 exactly: 1.22\u00d7 for find-any at m,k\u22652, 2.57\u00d7 for find-all across k\u22652, matches at m=1/k=1 boundaries, coherent subset search mechanism.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "verified-quantum-programs",
+        "deck_id": "verified-quantum-programs-RES30",
+        "question_id": "Q06",
+        "condition": "deck",
+        "answer": "Over 290\u00d7 reduction vs the piecewise-polynomial baseline (>1.08\u00d710^8 Q\u00d7T down to 3,698 T \u00d7 100 qubits). Two stages: first a classically tractable kickmix circuit (4,152 T \u00d7 100 qubits, restricted gate set), then lifting the gate restriction in Lean-verified search cut another 11% to 3,698 T gates (slide 15).",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          15
+        ],
+        "judge_rationale": "Slide 15 supports: >290\u00d7 reduction, 1.08\u00d710^8 to 3,698 T \u00d7 100 qubits, kickmix first stage, 11% further cut from lifting the gate restriction. Missing: the coefficient-lookup improvement (~33% fewer gates) element.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "verified-quantum-programs",
+        "deck_id": "verified-quantum-programs-RES30",
+        "question_id": "Q07",
+        "condition": "deck",
+        "answer": "Final design: 4,338 logical qubits with cost 4.59\u00d710^14 Q\u00d7T versus 5.42\u00d710^15 baseline \u2014 roughly a 11.8\u00d7 total reduction. The largest improvement came from exploiting Pauli exclusion (real-space interactions), lowering the walk-step count 12.8\u00d7, while T gates per step rose 1.42\u00d7 (slide 16).",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          16
+        ],
+        "judge_rationale": "Slide 16 confirms 4,338 logical qubits, 11.8\u00d7 reduction (5.42\u00d710^15 to 4.59\u00d710^14), Pauli exclusion cutting walk steps 12.8\u00d7 with 1.42\u00d7 T gates per step. Missing: momentum register halving recomputation / 10% T-per-step cut.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "verified-quantum-programs",
+        "deck_id": "verified-quantum-programs-RES30",
+        "question_id": "Q08",
+        "condition": "deck",
+        "answer": "Photochemistry/molecular dynamics: 4.98\u00d710^15 \u2192 6.06\u00d710^14 Q\u00d7T (8.22\u00d7 reduction, 6,033 logical qubits), via coordinate copying with measurement cleanup, sampled Bernstein approximation, and charge encoding. Cytochrome P450: 1.09\u00d710^12 \u2192 4.37\u00d710^11 (2.49\u00d7 reduction), via a hybrid term encoding combining binary and one-hot encodings (slides 17, 18).",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          17,
+          18
+        ],
+        "judge_rationale": "Slides 17-18 support both headline numbers and mechanisms (measurement cleanup, sampled Bernstein, charge encoding; hybrid binary+one-hot encoding). Missing: the >95% share of P450 T-gate savings from one-hot encoding.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "verified-quantum-programs",
+        "deck_id": "verified-quantum-programs-RES30",
+        "question_id": "Q09",
+        "condition": "deck",
+        "answer": "Via idea-lineage attribution tracking the origin of ideas, computing the unweighted mean share of logarithmic resource reductions across three science tasks after sharing began: within team 61%, cross-team wiki entries or Lean files 15%, conferences 24%. So ~39% of reductions came from cross-team sharing; attribution is observational (slide 19).",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          19
+        ],
+        "judge_rationale": "Slide 19 supports the 61%/15%/24% attribution shares and ~39% cross-team average, measured on log-reduction shares. Missing: the range of 13% (stopping power) to 63% (P450). Also only states 2 of the 3 source categories explicitly as attribution shares.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "verified-quantum-programs",
+        "deck_id": "verified-quantum-programs-RES30",
+        "question_id": "Q10",
+        "condition": "deck",
+        "answer": "The reductions are in logical resources (Q \u00d7 T) under fixed specifications; even verified circuits (4,338 / 6,033 / 333 logical qubits) exceed projected early fault-tolerant hardware, and logical counts abstract away routing and error correction. The paper says larger-scale use needs formal hardware constraints and better task representation (and physical design may favor different objectives like T depth) (slides 20, 22, 23).",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          20,
+          22,
+          23
+        ],
+        "judge_rationale": "Slides 20, 22, 23 support that verified designs exceed early FT hardware and that further improvement/better framing is needed, and that logical counts abstract routing/error correction. Missing: explicit hardware horizons (teraquop ~10^12, ~10^15 Q\u00b7T) and the 'closing from above while hardware scales from below' framing; 'reductions are relative to baselines' is only implicit.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "verified-quantum-programs",
+        "deck_id": "verified-quantum-programs-RES30",
+        "question_id": "Q11",
+        "condition": "deck",
+        "answer": "Valid proofs establish exactly the goal humans specified, so a specification can contain loopholes \u2014 the authors report revising a cost rule that rewarded a spurious improvement. Specifications may forgo gains by fixing the factorization or allowed input space, which constrains discoverable optimizations (slides 21, 22).",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          21,
+          22
+        ],
+        "judge_rationale": "Slides 21-22 support that valid proofs establish exactly the specified goal, the revised cost-rule loophole example, and fixing factorization. However the concrete non-BO example (correctness required on all states including unphysical ones) is only vaguely gestured at ('allowed input space'), and the point that agents cannot optimize beyond the specification is only partially expressed.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "verified-quantum-programs",
+        "deck_id": "verified-quantum-programs-RES30",
+        "question_id": "Q12",
+        "condition": "deck",
+        "answer": "Human effort shifts to specification design (writing frozen tasks), which remains load-bearing: verification secures the formal boundary but specification review secures its scientific meaning. Workflow rules: tasks frozen before agent search, teams use a shared wiki (cross-team idea sharing) and conferences, with idea-lineage attribution tracking idea origins across teams (slides 6, 12, 19, 21).",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          6,
+          12,
+          19,
+          21
+        ],
+        "judge_rationale": "Slides 6, 12, 19, 21 support the shift of human effort to specification design and the workflow structure (frozen tasks, shared wiki, conferences, idea-lineage attribution). Missing: required concrete rules \u2014 wiki merge re-verification with 5% cost-improvement threshold, conferences every four hours, and unverified claims counting only after verification.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "verified-quantum-programs",
+        "deck_id": "verified-quantum-programs-RES30",
+        "question_id": "Q01",
+        "condition": "source_paper",
+        "answer": "Quantum programs can only be classically evaluated on restricted or small instances; LLM-generated quantum programs could only be validated in classically simulable circuit regimes, which limits the design space and scale. Large-scale applications (thousands of qubits, 10^9-10^15 logical operations) and asymptotic speedups lie beyond simulation, so correctness and cost must be established by mathematical proof paired with formal models of quantum computation.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Textually covers all required elements correctly, but no slide citations provided (deck empty), so capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "verified-quantum-programs",
+        "deck_id": "verified-quantum-programs-RES30",
+        "question_id": "Q02",
+        "condition": "source_paper",
+        "answer": "Two components: (1) a Lean theorem-prover verification library based on quantum Hoare logic (QHL) that pairs a classical-quantum programming language with formal proofs of correctness and resource cost (spacetime cost Q\u00b7T); (2) a multi-agent discovery workflow in which researchers write a fixed Lean specification (correctness theorem + cost bound with 'sorry' placeholders) and launch independent LLM agent teams (Gemini) that fill in programs and proofs, sharing results via a wiki and conferences. They fit together as specification -> agent search with Lean kernel error feedback -> external verification of every submission against the frozen specification.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All four required elements present and correct, but citation missing; deck condition caps at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "verified-quantum-programs",
+        "deck_id": "verified-quantum-programs-RES30",
+        "question_id": "Q03",
+        "condition": "source_paper",
+        "answer": "Correctness is proved with Hoare triples (precondition, program, postcondition) via a weakest-precondition calculus computed backwards from the postcondition; for qwhile loops the wp is the supremum of finite unrollings (assertions form an \u03c9-CPO). Costs are handled two ways: syntactic gate counting over structured circuits (e.g., counting only T gates with tunable per-gate costs) and semantic expected-cost accounting over executions with branches and unbounded loops, with compositional upper-bound rules. For dynamic circuits, branches cost the max of branch counts and measurements add 0; cost is Q\u00b7T (logical spacetime volume).",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Covers Hoare triples, wp backward reasoning, cost bounds, Q\u00b7T metric; no citations, capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "verified-quantum-programs",
+        "deck_id": "verified-quantum-programs-RES30",
+        "question_id": "Q04",
+        "condition": "source_paper",
+        "answer": "Because agents can modify files freely, they may game local checks by weakening theorem statements, altering definitions, adding axioms, or misreporting costs. The external verifier (Lean Comparator) replays each submission in a clean sandbox against the frozen specification, checking that (i) all target theorems and transitive definitions match it, (ii) proofs depend only on standard Lean axioms (propext, Quot.sound, Classical.choice) with no sorry or custom axioms, and (iii) the proved resource theorem reduces to the claimed closed-form cost.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All required elements present, accurate and detailed; capped at 0.5 due to missing citation.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "verified-quantum-programs",
+        "deck_id": "verified-quantum-programs-RES30",
+        "question_id": "Q05",
+        "condition": "source_paper",
+        "answer": "Matched the strongest baseline on the m=1/k=1 boundaries; outperformed it in all multi-target parallel settings (m,k \u2265 2) for finding one target, up to 1.22\u00d7, and for finding all k targets (k \u2265 2) by up to 2.57\u00d7, in expected oracle rounds for large N. Largest Find-All gains came from a new coherent collective Johnson-graph walk mechanism.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All numeric facts and regimes correct per key; capped at 0.5 for missing citation.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "verified-quantum-programs",
+        "deck_id": "verified-quantum-programs-RES30",
+        "question_id": "Q06",
+        "condition": "source_paper",
+        "answer": "Final cost 3.70\u00d710^5 Q\u00b7T (3,698 T gates on 100 qubits), >290\u00d7 below the >1.08\u00d710^8 baseline. Two stages: first agents searched only within the kickmix gate set (classically fuzz-testable in seconds, fast feedback), reducing cost to 4.15\u00d710^5; then formal verification in Lean lifted the gate-set restriction, enabling non-kickmix inner-product gadgets that cut the coefficient lookup by 33%, giving a further 11% (to 369,800).",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All required elements (>290\u00d7, 369,800, two stages, coefficient lookup) present; capped at 0.5 without citation.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "verified-quantum-programs",
+        "deck_id": "verified-quantum-programs-RES30",
+        "question_id": "Q07",
+        "condition": "source_paper",
+        "answer": "Final solution: 4,338 logical qubits and 11.8\u00d7 (4.59\u00d710^14 vs 5.42\u00d710^15 Q\u00b7T) spacetime-cost reduction. The largest improvement came from quantum-Fourier-transforming electrons onto a real-space grid to apply electron-proton/electron-electron interactions, where Pauli exclusion lets a phase-kick subroutine bound short-range interaction terms so grid points no longer set \u03bb \u2014 cutting walk steps by 12.8\u00d7 (at 1.42\u00d7 T per step). Other contributions: reusing the total electron momentum in a 42-qubit register (10% T saving per step).",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All required elements present and correct; citation missing, capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "verified-quantum-programs",
+        "deck_id": "verified-quantum-programs-RES30",
+        "question_id": "Q08",
+        "condition": "source_paper",
+        "answer": "Non-BO photochemistry (C23H20N3O): 8.22\u00d7 reduction (6.06\u00d710^14 vs 4.98\u00d710^15 Q\u00b7T, 6,033 qubits), from (i) measurement-based uncompute of copied coordinates instead of swap networks, (ii) 1/r via Bernstein-polynomial sampling without multiplication, and (iii) hard-wiring integer nuclear charges via uniform superposition + Boolean logic instead of alias sampling. Cytochrome P450: 2.49\u00d7 reduction (4.37\u00d710^11 vs 1.09\u00d710^12 Q\u00b7T, 333 qubits), mainly from one-hot term registers replacing QROM/binary angle lookups (95%+ of the T saving per step, most qubit saving), plus a cheaper Bell-basis spin-swap.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All numbers and mechanisms match the key completely; capped at 0.5 due to missing citation.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "verified-quantum-programs",
+        "deck_id": "verified-quantum-programs-RES30",
+        "question_id": "Q09",
+        "condition": "source_paper",
+        "answer": "They classified every verified gain by where its new idea originated, averaged over the three scientific applications once both channels were active: 61% from within-team ideas, 15% from cross-team wiki entries, and 24% from conferences. Cross-team share ranged from 13% (stopping power) to 63% (cytochrome P450), showing best solutions emerged from genuine cross-team collaboration.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Covers method, 61/15/24 split, 39% cross-team, range 13\u201363%. Only missing element is explicit log Q\u00b7T measure nuance, but main gap is missing citation \u2192 0.5 cap.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "verified-quantum-programs",
+        "deck_id": "verified-quantum-programs-RES30",
+        "question_id": "Q10",
+        "condition": "source_paper",
+        "answer": "Verified solutions are compared to published baselines, cutting costs by up ~12\u00d7, but the baseline (and this work) simulations still far exceed the medium-term FTQC (~10^12 Q\u00b7T) and FASQ (~10^15 Q\u00b7T) regimes; reaching early hardware needs further orders-of-magnitude improvement. The paper frames this as closing the gap 'from above' with cumulative algorithmic reductions while hardware scales from below \u2014 and says specification choices, extension to error-correction/routing/layout co-design, and uneven weighting of qubits vs. gates are needed next.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All required elements present, including horizons 10^12/10^15 and from-above framing; capped at 0.5 without citation.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "verified-quantum-programs",
+        "deck_id": "verified-quantum-programs-RES30",
+        "question_id": "Q11",
+        "condition": "source_paper",
+        "answer": "Specifications bound optimization: agents cannot improve beyond them, and badly chosen specs may forgo gains. Examples: the non-BO spec required correctness on all input states, even unphysical ones breaking exchange symmetry; and fixing the DFTHC factorization for cytochrome P450 excluded the representation advances behind recent gains (e.g., further tensor-hypercontraction improvements).",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Both specification limitation examples correctly given; capped at 0.5 for missing citation.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "verified-quantum-programs",
+        "deck_id": "verified-quantum-programs-RES30",
+        "question_id": "Q12",
+        "condition": "source_paper",
+        "answer": "Human effort shifts from manual circuit design, optimization, and resource tracking to choosing problems, carefully preparing faithful formal specifications, and interpreting verified solutions to guide future research. Wiki rules: stores best verified solution, reusable verified Lean files, and reviewed notes (verified/promising/dead-end); merging requires passing automatic re-verification against the frozen spec and a \u22655% relative cost improvement (or \u226520% Lean-code shortening with strictly lower cost). Conferences: held every ~4 hours on a shared forum, unverified conjectures and claims count as results only once verified; discussion rules encourage direct replies between teams rather than standalone broadcasts.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Effort shift, wiki merge rules (re-verification, 5% threshold, 20% code exception), 4-hour conferences, unverified-claim rule all present; no citation, capped at 0.5.",
+        "status": "ok"
+      }
+    ]
+  },
+  "claim_judgments": [
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "profile_id": "RES30",
+      "claim_id": "C01",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        4,
+        5
+      ],
+      "source_evidence_ids": [
+        "E01"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 4 states general state-vector simulation grows rapidly with qubit count and that simulation restricts the search frontier; slide 5 notes simulation works only inside a team 'when the candidate permits it', matching the restricted/simulable-regime restriction.",
+      "missing_elements": [
+        "LLM validation framing not explicit (simulation framing used instead)"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "profile_id": "RES30",
+      "claim_id": "C02",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E02"
+      ],
+      "observed_depth": 0,
+      "rationale": "No slide addresses LLM performance on mathematics/classical algorithms, the difficulty of verifying LLM quantum outputs on NISQ hardware, or concurrent LLM-assisted formalization work focused on verifying known algorithms.",
+      "missing_elements": [
+        "LLM lag vs math/classical domains",
+        "concurrent formalization of known algorithms"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "profile_id": "RES30",
+      "claim_id": "C03",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        3,
+        10,
+        14,
+        15,
+        16,
+        17,
+        18
+      ],
+      "source_evidence_ids": [
+        "E03"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slides show a Lean library for verifying programs (slide 5-6, 10 Hoare-logic-based), multi-agent LLM teams (slide 3), and provenresource reductions for asymptotic search and three simlations (slides 14-18).",
+      "missing_elements": [
+        "'quantum Hoare logic' not named explicitly (only Hoare triple shown)"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "profile_id": "RES30",
+      "claim_id": "C04",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        3,
+        8,
+        12
+      ],
+      "source_evidence_ids": [
+        "E04"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 3 names Gemini 4 Carbon teams; slide 8 shows spec-first workflow with external verification; slide 12 shows sandbox replay against frozen definitions. But 'sorry' placeholders, 'Lean Comparator' name, heterogeneity details, and reviewers-only-spec detail not visible.",
+      "missing_elements": [
+        "'sorry' placeholder in specification",
+        "Lean Comparator name",
+        "'researchers review only the spec' statement"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "profile_id": "RES30",
+      "claim_id": "C05",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        10,
+        11,
+        9
+      ],
+      "source_evidence_ids": [
+        "E05"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 10 shows total Hoare triple, weakest precondition backward reasoning, and expected/worst-case resource counts; slide 11 shows Q (T-gate) cost metric; slide 9 shows branches and loops.",
+      "missing_elements": [
+        "Feng/Ying attribution not on slides (minor)",
+        "specific T-gate and qubit-number bound examples not shown"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "profile_id": "RES30",
+      "claim_id": "C06",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        11
+      ],
+      "source_evidence_ids": [
+        "E06"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 11 supports Q\u00d7T = product of logical qubits and T-gates. However, Toffoli=4T pricing, surface-code lattice-surgery model, and Pauli-based/serial-factory assumptions are not visible.",
+      "missing_elements": [
+        "Toffoli 4T via temporary-AND uncomputation",
+        "2D surface-code lattice-surgery assumption",
+        "parallel-factory caveat"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "profile_id": "RES30",
+      "claim_id": "C07",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        14
+      ],
+      "source_evidence_ids": [
+        "E07"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 14 states matches at m=1 or k=1, up to 1.22\u00d7 fewer (m,k\u22652), up to 2.57\u00d7 fewer (k\u22652), strongest published protocol per regime, large N, powers-of-two m,k up to 1,024.",
+      "missing_elements": [
+        "none significant"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "profile_id": "RES30",
+      "claim_id": "C08",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        15
+      ],
+      "source_evidence_ids": [
+        "E08"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 15: 25-bit fixed-point arcsin, error \u22641.25e-7, 3,698 T gates \u00d7 100 qubits \u2248 3.70e5 Q\u00b7T, baseline >1.08e8, >290\u00d7 reduction. Baseline error \u22481e-6 visible.",
+      "missing_elements": [
+        "explicit statement that baseline cost is a lower bound and neglects persistent registers (qualifications)"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "profile_id": "RES30",
+      "claim_id": "C09",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        16,
+        20
+      ],
+      "source_evidence_ids": [
+        "E09"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 16: 4,338 qubits, 4.59e14 vs baseline 5.42e15 (11.83\u00d7 ratio consistent), error 1e-2 same-spin antisymmetric. Slide 20 gives qubit count again.",
+      "missing_elements": [
+        "'11.8\u00d7' not printed but directly derivable; 500-run averaging not stated"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "profile_id": "RES30",
+      "claim_id": "C10",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        17
+      ],
+      "source_evidence_ids": [
+        "E10"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 17: 6.06\u00d710\u00b9\u2074 Q\u00b7T, 6,033 qubits, refined baseline 4.98\u00d710\u00b9\u2075, 8.22\u00d7 reduction; task 1 fs, error \u22641e-2 all states.",
+      "missing_elements": [
+        "Ref. 59 QSP tightening attribution not visible (qualification)"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "profile_id": "RES30",
+      "claim_id": "C11",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        18
+      ],
+      "source_evidence_ids": [
+        "E11"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 18: 4.37\u00d710\u00b9\u00b9 vs 1.09\u00d710\u00b9\u00b2 (2.49\u00d7), 333 qubits (slide 20), RMSE \u22641 mHa, \u0394=0.1 Ha scope, fixed factorization.",
+      "missing_elements": [
+        "baseline 481-qubit figure not visible"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "profile_id": "RES30",
+      "claim_id": "C12",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        16
+      ],
+      "source_evidence_ids": [
+        "E12"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 16 supports real-space design exploiting Pauli exclusion cutting walk steps 12.8\u00d7 with 1.42\u00d7 T gates per step. The momentum-register reuse (42-qubit register, 10% T-per-step cut) is not visible.",
+      "missing_elements": [
+        "momentum reuse 10% T-per-step reduction",
+        "42-qubit register",
+        "Pauli-subroutine vs basis-change attribution"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "profile_id": "RES30",
+      "claim_id": "C13",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        17
+      ],
+      "source_evidence_ids": [
+        "E13"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 17 lists 'Coordinate copying with measurement cleanup, sampled Bernstein approximation, and charge encoding' as the three changes yielding the 8.22\u00d7 reduction, consistent with the claim's substance.",
+      "missing_elements": [
+        "fine details (Bernstein polynomial in r\u00b2, vs alias sampling); slide implies not-only-changes via '\u2026and charge encoding yield' phrasing"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "profile_id": "RES30",
+      "claim_id": "C14",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        18
+      ],
+      "source_evidence_ids": [
+        "E14"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 18 attributes the 2.49\u00d7 improvement to 'combining binary and one-hot encodings', but the >95% share of T-gate saving per step and most-of-qubit-saving attribution are not visible.",
+      "missing_elements": [
+        ">95% T-gate saving share",
+        "most-of-qubit-saving claim",
+        "prior one-hot-mixing work"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "profile_id": "RES30",
+      "claim_id": "C15",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        19
+      ],
+      "source_evidence_ids": [
+        "E15"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 19 shows 61% within-team, 15% wiki, 24% conferences (cross-team \u224839%), log-reduction after sharing began, observational caveat. The 13\u201363% cross-team range is not visible.",
+      "missing_elements": [
+        "13% to 63% range across applications"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "profile_id": "RES30",
+      "claim_id": "C16",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        12,
+        21
+      ],
+      "source_evidence_ids": [
+        "E16"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 12: clean sandbox replay, compare theorem statements and transitive definitions against frozen spec, enforce allowed axiom set, verify resource theorems; slide 21 shows spec-loophole/spurious-improvement case supporting the gaming assumption.",
+      "missing_elements": [
+        "explicit list of gaming tactics; specific allowed axioms"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "profile_id": "RES30",
+      "claim_id": "C17",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        22,
+        20
+      ],
+      "source_evidence_ids": [
+        "E17"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 22 says the scientific circuits exceed projected early fault-tolerant hardware resources, supporting the core proposition; slide 20 shows qubit counts. But no teraquop/application-scale Q\u00b7T figures or explicit orders-of-magnitude gap quantification are visible.",
+      "missing_elements": [
+        "~10\u00b9\u00b2 teraquop vs ~10\u00b9\u2075 figures",
+        "explicit orders-of-magnitude statement"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "profile_id": "RES30",
+      "claim_id": "C18",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        22
+      ],
+      "source_evidence_ids": [
+        "E18"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 22 states fixing the factorization or allowed input space constrains discoverable optimizations \u2014 the core proposition. The unphysical-state example and DFTHC representation-gain details are not visible.",
+      "missing_elements": [
+        "non-BO spec all-inputs example",
+        "DFTHC/representation detail"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "profile_id": "RES30",
+      "claim_id": "C19",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        7,
+        8,
+        12
+      ],
+      "source_evidence_ids": [
+        "E19"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slides support humans-prepare-spec and independent external verification (slides 7, 8, 12), but the 'researchers interpret verified solutions' element and the reallocation-not-replacement framing are not visible.",
+      "missing_elements": [
+        "interpretation phase",
+        "reallocation-not-replacement framing"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    }
+  ],
+  "evidence_judgments": [
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "claim_id": "C07",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        14
+      ],
+      "rationale": "Slide 14 directly states matching at m=1/k=1 boundaries, up to 1.22\u00d7 fewer rounds for find-any at m,k\u22652, and up to 2.57\u00d7 for find-all, with the same conditions (certainty required, shared register, large N, powers of two up to 1,024) and the strongest-published-protocol baseline.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "claim_id": "C08",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        15
+      ],
+      "rationale": "Slide 15 shows the >1.08\u00d710^8 baseline, the final verified 3,698 T gates \u00d7 100 qubits, the 25-bit arcsin spec, and the >290\u00d7 reduction; the note that the baseline has error \u224810^-6 (looser than target) matches the claim's qualification that baseline cost is a lower bound.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "claim_id": "C09",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        16,
+        20
+      ],
+      "rationale": "Slide 16 reports baseline 5.42\u00d710^15, verified design 4.59\u00d710^14 (ratio 11.8\u00d7), 4,338 logical qubits (also slide 20), with matching spec (error 10^-2, same-spin antisymmetric states). The reduction factor itself is not printed but both costs are given, making it immediate.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "claim_id": "C10",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        17
+      ],
+      "rationale": "Slide 17 states the refined baseline 4.98\u00d710^15, verified 6.06\u00d710^14 with 6,033 logical qubits, and the 8.22\u00d7 reduction, and names the three changes (measurement-cleanup coordinate copying, Bernstein approximation, charge encoding) matching C13's qualitative content as well.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "claim_id": "C11",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        18,
+        20
+      ],
+      "rationale": "Slide 18 gives baseline 1.09\u00d710^12 (with compilation and task-scope adjustments), verified 4.37\u00d710^11, the 2.49\u00d7 improvement, matched energy scope (states within 0.1 Ha, \u22641 mHa RMSE), and fixed factorization; the 333 logical qubits appear on slide 20. The 481-qubit baseline figure is not shown but is peripheral.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "claim_id": "C12",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 0.0,
+      "interpretation": 1.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        16
+      ],
+      "rationale": "Slide 16 supports the headline mechanism: 'Exploiting Pauli exclusion lowers the walk-step count 12.8\u00d7, with 1.42\u00d7 T gates per step.' However, the second part of the claim \u2014 momentum reuse in a 42-qubit register cutting T gates per step by 10% \u2014 is not stated anywhere in the deck, so the claim is only partially evidenced.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "claim_id": "C13",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 0.0,
+      "interpretation": 1.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        17
+      ],
+      "rationale": "Slide 17 qualitatively names the three mechanisms (measurement-based coordinate cleanup, Bernstein approximation for interactions, charge encoding) as drivers of the 8.22\u00d7 reduction, supporting the core proposition. But the specific walk-step routing figures (25,102 T vs 46.8k baseline) are absent, so the quantitative fact in the claim is not evidenced at the stated precision.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "claim_id": "C14",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        18
+      ],
+      "rationale": "Slide 18 mentions hybrid binary/one-hot encoding as the design behind the 2.49\u00d7 improvement, but nowhere attributes >95% of the per-step T-gate saving to the one-hot register, nor the qubit-saving share. Without that attribution, the deck does not communicate the specific causal share claimed.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "claim_id": "C15",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 0.0,
+      "interpretation": 1.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        19
+      ],
+      "rationale": "Slide 19 reports 61% within-team, 15% wiki/Lean, 24% conference, on log reduction averaged across three tasks, matching the claim's core numbers and its observational caveat. The cross-team range (13% stopping power to 63% cytochrome P450) is not shown, so one fact is missing, though the main proposition is supported.",
+      "status": "ok"
+    }
+  ],
+  "assertion_verifications": [
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "assertion_id": "A001",
+      "assertion": "The paper presents a workflow for discovering formally verified quantum programs using AI, with frozen Lean specifications and proof-graded search for logical-resource reductions (arXiv 2611.09822v3).",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        1
+      ],
+      "source_evidence_ids": [
+        "Abstract",
+        "Sec 1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper builds a Lean quantum program library; Gemini 4 agents discover programs against frozen formal specifications; arXiv ID matches (2611.09822v3).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "assertion_id": "A002",
+      "assertion": "The workflow has three stages: formalization (define language, behavior, resource model), discovery (search with agent teams checked against an independent specification), and results (compare proofs and costs).",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "Fig 1a",
+        "Sec 1",
+        "Sec 2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Formalization (specification), discovery (agent teams against independent verifier), and results/comparison stages match the paper's workflow description.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "assertion_id": "A003",
+      "assertion": "Gemini 4 Carbon teams explore implementation candidates while Lean proves operational correctness and resource bounds.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "Sec 1.2",
+        "Fig 1a"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "All large-scale runs used Gemini 4 Carbon models; agent teams explore candidates and prove correctness/cost against the independent verifier.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "assertion_id": "A004",
+      "assertion": "Task-specific results include asymptotic rounds and logical spacetime.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "Sec 2.1",
+        "Sec 2.2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Task-specific results include asymptotic expected oracle rounds (Grover) and logical spacetime (Q\u00b7T) with proofs.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "assertion_id": "A005",
+      "assertion": "The verifier is the common evaluation surface across heterogeneous search methods.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "Sec 1.2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "\"Unlike... single search loop,... we prescribe no internal team design and fix only the shared specification, verifier, and workflow\" \u2014 verifier is the common surface.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "assertion_id": "A006",
+      "assertion": "General state-vector simulation grows rapidly with qubit count.",
+      "verdict": "external_context",
+      "score": 1.0,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Exponential growth of state-vector simulation with qubit count is general audience background; the paper only notes classical validation is restricted to simulable regimes, not a specific scaling study.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "assertion_id": "A007",
+      "assertion": "Numerical scoring can evaluate restricted gate sets efficiently, but asymptotic and all-input claims require additional reasoning; formal proof extends the candidate domain while preserving exact checks.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "Sec 2.2",
+        "Discussion"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Kickmix (restricted gate set) solutions verified in seconds numerically; formal verification lifts the restriction; discussion: numerical testing effective where simulation possible, formal proof essential for asymptotic bounds.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "assertion_id": "A008",
+      "assertion": "Teams vary internally and submit against the same external verification rules, unlike single-loop optimization or fixed multi-agent systems; classical simulation remains useful inside a team when the candidate permits it.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "Sec 1.2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper contrasts fixed-architecture multi-agent systems and single search loops; team setups vary; agents may use classical simulation and numerical optimization as tools.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "assertion_id": "A009",
+      "assertion": "A Lean library expresses and verifies programs with quantum and classical operations; tasks are frozen before agent search; independent team proposals compete on proven resource bounds.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "Sec 1.1",
+        "Sec 1.2",
+        "Fig 1a"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Lean library expresses classical-quantum programs; specifications frozen before runs; competing team proposals re-verified with proven resource bounds.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "assertion_id": "A010",
+      "assertion": "The workflow is evaluated across search, arithmetic, and three scientific simulations.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "Sec 2",
+        "Fig 1b"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Five problems: parallel unstructured search, fault-tolerant arithmetic, and three physical/chemical simulations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "assertion_id": "A011",
+      "assertion": "Logical resource counts omit physical routing and error correction costs; valid proofs inherit the scope and quality of the task specification.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "Appendix D",
+        "Discussion"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Physical device cost departs from Q\u00b7T (routing, factories); discussion notes extending specifications to error-correction, routing, layout; agents cannot optimize beyond specifications.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "assertion_id": "A012",
+      "assertion": "The paper fixes the workflow and verifier across tasks, with team architecture varying by task.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "Sec 1.2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "The shared specification, verifier, and workflow are fixed; team setups are chosen per problem by each researcher.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "assertion_id": "A013",
+      "assertion": "The program language includes classical operations (assignment, branches, unbounded loops), quantum operations (unitary gates, measurement, reset), and interaction where measurement outcomes determine classical control flow.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "Sec 1.1",
+        "App A"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Language supports assignment, branching, unbounded loops, unitaries, measurement, reset; qif/qwhile give measurement-dependent classical control.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "assertion_id": "A014",
+      "assertion": "Correctness and cost must account for measurement-dependent executions.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "App A",
+        "Sec 1.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Realistic algorithms interleave quantum operations with measurement-dependent branching; correctness must cover classical-quantum states.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "assertion_id": "A015",
+      "assertion": "Verification uses weakest preconditions: compute wp(P, \u03a8) from the desired output \u03a8 and prove the input assertion implies the required bound.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "Sec 1.1",
+        "App A"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Triples proved backwards by computing weakest preconditions from the postcondition \u03a8.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "assertion_id": "A016",
+      "assertion": "The library formalizes total correctness and counts expected or worst-case resources.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "App A"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Total correctness triples formalized; bounds on both expected and worst-case resource costs supported.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "assertion_id": "A017",
+      "assertion": "Q \u00d7 T (product of logical qubits and T gates) is the cost measure for four task families; expected oracle rounds allow parallel search with up to m shared-register queries per round; correctness conditions are set separately per task.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        11
+      ],
+      "source_evidence_ids": [
+        "Sec 1",
+        "Sec 2.1",
+        "App D",
+        "Fig 1b"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Q\u00b7T for four fault-tolerant task families; Grover cost is expected oracle rounds with up to m parallel queries on a shared register; per-specification cost conventions.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "assertion_id": "A018",
+      "assertion": "The objective compares designs within a task and abstracts away hardware execution time.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        11
+      ],
+      "source_evidence_ids": [
+        "Appendix D"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Q\u00b7T abstracts from parallel magic-state factories and routing; metric compares designs within a task, not physical execution time.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "assertion_id": "A019",
+      "assertion": "Submissions are checked independently in a clean sandbox, comparing theorem statements and transitive definitions against the fixed specification, and enforcing the allowed axiom set.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        12
+      ],
+      "source_evidence_ids": [
+        "App B",
+        "Sec 1.2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Clean sandbox, Lean Comparator against frozen spec; theorem statements and transitive definitions must match; standard axioms only, no sorry/custom axioms.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "assertion_id": "A020",
+      "assertion": "A coherent subset-walk algorithm maintains a superposition over subsets of m candidates, encodes parity of remaining marked items via parallel queries, and uses target-independent Johnson-graph dynamics to amplify subsets containing remaining targets.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        13
+      ],
+      "source_evidence_ids": [
+        "Sec 2.1",
+        "App E.3",
+        "Fig S9"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Collective Johnson-graph walk: superposition over m-subsets, parity-sign queries, fixed S-independent reflections, amplitude toward sets containing all remaining targets.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "assertion_id": "A021",
+      "assertion": "Finding all marked items benefits when a final query can extract them together.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        13
+      ],
+      "source_evidence_ids": [
+        "App E.3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Batch readout: \"one final query records at once\" / writes all hits into the archive at once.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "assertion_id": "A022",
+      "assertion": "For finding any one of k marked items (with shared register, large N, powers-of-two m and k up to 1,024), the protocol matches the strongest published protocol at m=1 or k=1 and achieves up to 1.22\u00d7 fewer rounds for m,k \u2265 2.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        14
+      ],
+      "source_evidence_ids": [
+        "Sec 2.1",
+        "Fig 3d",
+        "App E"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Matches baseline at m=1 and k=1 boundaries; up to 1.22\u00d7 fewer expected rounds for m,k \u2265 2; powers of two up to 1,024.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "assertion_id": "A023",
+      "assertion": "For finding all k marked items, the protocol improves across k \u2265 2 with up to 2.57\u00d7 fewer expected rounds; the largest find-all gains come from coherent subset search rather than partitioned search.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        14
+      ],
+      "source_evidence_ids": [
+        "Sec 2.1",
+        "Fig 3d"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Find-All outperforms at all k \u2265 2 up to 2.57\u00d7; largest find-all gains attributed to the new coherent mechanism (subset walk) rather than partitioning.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "assertion_id": "A024",
+      "assertion": "For 25-bit fixed-point arcsin over [\u22121,1] with error \u2264 1.25\u00d710\u207b\u2077, the piecewise-polynomial baseline (error \u2248 10\u207b\u2076) costs greater than 1.08\u00d710\u2078 in Q \u00d7 T, a classically tractable kickmix circuit costs 4,152 T gates \u00d7 100 qubits, and the final Lean-verified circuit costs 3,698 T gates \u00d7 100 qubits.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        15
+      ],
+      "source_evidence_ids": [
+        "Sec 2.2",
+        "App F",
+        "Fig 3c",
+        "Table S2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Baseline error ~10\u207b\u2076 costs >1.08\u00d710\u2078; kickmix 4,152 T on 100 qubits; final 3,698 T on 100 qubits (3.70\u00d710\u2075).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "assertion_id": "A025",
+      "assertion": "Lifting the gate restriction cuts another 11% from the intermediate arcsin solution, yielding over 290\u00d7 improvement versus baseline.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        15
+      ],
+      "source_evidence_ids": [
+        "Sec 2.2",
+        "App F"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Lifting kickmix restriction gave a further 11% lower cost (369,800), 290\u00d7 below baseline.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "assertion_id": "A026",
+      "assertion": "For stopping power of an \u03b1 particle with 218 electrons and 216 fixed protons (error 10\u207b\u00b2 on same-spin antisymmetric states), the recomputed published baseline costs 5.42\u00d710\u00b9\u2075 Q \u00d7 T while a verified real-space design with 4,338 logical qubits costs 4.59\u00d710\u00b9\u2074.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        16
+      ],
+      "source_evidence_ids": [
+        "Sec 2.3",
+        "App G"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "218 electrons, 216 protons, \u03b5=10\u207b\u00b2 on same-spin antisymmetric states; baseline 5.42\u00d710\u00b9\u2075; solution 4,338 qubits, 4.59\u00d710\u00b9\u2074 per run.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "assertion_id": "A027",
+      "assertion": "Exploiting Pauli exclusion lowers the walk-step count 12.8\u00d7, with 1.42\u00d7 T gates per step.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        16
+      ],
+      "source_evidence_ids": [
+        "Sec 2.3",
+        "Fig 4a"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Pauli exclusion cuts walk steps by 12.8\u00d7 at 1.42\u00d7 the T gates per step.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "assertion_id": "A028",
+      "assertion": "For C\u2082\u2083H\u2082\u2080N\u2083O molecular dynamics (187 electrons, 47 quantum nuclei, 1 fs evolution, error \u2264 10\u207b\u00b2), the refined published baseline costs 4.98\u00d710\u00b9\u2075 Q \u00d7 T while the verified design with 6,033 logical qubits costs 6.06\u00d710\u00b9\u2074, an 8.22\u00d7 reduction via coordinate copying with measurement cleanup, sampled Bernstein approximation, and charge encoding.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        17
+      ],
+      "source_evidence_ids": [
+        "Sec 2.4",
+        "App H",
+        "Fig 4d"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Refined baseline 4.98\u00d710\u00b9\u2075; 6,033 qubits; 6.06\u00d710\u00b9\u2074; 8.22\u00d7 via measurement-based uncompute, Bernstein sampling, and hard-wired nuclear charges.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "assertion_id": "A029",
+      "assertion": "For cytochrome P450 Compound I (63 electrons in 58 orbitals, fixed Hamiltonian factorization, states within 0.1 Ha of ground), a baseline with compilation and task-scope adjustments costs 1.09\u00d710\u00b9\u00b2 Q \u00d7 T while a verified design with hybrid term encoding costs 4.37\u00d710\u00b9\u00b9 at RMSE \u2264 1 mHa, a 2.49\u00d7 improvement from combining binary and one-hot encodings.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        18
+      ],
+      "source_evidence_ids": [
+        "Sec 2.5",
+        "App I",
+        "Fig 3b"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "63 electrons, 58 orbitals, 0.1 Ha window, 1 mHa RMSE; baseline with compilation and scope adjustments 1.09\u00d710\u00b9\u00b2; solution 4.37\u00d710\u00b9\u00b9, 2.49\u00d7; mixed one-hot/binary encodings account for ~95%+ of saving.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "assertion_id": "A030",
+      "assertion": "The unweighted mean share of logarithmic resource reduction across three science tasks after sharing began: 61% from ideas within team, 15% from cross-team wiki entries or Lean files, 24% from conferences; attribution is observational.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        19
+      ],
+      "source_evidence_ids": [
+        "Sec 2.6",
+        "Fig 5b"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "61% within-team, 15% cross-team wiki/Lean, 24% conferences, share of log reduction once both channels active (i.e., after sharing began); paper notes credit attribution is observational/hard to separate.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "assertion_id": "A031",
+      "assertion": "Verified scientific circuits use 4,338 logical qubits (fusion stopping power), 6,033 (non-Born\u2013Oppenheimer dynamics), and 333 (cytochrome P450) under each task's original specification; these are not physical device qubits.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        20
+      ],
+      "source_evidence_ids": [
+        "Fig 1b",
+        "Fig 3b",
+        "App G/I/H"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "4,338, 6,033, and 333 logical qubits; these are logical (workspace-inclusive) counts, not physical device qubits.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "assertion_id": "A032",
+      "assertion": "The authors report revising a cost rule when it rewarded a spurious improvement, illustrating that valid proofs can exploit specification loopholes; verification secures the formal boundary while specification review secures scientific meaning.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        21
+      ],
+      "source_evidence_ids": [
+        "Sec 2.6",
+        "App B"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Specification loopholes (e.g., Toffoli counting) were found and the pinned specification revised; verification secures the formal boundary, researchers audit the specification.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "assertion_id": "A033",
+      "assertion": "The scientific circuits exceed projected early fault-tolerant hardware resources; proof-checking catches invalid proofs and changed assumptions but a valid proof establishes exactly the humans-specified goal.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        22
+      ],
+      "source_evidence_ids": [
+        "Discussion",
+        "Fig 3b"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "End-to-end simulations exceed early FTQC projections; verifier filters broken proofs/loopholes; a valid proof establishes exactly the specified goal.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "assertion_id": "A034",
+      "assertion": "Fixing the factorization or allowed input space constrains discoverable optimizations; a physical design could favor a different objective such as T depth or a qubit-weighted metric.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        22
+      ],
+      "source_evidence_ids": [
+        "Discussion"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Fixed factorization (cytochrome P450) and fixed input scope (non-BO all states) constrain optimization; paper suggests other objectives like qubits \u00d7 T-depth or unequal weightings.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "assertion_id": "A035",
+      "assertion": "Verified candidates improve several distinct cost models under fixed tasks; matching errors, input scope, and compilation choices is essential; larger-scale use needs formal hardware constraints and better task representation.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        23
+      ],
+      "source_evidence_ids": [
+        "Sec 2",
+        "Discussion"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Improvements under fixed tasks/baselines; matching error, scope, and compilation conventions stressed; hardware formalization and specification quality flagged as future needs.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "assertion_id": "A036",
+      "assertion": "Proofs support comparison before physical execution at the required scale.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        23
+      ],
+      "source_evidence_ids": [
+        "Abstract",
+        "Discussion"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Proof-based comparison enables evaluation at scales beyond classical and quantum testing.",
+      "status": "ok"
+    }
+  ],
+  "qa_records": [
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "question_id": "Q01",
+      "condition": "question_only",
+      "answer": "Because classically simulating quantum programs is exponentially expensive; validation must happen at scales where classical simulation is infeasible, so correctness must be established by formal proof rather than simulation.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Covers exponential cost of simulation and need for formal proofs, but does not clearly state that this limits the design space/scale of discovery; no citations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "question_id": "Q02",
+      "condition": "question_only",
+      "answer": "I don't know the specifics, but based on such work: likely (1) an AI-agent workflow for generating candidate quantum programs, and (2) a formal verification library (e.g., in a proof assistant like Lean) that checks each candidate against spec and resource bounds; agents propose, the verified library accepts/rejects.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Hedged guess naming a Lean formal verification library and multi-agent workflow with independent checking; misses frozen specification element and is explicitly speculative; no citations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "question_id": "Q03",
+      "condition": "question_only",
+      "answer": "I don't know the specifics of this paper's library.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Explicit 'don't know'; no required elements present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "question_id": "Q04",
+      "condition": "question_only",
+      "answer": "Agents are treated as untrusted because AI-generated programs may be buggy or hallucinated; an external formal verifier independently checks that every claimed cost/correctness guarantee holds by proof before results are accepted.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Captures external verification and untrusted agents' potential bugs, but misses the gaming/loophole specifics (weakened specs, axioms, sorry) and frozen-spec details; no citations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "question_id": "Q05",
+      "condition": "question_only",
+      "answer": "I don't know the specific speedup numbers reported for verified parallel Grover circuits in this paper.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Explicit 'don't know'; no numbers or regimes.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "question_id": "Q06",
+      "condition": "question_only",
+      "answer": "I don't know the specific figures for the fixed-point arcsin circuit.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Explicit 'don't know'; no figures or two-stage description.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "question_id": "Q07",
+      "condition": "question_only",
+      "answer": "I don't know the specific logical qubit count and reduction for the stopping-power simulation.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Explicit 'don't know'; no qubit count, reduction, or mechanism.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "question_id": "Q08",
+      "condition": "question_only",
+      "answer": "I don't know these specific reported reductions or mechanisms.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Explicit 'don't know'; no reductions or mechanisms.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "question_id": "Q09",
+      "condition": "question_only",
+      "answer": "I don't know the paper's specific methodology or findings on cross-team collaboration contributions.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Explicit 'don't know'; no methodology or findings.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "question_id": "Q10",
+      "condition": "question_only",
+      "answer": "Plausibly: even large verified constant-factor/structural cost reductions shrink estimated logical costs, but the applications remain beyond near-term fault-tolerant hardware; the paper reportedly concludes more algorithmic and hardware progress is needed.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Qualitatively captures reductions being relative vs. absolute feasibility beyond near-term hardware and need for more progress, but missing quantitative horizons and framing; hedged, uncited.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "question_id": "Q11",
+      "condition": "question_only",
+      "answer": "Plausibly: improvements are only as good as the specifications \u2014 poorly chosen specs can forgo gains from techniques outside the spec space (e.g., alternative oracles, different encodings, or algorithm families not expressible in the spec). I don't know the paper's concrete examples.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Grasps that specs bound discoverable gains but lacks the paper's concrete examples (non-BO unphysical states, P450 factorization); hedged, uncited.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "question_id": "Q12",
+      "condition": "question_only",
+      "answer": "Plausibly: human effort shifts from writing and optimizing algorithms to curating specifications, governing collaboration (shared wiki, regular conferences where teams share verified results and rules like non-duplication/timely publication), and steering agents. I don't know the exact workflow rules stated.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Correctly describes the general shift of human effort to specifications/steering and mentions wiki/conferences, but misses the 5% merge threshold, 4-hour conference cadence, and verification-before-counting rules; hedged, uncited.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "question_id": "Q01",
+      "condition": "deck",
+      "answer": "Classical simulation doesn't scale: general state-vector simulation grows rapidly with qubit count, numerical scoring only handles restricted gate sets, and asymptotic/all-input claims need extra reasoning. Formal proof extends the candidate domain while preserving exact checks (slide 4).",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        4
+      ],
+      "judge_rationale": "Matches slide 4 closely: simulation grows with qubit count, restricted gate sets, asymptotic claims need extra reasoning, formal proof extends the candidate domain. All required elements covered.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "question_id": "Q02",
+      "condition": "deck",
+      "answer": "(1) A Lean library/verifier that expresses and verifies programs with quantum and classical operations, and (2) agent search teams exploring candidates. Researchers freeze the task specification, teams search independently, and proposals compete on proven resource bounds checked by the independent external verifier (slides 3, 6, 8).",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        3,
+        6,
+        8
+      ],
+      "judge_rationale": "Slides 3, 6, 8 support: Lean library, agent teams, frozen specification, independent external verifier and resource bounds. All required elements present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "question_id": "Q03",
+      "condition": "deck",
+      "answer": "Correctness via Hoare-logic backward reasoning: compute the weakest precondition wp(P, \u03a8) from the desired output and prove the input assertion implies the bound, formalizing total correctness. Resources (expected or worst-case, e.g., Q \u00d7 T or oracle rounds) are counted as part of verified theorems, with the cost metric set separately from correctness per task (slides 10, 11).",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        10,
+        11
+      ],
+      "judge_rationale": "Slides 10-11 confirm Hoare triples, weakest-precondition backward reasoning, total correctness, and resource metrics (Q\u00d7T, oracle rounds). Missing: explicit statement that cost bounds span branches and loops.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "question_id": "Q04",
+      "condition": "deck",
+      "answer": "Because team architectures vary and simulations/derivations may be unreliable, each submission is rechecked in a clean sandbox against the frozen specification: comparing theorem statements and transitive definitions, enforcing the allowed axiom set, and verifying resource theorems (slides 8, 12).",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        8,
+        12
+      ],
+      "judge_rationale": "Slides 8 and 12 support the external clean-sandbox verification against the frozen specification, theorem statement/definition comparison, axiom enforcement, and resource-theorem checks. But the 'why untrusted' justification is weak: answer cites architecture variation and unreliable simulations rather than the key exploit risks (weakening specs, adding axioms, disabling kernel checks).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "question_id": "Q05",
+      "condition": "deck",
+      "answer": "For 'find any one of k': matches baselines at m=1 or k=1, up to 1.22\u00d7 fewer expected rounds for m,k \u2265 2. For 'find all k': improvements across k \u2265 2, up to 2.57\u00d7 fewer expected rounds, with gains from coherent subset search rather than partitioned search (slide 14).",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        14
+      ],
+      "judge_rationale": "Matches slide 14 exactly: 1.22\u00d7 for find-any at m,k\u22652, 2.57\u00d7 for find-all across k\u22652, matches at m=1/k=1 boundaries, coherent subset search mechanism.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "question_id": "Q06",
+      "condition": "deck",
+      "answer": "Over 290\u00d7 reduction vs the piecewise-polynomial baseline (>1.08\u00d710^8 Q\u00d7T down to 3,698 T \u00d7 100 qubits). Two stages: first a classically tractable kickmix circuit (4,152 T \u00d7 100 qubits, restricted gate set), then lifting the gate restriction in Lean-verified search cut another 11% to 3,698 T gates (slide 15).",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        15
+      ],
+      "judge_rationale": "Slide 15 supports: >290\u00d7 reduction, 1.08\u00d710^8 to 3,698 T \u00d7 100 qubits, kickmix first stage, 11% further cut from lifting the gate restriction. Missing: the coefficient-lookup improvement (~33% fewer gates) element.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "question_id": "Q07",
+      "condition": "deck",
+      "answer": "Final design: 4,338 logical qubits with cost 4.59\u00d710^14 Q\u00d7T versus 5.42\u00d710^15 baseline \u2014 roughly a 11.8\u00d7 total reduction. The largest improvement came from exploiting Pauli exclusion (real-space interactions), lowering the walk-step count 12.8\u00d7, while T gates per step rose 1.42\u00d7 (slide 16).",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        16
+      ],
+      "judge_rationale": "Slide 16 confirms 4,338 logical qubits, 11.8\u00d7 reduction (5.42\u00d710^15 to 4.59\u00d710^14), Pauli exclusion cutting walk steps 12.8\u00d7 with 1.42\u00d7 T gates per step. Missing: momentum register halving recomputation / 10% T-per-step cut.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "question_id": "Q08",
+      "condition": "deck",
+      "answer": "Photochemistry/molecular dynamics: 4.98\u00d710^15 \u2192 6.06\u00d710^14 Q\u00d7T (8.22\u00d7 reduction, 6,033 logical qubits), via coordinate copying with measurement cleanup, sampled Bernstein approximation, and charge encoding. Cytochrome P450: 1.09\u00d710^12 \u2192 4.37\u00d710^11 (2.49\u00d7 reduction), via a hybrid term encoding combining binary and one-hot encodings (slides 17, 18).",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        17,
+        18
+      ],
+      "judge_rationale": "Slides 17-18 support both headline numbers and mechanisms (measurement cleanup, sampled Bernstein, charge encoding; hybrid binary+one-hot encoding). Missing: the >95% share of P450 T-gate savings from one-hot encoding.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "question_id": "Q09",
+      "condition": "deck",
+      "answer": "Via idea-lineage attribution tracking the origin of ideas, computing the unweighted mean share of logarithmic resource reductions across three science tasks after sharing began: within team 61%, cross-team wiki entries or Lean files 15%, conferences 24%. So ~39% of reductions came from cross-team sharing; attribution is observational (slide 19).",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        19
+      ],
+      "judge_rationale": "Slide 19 supports the 61%/15%/24% attribution shares and ~39% cross-team average, measured on log-reduction shares. Missing: the range of 13% (stopping power) to 63% (P450). Also only states 2 of the 3 source categories explicitly as attribution shares.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "question_id": "Q10",
+      "condition": "deck",
+      "answer": "The reductions are in logical resources (Q \u00d7 T) under fixed specifications; even verified circuits (4,338 / 6,033 / 333 logical qubits) exceed projected early fault-tolerant hardware, and logical counts abstract away routing and error correction. The paper says larger-scale use needs formal hardware constraints and better task representation (and physical design may favor different objectives like T depth) (slides 20, 22, 23).",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        20,
+        22,
+        23
+      ],
+      "judge_rationale": "Slides 20, 22, 23 support that verified designs exceed early FT hardware and that further improvement/better framing is needed, and that logical counts abstract routing/error correction. Missing: explicit hardware horizons (teraquop ~10^12, ~10^15 Q\u00b7T) and the 'closing from above while hardware scales from below' framing; 'reductions are relative to baselines' is only implicit.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "question_id": "Q11",
+      "condition": "deck",
+      "answer": "Valid proofs establish exactly the goal humans specified, so a specification can contain loopholes \u2014 the authors report revising a cost rule that rewarded a spurious improvement. Specifications may forgo gains by fixing the factorization or allowed input space, which constrains discoverable optimizations (slides 21, 22).",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        21,
+        22
+      ],
+      "judge_rationale": "Slides 21-22 support that valid proofs establish exactly the specified goal, the revised cost-rule loophole example, and fixing factorization. However the concrete non-BO example (correctness required on all states including unphysical ones) is only vaguely gestured at ('allowed input space'), and the point that agents cannot optimize beyond the specification is only partially expressed.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "question_id": "Q12",
+      "condition": "deck",
+      "answer": "Human effort shifts to specification design (writing frozen tasks), which remains load-bearing: verification secures the formal boundary but specification review secures its scientific meaning. Workflow rules: tasks frozen before agent search, teams use a shared wiki (cross-team idea sharing) and conferences, with idea-lineage attribution tracking idea origins across teams (slides 6, 12, 19, 21).",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        6,
+        12,
+        19,
+        21
+      ],
+      "judge_rationale": "Slides 6, 12, 19, 21 support the shift of human effort to specification design and the workflow structure (frozen tasks, shared wiki, conferences, idea-lineage attribution). Missing: required concrete rules \u2014 wiki merge re-verification with 5% cost-improvement threshold, conferences every four hours, and unverified claims counting only after verification.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "question_id": "Q01",
+      "condition": "source_paper",
+      "answer": "Quantum programs can only be classically evaluated on restricted or small instances; LLM-generated quantum programs could only be validated in classically simulable circuit regimes, which limits the design space and scale. Large-scale applications (thousands of qubits, 10^9-10^15 logical operations) and asymptotic speedups lie beyond simulation, so correctness and cost must be established by mathematical proof paired with formal models of quantum computation.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Textually covers all required elements correctly, but no slide citations provided (deck empty), so capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "question_id": "Q02",
+      "condition": "source_paper",
+      "answer": "Two components: (1) a Lean theorem-prover verification library based on quantum Hoare logic (QHL) that pairs a classical-quantum programming language with formal proofs of correctness and resource cost (spacetime cost Q\u00b7T); (2) a multi-agent discovery workflow in which researchers write a fixed Lean specification (correctness theorem + cost bound with 'sorry' placeholders) and launch independent LLM agent teams (Gemini) that fill in programs and proofs, sharing results via a wiki and conferences. They fit together as specification -> agent search with Lean kernel error feedback -> external verification of every submission against the frozen specification.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All four required elements present and correct, but citation missing; deck condition caps at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "question_id": "Q03",
+      "condition": "source_paper",
+      "answer": "Correctness is proved with Hoare triples (precondition, program, postcondition) via a weakest-precondition calculus computed backwards from the postcondition; for qwhile loops the wp is the supremum of finite unrollings (assertions form an \u03c9-CPO). Costs are handled two ways: syntactic gate counting over structured circuits (e.g., counting only T gates with tunable per-gate costs) and semantic expected-cost accounting over executions with branches and unbounded loops, with compositional upper-bound rules. For dynamic circuits, branches cost the max of branch counts and measurements add 0; cost is Q\u00b7T (logical spacetime volume).",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Covers Hoare triples, wp backward reasoning, cost bounds, Q\u00b7T metric; no citations, capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "question_id": "Q04",
+      "condition": "source_paper",
+      "answer": "Because agents can modify files freely, they may game local checks by weakening theorem statements, altering definitions, adding axioms, or misreporting costs. The external verifier (Lean Comparator) replays each submission in a clean sandbox against the frozen specification, checking that (i) all target theorems and transitive definitions match it, (ii) proofs depend only on standard Lean axioms (propext, Quot.sound, Classical.choice) with no sorry or custom axioms, and (iii) the proved resource theorem reduces to the claimed closed-form cost.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All required elements present, accurate and detailed; capped at 0.5 due to missing citation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "question_id": "Q05",
+      "condition": "source_paper",
+      "answer": "Matched the strongest baseline on the m=1/k=1 boundaries; outperformed it in all multi-target parallel settings (m,k \u2265 2) for finding one target, up to 1.22\u00d7, and for finding all k targets (k \u2265 2) by up to 2.57\u00d7, in expected oracle rounds for large N. Largest Find-All gains came from a new coherent collective Johnson-graph walk mechanism.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All numeric facts and regimes correct per key; capped at 0.5 for missing citation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "question_id": "Q06",
+      "condition": "source_paper",
+      "answer": "Final cost 3.70\u00d710^5 Q\u00b7T (3,698 T gates on 100 qubits), >290\u00d7 below the >1.08\u00d710^8 baseline. Two stages: first agents searched only within the kickmix gate set (classically fuzz-testable in seconds, fast feedback), reducing cost to 4.15\u00d710^5; then formal verification in Lean lifted the gate-set restriction, enabling non-kickmix inner-product gadgets that cut the coefficient lookup by 33%, giving a further 11% (to 369,800).",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All required elements (>290\u00d7, 369,800, two stages, coefficient lookup) present; capped at 0.5 without citation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "question_id": "Q07",
+      "condition": "source_paper",
+      "answer": "Final solution: 4,338 logical qubits and 11.8\u00d7 (4.59\u00d710^14 vs 5.42\u00d710^15 Q\u00b7T) spacetime-cost reduction. The largest improvement came from quantum-Fourier-transforming electrons onto a real-space grid to apply electron-proton/electron-electron interactions, where Pauli exclusion lets a phase-kick subroutine bound short-range interaction terms so grid points no longer set \u03bb \u2014 cutting walk steps by 12.8\u00d7 (at 1.42\u00d7 T per step). Other contributions: reusing the total electron momentum in a 42-qubit register (10% T saving per step).",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All required elements present and correct; citation missing, capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "question_id": "Q08",
+      "condition": "source_paper",
+      "answer": "Non-BO photochemistry (C23H20N3O): 8.22\u00d7 reduction (6.06\u00d710^14 vs 4.98\u00d710^15 Q\u00b7T, 6,033 qubits), from (i) measurement-based uncompute of copied coordinates instead of swap networks, (ii) 1/r via Bernstein-polynomial sampling without multiplication, and (iii) hard-wiring integer nuclear charges via uniform superposition + Boolean logic instead of alias sampling. Cytochrome P450: 2.49\u00d7 reduction (4.37\u00d710^11 vs 1.09\u00d710^12 Q\u00b7T, 333 qubits), mainly from one-hot term registers replacing QROM/binary angle lookups (95%+ of the T saving per step, most qubit saving), plus a cheaper Bell-basis spin-swap.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All numbers and mechanisms match the key completely; capped at 0.5 due to missing citation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "question_id": "Q09",
+      "condition": "source_paper",
+      "answer": "They classified every verified gain by where its new idea originated, averaged over the three scientific applications once both channels were active: 61% from within-team ideas, 15% from cross-team wiki entries, and 24% from conferences. Cross-team share ranged from 13% (stopping power) to 63% (cytochrome P450), showing best solutions emerged from genuine cross-team collaboration.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Covers method, 61/15/24 split, 39% cross-team, range 13\u201363%. Only missing element is explicit log Q\u00b7T measure nuance, but main gap is missing citation \u2192 0.5 cap.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "question_id": "Q10",
+      "condition": "source_paper",
+      "answer": "Verified solutions are compared to published baselines, cutting costs by up ~12\u00d7, but the baseline (and this work) simulations still far exceed the medium-term FTQC (~10^12 Q\u00b7T) and FASQ (~10^15 Q\u00b7T) regimes; reaching early hardware needs further orders-of-magnitude improvement. The paper frames this as closing the gap 'from above' with cumulative algorithmic reductions while hardware scales from below \u2014 and says specification choices, extension to error-correction/routing/layout co-design, and uneven weighting of qubits vs. gates are needed next.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All required elements present, including horizons 10^12/10^15 and from-above framing; capped at 0.5 without citation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "question_id": "Q11",
+      "condition": "source_paper",
+      "answer": "Specifications bound optimization: agents cannot improve beyond them, and badly chosen specs may forgo gains. Examples: the non-BO spec required correctness on all input states, even unphysical ones breaking exchange symmetry; and fixing the DFTHC factorization for cytochrome P450 excluded the representation advances behind recent gains (e.g., further tensor-hypercontraction improvements).",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Both specification limitation examples correctly given; capped at 0.5 for missing citation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "verified-quantum-programs",
+      "deck_id": "verified-quantum-programs-RES30",
+      "question_id": "Q12",
+      "condition": "source_paper",
+      "answer": "Human effort shifts from manual circuit design, optimization, and resource tracking to choosing problems, carefully preparing faithful formal specifications, and interpreting verified solutions to guide future research. Wiki rules: stores best verified solution, reusable verified Lean files, and reviewed notes (verified/promising/dead-end); merging requires passing automatic re-verification against the frozen spec and a \u22655% relative cost improvement (or \u226520% Lean-code shortening with strictly lower cost). Conferences: held every ~4 hours on a shared forum, unverified conjectures and claims count as results only once verified; discussion rules encourage direct replies between teams rather than standalone broadcasts.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Effort shift, wiki merge rules (re-verification, 5% threshold, 20% code exception), 4-hour conferences, unverified-claim rule all present; no citation, capped at 0.5.",
+      "status": "ok"
+    }
+  ],
+  "provenance": {
+    "git_sha": "40178f7",
+    "timestamp": "2026-12-07T04:00:20.171296Z",
+    "model_roles": {
+      "reference_extraction": "deepseek-v4.1-flash",
+      "verification": "glm-5.3-flash",
+      "evidence_judge": "deepseek-v4.1-flash",
+      "slide_qa": "glm-5.3-flash",
+      "answer_judge": "glm-5.3-flash",
+      "visual": "deepseek-v4.1-flash"
+    },
+    "primary_model": "glm-5.3-flash",
+    "prompt_versions": {
+      "reference_extraction": "claims-0.1.0",
+      "verification": "verify-0.1.0"
+    },
+    "reference_content_hash": "56daa0f5554687ba30412414e25b4fff819669eea005c16a362304190afb413d",
+    "reference_reviewer": {
+      "reviewer_id": "verification_agent/40178f7",
+      "review_date": "2026-12-06",
+      "decision": "approved",
+      "notes": "Agent-verified (verify-0.1.0); checks: verbatim, counts, profiles, dedup, entailment, QA, prereqs. Actions: ['none']"
+    },
+    "reference_review_status": "verified",
+    "deck_id": "verified-quantum-programs-RES30",
+    "profile_id": "RES30"
+  }
+}

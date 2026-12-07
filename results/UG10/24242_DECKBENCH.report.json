@@ -1,0 +1,1974 @@
+{
+  "paper_id": "24242",
+  "deck_id": "24242_DECKBENCH",
+  "profile_id": "UG10",
+  "scorecard": {
+    "iwcc": 0.7040816326530612,
+    "essential_recall": 0.6363636363636364,
+    "unweighted_required_coverage": 0.6842105263157895,
+    "eg": 0.6666666666666666,
+    "sf": 0.9074074074074074,
+    "critical_error_count": 2,
+    "critical_error_categories": [
+      "reversed_result",
+      "unsupported_causality"
+    ],
+    "depth_fit": 1.0,
+    "pk": 1.0,
+    "cr": 1.0,
+    "la": 0.0,
+    "audience_adaptation": 0.75,
+    "budget_compliance": 0.9090909090909091,
+    "weighted_claim_efficiency": 3.1363636363636362,
+    "redundancy_ratio": 0.002512562814070352,
+    "information_density": 0.28121212121212125,
+    "words_per_slide": 42.18181818181818,
+    "density_score": 0.28121212121212125,
+    "target_wps": 150.0,
+    "word_count": 464.0,
+    "actual_slides": 11,
+    "max_slides": 10,
+    "required_claim_count": 19,
+    "evidence_claim_count": 3,
+    "assertion_count": 27,
+    "claim_unknown_count": 0,
+    "evidence_unknown_count": 0,
+    "assertion_unknown_count": 0,
+    "prerequisite_ordering": NaN,
+    "narrative_flow": 0.4,
+    "narrative_flow_items": [
+      {
+        "item": "agenda_roadmap",
+        "passed": false,
+        "rationale": "The deck jumps from title slide directly into Motivation with no agenda, outline, or roadmap slide anywhere near the start."
+      },
+      {
+        "item": "logical_arc_problem_method_results_limitations",
+        "passed": true,
+        "rationale": "Clear arc: motivation (slide 2), problem statement (3), method (4-8), results (9-10), and conclusion with limitations/future work (slides 11 mention extensions and future work)."
+      },
+      {
+        "item": "transitions",
+        "passed": false,
+        "rationale": "Slides are bullet lists with no bridging sentences or visual continuity; section boundaries (e.g., from complexity analysis to experiments) are abrupt with no transitional cues."
+      },
+      {
+        "item": "consistent_framing",
+        "passed": true,
+        "rationale": "Terminology (REC, EPI, bits-back, Polya's Urn, bits-per-edge) is used consistently from introduction through experiments and conclusion."
+      },
+      {
+        "item": "signposting",
+        "passed": false,
+        "rationale": "Slides have only short topic titles; there are no section headers, numbered sections, or progress indicators to orient the viewer across the deck."
+      }
+    ],
+    "visual_quality": 0.8,
+    "visual_quality_items": [
+      {
+        "item": "font_size_legible",
+        "passed": true,
+        "rationale": "Deck is text-based; bullets and headings are standard length and suggest normal presentation font sizes. Headings ('Motivation', 'Conclusion') are distinct titles."
+      },
+      {
+        "item": "contrast",
+        "passed": true,
+        "rationale": "No indication of washed-out text; content is plain textual bullets on a presumably standard background. No conflicting background/text colors described."
+      },
+      {
+        "item": "no_overflow_clipping",
+        "passed": true,
+        "rationale": "Each slide has a modest number of bullets; none appear long enough to overflow a slide area."
+      },
+      {
+        "item": "alignment",
+        "passed": true,
+        "rationale": "Bullets are uniformly structured across slides (title + dash list), implying a consistent grid alignment."
+      },
+      {
+        "item": "consistent_template",
+        "passed": true,
+        "rationale": "All 11 slides follow an identical pattern: title line plus bulleted list, with consistent naming and author/date info consistent on slide 1."
+      },
+      {
+        "item": "figure_legibility",
+        "passed": true,
+        "rationale": "No figures or rendered tables are present in the deck content; mathematical notation is conveyed as text and remains readable."
+      },
+      {
+        "item": "label_completeness",
+        "passed": false,
+        "rationale": "Slides 8-10 reference 'Algorithm 2', 'Table 1', 'Table 2', and experimental results, but no actual figures, tables, or result visualizations appear in the deck. Claims like 'achieves optimal compression' have no supporting exhibit, and results are cited without the referenced tables being shown."
+      },
+      {
+        "item": "density_sane",
+        "passed": false,
+        "rationale": "Slide 5 packs a definition, two probability formulas with subscripts, and additional conditions; Slide 6 contains seven bullets including a formula plus a multi-line generative process description. Several slides are near the upper limit of comfortable content density."
+      },
+      {
+        "item": "color_consistency",
+        "passed": true,
+        "rationale": "No jarring or random colors are indicated; the deck is uniform text-based content with no palette conflicts described."
+      },
+      {
+        "item": "whitespace_balance",
+        "passed": true,
+        "rationale": "Slides 1-4 and 8-11 have few bullets with ample breathing room; even denser slides (5-7) remain within reasonable margins."
+      }
+    ],
+    "visual_overflow": {
+      "per_slide_words": [
+        27,
+        38,
+        35,
+        45,
+        33,
+        53,
+        52,
+        32,
+        31,
+        49,
+        47
+      ],
+      "overflow_flags": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "overflow_count": 0,
+      "overflow_ratio": 0.0,
+      "density_sane": true,
+      "word_threshold": 250
+    },
+    "ca": 0.6363636363636364,
+    "ca_deck": 0.6363636363636364,
+    "ca_paper": 0.5,
+    "ca_question_only": 0.5,
+    "ca_delta": 0.13636363636363635,
+    "qa_records": [
+      {
+        "paper_id": "24242",
+        "deck_id": "24242_DECKBENCH",
+        "question_id": "Q01",
+        "condition": "question_only",
+        "answer": "Under an estimated (learned) model, the optimal one-shot allocation for a single graph is roughly the model's cross-entropy / code length for that graph, i.e. about the information content H(model) plus estimation cost, not n\u00b7H in expectation. Unlike the many-observation regime, where averaging lets one achieve an expected length approaching the entropy rate and redundancy vanishes as O(1/n), with a single graph one cannot average over independent draws: the code length is dominated by model-mismatch/estimation redundancy, which does not amortize, so the achievable rate is the per-instance information content under the estimated model rather than the asymptotic entropy.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Content covers all required elements (negative log-likelihood/information content, no amortization, single instance at information content), but no slide citations are provided (deck condition), so capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24242",
+        "deck_id": "24242_DECKBENCH",
+        "question_id": "Q02",
+        "condition": "question_only",
+        "answer": "Real-world networks are sparse: m = O(n) (or m \u226a n\u00b2), so algorithms quadratic in n (O(n\u00b2)) waste effort proportional to n\u00b2 even though the data has only ~n edges. Compression schemes that stream/encode edges scale with m (and often sub-quadratically overall, e.g. near-linear in m), matching the actual data size rather than the potential edge count.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All three required elements present (m << possible edges, quadratic-in-n inefficient, edge-scaling attractive), but answer lacks slide citations, capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24242",
+        "deck_id": "24242_DECKBENCH",
+        "question_id": "Q03",
+        "condition": "question_only",
+        "answer": "Random Edge Coding (REC) encodes the set of edges of a graph by sequentially sampling edges without replacement according to the model's edge distribution (via bits-back ANS), transmitting only the edge-multiset information. It is proven to be an optimal entropy coder for edge-permutation-invariant (exchangeable) graph models: its expected code length equals the graph's information content under the model.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Identifies REC as an entropy coder for EPI (exchangeable) models with expected length equal to information content, but does not explicitly state the asymptotic optimality as m -> infinity; also uncited, so 0.5 cap.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24242",
+        "deck_id": "24242_DECKBENCH",
+        "question_id": "Q04",
+        "condition": "question_only",
+        "answer": "REC runs an ANS decoder in reverse as a sampler: using latent bits 'returned' by bits-back, it samples successive edges from the model's conditional edge distribution without replacement, conditioning on previously emitted edges. For undirected edges, when an edge (u,v) with u<v is sampled, the vertex order is canonicalized (e.g., sorted) and the 'extra' information about which order was drawn is absorbed via bits-back \u2014 the sampler's randomness is reused to recover latent bits. The net effect: each step the ANS state shrinks by the latent bits recovered minus the bits needed to specify the sampled edge's identity, summing to I(G) = \u2212log p(G) \u2014 exactly the graph's information content.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Partially correct: describes bits-back ANS sampling without replacement, within-edge order handling, and net = graph information content, but omits edge-sorting step and the explicit m + log m! saving; uncited.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24242",
+        "deck_id": "24242_DECKBENCH",
+        "question_id": "Q05",
+        "condition": "question_only",
+        "answer": "For non-simple graphs (multigraphs), REC samples edges with multiplicity: repeated edges and loops are handled by modeling edge multiplicities (counts), so no adjustment for duplicates is needed and loops are encoded like any edge. Instead of the simple-graph bits-back saving of the log m! (edge-order erasure) term (plus ordering within edges), the saving becomes the multinomial-count term: the log of the multinomial coefficient over edge multiplicities \u2014 roughly m log(m!/\u220f_e m_e!) style accounting \u2014 i.e., the saving is the entropy of the multiset of edges (multinomial term \u2211 m_e log m_e! adjustments) rather than m + log m!.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Correctly identifies the multinomial-coefficient saving for repeated edges, but fails to state that loops skip the binary decode (b=0) and instead encodes loops like any edge; uncited.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24242",
+        "deck_id": "24242_DECKBENCH",
+        "question_id": "Q06",
+        "condition": "question_only",
+        "answer": "The 0.0% gaps show REC attains exactly the theoretical code length of its model (the information content) on those datasets, empirically confirming optimality. The 4.3% gap on Gowalla reflects practical deviation from that ideal (e.g., model mismatch, discretization/precision effects, or dataset peculiarities), not a failure of REC's optimality on edge-permutation-invariant models \u2014 the residual gap comes from the fitted model not perfectly matching the data-handling assumptions rather than from the coder itself.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Correctly notes the 4.3% gap and that asymptotic optimality is not contradicted, but omits the 12.19 vs 11.69 bits-per-edge figures and the key explanation (unamortized overhead for smaller m), instead attributing the gap to model mismatch; uncited.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24242",
+        "deck_id": "24242_DECKBENCH",
+        "question_id": "Q07",
+        "condition": "question_only",
+        "answer": "I don't know the exact reported rate without the paper's table at hand; qualitatively, PU with REC on YouTube achieves a rate substantially better (lower bits per edge) than Pool Compression, since Pool Compression pays the redundancy of pooling edge slots whereas REC achieves the model's information content.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Only qualitative: states PU+REC beats Pool Compression but admits not knowing the numbers; missing 15.19, 15.38, and 0.19 bits-per-edge required elements; uncited.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24242",
+        "deck_id": "24242_DECKBENCH",
+        "question_id": "Q08",
+        "condition": "question_only",
+        "answer": "Because optimality of REC is relative to the chosen probabilistic model: REC is optimal (achieves the model's information content) for P\u00f3lya's Urn, but PU is a poor fit for Skitter and DBLP's structure \u2014 the PU model's predictive distribution mismatches these networks, so the resulting code length exceeds that of ad hoc methods whose models better match the data. Coder optimality cannot compensate for model mismatch.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All three required elements conceptually covered (REC optimal for PU, PU poor fit for these networks, ad hoc models better matching data), but uncited so capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24242",
+        "deck_id": "24242_DECKBENCH",
+        "question_id": "Q09",
+        "condition": "question_only",
+        "answer": "If the model is not edge-permutation invariant, REC's bits-back savings no longer apply fully and REC degenerates to something like standard (ordered) edge-list coding. The resulting code length is roughly E_p[\u2212log p(G)] + (m + log m!)-style penalty \u2014 specifically the length equals the invariant-model information content plus the ordering overhead (about m\u00b7log m-type terms for edge order and within-edge vertex order), and the maximum possible discount lost is bounded by that overhead \u2014 on the order of m plus log m! bits.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Partially correct: states REC is not optimal for non-EPI models and the discount is on the order of m + log m!, but the required formula (log 1/Pr(v^{2m}) minus discount with tilde-m and multinomial coefficient) is garbled/incorrect; uncited.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24242",
+        "deck_id": "24242_DECKBENCH",
+        "question_id": "Q10",
+        "condition": "question_only",
+        "answer": "REC under PU has worst-case time complexity of O(m\u00b2) (each of the m sampled edges requires updating/evaluating conditionals over remaining edge mass; per-step model updates and sampler operations dominate) and memory complexity O(m) (or O(n + m) to store the graph and sufficient statistics). Time contributions come from bits-back ANS decoding, sampling each edge from the PU conditional distribution, and updating sufficient statistics (counts) after each sample.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Memory complexity O(m) is correct and time-contributing operations are discussed, but the time complexity is given as O(m^2) rather than the correct O(m log m) and the log factors from sorting and BST are missing; uncited. Partial credit.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24242",
+        "deck_id": "24242_DECKBENCH",
+        "question_id": "Q11",
+        "condition": "question_only",
+        "answer": "Extensions treat directed edges as first-class samples (edge distribution over ordered pairs, no vertex-order erasure needed since (u,v) and (v,u) are distinct) and hypergraphs by sampling hyperedges (subsets of vertices) from an exchangeable hyperedge distribution. They are trivial because REC's machinery \u2014 bits-back ANS sampling of exchangeable objects without replacement \u2014 applies verbatim to any class of exchangeable objects (ordered pairs, subsets) without new theory; only the sample space changes.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Directed-graph handling (no vertex-order erasure since (u,v) != (v,u)) is consistent with skipping the binary decode, and the triviality reasoning (reusing the same bits-back sampling mechanism) is present; however, the hypergraph extension is described differently from the key (sampling hyperedges rather than sampling vertices within a decoded edge without replacement); uncited.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24242",
+        "deck_id": "24242_DECKBENCH",
+        "question_id": "Q01",
+        "condition": "deck",
+        "answer": "Optimal bits = the negative log-likelihood of the graph under the model (one-shot, single instance, no amortization). Unlike settings with many independent observations\u2014where expected codelength per sample approaches the entropy via amortization\u2014here there is only one graph, so the target is the model's NLL of that specific instance, requiring a coder whose output length matches the NLL.",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          3,
+          4
+        ],
+        "judge_rationale": "All three elements present (NLL/information content, no amortization, single-instance encoding). Supported by slides 3-4.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24242",
+        "deck_id": "24242_DECKBENCH",
+        "question_id": "Q02",
+        "condition": "deck",
+        "answer": "Sparse graphs have m << n\u00b2, so O(n\u00b2) naive approaches are impractical (and SOTA entropy coders like CMIX/DeepZip don't scale); sub-quadratic-in-nodes / linear-in-m complexity (e.g., O(m log m) time, O(m) memory) makes compression tractable for networks with millions of edges.",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          2,
+          3,
+          4,
+          8
+        ],
+        "judge_rationale": "Covers m << n\u00b2 (matches slide 3), quadratic inefficiency for sparse graphs, and attraction of edge-scaling complexity. Cited slides support.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24242",
+        "deck_id": "24242_DECKBENCH",
+        "question_id": "Q03",
+        "condition": "deck",
+        "answer": "REC (Random Edge Coding) is a one-shot entropy coder that uses bits-back coding to sample edges (and vertex order within edges) without replacement. Proposition 5.3 proves it optimal for edge-permutation invariant (EPI) graph models as m\u2192\u221e.",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          4,
+          5,
+          7
+        ],
+        "judge_rationale": "One-shot bits-back entropy coder, EPI models, asymptotic optimality as m\u2192\u221e (Prop 5.3) all present; slides 4, 5, 7 support.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24242",
+        "deck_id": "24242_DECKBENCH",
+        "question_id": "Q04",
+        "condition": "deck",
+        "answer": "REC progressively decodes: it samples an edge from the remaining edge set without replacement via bits-back decoding (recovering randomness from compressed bits), then decodes a binary index b for the vertex order within the edge (erasing the arbitrary internal order of undirected edges), encodes the vertices in that sampled order, and repeats. Because every decode costs \u2212log p bits-back while encodings cost the corresponding log-probabilities, the net bits spent equal the graph's NLL under the EPI model\u2014its information content.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          4,
+          7
+        ],
+        "judge_rationale": "Covers sampling without replacement, binary b decode for within-edge order, and net = graph NLL, but omits the initial edge-sort step and the explicit m + log m! bits-back saving (equivalence-class accounting). Two of five required elements missing.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24242",
+        "deck_id": "24242_DECKBENCH",
+        "question_id": "Q05",
+        "condition": "deck",
+        "answer": "Not in deck (details on loops/repeated edges and the m + log m! bits-back saving are not given).",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer states the material is not in the deck; no elements present and no citation. Deck indeed lacks these details.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24242",
+        "deck_id": "24242_DECKBENCH",
+        "question_id": "Q06",
+        "condition": "deck",
+        "answer": "It indicates REC is not perfectly optimal on Gowalla\u2014there's a 4.3% gap between REC's 12.19 bits/edge and the optimal 11.69 (likely due to finite-m effects / approximate sampling), whereas on all other datasets REC exactly achieves the graph NLL, consistent with the asymptotic optimality claim (Proposition 5.3 holds as m\u2192\u221e).",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          7,
+          10
+        ],
+        "judge_rationale": "Gives 12.19 vs 11.69 bits/edge, the 4.3% gap, finite-m (unamortized overhead) explanation, and connects to the asymptotic optimality claim. Matches slide 10.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24242",
+        "deck_id": "24242_DECKBENCH",
+        "question_id": "Q07",
+        "condition": "deck",
+        "answer": "PU with REC achieves 15.19 bits/edge on YouTube, better than Pool Compression's 15.38 bits/edge.",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          10
+        ],
+        "judge_rationale": "Both 15.19 and 15.38 bits/edge given and REC stated better; the 0.19 difference is directly implied. Slide 10 supports.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24242",
+        "deck_id": "24242_DECKBENCH",
+        "question_id": "Q08",
+        "condition": "deck",
+        "answer": "Not in deck (the deck notes Skitter and DBLP results but does not explain why PU+REC underperforms ad hoc methods there).",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer concedes the explanation is not in the deck; no required elements present, no citation.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24242",
+        "deck_id": "24242_DECKBENCH",
+        "question_id": "Q09",
+        "condition": "deck",
+        "answer": "Not in deck (the deck only covers EPI models; no expression for non-EPI pairing or maximum discount is given).",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer concedes not in deck; non-optimality for non-EPI, discount bound, and formula all absent. No citation.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24242",
+        "deck_id": "24242_DECKBENCH",
+        "question_id": "Q10",
+        "condition": "deck",
+        "answer": "Worst-case O(m log m) time and O(m) memory. Time is contributed by edge-sorting (O(m log m)) and BST operations (insert/delete/lookup at O(log m) each).",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          8
+        ],
+        "judge_rationale": "O(m log m) time, O(m) memory, and sorting + BST operations as sources of the log factor; slide 8 supports.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24242",
+        "deck_id": "24242_DECKBENCH",
+        "question_id": "Q11",
+        "condition": "deck",
+        "answer": "REC can be extended to hypergraphs and directed graphs; these are considered trivial extensions in the conclusion (no detail given on mechanisms).",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          11
+        ],
+        "judge_rationale": "Mentions extensions to hypergraphs/directed graphs and that they are trivial (slide 11), but gives no mechanism: no b=0 fix for directed graphs, no within-edge sampling without replacement, and no reason for triviality.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24242",
+        "deck_id": "24242_DECKBENCH",
+        "question_id": "Q01",
+        "condition": "source_paper",
+        "answer": "Under an estimated model, the optimal number of bits to allocate for a single instance is equal to the negative log-likelihood (information content) of that instance, not the entropy. This differs from settings with many independent observations because those can amortize over repeated observations to reach the fundamental lower bound, the entropy H(P); in one-shot compression only a single graph is available, so amortization to the entropy is precluded.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All three required elements are present and correct (negative log-likelihood/information content, no amortization, single instance encoded at its information content), but no slide citation is provided so the deck-condition cap of 0.5 applies.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24242",
+        "deck_id": "24242_DECKBENCH",
+        "question_id": "Q02",
+        "condition": "source_paper",
+        "answer": "Real-world networks are sparse: the number of edges m is much smaller than the maximum number of possible edges (~n\u00b2 for a simple graph on n nodes). Encoding via binary edge-incidence variables scales with the number of possible edges (quadratic in nodes), which is wasteful; algorithms scaling sub-quadratically with m (or linearly/quasi-linearly in observed edges) are far more efficient for sparse networks.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer correctly covers m << possible edges, inefficiency of quadratic-in-n encoding, and attractiveness of edge-scaling algorithms; no slide citation, capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24242",
+        "deck_id": "24242_DECKBENCH",
+        "question_id": "Q03",
+        "condition": "source_paper",
+        "answer": "Random Edge Coding (REC) is a one-shot entropy coder for large labeled graphs that uses bits-back coding with ANS to sample edges and vertices without replacement from the graph's edge-list. It is proven optimal (Proposition 5.3) for any edge-permutation invariant (EPI) graph model \u2014 models whose PMF is invariant to permutations of edges and of vertices within an edge (e.g., vertex/finite-exchangeable models like P\u00f3lya's Urn).",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Identifies REC as a one-shot entropy coder and optimality for EPI models, but does not explicitly state asymptotic optimality as m -> infinity; also missing citation caps at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24242",
+        "deck_id": "24242_DECKBENCH",
+        "question_id": "Q04",
+        "condition": "source_paper",
+        "answer": "REC first edge-sorts the vertex sequence, then repeatedly decodes an edge uniformly from the remaining sequence (ANS decode acts as sampling without replacement), removes it, decodes a binary index b uniformly to destroy vertex order within the undirected edge, and encodes edge[b] then edge[1\u2212b] with the model's conditionals; finally m is encoded. Encoding the vertices adds log 1/Pr(v2m) bits while the decode operations save exactly log|[v2m]| = m + log m! bits (edges + vertex-order within edges counted via edge permutations). By the relation log 1/Pr(G) = log 1/Pr(v2m) \u2212 log|[v2m]|, the net bit change equals the graph's information content log 1/Pr(G). The initial-bits overhead is amortized as m grows, making REC optimal as m\u2192\u221e.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All required elements present: edge-sorting, sampling without replacement, binary b decode for within-edge order, saving m + log m!, and net bits equal to graph NLL; no citation, capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24242",
+        "deck_id": "24242_DECKBENCH",
+        "question_id": "Q05",
+        "condition": "source_paper",
+        "answer": "For repeated edges, each non-loop edge in a multiset of edges means the number of valid edge permutations is the multinomial coefficient m! / \u220f_e c_e! \u2264 m!, where c_e is the number of copies of edge e. REC handles loops by skipping the vertex-order decode (setting b=0 since vertices are indistinguishable), and handles repeated edges by sampling edge e with probability c_e^k/k (counts of remaining copies), implementing sampling without replacement. The cumulative bits-back saving is \u2212log \u220f_k (c_{e_k}^k/k) = log(m!/\u220f c_e!), replacing the m + log m! simple-graph saving. This keeps REC optimal for non-simple graphs.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Covers loops (b=0/skipping decode), repeated-edge sampling via counts without replacement, and the multinomial-coefficient saving m! / product c_e!; no citation, capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24242",
+        "deck_id": "24242_DECKBENCH",
+        "question_id": "Q06",
+        "condition": "source_paper",
+        "answer": "The 4.3% gap on Gowalla (REC: 12.19 vs graph NLL 11.69 bits-per-edge) indicates that REC is nearly but not exactly optimal in that finite-size case: the residual overhead (initial bits and the log m bits for encoding m) has not been fully amortized, since Gowalla is the smallest dataset (~950k edges). It is a finite-m amortization effect, not a failure of the asymptotic optimality claim, which holds as m\u2192\u221e.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Includes 12.19 vs 11.69 bpe, the 4.3% gap, unamortized overhead for smaller m, and asymptotic (finite-m) interpretation; no citation, capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24242",
+        "deck_id": "24242_DECKBENCH",
+        "question_id": "Q07",
+        "condition": "source_paper",
+        "answer": "On YouTube, PU with REC achieves 15.19 bits-per-edge, outperforming Pool Compression which achieves 15.38 bits-per-edge.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Both required numbers (15.19 and 15.38 bpe) and the statement that PU+REC outperforms Pool Compression are present, but the explicit 0.19 bits-per-edge margin is not stated; also no citation, so max 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24242",
+        "deck_id": "24242_DECKBENCH",
+        "question_id": "Q08",
+        "condition": "source_paper",
+        "answer": "Because REC is only optimal with respect to the model it is paired with; the final compression depends on the likelihood the model assigns to the graph. Skitter and DBLP lack small-world statistics (they are denser non-social networks), so P\u00f3lya's Urn assigns them low likelihood. Even though REC compresses optimally under PU (14.26 and 15.92 bits-per-edge), ad hoc methods that exploit local graph statistics achieve better bits-per-edge because PU itself is a poor model for these networks.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Correctly states REC optimal only w.r.t. PU, PU assigns low likelihood to dense/non-small-world Skitter and DBLP, and ad hoc methods exploiting local statistics can beat PU; no citation, capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24242",
+        "deck_id": "24242_DECKBENCH",
+        "question_id": "Q09",
+        "condition": "source_paper",
+        "answer": "With a non-EPI model, vertex order matters, so REC's random sampling selects a sequence v2m determined by the bits in the ANS state, granting an unwarranted discount of at most m\u0303 + log(m!/\u220f c_e!) bits (m\u0303 = number of non-loop edges; equal to m + log m! for simple graphs). The resulting bits needed are log 1/Pr(v2m) \u2212 (m\u0303 + log(m; c1, c2, ...)) \u2014 i.e., the sequence NLL minus the maximum discount of m\u0303 + log(m!/\u220f c_e!).",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "States non-optimality for non-EPI models, discount bounded by m\u0303 + log(m!/\u220fc_e!) (equal to m + log m! for simple graphs), and the formula log 1/Pr(v^{2m}) minus the discount; no citation, capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24242",
+        "deck_id": "24242_DECKBENCH",
+        "question_id": "Q10",
+        "condition": "source_paper",
+        "answer": "Under P\u00f3lya's Urn, REC's worst-case computational complexity is quasi-linear, O(m log m), and memory complexity is linear, O(m). The time cost comes from edge-sorting the edge-list (O(m log m)) and traversing the edge list while maintaining vertex frequency counts in a binary search tree (\u22642m elements) \u2014 look-ups, insertions, and deletions each costing O(log m) \u2014 needed to compute Pr(v_{i+1}|v_i) and the CDF for entropy coding.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Correctly gives O(m log m) time, O(m) memory, and attributes log factors to edge sorting and BST lookup/insert/delete operations; no citation, capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24242",
+        "deck_id": "24242_DECKBENCH",
+        "question_id": "Q11",
+        "condition": "source_paper",
+        "answer": "For directed graphs, REC ignores the binary vertex-index decode step (step 4) and fixes b = 0, preserving vertex order within each edge. For hypergraphs, steps 4\u20136 are generalized to the same sampling-without-replacement mechanism used for edges: after decoding a (hyper)edge, vertices are sampled without replacement from it and encoded in the order they appear, until the edge is depleted. These extensions are considered trivial because they are small, direct modifications of the same bits-back sampling machinery, requiring no new coding ideas.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Covers directed-graph extension (skip binary decode, fix b=0), hypergraph edge-vertex sampling without replacement until depletion, and that they trivially reuse the same mechanism; no citation, capped at 0.5.",
+        "status": "ok"
+      }
+    ]
+  },
+  "claim_judgments": [
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C01",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "E01"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 2 states network data (social networks, web graphs) requires lossless compression to preserve community structure and mentions graphs with millions of nodes/edges (also Slide 8, 11).",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C02",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "E02"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 3 states one-shot compression is a single graph instance with no amortization over multiple observations, and optimal bits = NLL under the model.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C03",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "E03"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 3 notes naive approaches scale quadratically (O(n\u00b2)) and are impractical for sparse graphs (m << n\u00b2), matching the sparse-graphs-motivate-sub-quadratic proposition.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C04",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        11
+      ],
+      "source_evidence_ids": [
+        "E04"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 11 says REC is the 'First algorithm for tractable one-shot entropy coding of large EPI graphs', but the hedging 'to the best of the authors' knowledge' and the specific 'optimal for the broad class of EPI graphs of Definition 5.1' framing are not visible.",
+      "missing_elements": [
+        "'to the best of our knowledge' qualifier",
+        "reference to Definition 5.1 / optimality breadth"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C05",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        4,
+        7,
+        10
+      ],
+      "source_evidence_ids": [
+        "E05"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 4 presents REC as an optimal one-shot entropy coder for EPI graphs using bits-back, O(m log m) time / O(m) memory, integer arithmetic with P\u00f3lya's Urn; Slide 10 supports competitiveness on real-world networks.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C06",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        4,
+        7
+      ],
+      "source_evidence_ids": [
+        "E06"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 4 says REC uses bits-back coding to sample edges/vertices without replacement, but the shared random seed / stored final message bits detail and comparison to Severo et al. 2021 are not visible.",
+      "missing_elements": [
+        "shared randomness/seed detail",
+        "final message bits stored in seed",
+        "qualification 'similarly to Severo et al. 2021a;b'"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C07",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "E07"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 5 gives Definition 5.1 with edge permutation invariance Pr(e1,...,em) = Pr(\u1ebd\u03c3(1),...,\u1ebd\u03c3(m)) plus per-edge internal vertex permutations via \u03c0\u2096, matching the EPI definition.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C08",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        5,
+        6
+      ],
+      "source_evidence_ids": [
+        "E08"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 6 describes the urn process (sample, return with extra copy), the joint PMF Pr(v\u1d4f) = 1/n\u2191\u1d4f \u220f\u1d65 d\u1d65\u1d4f(v)!, degree dependence, and parameter-free (0 bits) status; Slide 5 confirms VPI (hence vertex-permutation invariant).",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C09",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E09"
+      ],
+      "observed_depth": 0,
+      "rationale": "The identity log 1/Pr(G) = log 1/Pr(w^{2m}) \u2212 log|[w^{2m}]| and the m + log m! equivalence class size for simple graphs do not appear on any slide; only the resulting YouTube gap (15.19 vs 37.91) is shown, without the formula.",
+      "missing_elements": [
+        "the graph/sequence NLL relation formula",
+        "log|[w^{2m}]| = m + log m! for simple graphs"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C10",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "E10"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 7 lists the algorithm steps: edge-sort, sample edge without replacement via decoding, decode binary index b for vertex order, encode vertices in decoded order, repeat until empty, and encode m.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C11",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "E11"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 7 cites Proposition 5.3: REC is optimal for EPI graphs as m\u2192\u221e, matching the asymptotic optimality core proposition with the m\u2192\u221e qualification visible.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C12",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E12"
+      ],
+      "observed_depth": 0,
+      "rationale": "No slide discusses non-simple graphs, sampling edge copies with probability c^e/k, loop handling with b = 0, or the log multinomial savings.",
+      "missing_elements": [
+        "non-simple graph edge-copy sampling",
+        "loop handling",
+        "log(m!/\u220fc_e!) savings formula"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C13",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        11
+      ],
+      "source_evidence_ids": [
+        "E13"
+      ],
+      "observed_depth": 0,
+      "rationale": "Slide 11 states REC 'Can be extended to hypergraphs/directed graphs', matching the core proposition at depth 0.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C14",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        4,
+        8
+      ],
+      "source_evidence_ids": [
+        "E14"
+      ],
+      "observed_depth": 0,
+      "rationale": "Slides 4 and 8 give worst-case O(m log m) time and O(m) memory, with edge sorting and BST operations cited on Slide 8.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C15",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E15"
+      ],
+      "observed_depth": 0,
+      "rationale": "No slide addresses REC's behavior or optimality loss under non-EPI models, the m + log m! maximum discount, or equal probability of vertex sequences.",
+      "missing_elements": [
+        "non-EPI suboptimality analysis",
+        "m + log m! max discount for non-EPI models",
+        "uniform sequence selection probability"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C16",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        9,
+        10
+      ],
+      "source_evidence_ids": [
+        "E16"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 9 lists the datasets including YouTube, FourSquare, Digg, Skitter, DBLP, Gowalla and states REC+PU achieves optimal compression under the PU model; Slide 10 gives YouTube 15.19 vs sequence NLL 37.91, Gowalla 12.19 vs 11.69 with the 4.3% gap; note Slide 10 loosely says optimal 'for all datasets' though the Gowalla numbers are given.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C17",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "E17"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 10 shows PU+REC outperforms Pool Compression on YouTube (15.19 vs 15.38) and is competitive on social networks, but the other baseline numbers (List Merging 15.80, SlashBurn 17.03, Backlinks 17.98) are not visible, so 'outperforms prior methods' across all baselines is only partially supported.",
+      "missing_elements": [
+        "List Merging 15.80",
+        "SlashBurn 17.03",
+        "Backlinks 17.98",
+        "attribution to Yousuf & Kim (2022) Table 4"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C18",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E18"
+      ],
+      "observed_depth": 0,
+      "rationale": "No slide discusses underperformance on non-social or dense networks; Slide 10 only says 'Competitive on all social networks' and no Skitter 14.26 vs 7.45 or DBLP 15.92 vs 8.78 figures appear.",
+      "missing_elements": [
+        "PU underperformance on non-social networks",
+        "Skitter 14.26 vs 7.45",
+        "DBLP 15.92 vs 8.78",
+        "edge-density deterioration claim"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C19",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        4,
+        11
+      ],
+      "source_evidence_ids": [
+        "E19"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 4 states REC is optimal for EPI graphs (any such model), and Slide 11 gestures at future work on better likelihood models, but the mention of neural-network-based models and the 'under-explored field' characterization with the 'to the best of the authors' knowledge' qualifier are not visible.",
+      "missing_elements": [
+        "neural-network-based EPI models",
+        "under-explored research direction statement",
+        "'to best of our knowledge' qualifier"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    }
+  ],
+  "evidence_judgments": [
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "claim_id": "C11",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.5,
+      "slide_ids": [
+        4,
+        7
+      ],
+      "rationale": "Slides 4 and 7 state REC is optimal for EPI graphs as m\u2192\u221e (Proposition 5.3), directly matching the claim including the asymptotic qualification. However, the deck only asserts the proposition as a citation; no proof, derivation, or supporting mechanism (the log 1/Pr(v^{2m}), log 1/Pr(|[v^{2m}]|) decomposition, amortization argument) is presented, so the theoretical claim's supporting evidence is not actually communicated.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "claim_id": "C16",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        9,
+        10
+      ],
+      "rationale": "Slide 10's Table 1 reports REC achieving graph NLL (optimal) across datasets, YouTube at 15.19 vs sequence NLL 37.91 bits-per-edge, and Gowalla with a 4.3% gap (12.19 vs 11.69, arithmetically consistent with 4.3%). All numbers, datasets, and the Gowalla exception align with the claim.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "claim_id": "C17",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.5,
+      "slide_ids": [
+        10
+      ],
+      "rationale": "Slide 10 (Table 2) supports the Pool Compression comparison (15.19 vs 15.38 on YouTube) and says REC is competitive with state-of-the-art on social networks. But the specific numbers for List Merging (15.80), SlashBurn (17.03), and Backlinks (17.98) are absent from the deck, so the full comparative evidence claimed is only partially communicated.",
+      "status": "ok"
+    }
+  ],
+  "assertion_verifications": [
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "assertion_id": "A001",
+      "assertion": "One-shot compression of large edge-exchangeable graphs can be done using bits-back coding.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        1
+      ],
+      "source_evidence_ids": [
+        "Abstract",
+        "Intro"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Title and abstract explicitly state one-shot compression of large edge-exchangeable graphs using bits-back coding.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "assertion_id": "A002",
+      "assertion": "Network data such as social networks and web graphs requires lossless compression to preserve community structure.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "Section 1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper states that to preserve underlying community structure, algorithms for compressing network graphs must be lossless, citing social networks and web graphs.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "assertion_id": "A003",
+      "assertion": "Entropy coding with probabilistic models enables integration of domain knowledge.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "Section 1",
+        "Section 4.3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "\"The main advantage of this approach over ad hoc methods is that it enables the use of existing domain knowledge on statistical modelling.\"",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "assertion_id": "A004",
+      "assertion": "Current state-of-the-art compressors (CMIX, DeepZip) lack scalability for graphs with millions of nodes/edges.",
+      "verdict": "unsupported",
+      "score": 0.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "Section 1",
+        "Section 2"
+      ],
+      "critical_error": true,
+      "error_category": "unsupported_causality",
+      "rationale": "Paper mentions CMIX and DeepZip as examples of SOTA entropy-coding compressors, but never states they lack scalability for graphs with millions of nodes/edges; scalability limitations are discussed for other works (Chen et al., Partition and Code), not CMIX/DeepZip.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "assertion_id": "A005",
+      "assertion": "One-shot compression compresses a single graph instance without amortization over multiple observations, achieving optimal bits equal to the negative log-likelihood under the model.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "Section 1, one-shot paragraph"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper: one-shot precludes amortizing over repeated observations; optimal bits for a single instance equals the negative log-likelihood under the model.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "assertion_id": "A006",
+      "assertion": "Naive approaches to graph compression scale quadratically (O(n\u00b2)), which is impractical for sparse graphs (m << n\u00b2).",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "Section 1",
+        "Section 4.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper says entropy coding of a network can be done in quadratic time (in number of vertices) via binary edge indicators, and that sub-quadratic methods in observed edges are preferable for sparse networks.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "assertion_id": "A007",
+      "assertion": "Random Edge Coding (REC) is an optimal one-shot entropy coder for edge-permutation invariant (EPI) graphs.",
+      "verdict": "partial",
+      "score": 0.5,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "Section 5, Proposition 5.3"
+      ],
+      "critical_error": false,
+      "error_category": "omitted_qualifier",
+      "rationale": "REC optimality for EPI models holds as m\u2192\u221e (initial bits and log m bits amortized); the slide omits the m\u2192\u221e qualifier.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "assertion_id": "A008",
+      "assertion": "REC uses bits-back coding to sample edges/vertices without replacement.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "Abstract",
+        "Section 5.3, Algorithm 2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "\"REC uses bits-back coding ... to sample edges and vertices without replacement from the graph's edge-list.\"",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "assertion_id": "A009",
+      "assertion": "REC has worst-case complexity O(m log m) time and O(m) memory.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "Abstract",
+        "Section 5.6"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Worst-case computational complexity O(m log m) (quasi-linear) and memory O(m), scaling linearly with edges.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "assertion_id": "A010",
+      "assertion": "REC works with Polya's Urn model, which is parameter-free and uses integer arithmetic.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "Section 5.2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "PU is parameter-free (0 bits to store) and its PMF/CDF for ANS coding can be computed with integer arithmetic.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "assertion_id": "A011",
+      "assertion": "An EPI model satisfies Pr(e\u2081,...,e\u2098) = Pr(\u1ebd_\u03c3(1),...,\u1ebd_\u03c3(m)) (Definition 5.1), and Vertex-Permutation Invariance (VPI), Pr(v\u2081,...,v\u2082\u2098) = Pr(v_\u03c0(1),...,v_\u03c0(2m)), is a stronger condition that Polya's Urn satisfies.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "Definitions 5.1, 5.2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Definition 5.1 gives the EPI equation; Definition 5.2 (VPI) is stated as \"a stronger property that implies EPI\", and \"The model we present next is VPI\".",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "assertion_id": "A012",
+      "assertion": "Polya's Urn's generative process starts with n labeled vertices and repeatedly samples a vertex, adds it to the sequence, and returns it with an extra copy, with joint PMF Pr(v\u1d4f) = 1/n\u2191\u1d4f \u220f\u1d65 d\u1d65\u1d4f(v)!.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "Section 5.2, Eq. (5)"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Generative process (urn with n vertices; sample, assign, return with extra copy) and joint PMF 1/n\u2191k \u220f_v d_v^k(v)! match the paper.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "assertion_id": "A013",
+      "assertion": "Polya's Urn model is parameter-free (0 bits to store) and uses integer arithmetic (no floating-point errors).",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "Section 5.2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "\"PU is parameter-free and therefore requires 0 bits ... PMF and CDF ... can be computed with integer arithmetic ... does not suffer from floating-point rounding errors.\"",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "assertion_id": "A014",
+      "assertion": "Polya's Urn assigns higher likelihood to graphs with non-uniform degree distributions.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "Section 5.2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "\"equation (5) assigns higher likelihood to graphs with non-uniform degree distributions.\"",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "assertion_id": "A015",
+      "assertion": "The REC progressive encoding algorithm (Algorithm 2) edge-sorts the vertex sequence, samples an edge without replacement, decodes a binary index b for vertex order, encodes vertices e\u2096[b], e\u2096[1-b], repeats until the sequence is empty, and encodes the number of edges m.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "Algorithm 2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Algorithm 2: edge-sort; decode edge e_k uniformly and remove; decode binary b; encode e_k[b], e_k[1\u2212b]; repeat until empty; encode m with log m bits.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "assertion_id": "A016",
+      "assertion": "Proposition 5.3: REC is optimal for EPI graphs as m\u2192\u221e.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "Proposition 5.3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "\"Random Edge Coding is an optimal entropy coder for any edge-permutation invariant graph model (Definition 5.1) as m\u2192\u221e.\"",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "assertion_id": "A017",
+      "assertion": "REC's time complexity is O(m log m), from edge-sorting at O(m log m) and BST insert/delete/lookup operations at O(log m) each; memory complexity is O(m).",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "Section 5.6"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Edge-sorting O(m log m); BST with \u22642m elements (O(m) memory) supports look-ups, insertions, deletions in O(log m); overall O(m log m) time, O(m) memory.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "assertion_id": "A018",
+      "assertion": "REC scales to graphs with millions of nodes/edges.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "Abstract",
+        "Section 6"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "\"scales to graphs with millions of nodes and edges\"; experimentally demonstrated with millions of nodes/edges.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "assertion_id": "A019",
+      "assertion": "Experiments use datasets YouTube (3.2M nodes, 9.4M edges), FourSquare, Gowalla, Digg, Skitter, and DBLP, measuring bits-per-edge (lower is better).",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "Section 6",
+        "Table 2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "YouTube has 3,223,585 nodes and 9,375,374 edges; datasets YouTube, FourSquare, Gowalla, Digg, Skitter, DBLP used; bits-per-edge reported (lower is better).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "assertion_id": "A020",
+      "assertion": "REC + Polya's Urn achieves optimal compression under the PU model.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "Table 1",
+        "Section 6.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "\"REC achieves the optimal theoretical value for one-shot lossless compression under PU for various datasets.\"",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "assertion_id": "A021",
+      "assertion": "Table 1: REC achieves graph NLL (optimal) for all datasets.",
+      "verdict": "contradicted",
+      "score": 0.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "Table 1",
+        "Section 6.1"
+      ],
+      "critical_error": true,
+      "error_category": "reversed_result",
+      "rationale": "Table 1 shows REC achieves graph NLL (0.0% gap) in all datasets EXCEPT Gowalla, which has a 4.3% gap (12.19 vs 11.69). The claim \"for all datasets\" is contradicted.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "assertion_id": "A022",
+      "assertion": "On YouTube, REC achieves 15.19 bits/edge versus sequence NLL of 37.91.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "Table 1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "YouTube: Seq. NLL 37.91, REC 15.19, matching the slide.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "assertion_id": "A023",
+      "assertion": "On Gowalla, REC achieves 12.19 bits/edge versus 11.69, a 4.3% gap.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "Table 1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Gowalla: Rec 12.19, graph NLL 11.69, gap 4.3%.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "assertion_id": "A024",
+      "assertion": "Table 2: REC is competitive with state-of-the-art, outperforming Pool Compression on YouTube (15.19 vs 15.38) and competitive on all social networks.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "Table 2",
+        "Section 6.2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "REC 15.19 vs Pool Compression 15.38 on YouTube; \"PU performs competitively on all social networks\".",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "assertion_id": "A025",
+      "assertion": "REC is the first algorithm for tractable one-shot entropy coding of large EPI graphs.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        11
+      ],
+      "source_evidence_ids": [
+        "Conclusion",
+        "Section 2",
+        "Section 5"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "\"the first algorithm capable of performing tractable one-shot entropy coding of large edge-permutation invariant graphs: Random Edge Coding.\"",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "assertion_id": "A026",
+      "assertion": "REC + Polya's Urn is parameter-free, uses integer arithmetic, and is optimal for EPI graphs.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        11
+      ],
+      "source_evidence_ids": [
+        "Abstract",
+        "Conclusion"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "PU has 0 parameters, is void of floating-point arithmetic, and REC is optimal for EPI models.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "assertion_id": "A027",
+      "assertion": "The approach can be extended to hypergraphs and directed graphs; future work includes better likelihood models for network data.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        11
+      ],
+      "source_evidence_ids": [
+        "Section 5.5",
+        "Conclusion"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "\"REC can be trivially extended to hypergraphs and directed edges\"; paper notes promise of better likelihood models for network data as future work.",
+      "status": "ok"
+    }
+  ],
+  "qa_records": [
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "question_id": "Q01",
+      "condition": "question_only",
+      "answer": "Under an estimated (learned) model, the optimal one-shot allocation for a single graph is roughly the model's cross-entropy / code length for that graph, i.e. about the information content H(model) plus estimation cost, not n\u00b7H in expectation. Unlike the many-observation regime, where averaging lets one achieve an expected length approaching the entropy rate and redundancy vanishes as O(1/n), with a single graph one cannot average over independent draws: the code length is dominated by model-mismatch/estimation redundancy, which does not amortize, so the achievable rate is the per-instance information content under the estimated model rather than the asymptotic entropy.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Content covers all required elements (negative log-likelihood/information content, no amortization, single instance at information content), but no slide citations are provided (deck condition), so capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "question_id": "Q02",
+      "condition": "question_only",
+      "answer": "Real-world networks are sparse: m = O(n) (or m \u226a n\u00b2), so algorithms quadratic in n (O(n\u00b2)) waste effort proportional to n\u00b2 even though the data has only ~n edges. Compression schemes that stream/encode edges scale with m (and often sub-quadratically overall, e.g. near-linear in m), matching the actual data size rather than the potential edge count.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All three required elements present (m << possible edges, quadratic-in-n inefficient, edge-scaling attractive), but answer lacks slide citations, capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "question_id": "Q03",
+      "condition": "question_only",
+      "answer": "Random Edge Coding (REC) encodes the set of edges of a graph by sequentially sampling edges without replacement according to the model's edge distribution (via bits-back ANS), transmitting only the edge-multiset information. It is proven to be an optimal entropy coder for edge-permutation-invariant (exchangeable) graph models: its expected code length equals the graph's information content under the model.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Identifies REC as an entropy coder for EPI (exchangeable) models with expected length equal to information content, but does not explicitly state the asymptotic optimality as m -> infinity; also uncited, so 0.5 cap.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "question_id": "Q04",
+      "condition": "question_only",
+      "answer": "REC runs an ANS decoder in reverse as a sampler: using latent bits 'returned' by bits-back, it samples successive edges from the model's conditional edge distribution without replacement, conditioning on previously emitted edges. For undirected edges, when an edge (u,v) with u<v is sampled, the vertex order is canonicalized (e.g., sorted) and the 'extra' information about which order was drawn is absorbed via bits-back \u2014 the sampler's randomness is reused to recover latent bits. The net effect: each step the ANS state shrinks by the latent bits recovered minus the bits needed to specify the sampled edge's identity, summing to I(G) = \u2212log p(G) \u2014 exactly the graph's information content.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Partially correct: describes bits-back ANS sampling without replacement, within-edge order handling, and net = graph information content, but omits edge-sorting step and the explicit m + log m! saving; uncited.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "question_id": "Q05",
+      "condition": "question_only",
+      "answer": "For non-simple graphs (multigraphs), REC samples edges with multiplicity: repeated edges and loops are handled by modeling edge multiplicities (counts), so no adjustment for duplicates is needed and loops are encoded like any edge. Instead of the simple-graph bits-back saving of the log m! (edge-order erasure) term (plus ordering within edges), the saving becomes the multinomial-count term: the log of the multinomial coefficient over edge multiplicities \u2014 roughly m log(m!/\u220f_e m_e!) style accounting \u2014 i.e., the saving is the entropy of the multiset of edges (multinomial term \u2211 m_e log m_e! adjustments) rather than m + log m!.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Correctly identifies the multinomial-coefficient saving for repeated edges, but fails to state that loops skip the binary decode (b=0) and instead encodes loops like any edge; uncited.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "question_id": "Q06",
+      "condition": "question_only",
+      "answer": "The 0.0% gaps show REC attains exactly the theoretical code length of its model (the information content) on those datasets, empirically confirming optimality. The 4.3% gap on Gowalla reflects practical deviation from that ideal (e.g., model mismatch, discretization/precision effects, or dataset peculiarities), not a failure of REC's optimality on edge-permutation-invariant models \u2014 the residual gap comes from the fitted model not perfectly matching the data-handling assumptions rather than from the coder itself.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Correctly notes the 4.3% gap and that asymptotic optimality is not contradicted, but omits the 12.19 vs 11.69 bits-per-edge figures and the key explanation (unamortized overhead for smaller m), instead attributing the gap to model mismatch; uncited.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "question_id": "Q07",
+      "condition": "question_only",
+      "answer": "I don't know the exact reported rate without the paper's table at hand; qualitatively, PU with REC on YouTube achieves a rate substantially better (lower bits per edge) than Pool Compression, since Pool Compression pays the redundancy of pooling edge slots whereas REC achieves the model's information content.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Only qualitative: states PU+REC beats Pool Compression but admits not knowing the numbers; missing 15.19, 15.38, and 0.19 bits-per-edge required elements; uncited.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "question_id": "Q08",
+      "condition": "question_only",
+      "answer": "Because optimality of REC is relative to the chosen probabilistic model: REC is optimal (achieves the model's information content) for P\u00f3lya's Urn, but PU is a poor fit for Skitter and DBLP's structure \u2014 the PU model's predictive distribution mismatches these networks, so the resulting code length exceeds that of ad hoc methods whose models better match the data. Coder optimality cannot compensate for model mismatch.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All three required elements conceptually covered (REC optimal for PU, PU poor fit for these networks, ad hoc models better matching data), but uncited so capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "question_id": "Q09",
+      "condition": "question_only",
+      "answer": "If the model is not edge-permutation invariant, REC's bits-back savings no longer apply fully and REC degenerates to something like standard (ordered) edge-list coding. The resulting code length is roughly E_p[\u2212log p(G)] + (m + log m!)-style penalty \u2014 specifically the length equals the invariant-model information content plus the ordering overhead (about m\u00b7log m-type terms for edge order and within-edge vertex order), and the maximum possible discount lost is bounded by that overhead \u2014 on the order of m plus log m! bits.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Partially correct: states REC is not optimal for non-EPI models and the discount is on the order of m + log m!, but the required formula (log 1/Pr(v^{2m}) minus discount with tilde-m and multinomial coefficient) is garbled/incorrect; uncited.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "question_id": "Q10",
+      "condition": "question_only",
+      "answer": "REC under PU has worst-case time complexity of O(m\u00b2) (each of the m sampled edges requires updating/evaluating conditionals over remaining edge mass; per-step model updates and sampler operations dominate) and memory complexity O(m) (or O(n + m) to store the graph and sufficient statistics). Time contributions come from bits-back ANS decoding, sampling each edge from the PU conditional distribution, and updating sufficient statistics (counts) after each sample.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Memory complexity O(m) is correct and time-contributing operations are discussed, but the time complexity is given as O(m^2) rather than the correct O(m log m) and the log factors from sorting and BST are missing; uncited. Partial credit.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "question_id": "Q11",
+      "condition": "question_only",
+      "answer": "Extensions treat directed edges as first-class samples (edge distribution over ordered pairs, no vertex-order erasure needed since (u,v) and (v,u) are distinct) and hypergraphs by sampling hyperedges (subsets of vertices) from an exchangeable hyperedge distribution. They are trivial because REC's machinery \u2014 bits-back ANS sampling of exchangeable objects without replacement \u2014 applies verbatim to any class of exchangeable objects (ordered pairs, subsets) without new theory; only the sample space changes.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Directed-graph handling (no vertex-order erasure since (u,v) != (v,u)) is consistent with skipping the binary decode, and the triviality reasoning (reusing the same bits-back sampling mechanism) is present; however, the hypergraph extension is described differently from the key (sampling hyperedges rather than sampling vertices within a decoded edge without replacement); uncited.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "question_id": "Q01",
+      "condition": "deck",
+      "answer": "Optimal bits = the negative log-likelihood of the graph under the model (one-shot, single instance, no amortization). Unlike settings with many independent observations\u2014where expected codelength per sample approaches the entropy via amortization\u2014here there is only one graph, so the target is the model's NLL of that specific instance, requiring a coder whose output length matches the NLL.",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        3,
+        4
+      ],
+      "judge_rationale": "All three elements present (NLL/information content, no amortization, single-instance encoding). Supported by slides 3-4.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "question_id": "Q02",
+      "condition": "deck",
+      "answer": "Sparse graphs have m << n\u00b2, so O(n\u00b2) naive approaches are impractical (and SOTA entropy coders like CMIX/DeepZip don't scale); sub-quadratic-in-nodes / linear-in-m complexity (e.g., O(m log m) time, O(m) memory) makes compression tractable for networks with millions of edges.",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        2,
+        3,
+        4,
+        8
+      ],
+      "judge_rationale": "Covers m << n\u00b2 (matches slide 3), quadratic inefficiency for sparse graphs, and attraction of edge-scaling complexity. Cited slides support.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "question_id": "Q03",
+      "condition": "deck",
+      "answer": "REC (Random Edge Coding) is a one-shot entropy coder that uses bits-back coding to sample edges (and vertex order within edges) without replacement. Proposition 5.3 proves it optimal for edge-permutation invariant (EPI) graph models as m\u2192\u221e.",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        4,
+        5,
+        7
+      ],
+      "judge_rationale": "One-shot bits-back entropy coder, EPI models, asymptotic optimality as m\u2192\u221e (Prop 5.3) all present; slides 4, 5, 7 support.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "question_id": "Q04",
+      "condition": "deck",
+      "answer": "REC progressively decodes: it samples an edge from the remaining edge set without replacement via bits-back decoding (recovering randomness from compressed bits), then decodes a binary index b for the vertex order within the edge (erasing the arbitrary internal order of undirected edges), encodes the vertices in that sampled order, and repeats. Because every decode costs \u2212log p bits-back while encodings cost the corresponding log-probabilities, the net bits spent equal the graph's NLL under the EPI model\u2014its information content.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        4,
+        7
+      ],
+      "judge_rationale": "Covers sampling without replacement, binary b decode for within-edge order, and net = graph NLL, but omits the initial edge-sort step and the explicit m + log m! bits-back saving (equivalence-class accounting). Two of five required elements missing.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "question_id": "Q05",
+      "condition": "deck",
+      "answer": "Not in deck (details on loops/repeated edges and the m + log m! bits-back saving are not given).",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer states the material is not in the deck; no elements present and no citation. Deck indeed lacks these details.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "question_id": "Q06",
+      "condition": "deck",
+      "answer": "It indicates REC is not perfectly optimal on Gowalla\u2014there's a 4.3% gap between REC's 12.19 bits/edge and the optimal 11.69 (likely due to finite-m effects / approximate sampling), whereas on all other datasets REC exactly achieves the graph NLL, consistent with the asymptotic optimality claim (Proposition 5.3 holds as m\u2192\u221e).",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        7,
+        10
+      ],
+      "judge_rationale": "Gives 12.19 vs 11.69 bits/edge, the 4.3% gap, finite-m (unamortized overhead) explanation, and connects to the asymptotic optimality claim. Matches slide 10.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "question_id": "Q07",
+      "condition": "deck",
+      "answer": "PU with REC achieves 15.19 bits/edge on YouTube, better than Pool Compression's 15.38 bits/edge.",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        10
+      ],
+      "judge_rationale": "Both 15.19 and 15.38 bits/edge given and REC stated better; the 0.19 difference is directly implied. Slide 10 supports.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "question_id": "Q08",
+      "condition": "deck",
+      "answer": "Not in deck (the deck notes Skitter and DBLP results but does not explain why PU+REC underperforms ad hoc methods there).",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer concedes the explanation is not in the deck; no required elements present, no citation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "question_id": "Q09",
+      "condition": "deck",
+      "answer": "Not in deck (the deck only covers EPI models; no expression for non-EPI pairing or maximum discount is given).",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer concedes not in deck; non-optimality for non-EPI, discount bound, and formula all absent. No citation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "question_id": "Q10",
+      "condition": "deck",
+      "answer": "Worst-case O(m log m) time and O(m) memory. Time is contributed by edge-sorting (O(m log m)) and BST operations (insert/delete/lookup at O(log m) each).",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        8
+      ],
+      "judge_rationale": "O(m log m) time, O(m) memory, and sorting + BST operations as sources of the log factor; slide 8 supports.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "question_id": "Q11",
+      "condition": "deck",
+      "answer": "REC can be extended to hypergraphs and directed graphs; these are considered trivial extensions in the conclusion (no detail given on mechanisms).",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        11
+      ],
+      "judge_rationale": "Mentions extensions to hypergraphs/directed graphs and that they are trivial (slide 11), but gives no mechanism: no b=0 fix for directed graphs, no within-edge sampling without replacement, and no reason for triviality.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "question_id": "Q01",
+      "condition": "source_paper",
+      "answer": "Under an estimated model, the optimal number of bits to allocate for a single instance is equal to the negative log-likelihood (information content) of that instance, not the entropy. This differs from settings with many independent observations because those can amortize over repeated observations to reach the fundamental lower bound, the entropy H(P); in one-shot compression only a single graph is available, so amortization to the entropy is precluded.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All three required elements are present and correct (negative log-likelihood/information content, no amortization, single instance encoded at its information content), but no slide citation is provided so the deck-condition cap of 0.5 applies.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "question_id": "Q02",
+      "condition": "source_paper",
+      "answer": "Real-world networks are sparse: the number of edges m is much smaller than the maximum number of possible edges (~n\u00b2 for a simple graph on n nodes). Encoding via binary edge-incidence variables scales with the number of possible edges (quadratic in nodes), which is wasteful; algorithms scaling sub-quadratically with m (or linearly/quasi-linearly in observed edges) are far more efficient for sparse networks.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer correctly covers m << possible edges, inefficiency of quadratic-in-n encoding, and attractiveness of edge-scaling algorithms; no slide citation, capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "question_id": "Q03",
+      "condition": "source_paper",
+      "answer": "Random Edge Coding (REC) is a one-shot entropy coder for large labeled graphs that uses bits-back coding with ANS to sample edges and vertices without replacement from the graph's edge-list. It is proven optimal (Proposition 5.3) for any edge-permutation invariant (EPI) graph model \u2014 models whose PMF is invariant to permutations of edges and of vertices within an edge (e.g., vertex/finite-exchangeable models like P\u00f3lya's Urn).",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Identifies REC as a one-shot entropy coder and optimality for EPI models, but does not explicitly state asymptotic optimality as m -> infinity; also missing citation caps at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "question_id": "Q04",
+      "condition": "source_paper",
+      "answer": "REC first edge-sorts the vertex sequence, then repeatedly decodes an edge uniformly from the remaining sequence (ANS decode acts as sampling without replacement), removes it, decodes a binary index b uniformly to destroy vertex order within the undirected edge, and encodes edge[b] then edge[1\u2212b] with the model's conditionals; finally m is encoded. Encoding the vertices adds log 1/Pr(v2m) bits while the decode operations save exactly log|[v2m]| = m + log m! bits (edges + vertex-order within edges counted via edge permutations). By the relation log 1/Pr(G) = log 1/Pr(v2m) \u2212 log|[v2m]|, the net bit change equals the graph's information content log 1/Pr(G). The initial-bits overhead is amortized as m grows, making REC optimal as m\u2192\u221e.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All required elements present: edge-sorting, sampling without replacement, binary b decode for within-edge order, saving m + log m!, and net bits equal to graph NLL; no citation, capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "question_id": "Q05",
+      "condition": "source_paper",
+      "answer": "For repeated edges, each non-loop edge in a multiset of edges means the number of valid edge permutations is the multinomial coefficient m! / \u220f_e c_e! \u2264 m!, where c_e is the number of copies of edge e. REC handles loops by skipping the vertex-order decode (setting b=0 since vertices are indistinguishable), and handles repeated edges by sampling edge e with probability c_e^k/k (counts of remaining copies), implementing sampling without replacement. The cumulative bits-back saving is \u2212log \u220f_k (c_{e_k}^k/k) = log(m!/\u220f c_e!), replacing the m + log m! simple-graph saving. This keeps REC optimal for non-simple graphs.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Covers loops (b=0/skipping decode), repeated-edge sampling via counts without replacement, and the multinomial-coefficient saving m! / product c_e!; no citation, capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "question_id": "Q06",
+      "condition": "source_paper",
+      "answer": "The 4.3% gap on Gowalla (REC: 12.19 vs graph NLL 11.69 bits-per-edge) indicates that REC is nearly but not exactly optimal in that finite-size case: the residual overhead (initial bits and the log m bits for encoding m) has not been fully amortized, since Gowalla is the smallest dataset (~950k edges). It is a finite-m amortization effect, not a failure of the asymptotic optimality claim, which holds as m\u2192\u221e.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Includes 12.19 vs 11.69 bpe, the 4.3% gap, unamortized overhead for smaller m, and asymptotic (finite-m) interpretation; no citation, capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "question_id": "Q07",
+      "condition": "source_paper",
+      "answer": "On YouTube, PU with REC achieves 15.19 bits-per-edge, outperforming Pool Compression which achieves 15.38 bits-per-edge.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Both required numbers (15.19 and 15.38 bpe) and the statement that PU+REC outperforms Pool Compression are present, but the explicit 0.19 bits-per-edge margin is not stated; also no citation, so max 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "question_id": "Q08",
+      "condition": "source_paper",
+      "answer": "Because REC is only optimal with respect to the model it is paired with; the final compression depends on the likelihood the model assigns to the graph. Skitter and DBLP lack small-world statistics (they are denser non-social networks), so P\u00f3lya's Urn assigns them low likelihood. Even though REC compresses optimally under PU (14.26 and 15.92 bits-per-edge), ad hoc methods that exploit local graph statistics achieve better bits-per-edge because PU itself is a poor model for these networks.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Correctly states REC optimal only w.r.t. PU, PU assigns low likelihood to dense/non-small-world Skitter and DBLP, and ad hoc methods exploiting local statistics can beat PU; no citation, capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "question_id": "Q09",
+      "condition": "source_paper",
+      "answer": "With a non-EPI model, vertex order matters, so REC's random sampling selects a sequence v2m determined by the bits in the ANS state, granting an unwarranted discount of at most m\u0303 + log(m!/\u220f c_e!) bits (m\u0303 = number of non-loop edges; equal to m + log m! for simple graphs). The resulting bits needed are log 1/Pr(v2m) \u2212 (m\u0303 + log(m; c1, c2, ...)) \u2014 i.e., the sequence NLL minus the maximum discount of m\u0303 + log(m!/\u220f c_e!).",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "States non-optimality for non-EPI models, discount bounded by m\u0303 + log(m!/\u220fc_e!) (equal to m + log m! for simple graphs), and the formula log 1/Pr(v^{2m}) minus the discount; no citation, capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "question_id": "Q10",
+      "condition": "source_paper",
+      "answer": "Under P\u00f3lya's Urn, REC's worst-case computational complexity is quasi-linear, O(m log m), and memory complexity is linear, O(m). The time cost comes from edge-sorting the edge-list (O(m log m)) and traversing the edge list while maintaining vertex frequency counts in a binary search tree (\u22642m elements) \u2014 look-ups, insertions, and deletions each costing O(log m) \u2014 needed to compute Pr(v_{i+1}|v_i) and the CDF for entropy coding.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Correctly gives O(m log m) time, O(m) memory, and attributes log factors to edge sorting and BST lookup/insert/delete operations; no citation, capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24242",
+      "deck_id": "24242_DECKBENCH",
+      "question_id": "Q11",
+      "condition": "source_paper",
+      "answer": "For directed graphs, REC ignores the binary vertex-index decode step (step 4) and fixes b = 0, preserving vertex order within each edge. For hypergraphs, steps 4\u20136 are generalized to the same sampling-without-replacement mechanism used for edges: after decoding a (hyper)edge, vertices are sampled without replacement from it and encoded in the order they appear, until the edge is depleted. These extensions are considered trivial because they are small, direct modifications of the same bits-back sampling machinery, requiring no new coding ideas.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Covers directed-graph extension (skip binary decode, fix b=0), hypergraph edge-vertex sampling without replacement until depletion, and that they trivially reuse the same mechanism; no citation, capped at 0.5.",
+      "status": "ok"
+    }
+  ],
+  "provenance": {
+    "git_sha": "a4f2c81",
+    "timestamp": "2026-12-05T22:30:11.525065Z",
+    "model_roles": {
+      "reference_extraction": "deepseek-v4.1-flash",
+      "verification": "glm-5.3-flash",
+      "evidence_judge": "deepseek-v4.1-flash",
+      "slide_qa": "glm-5.3-flash",
+      "answer_judge": "glm-5.3-flash",
+      "visual": "deepseek-v4.1-flash"
+    },
+    "primary_model": "glm-5.3-flash",
+    "prompt_versions": {
+      "reference_extraction": "claims-0.1.0",
+      "verification": "verify-0.1.0"
+    },
+    "reference_content_hash": "1ec1d4b43e64e9dbdb54e572e874571c84230043f18493a7169939f1613289c4",
+    "reference_reviewer": {
+      "reviewer_id": "verification_agent/a4f2c81",
+      "review_date": "2026-12-05",
+      "decision": "approved",
+      "notes": "Agent-verified (verify-0.1.0); checks: verbatim, counts, profiles, dedup, entailment, QA, prereqs. Actions: ['none']"
+    },
+    "reference_review_status": "verified",
+    "deck_id": "24242_DECKBENCH",
+    "profile_id": "UG10"
+  }
+}

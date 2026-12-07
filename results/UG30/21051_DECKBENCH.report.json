@@ -1,0 +1,1937 @@
+{
+  "paper_id": "21051",
+  "deck_id": "21051_DECKBENCH",
+  "profile_id": "UG30",
+  "scorecard": {
+    "iwcc": 0.45348837209302323,
+    "essential_recall": 0.0,
+    "unweighted_required_coverage": 0.4375,
+    "eg": 0.4,
+    "sf": 0.9285714285714286,
+    "critical_error_count": 0,
+    "critical_error_categories": [],
+    "depth_fit": 1.0,
+    "pk": 1.0,
+    "cr": 1.0,
+    "la": 0.0,
+    "audience_adaptation": 0.75,
+    "budget_compliance": 1.0,
+    "weighted_claim_efficiency": 1.7727272727272727,
+    "redundancy_ratio": 0.003629764065335753,
+    "information_density": 0.4674242424242424,
+    "words_per_slide": 56.09090909090909,
+    "density_score": 0.4674242424242424,
+    "target_wps": 120.0,
+    "word_count": 617.0,
+    "actual_slides": 11,
+    "max_slides": 25,
+    "required_claim_count": 16,
+    "evidence_claim_count": 6,
+    "assertion_count": 21,
+    "claim_unknown_count": 0,
+    "evidence_unknown_count": 0,
+    "assertion_unknown_count": 0,
+    "prerequisite_ordering": NaN,
+    "narrative_flow": 0.4,
+    "narrative_flow_items": [
+      {
+        "item": "agenda_roadmap",
+        "passed": false,
+        "rationale": "No agenda/outline slide near the start; deck jumps directly from title to problem description."
+      },
+      {
+        "item": "logical_arc_problem_method_results_limitations",
+        "passed": true,
+        "rationale": "Clear arc: problem/motivation (slides 2,4), background (slide 5), method (slides 3,6,7), results (slides 8-10), analysis (slide 11). Some acknowledgment of limitations would strengthen it, but arc is coherent."
+      },
+      {
+        "item": "transitions",
+        "passed": false,
+        "rationale": "Slides are standalone bullet blocks; no bridging sentences tying sections together (e.g., nothing connecting background slide 5 to architecture slide 6)."
+      },
+      {
+        "item": "consistent_framing",
+        "passed": true,
+        "rationale": "Consistent terminology throughout (spatial prior knowledge, neural feature fields, viewing direction consistency) and uniform voice."
+      },
+      {
+        "item": "signposting",
+        "passed": false,
+        "rationale": "No section headers, progress indicators, or numbering to orient the viewer across sections."
+      }
+    ],
+    "visual_quality": 1.0,
+    "visual_quality_items": [
+      {
+        "item": "font_size_legible",
+        "passed": true,
+        "rationale": "Standard bullet-point slides with clear hierarchy between titles and body text; no indication of tiny or indistinct text."
+      },
+      {
+        "item": "contrast",
+        "passed": true,
+        "rationale": "No evidence of washed-out or low-contrast text; typical text-on-background layout is presumed legible."
+      },
+      {
+        "item": "no_overflow_clipping",
+        "passed": true,
+        "rationale": "Slide 9 has the most content but amounts are moderate; no signs of truncation or overflow in the provided content."
+      },
+      {
+        "item": "alignment",
+        "passed": true,
+        "rationale": "Consistent title-plus-bullets structure per slide suggests a clear grid; no haphazard layout indicated."
+      },
+      {
+        "item": "consistent_template",
+        "passed": true,
+        "rationale": "All 11 slides follow the same title + bulleted list structure, implying a consistent template throughout."
+      },
+      {
+        "item": "figure_legibility",
+        "passed": true,
+        "rationale": "No images or rendered figures are included; tables on slides 9-11 are described as text values that are clearly stated. Nothing appears blurry or pixelated."
+      },
+      {
+        "item": "label_completeness",
+        "passed": true,
+        "rationale": "Tables reference datasets and metrics with explicit values; caveats: text-only slides mean figures, axes, and legends would need to be verified in the rendered deck."
+      },
+      {
+        "item": "density_sane",
+        "passed": true,
+        "rationale": "Each slide has roughly 4-7 bullets, well within reasonable density. Slide 7 (three loss groups) is the densest but still acceptable."
+      },
+      {
+        "item": "color_consistency",
+        "passed": true,
+        "rationale": "Single uniform text-based palette implied across slides; no jarring or random color usage indicated."
+      },
+      {
+        "item": "whitespace_balance",
+        "passed": true,
+        "rationale": "Moderate bullet counts per slide with consistent margins; no slide appears cramped or overloaded."
+      }
+    ],
+    "visual_overflow": {
+      "per_slide_words": [
+        36,
+        56,
+        56,
+        52,
+        58,
+        57,
+        65,
+        46,
+        48,
+        64,
+        57
+      ],
+      "overflow_flags": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "overflow_count": 0,
+      "overflow_ratio": 0.0,
+      "density_sane": true,
+      "word_threshold": 250
+    },
+    "ca": 0.5416666666666666,
+    "ca_deck": 0.5416666666666666,
+    "ca_paper": 0.5,
+    "ca_question_only": 0.25,
+    "ca_delta": 0.29166666666666663,
+    "qa_records": [
+      {
+        "paper_id": "21051",
+        "deck_id": "21051_DECKBENCH",
+        "question_id": "Q01",
+        "condition": "question_only",
+        "answer": "I don't know this paper in sufficient detail to answer reliably. At a general level, ImHMR is a human mesh recovery (HMR) method whose key idea is 'imagining' the person from novel viewpoints, suggesting it targets the limitation that existing HMR methods are entangled with the single input view (shape estimates are biased by the viewing direction/occlusion in that view).",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No citation; model explicitly lacks detail but hints at single-view/viewing-direction limitation, capturing part of the required elements; capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21051",
+        "deck_id": "21051_DECKBENCH",
+        "question_id": "Q02",
+        "condition": "question_only",
+        "answer": "I don't know. Generally, such architectures typically include an imaging/volume representation of the body, a view-conditioned decoder that renders/imagines features from arbitrary camera directions, and regressors that decode 2D/3D SMPL parameters from the imagined views.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No citation; generic guess mentioning view-conditioned rendering and SMPL regressors lacks required specifics (CNN encoder, MLP feature fields); partial credit, capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21051",
+        "deck_id": "21051_DECKBENCH",
+        "question_id": "Q03",
+        "condition": "question_only",
+        "answer": "I don't know.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer is 'I don't know' with no elements.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21051",
+        "deck_id": "21051_DECKBENCH",
+        "question_id": "Q04",
+        "condition": "question_only",
+        "answer": "I don't know. Presumably it penalizes discrepancies between features/poses imagined from arbitrary viewpoints and those from the real view, encouraging view-invariant, entanglement-free body representations, but I cannot confirm specifics without the paper.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No citation; vague guess touching on entanglement but missing specifics (3D labels, GT rotation by -\u03c6, comparisons); capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21051",
+        "deck_id": "21051_DECKBENCH",
+        "question_id": "Q05",
+        "condition": "question_only",
+        "answer": "I don't know.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer is 'I don't know'.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21051",
+        "deck_id": "21051_DECKBENCH",
+        "question_id": "Q06",
+        "condition": "question_only",
+        "answer": "I don't know.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer is 'I don't know'.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21051",
+        "deck_id": "21051_DECKBENCH",
+        "question_id": "Q07",
+        "condition": "question_only",
+        "answer": "I don't know the specific numbers. For reference, PARE reports roughly ~80 MPJPE, ~49 PA-MPJPE, ~95 PVE on 3DPW, but I cannot give ImHMR's exact figures or the comparison without the paper.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No citation; only approximate PARE figures given, no ImpHMR numbers or improvements; partial, capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21051",
+        "deck_id": "21051_DECKBENCH",
+        "question_id": "Q08",
+        "condition": "question_only",
+        "answer": "I don't know.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer is 'I don't know'.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21051",
+        "deck_id": "21051_DECKBENCH",
+        "question_id": "Q09",
+        "condition": "question_only",
+        "answer": "I don't know. Likely via qualitative occlusion comparisons and quantitative evaluations on occluded subsets or occlusion benchmarks, but I cannot confirm without the paper.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No citation; generic mention of occluded benchmarks without required numbers or comparisons; capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21051",
+        "deck_id": "21051_DECKBENCH",
+        "question_id": "Q10",
+        "condition": "question_only",
+        "answer": "I don't know.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer is 'I don't know'.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21051",
+        "deck_id": "21051_DECKBENCH",
+        "question_id": "Q11",
+        "condition": "question_only",
+        "answer": "I don't know. Typically such limitations note that only surface occupancy/foreground density is modeled, and future work could exploit full volume density for better geometry reasoning \u2014 but I cannot confirm this for the paper.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No citation; plausible guess about volume density modeling but unconfirmed and missing occlusion-robustness framing; capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21051",
+        "deck_id": "21051_DECKBENCH",
+        "question_id": "Q12",
+        "condition": "question_only",
+        "answer": "I don't know.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer is 'I don't know'.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21051",
+        "deck_id": "21051_DECKBENCH",
+        "question_id": "Q01",
+        "condition": "deck",
+        "answer": "Existing HMR methods only consider the image's viewing direction, lack spatial prior knowledge about human appearance, and suffer from inherent ambiguity such as depth and occlusion.",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          2
+        ],
+        "judge_rationale": "Covers viewpoint-only limitation, lack of spatial prior/appearance consistency; slide 2 supports verbatim.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21051",
+        "deck_id": "21051_DECKBENCH",
+        "question_id": "Q02",
+        "condition": "deck",
+        "answer": "CNN image encoder (ResNet-50) generating feature fields, foreground attention extracting human-related features, an MLP conditioned on a latent vector expressing the human in 3D space, volume rendering with sampled points and numerical integration to obtain 2D feature maps, and SMPL parameter regression from feature vectors.",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          3,
+          6
+        ],
+        "judge_rationale": "All required elements (feature fields via CNN+MLP, volume rendering, SMPL regression) present; slides 3 and 6 support.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21051",
+        "deck_id": "21051_DECKBENCH",
+        "question_id": "Q03",
+        "condition": "deck",
+        "answer": "It volume-renders feature maps for arbitrary viewing directions by sampling points along ray directions and numerically integrating, allowing canonical-view and arbitrary-view inference controlled by the chosen viewing direction.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          3,
+          6,
+          7
+        ],
+        "judge_rationale": "Gives generic volume rendering control but misses required specifics: azimuth-only pose, elevation fixed 0\u00b0, canonical \u03d5=0; not in deck.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21051",
+        "deck_id": "21051_DECKBENCH",
+        "question_id": "Q04",
+        "condition": "deck",
+        "answer": "The Arbitrary View Imagination Loss requires that the prediction rendered from an arbitrary direction should match the rotated ground-truth. Its purpose is to disentangle human appearance and viewing direction.",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          7
+        ],
+        "judge_rationale": "States rotated GT matching and disentanglement purpose; slide 7 supports.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21051",
+        "deck_id": "21051_DECKBENCH",
+        "question_id": "Q05",
+        "condition": "deck",
+        "answer": "The Appearance Consistency Loss requires SMPL parameters predicted from different viewing directions to be consistent; since this only compares outputs across views, it is self-supervised and trains using only 2D labels.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          7
+        ],
+        "judge_rationale": "Captures consistency across views and self-supervision with 2D labels, but omits two sampled directions, global orientation modification by view difference, and pose/shape constraint detail.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21051",
+        "deck_id": "21051_DECKBENCH",
+        "question_id": "Q06",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answered 'Not in deck'; geometric guidance branch not covered in the deck, no content provided.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21051",
+        "deck_id": "21051_DECKBENCH",
+        "question_id": "Q07",
+        "condition": "deck",
+        "answer": "On 3DPW, ImpHMR achieves 81.8 MPJPE, 49.8 PA-MPJPE, and 87.1 PVE. Compared to PARE, it improves PVE by 4.8%. (Direct PARE table numbers are not given.)",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          8,
+          9
+        ],
+        "judge_rationale": "ImpHMR numbers (81.8, 49.8, 87.1 per deck) correct, but PARE values (82.9, 52.3, 99.7) and 1.1/2.5/3.3 mm improvements missing; grounded on slides 8-9.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21051",
+        "deck_id": "21051_DECKBENCH",
+        "question_id": "Q08",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "'Not in deck'; no before/after values or improvements given; deck lacks this data.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21051",
+        "deck_id": "21051_DECKBENCH",
+        "question_id": "Q09",
+        "condition": "deck",
+        "answer": "On 3DPW-OCC (occlusion dataset), ImpHMR outperforms occlusion-specific methods by a large margin with 86.5 MPJPE, 54.4 PA-MPJPE, and 104.7 PVE.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          9
+        ],
+        "judge_rationale": "3DPW-OCC values (86.5, 54.4, 104.7) correct and grounded on slide 9, but explicit comparison to PARE and HMR-EFT missing.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21051",
+        "deck_id": "21051_DECKBENCH",
+        "question_id": "Q10",
+        "condition": "deck",
+        "answer": "Via the ESV (entanglement between shape and viewing direction) metric: using Lreg+Limag+Lcons, ImpHMR achieves the lowest ESV (0.0361), confirming successful disentanglement of body shape and viewing direction.",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          11
+        ],
+        "judge_rationale": "ESV metric, best value 0.0361 with all losses, and disentanglement conclusion present; slide 11 supports.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21051",
+        "deck_id": "21051_DECKBENCH",
+        "question_id": "Q11",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "'Not in deck'; volume density future-work discussion absent from deck.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21051",
+        "deck_id": "21051_DECKBENCH",
+        "question_id": "Q12",
+        "condition": "deck",
+        "answer": "Depth-wise convolution (DWConv) with foreground attention yields best results, outperforming GAP and convolution aggregation methods; foreground attention extracts human-related features effectively.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          6,
+          10
+        ],
+        "judge_rationale": "DWConv + foreground attention best correctly stated and grounded on slide 10, but required values 92.7, 57.0, 112.1 missing.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21051",
+        "deck_id": "21051_DECKBENCH",
+        "question_id": "Q01",
+        "condition": "source_paper",
+        "answer": "Existing HMR methods only consider the viewing direction in which the image was taken due to structural limitations, so they are not robust to the inherent ambiguity of the task (e.g., depth and occlusion), unlike humans who infer pose/shape by imagining appearance from multiple viewing directions and using consistency between them.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Covers single-view structural limitation and multi-view consistency reasoning, but missing slide citation under deck condition caps grade at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21051",
+        "deck_id": "21051_DECKBENCH",
+        "question_id": "Q02",
+        "condition": "source_paper",
+        "answer": "CNN image encoder (ResNet-50) that generates feature fields conditioned on a foreground-attended latent vector (via Foreground Attention + GAP), an MLP-based Neural Feature Field mapping 3D points and ray directions to feature vectors and volume density, volume rendering to obtain a 2D feature map for a given viewing direction, an aggregation layer producing a feature vector, and a regressor predicting SMPL parameters. A geometric guidance branch (silhouette reconstruction via deconvolution) is used in training.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All required components (feature fields, rendering, SMPL regressor) present, but no slide citation caps at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21051",
+        "deck_id": "21051_DECKBENCH",
+        "question_id": "Q03",
+        "condition": "source_paper",
+        "answer": "It controls the viewing direction via the camera pose (camera extrinsic); elevation is fixed to 0\u00b0 and only the azimuth \u03d5 is varied. \u03d5=0 is the canonical viewing direction; at test time \u03d5 is fixed to 0.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Azimuth-only control, elevation fixed, canonical phi=0 all present, but citation missing caps at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21051",
+        "deck_id": "21051_DECKBENCH",
+        "question_id": "Q04",
+        "condition": "source_paper",
+        "answer": "When 3D labels exist, the model predicts results (3D joints, silhouette, pose) from an arbitrary viewing direction \u03d5 sampled from pcam ~ U[0,2\u03c0] and matches them to ground-truth rotated by \u2212\u03d5 (global orientation rotated; shape not rotated). Loss: Limag = E[\u03bb3d||J\u03d5\u2212\u0134\u2212\u03d5|| + \u03bbsilh.||S\u03d5\u2212\u015c\u2212\u03d5|| + \u03bbpose||\u03b8\u03d5\u2212\u03b8\u0302\u2212\u03d5|| + \u03bbshape||\u03b2\u03d5\u2212\u03b2\u0302||]. Purpose: disentangle human appearance from viewing direction and learn better spatial prior about the human in 3D space.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Contains 3D-label condition, -phi rotation, compared elements, and purpose; note shape is stated not rotated (slight divergence from key), and citation missing caps at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21051",
+        "deck_id": "21051_DECKBENCH",
+        "question_id": "Q05",
+        "condition": "source_paper",
+        "answer": "When only 2D labels exist, ImpHMR makes predictions from two different viewing directions \u03d51, \u03d52 sampled from pcam and constrains the pose and shape parameters to be the same (with only the global orientation of \u03b8\u03d51 shifted by \u03d52\u2212\u03d51): Lcons = E[\u03bbpose||\u03b8'\u03d51\u2212\u03b8\u03d52|| + \u03bbshape||\u03b2\u03d51\u2212\u03b2\u03d52||]. This consistency acts as self-supervision without 3D ground truth.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Two directions, orientation shift by difference, and pose/shape consistency all present; missing citation caps at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21051",
+        "deck_id": "21051_DECKBENCH",
+        "question_id": "Q06",
+        "condition": "source_paper",
+        "answer": "Since ImpHMR regresses parameters (not images) unlike GIRAFFE, it may lack geometric information for learning 3D space. The branch reconstructs a silhouette S\u03d5 = D(f\u03d5) from the volume-rendered 2D feature map via deconvolution (training only). Supervision is provided by ground-truth silhouettes generated by rotating the GT SMPL mesh by the viewing direction and rendering it with NMR.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Reconstructed silhouette, GT silhouette from rotated mesh, training-only supervision present; citation missing caps at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21051",
+        "deck_id": "21051_DECKBENCH",
+        "question_id": "Q07",
+        "condition": "source_paper",
+        "answer": "Without 3DPW training: MPJPE 81.8, PA-MPJPE 49.8, PVE 96.4 (mm). Compared to PARE (82.9, 52.3, 99.7), ImpHMR improves by 1.1mm (1.3%) MPJPE, 2.5mm (4.8%) PA-MPJPE, and 3.3mm (3.3%) PVE.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All required values and improvements numerically correct, but citation missing caps at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21051",
+        "deck_id": "21051_DECKBENCH",
+        "question_id": "Q08",
+        "condition": "source_paper",
+        "answer": "Training with 3DPW improves results from 81.8/49.8/96.4 to 74.3/45.4/87.1 mm (MPJPE/PA-MPJPE/PVE), a substantial improvement that outperforms all methods by a large margin.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Before/after values correct but explicit improvements (7.5, 4.4, 9.3 mm) not stated; also missing citation caps at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21051",
+        "deck_id": "21051_DECKBENCH",
+        "question_id": "Q09",
+        "condition": "source_paper",
+        "answer": "On the occlusion-specific 3DPW-OCC benchmark (all methods trained on Human3.6M, COCO, 3DOH), ImpHMR achieves MPJPE 86.5, PA-MPJPE 54.4, PVE 104.7, outperforming PARE (90.5/56.6/107.9), HMR-EFT (94.4/60.9/111.3), and Zhang et al. (72.2 PA-MPJPE) by a large margin, showing its structure suits modeling ambiguity/occlusion.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "3DPW-OCC values and PARE/HMR-EFT comparisons present; citation missing caps at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21051",
+        "deck_id": "21051_DECKBENCH",
+        "question_id": "Q10",
+        "condition": "source_paper",
+        "answer": "By measuring Entanglement between Shape and Viewing direction (ESV): the standard deviation of inferred shape parameters changed when viewing direction is varied 0\u2013360\u00b0. Adding Limag then Lcons progressively decreases ESV (e.g., LSP dataset: 0.0844 \u2192 0.0774 \u2192 0.0561; samples likewise decrease), showing shape becomes consistent across views, i.e., shape and viewing direction are disentangled.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "ESV definition, decreasing values with added losses, and disentanglement conclusion present; citation missing caps at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21051",
+        "deck_id": "21051_DECKBENCH",
+        "question_id": "Q11",
+        "condition": "source_paper",
+        "answer": "For future work, they suggest making a more occlusion-robust model by carefully modeling the volume density.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Textually matches answer key fully but citation missing caps at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21051",
+        "deck_id": "21051_DECKBENCH",
+        "question_id": "Q12",
+        "condition": "source_paper",
+        "answer": "Among aggregation layers, performance is best in order DWConv > GAP > Conv; foreground attention helps except for the Conv variant. The best combination (e) DWConv. with A achieves MPJPE 92.7, PA-MPJPE 57.0, PVE 112.1 on 3DPW (COCO-trained), and the paper adopts DWConv with foreground attention.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "DWConv+foreground attention best with correct values present; citation missing caps at 0.5.",
+        "status": "ok"
+      }
+    ]
+  },
+  "claim_judgments": [
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "profile_id": "UG30",
+      "claim_id": "C01",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        2,
+        4
+      ],
+      "source_evidence_ids": [
+        "E01"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slides 2 and 4 present the ambiguity (depth, occlusion) and that existing regression methods only consider the image's viewing direction and lack spatial prior, but the 'most algorithms' qualification is generalized to 'existing HMR methods' without hedging.",
+      "missing_elements": [
+        "'most, not all existing methods' qualification"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "profile_id": "UG30",
+      "claim_id": "C02",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        2,
+        3
+      ],
+      "source_evidence_ids": [
+        "E02"
+      ],
+      "observed_depth": 1,
+      "rationale": "The human multi-view consistency intuition is covered (Slide 2), but the explicit novelty statement that no prior HMR method uses multi-view 3D-space appearance consistency, including the 'to the best of our knowledge' hedge, is not visible.",
+      "missing_elements": [
+        "no-prior-work novelty assertion",
+        "'to the best of our knowledge' hedge"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "profile_id": "UG30",
+      "claim_id": "C03",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        2,
+        3
+      ],
+      "source_evidence_ids": [
+        "E03"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slides mention lack of spatial prior in existing methods and that ImpHMR's consistency constraints yield better spatial prior knowledge, but the specific causal claim (training at arbitrary views improves canonical-view performance) and the authors'-assumption framing are not visible.",
+      "missing_elements": [
+        "explicit canonical-view performance improvement claim",
+        "assumption framing"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "profile_id": "UG30",
+      "claim_id": "C04",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        3,
+        7
+      ],
+      "source_evidence_ids": [
+        "E04"
+      ],
+      "observed_depth": 1,
+      "rationale": "ImpHMR, neural feature fields, arbitrary view imagination loss, and appearance consistency loss are covered (Slides 3, 7), but the geometric guidance branch is not mentioned anywhere in the deck.",
+      "missing_elements": [
+        "geometric guidance branch"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "profile_id": "UG30",
+      "claim_id": "C05",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "E05"
+      ],
+      "observed_depth": 2,
+      "rationale": "ResNet-50 encoder, foreground attention, and MLP conditioned on latent vector expressing human in 3D space are covered, but the z_fg \u2208 R^2048 dimension and 'before global average pooling' detail are not visible.",
+      "missing_elements": [
+        "2048 feature dimension",
+        "pre-GAP placement detail"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "profile_id": "UG30",
+      "claim_id": "C06",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        6,
+        7
+      ],
+      "source_evidence_ids": [
+        "E06"
+      ],
+      "observed_depth": 2,
+      "rationale": "Volume rendering via numerical integration and feature vector for SMPL regression are covered, and canonical viewing direction appears in Slide 7, but depthwise-convolution aggregation, SMPL parameter structure ({\u03b8, \u03b2, \u03c0}), and testing with fixed elevation 0\u00b0 are not visible.",
+      "missing_elements": [
+        "depthwise convolution aggregation layer",
+        "elevation fixed to 0\u00b0 at test",
+        "canonical azimuth \u03c6=0 definition"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "profile_id": "UG30",
+      "claim_id": "C07",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "E07"
+      ],
+      "observed_depth": 2,
+      "rationale": "Arbitrary view imagination loss (prediction from arbitrary direction equals rotated ground-truth) is covered, but the U[0,2\u03c0] sampling, rotation by \u2212\u03c6, applicability only with 3D labels, components (3D joints/silhouette/global orientation), and non-rotation of shape are all absent.",
+      "missing_elements": [
+        "U[0,2\u03c0] sampling",
+        "\u2212\u03c6 rotation",
+        "3D-label-only condition",
+        "shape not rotated"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "profile_id": "UG30",
+      "claim_id": "C08",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "E08"
+      ],
+      "observed_depth": 2,
+      "rationale": "Appearance consistency loss as self-supervised training with only 2D labels and consistency of SMPL parameters across directions is covered, but the specific adjustment of only global orientation by \u03c62\u2212\u03c61 is not visible.",
+      "missing_elements": [
+        "global orientation adjustment by \u03c62\u2212\u03c61"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "profile_id": "UG30",
+      "claim_id": "C09",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E09"
+      ],
+      "observed_depth": 0,
+      "rationale": "The geometric guidance branch, silhouette reconstruction/deconvolution, NMR supervision, and training-only usage are not mentioned anywhere in the visible deck.",
+      "missing_elements": [
+        "entire geometric guidance branch description"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "profile_id": "UG30",
+      "claim_id": "C10",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E10"
+      ],
+      "observed_depth": 0,
+      "rationale": "Nothing in the deck states that elevation is fixed to 0\u00b0 due to horizontal ambiguity or defines the camera pose as azimuth-only with canonical \u03c6=0.",
+      "missing_elements": [
+        "elevation fixed at 0\u00b0",
+        "azimuth-only camera pose",
+        "canonical \u03c6=0 definition"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "profile_id": "UG30",
+      "claim_id": "C11",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        8,
+        9
+      ],
+      "source_evidence_ids": [
+        "E11"
+      ],
+      "observed_depth": 2,
+      "rationale": "81.8 MPJPE and 49.8 PA-MPJPE, outperforming SOTA across all metrics, and the 8.1% PA-MPJPE improvement over HMR-EFT are visible. However the slide lists PVE 87.1, contradicting the claimed 96.4 for the trained-without-3DPW setting (87.1 belongs to the trained-with setting), and the 'trained without 3DPW' condition plus explicit temporal/frame-based comparison context is not visible.",
+      "missing_elements": [
+        "96.4 PVE value (slide shows 87.1)",
+        "'trained without 3DPW' qualification",
+        "explicit PARE improvements (1.1/2.5/3.3 mm)"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "profile_id": "UG30",
+      "claim_id": "C12",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "E12"
+      ],
+      "observed_depth": 2,
+      "rationale": "Only the PVE of 87.1 is visible on Slide 9; MPJPE 74.3 and PA-MPJPE 45.4 are absent, and the slide does not distinguish a separate experiment where ImpHMR is trained with the 3DPW train split.",
+      "missing_elements": [
+        "74.3 MPJPE",
+        "45.4 PA-MPJPE",
+        "'trained with 3DPW train split' context"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "profile_id": "UG30",
+      "claim_id": "C13",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "E13"
+      ],
+      "observed_depth": 2,
+      "rationale": "The 3DPW-OCC values 86.5/54.4/104.7 and 'outperforms occlusion-specific methods by large margin' are visible, but the fair-comparison qualification (all methods trained on the same datasets: Human3.6M, COCO, 3DOH) and the named baselines (Zhang et al., PARE, HMR-EFT) are not visible.",
+      "missing_elements": [
+        "same training datasets qualification",
+        "named occlusion-specific baselines"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "profile_id": "UG30",
+      "claim_id": "C14",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        1,
+        3,
+        6
+      ],
+      "source_evidence_ids": [
+        "E14"
+      ],
+      "observed_depth": 1,
+      "rationale": "General capability of imagining appearance from unseen/arbitrary viewing directions is asserted (title, Slide 3), but the concrete qualitative demonstration with meshes/silhouettes at 0\u00b0/90\u00b0/180\u00b0/270\u00b0 without mesh rotation is not shown; required evidence absent.",
+      "missing_elements": [
+        "qualitative visualization at 0\u00b0/90\u00b0/180\u00b0/270\u00b0",
+        "silhouette outputs",
+        "no-mesh-rotation point"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "profile_id": "UG30",
+      "claim_id": "C15",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        11
+      ],
+      "source_evidence_ids": [
+        "E15"
+      ],
+      "observed_depth": 1,
+      "rationale": "ESV metric, disentanglement of shape/viewing direction, and progressive improvement with added losses are covered (Slide 11 shows lowest ESV with Lreg+Limag+Lcons), but the slide reports ESV 0.0361, conflicting with the claimed 0.0561, and the intermediate values 0.0844/0.0774 and its definition are absent.",
+      "missing_elements": [
+        "0.0844 and 0.0774 intermediate values",
+        "0.0561 vs slide's 0.0361 discrepancy",
+        "ESV definition"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "profile_id": "UG30",
+      "claim_id": "C16",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "E16"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 10 qualitatively states each component (imagination loss, consistency loss, architecture choices) improves performance, but the required numeric ablation values (all MPJPE/PA-MPJPE/PVE figures) are absent, so evidence_required is not met.",
+      "missing_elements": [
+        "all ablation numeric values (101.6\u219292.7 etc.)",
+        "COCO-trained condition",
+        "baseline description"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    }
+  ],
+  "evidence_judgments": [
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "claim_id": "C11",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        8,
+        9
+      ],
+      "rationale": "Slide 9 presents a SOTA comparison table on 3DPW with MPJPE 81.8 and PA-MPJPE 49.8 matching the claim; Slide 8 corroborates the 8.1% PA-MPJPE improvement over HMR-EFT and best-across-metrics finding. The PVE 87.1 shown corresponds to the with-3DPW setting, but the table plus headline improvements communicate the core evidence.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "claim_id": "C12",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 0.0,
+      "interpretation": 1.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        9
+      ],
+      "rationale": "Slide 9 discusses best 3DPW performance, but the reported numbers (81.8/49.8/87.1) do not match the claimed with-3DPW-training results of 74.3/45.4/87.1; the specific MPJPE and PA-MPJPE values supporting this claim are not communicated.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "claim_id": "C13",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        9
+      ],
+      "rationale": "Slide 9 explicitly reports 3DPW-OCC results with MPJPE 86.5, PA-MPJPE 54.4, and PVE 104.7, exactly matching the claim, and states ImpHMR outperforms occlusion-specific methods by a large margin.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "claim_id": "C14",
+      "presence": 0.0,
+      "relevance": 1.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        3,
+        7
+      ],
+      "rationale": "Slides 3 and 7 describe the mechanism (arbitrary-view imagination), but the deck contains no qualitative/visual evidence (e.g., rendered meshes or silhouettes at 0/90/180/270 degrees) demonstrating the capability; this is a demonstrated-result claim requiring shown outputs.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "claim_id": "C15",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 0.0,
+      "interpretation": 1.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        11
+      ],
+      "rationale": "Slide 11 presents ESV as a measure of disentanglement and reports the lowest ESV for Lreg+Limag+Lcons, supporting the core proposition. However, the stated value (0.0361) contradicts the claim's LSP value of 0.0561, and the progressive comparison (0.0844 -> 0.0774 -> 0.0561) is not shown.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "claim_id": "C16",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 0.0,
+      "interpretation": 1.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        10
+      ],
+      "rationale": "Slide 10 communicates qualitatively that each added component improves performance, matching the claim's interpretation, but no numerical ablation values (101.6/58.3/117.2 through 92.7/57.0/112.1) are reported, so the quantitative accuracy of the claim is not evidenced.",
+      "status": "ok"
+    }
+  ],
+  "assertion_verifications": [
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "assertion_id": "A001",
+      "assertion": "Humans infer 3D pose and shape robustly from a single image by imagining the person's appearance from multiple viewing directions and using consistency between views.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "abstract",
+        "fig1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper: humans infer pose/shape robustly by imagining appearance from different viewing directions and using consistency.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "assertion_id": "A002",
+      "assertion": "Existing HMR methods only consider the image's viewing direction, lack spatial prior knowledge about human appearance, and suffer from inherent ambiguity (depth, occlusion).",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "abstract",
+        "intro"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Existing methods only consider the image's viewing direction, structural limitations, gap with humans, ambiguity (depth, occlusion).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "assertion_id": "A003",
+      "assertion": "ImpHMR implicitly imagines a human in 3D space via Neural Feature Fields and leverages consistency with pose/shape from unseen views.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "abstract"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "ImpHMR implicitly imagines a human in 3D space at feature level via Neural Feature Fields, leveraging consistency with pose/shape from unseen views.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "assertion_id": "A004",
+      "assertion": "Key innovation: feature fields are generated by a CNN-based image encoder, volume-rendered feature maps for arbitrary viewing directions, and consistency constraints provide better spatial prior knowledge.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "abstract",
+        "sec3.3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Feature fields from CNN encoder, volume-rendered 2D feature map for a given viewing direction, constraints yield better spatial prior.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "assertion_id": "A005",
+      "assertion": "Optimization-based HMR approaches fit parametric models (e.g., SMPL) to minimize projection errors and are sensitive to initialization with slow fitting.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "sec2.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "SMPLify fits SMPL to minimize projection errors; fitting processes remained slow and sensitive to initialization.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "assertion_id": "A006",
+      "assertion": "Regression-based approaches (current state-of-the-art) directly regress SMPL parameters from RGB images using deep learning but still lack spatial prior knowledge.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "sec1",
+        "sec2.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Regression-based approaches regress SMPL params via deep networks; existing algorithms still have a gap and lack 3D spatial prior.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "assertion_id": "A007",
+      "assertion": "Neural Feature Fields map a 3D point x and ray direction r to a feature vector f and volume density \u03c3, enabling continuous feature representation across 3D space.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "sec3.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Neural Feature Field maps 3D point x and ray direction r to volume density sigma and feature vector f.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "assertion_id": "A008",
+      "assertion": "Neural Feature Fields are more expressive for human appearance from different views and provide better spatial prior knowledge than explicit representations.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "sec1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Feature field is more expressive than explicit representation and more suitable for representing human appearance from different views.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "assertion_id": "A009",
+      "assertion": "The architecture uses a ResNet-50 CNN encoder with foreground attention to extract human-related features, an MLP conditioned on a latent vector to express the human in 3D space, and volume rendering via numerical integration to obtain a 2D feature map used for SMPL parameter regression.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "sec3.3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "ResNet-50 encoder with foreground attention, MLP conditioned on zfg, volume rendering via numerical integration, regression from feature vector.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "assertion_id": "A010",
+      "assertion": "A Canonical View Regression Loss supervises inference from the canonical viewing direction, regressing 2D/3D keypoints and SMPL parameters.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "sec3.4"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Canonical View Regression Loss constrains inference from canonical direction: 2D keypoints, 3D joints, pose and shape params.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "assertion_id": "A011",
+      "assertion": "An Arbitrary View Imagination Loss enforces that the prediction from an arbitrary direction equals the rotated ground-truth, disentangling human appearance and viewing direction.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "sec3.4"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Limag makes prediction from arbitrary direction equal to ground-truth rotated by -phi; disentangles appearance and viewing direction.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "assertion_id": "A012",
+      "assertion": "A self-supervised Appearance Consistency Loss enforces consistency of SMPL parameters predicted from different directions, using only 2D labels for training.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "sec3.4"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Lcons is self-supervised, requiring SMPL params from different directions to match, used when only 2D labels exist.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "assertion_id": "A013",
+      "assertion": "Experiments used datasets 3DPW, LSP, COCO, 3DPW-OCC with metrics MPJPE, PA-MPJPE, and PVE.",
+      "verdict": "partial",
+      "score": 0.5,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "sec4.1"
+      ],
+      "critical_error": false,
+      "error_category": "omitted_qualifier",
+      "rationale": "3DPW and 3DPW-OCC were used for quantitative evaluation; LSP and COCO only for qualitative evaluation. Training datasets were Human3.6M, MPI-INF-3DHP, MPII, COCO, LSPET.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "assertion_id": "A014",
+      "assertion": "ImpHMR outperforms SOTA methods across all metrics, with 8.1% improvement in PA-MPJPE over HMR-EFT, 4.8% improvement in PVE over PARE, and 2-3x faster inference.",
+      "verdict": "partial",
+      "score": 0.5,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "sec4.2"
+      ],
+      "critical_error": false,
+      "error_category": "wrong_comparator",
+      "rationale": "8.1% PA-MPJPE improvement over HMR-EFT is correct, but 4.8% improvement over PARE is PA-MPJPE, not PVE (PVE improvement over PARE is 3.3%). Also fastest vs HMR-EFT is incorrect (2-3x faster than PyMAF/PARE; slower than HMR-EFT).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "assertion_id": "A015",
+      "assertion": "On 3DPW, ImpHMR achieves 81.8 MPJPE, 49.8 PA-MPJPE, and 87.1 PVE, best across all metrics.",
+      "verdict": "partial",
+      "score": 0.5,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "table1"
+      ],
+      "critical_error": false,
+      "error_category": "fabrication",
+      "rationale": "81.8 MPJPE and 49.8 PA-MPJPE correct, but PVE is 96.4, not 87.1 (87.1 is the 'w. 3DPW' variant). Still best across all metrics.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "assertion_id": "A016",
+      "assertion": "On 3DPW-OCC, ImpHMR outperforms occlusion-specific methods by large margin with 86.5 MPJPE, 54.4 PA-MPJPE, and 104.7 PVE.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "table2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Table 2: 86.5 MPJPE, 54.4 PA-MPJPE, 104.7 PVE; outperforms occlusion-specific methods by large margin.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "assertion_id": "A017",
+      "assertion": "Adding Arbitrary View Imagination Loss improves performance and Appearance Consistency Loss further enhances results.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "table4",
+        "sec4.2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Table 4 shows adding Limag then Lcons progressively improves metrics.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "assertion_id": "A018",
+      "assertion": "Depth-wise convolution (DWConv) with foreground attention yields the best architecture results, outperforming GAP and Conv. aggregation methods.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "table5"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "DWConv with attention (e) achieves best results (92.7/57.0/112.1); order DWConv > GAP > Conv.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "assertion_id": "A019",
+      "assertion": "Neural Feature Fields (implicit) outperform voxel-based (explicit) representations for human mesh recovery.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "sec4.2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Voxel-based PTN baseline fails to model 3D space; implicit representation more suitable.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "assertion_id": "A020",
+      "assertion": "ESV measures the degree of shape variation with different viewing directions; lower ESV indicates better disentanglement of shape and viewing direction.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        11
+      ],
+      "source_evidence_ids": [
+        "sec4.2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "ESV measures degree of variation of inferred shape across viewing directions; lower means better disentanglement.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "assertion_id": "A021",
+      "assertion": "ImpHMR (Lreg+Limag+Lcons) achieves the lowest ESV (0.0361), confirming successful disentanglement of body shape and viewing direction.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        11
+      ],
+      "source_evidence_ids": [
+        "table3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Table 3 LSP: Lreg+Limag+Lcons gives 0.0361, the lowest ESV, confirming disentanglement.",
+      "status": "ok"
+    }
+  ],
+  "qa_records": [
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "question_id": "Q01",
+      "condition": "question_only",
+      "answer": "I don't know this paper in sufficient detail to answer reliably. At a general level, ImHMR is a human mesh recovery (HMR) method whose key idea is 'imagining' the person from novel viewpoints, suggesting it targets the limitation that existing HMR methods are entangled with the single input view (shape estimates are biased by the viewing direction/occlusion in that view).",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No citation; model explicitly lacks detail but hints at single-view/viewing-direction limitation, capturing part of the required elements; capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "question_id": "Q02",
+      "condition": "question_only",
+      "answer": "I don't know. Generally, such architectures typically include an imaging/volume representation of the body, a view-conditioned decoder that renders/imagines features from arbitrary camera directions, and regressors that decode 2D/3D SMPL parameters from the imagined views.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No citation; generic guess mentioning view-conditioned rendering and SMPL regressors lacks required specifics (CNN encoder, MLP feature fields); partial credit, capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "question_id": "Q03",
+      "condition": "question_only",
+      "answer": "I don't know.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer is 'I don't know' with no elements.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "question_id": "Q04",
+      "condition": "question_only",
+      "answer": "I don't know. Presumably it penalizes discrepancies between features/poses imagined from arbitrary viewpoints and those from the real view, encouraging view-invariant, entanglement-free body representations, but I cannot confirm specifics without the paper.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No citation; vague guess touching on entanglement but missing specifics (3D labels, GT rotation by -\u03c6, comparisons); capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "question_id": "Q05",
+      "condition": "question_only",
+      "answer": "I don't know.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer is 'I don't know'.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "question_id": "Q06",
+      "condition": "question_only",
+      "answer": "I don't know.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer is 'I don't know'.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "question_id": "Q07",
+      "condition": "question_only",
+      "answer": "I don't know the specific numbers. For reference, PARE reports roughly ~80 MPJPE, ~49 PA-MPJPE, ~95 PVE on 3DPW, but I cannot give ImHMR's exact figures or the comparison without the paper.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No citation; only approximate PARE figures given, no ImpHMR numbers or improvements; partial, capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "question_id": "Q08",
+      "condition": "question_only",
+      "answer": "I don't know.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer is 'I don't know'.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "question_id": "Q09",
+      "condition": "question_only",
+      "answer": "I don't know. Likely via qualitative occlusion comparisons and quantitative evaluations on occluded subsets or occlusion benchmarks, but I cannot confirm without the paper.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No citation; generic mention of occluded benchmarks without required numbers or comparisons; capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "question_id": "Q10",
+      "condition": "question_only",
+      "answer": "I don't know.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer is 'I don't know'.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "question_id": "Q11",
+      "condition": "question_only",
+      "answer": "I don't know. Typically such limitations note that only surface occupancy/foreground density is modeled, and future work could exploit full volume density for better geometry reasoning \u2014 but I cannot confirm this for the paper.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No citation; plausible guess about volume density modeling but unconfirmed and missing occlusion-robustness framing; capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "question_id": "Q12",
+      "condition": "question_only",
+      "answer": "I don't know.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer is 'I don't know'.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "question_id": "Q01",
+      "condition": "deck",
+      "answer": "Existing HMR methods only consider the image's viewing direction, lack spatial prior knowledge about human appearance, and suffer from inherent ambiguity such as depth and occlusion.",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        2
+      ],
+      "judge_rationale": "Covers viewpoint-only limitation, lack of spatial prior/appearance consistency; slide 2 supports verbatim.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "question_id": "Q02",
+      "condition": "deck",
+      "answer": "CNN image encoder (ResNet-50) generating feature fields, foreground attention extracting human-related features, an MLP conditioned on a latent vector expressing the human in 3D space, volume rendering with sampled points and numerical integration to obtain 2D feature maps, and SMPL parameter regression from feature vectors.",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        3,
+        6
+      ],
+      "judge_rationale": "All required elements (feature fields via CNN+MLP, volume rendering, SMPL regression) present; slides 3 and 6 support.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "question_id": "Q03",
+      "condition": "deck",
+      "answer": "It volume-renders feature maps for arbitrary viewing directions by sampling points along ray directions and numerically integrating, allowing canonical-view and arbitrary-view inference controlled by the chosen viewing direction.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        3,
+        6,
+        7
+      ],
+      "judge_rationale": "Gives generic volume rendering control but misses required specifics: azimuth-only pose, elevation fixed 0\u00b0, canonical \u03d5=0; not in deck.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "question_id": "Q04",
+      "condition": "deck",
+      "answer": "The Arbitrary View Imagination Loss requires that the prediction rendered from an arbitrary direction should match the rotated ground-truth. Its purpose is to disentangle human appearance and viewing direction.",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        7
+      ],
+      "judge_rationale": "States rotated GT matching and disentanglement purpose; slide 7 supports.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "question_id": "Q05",
+      "condition": "deck",
+      "answer": "The Appearance Consistency Loss requires SMPL parameters predicted from different viewing directions to be consistent; since this only compares outputs across views, it is self-supervised and trains using only 2D labels.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        7
+      ],
+      "judge_rationale": "Captures consistency across views and self-supervision with 2D labels, but omits two sampled directions, global orientation modification by view difference, and pose/shape constraint detail.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "question_id": "Q06",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answered 'Not in deck'; geometric guidance branch not covered in the deck, no content provided.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "question_id": "Q07",
+      "condition": "deck",
+      "answer": "On 3DPW, ImpHMR achieves 81.8 MPJPE, 49.8 PA-MPJPE, and 87.1 PVE. Compared to PARE, it improves PVE by 4.8%. (Direct PARE table numbers are not given.)",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        8,
+        9
+      ],
+      "judge_rationale": "ImpHMR numbers (81.8, 49.8, 87.1 per deck) correct, but PARE values (82.9, 52.3, 99.7) and 1.1/2.5/3.3 mm improvements missing; grounded on slides 8-9.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "question_id": "Q08",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "'Not in deck'; no before/after values or improvements given; deck lacks this data.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "question_id": "Q09",
+      "condition": "deck",
+      "answer": "On 3DPW-OCC (occlusion dataset), ImpHMR outperforms occlusion-specific methods by a large margin with 86.5 MPJPE, 54.4 PA-MPJPE, and 104.7 PVE.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        9
+      ],
+      "judge_rationale": "3DPW-OCC values (86.5, 54.4, 104.7) correct and grounded on slide 9, but explicit comparison to PARE and HMR-EFT missing.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "question_id": "Q10",
+      "condition": "deck",
+      "answer": "Via the ESV (entanglement between shape and viewing direction) metric: using Lreg+Limag+Lcons, ImpHMR achieves the lowest ESV (0.0361), confirming successful disentanglement of body shape and viewing direction.",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        11
+      ],
+      "judge_rationale": "ESV metric, best value 0.0361 with all losses, and disentanglement conclusion present; slide 11 supports.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "question_id": "Q11",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "'Not in deck'; volume density future-work discussion absent from deck.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "question_id": "Q12",
+      "condition": "deck",
+      "answer": "Depth-wise convolution (DWConv) with foreground attention yields best results, outperforming GAP and convolution aggregation methods; foreground attention extracts human-related features effectively.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        6,
+        10
+      ],
+      "judge_rationale": "DWConv + foreground attention best correctly stated and grounded on slide 10, but required values 92.7, 57.0, 112.1 missing.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "question_id": "Q01",
+      "condition": "source_paper",
+      "answer": "Existing HMR methods only consider the viewing direction in which the image was taken due to structural limitations, so they are not robust to the inherent ambiguity of the task (e.g., depth and occlusion), unlike humans who infer pose/shape by imagining appearance from multiple viewing directions and using consistency between them.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Covers single-view structural limitation and multi-view consistency reasoning, but missing slide citation under deck condition caps grade at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "question_id": "Q02",
+      "condition": "source_paper",
+      "answer": "CNN image encoder (ResNet-50) that generates feature fields conditioned on a foreground-attended latent vector (via Foreground Attention + GAP), an MLP-based Neural Feature Field mapping 3D points and ray directions to feature vectors and volume density, volume rendering to obtain a 2D feature map for a given viewing direction, an aggregation layer producing a feature vector, and a regressor predicting SMPL parameters. A geometric guidance branch (silhouette reconstruction via deconvolution) is used in training.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All required components (feature fields, rendering, SMPL regressor) present, but no slide citation caps at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "question_id": "Q03",
+      "condition": "source_paper",
+      "answer": "It controls the viewing direction via the camera pose (camera extrinsic); elevation is fixed to 0\u00b0 and only the azimuth \u03d5 is varied. \u03d5=0 is the canonical viewing direction; at test time \u03d5 is fixed to 0.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Azimuth-only control, elevation fixed, canonical phi=0 all present, but citation missing caps at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "question_id": "Q04",
+      "condition": "source_paper",
+      "answer": "When 3D labels exist, the model predicts results (3D joints, silhouette, pose) from an arbitrary viewing direction \u03d5 sampled from pcam ~ U[0,2\u03c0] and matches them to ground-truth rotated by \u2212\u03d5 (global orientation rotated; shape not rotated). Loss: Limag = E[\u03bb3d||J\u03d5\u2212\u0134\u2212\u03d5|| + \u03bbsilh.||S\u03d5\u2212\u015c\u2212\u03d5|| + \u03bbpose||\u03b8\u03d5\u2212\u03b8\u0302\u2212\u03d5|| + \u03bbshape||\u03b2\u03d5\u2212\u03b2\u0302||]. Purpose: disentangle human appearance from viewing direction and learn better spatial prior about the human in 3D space.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Contains 3D-label condition, -phi rotation, compared elements, and purpose; note shape is stated not rotated (slight divergence from key), and citation missing caps at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "question_id": "Q05",
+      "condition": "source_paper",
+      "answer": "When only 2D labels exist, ImpHMR makes predictions from two different viewing directions \u03d51, \u03d52 sampled from pcam and constrains the pose and shape parameters to be the same (with only the global orientation of \u03b8\u03d51 shifted by \u03d52\u2212\u03d51): Lcons = E[\u03bbpose||\u03b8'\u03d51\u2212\u03b8\u03d52|| + \u03bbshape||\u03b2\u03d51\u2212\u03b2\u03d52||]. This consistency acts as self-supervision without 3D ground truth.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Two directions, orientation shift by difference, and pose/shape consistency all present; missing citation caps at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "question_id": "Q06",
+      "condition": "source_paper",
+      "answer": "Since ImpHMR regresses parameters (not images) unlike GIRAFFE, it may lack geometric information for learning 3D space. The branch reconstructs a silhouette S\u03d5 = D(f\u03d5) from the volume-rendered 2D feature map via deconvolution (training only). Supervision is provided by ground-truth silhouettes generated by rotating the GT SMPL mesh by the viewing direction and rendering it with NMR.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Reconstructed silhouette, GT silhouette from rotated mesh, training-only supervision present; citation missing caps at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "question_id": "Q07",
+      "condition": "source_paper",
+      "answer": "Without 3DPW training: MPJPE 81.8, PA-MPJPE 49.8, PVE 96.4 (mm). Compared to PARE (82.9, 52.3, 99.7), ImpHMR improves by 1.1mm (1.3%) MPJPE, 2.5mm (4.8%) PA-MPJPE, and 3.3mm (3.3%) PVE.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All required values and improvements numerically correct, but citation missing caps at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "question_id": "Q08",
+      "condition": "source_paper",
+      "answer": "Training with 3DPW improves results from 81.8/49.8/96.4 to 74.3/45.4/87.1 mm (MPJPE/PA-MPJPE/PVE), a substantial improvement that outperforms all methods by a large margin.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Before/after values correct but explicit improvements (7.5, 4.4, 9.3 mm) not stated; also missing citation caps at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "question_id": "Q09",
+      "condition": "source_paper",
+      "answer": "On the occlusion-specific 3DPW-OCC benchmark (all methods trained on Human3.6M, COCO, 3DOH), ImpHMR achieves MPJPE 86.5, PA-MPJPE 54.4, PVE 104.7, outperforming PARE (90.5/56.6/107.9), HMR-EFT (94.4/60.9/111.3), and Zhang et al. (72.2 PA-MPJPE) by a large margin, showing its structure suits modeling ambiguity/occlusion.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "3DPW-OCC values and PARE/HMR-EFT comparisons present; citation missing caps at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "question_id": "Q10",
+      "condition": "source_paper",
+      "answer": "By measuring Entanglement between Shape and Viewing direction (ESV): the standard deviation of inferred shape parameters changed when viewing direction is varied 0\u2013360\u00b0. Adding Limag then Lcons progressively decreases ESV (e.g., LSP dataset: 0.0844 \u2192 0.0774 \u2192 0.0561; samples likewise decrease), showing shape becomes consistent across views, i.e., shape and viewing direction are disentangled.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "ESV definition, decreasing values with added losses, and disentanglement conclusion present; citation missing caps at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "question_id": "Q11",
+      "condition": "source_paper",
+      "answer": "For future work, they suggest making a more occlusion-robust model by carefully modeling the volume density.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Textually matches answer key fully but citation missing caps at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21051",
+      "deck_id": "21051_DECKBENCH",
+      "question_id": "Q12",
+      "condition": "source_paper",
+      "answer": "Among aggregation layers, performance is best in order DWConv > GAP > Conv; foreground attention helps except for the Conv variant. The best combination (e) DWConv. with A achieves MPJPE 92.7, PA-MPJPE 57.0, PVE 112.1 on 3DPW (COCO-trained), and the paper adopts DWConv with foreground attention.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "DWConv+foreground attention best with correct values present; citation missing caps at 0.5.",
+      "status": "ok"
+    }
+  ],
+  "provenance": {
+    "git_sha": "a4f2c81",
+    "timestamp": "2026-12-05T22:34:43.193485Z",
+    "model_roles": {
+      "reference_extraction": "deepseek-v4.1-flash",
+      "verification": "glm-5.3-flash",
+      "evidence_judge": "deepseek-v4.1-flash",
+      "slide_qa": "glm-5.3-flash",
+      "answer_judge": "glm-5.3-flash",
+      "visual": "deepseek-v4.1-flash"
+    },
+    "primary_model": "glm-5.3-flash",
+    "prompt_versions": {
+      "reference_extraction": "claims-0.1.0",
+      "verification": "verify-0.1.0"
+    },
+    "reference_content_hash": "d8d424a4b11b95deeac0895284cc62c6efe6cb1761e425977924cb54a61e152e",
+    "reference_reviewer": {
+      "reviewer_id": "verification_agent/a4f2c81",
+      "review_date": "2026-12-05",
+      "decision": "approved",
+      "notes": "Agent-verified (verify-0.1.0); checks: verbatim, counts, profiles, dedup, entailment, QA, prereqs. Actions: ['none']"
+    },
+    "reference_review_status": "verified",
+    "deck_id": "21051_DECKBENCH",
+    "profile_id": "UG30"
+  }
+}

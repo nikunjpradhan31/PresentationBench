@@ -1,0 +1,2276 @@
+{
+  "paper_id": "1386",
+  "deck_id": "1386_DECKBENCH",
+  "profile_id": "UG30",
+  "scorecard": {
+    "iwcc": 0.7888888888888889,
+    "essential_recall": 0.6666666666666666,
+    "unweighted_required_coverage": 0.7777777777777778,
+    "eg": 0.25,
+    "sf": 0.9871794871794872,
+    "critical_error_count": 1,
+    "critical_error_categories": [
+      "scope_expansion"
+    ],
+    "depth_fit": 1.0,
+    "pk": 1.0,
+    "cr": 1.0,
+    "la": 0.25,
+    "audience_adaptation": 0.8125,
+    "budget_compliance": 1.0,
+    "weighted_claim_efficiency": 2.5357142857142856,
+    "redundancy_ratio": 0.008032128514056224,
+    "information_density": 0.5547619047619048,
+    "words_per_slide": 66.57142857142857,
+    "density_score": 0.5547619047619048,
+    "target_wps": 120.0,
+    "word_count": 932.0,
+    "actual_slides": 14,
+    "max_slides": 25,
+    "required_claim_count": 18,
+    "evidence_claim_count": 4,
+    "assertion_count": 39,
+    "claim_unknown_count": 0,
+    "evidence_unknown_count": 0,
+    "assertion_unknown_count": 0,
+    "prerequisite_ordering": NaN,
+    "narrative_flow": 0.6,
+    "narrative_flow_items": [
+      {
+        "item": "agenda_roadmap",
+        "passed": false,
+        "rationale": "Deck opens with title then jumps directly to Motivation; there is no agenda/outline/roadmap slide near the start."
+      },
+      {
+        "item": "logical_arc_problem_method_results_limitations",
+        "passed": true,
+        "rationale": "Clear arc: Motivation/limitations of existing datasets (Slides 2-3), dataset construction method (6-8), experimental tasks and results (9-11), insights (12), limitations (13), conclusion (14)."
+      },
+      {
+        "item": "transitions",
+        "passed": false,
+        "rationale": "Slides have only bare section titles (e.g., 'Data Collection & Preprocessing' follows 'Related Work' with no bridging sentence or visual continuity cue). Related Work appearing after the dataset's key features disrupts flow without any transitional device."
+      },
+      {
+        "item": "consistent_framing",
+        "passed": true,
+        "rationale": "Terminology is consistent throughout (OphNet, hierarchical surgery\u2192phase\u2192operation framing, same dataset metrics repeated verbatim in Slides 3, 4, 8, and 14); narrative voice is uniform and factual."
+      },
+      {
+        "item": "signposting",
+        "passed": true,
+        "rationale": "Every slide has a clear descriptive section header (Motivation, Data Collection & Preprocessing, Dataset Statistics, Experimental Tasks, Limitations, Conclusion) that orients the viewer, though no numbered progress indicators\u2014headers alone suffice."
+      }
+    ],
+    "visual_quality": 0.5,
+    "visual_quality_items": [
+      {
+        "item": "font_size_legible",
+        "passed": true,
+        "rationale": "No evidence of tiny text; headings and body structure appear distinct across slides. Cannot confirm from text alone, but nothing suggests illegibility."
+      },
+      {
+        "item": "contrast",
+        "passed": true,
+        "rationale": "No visual or textual indicators of washed-out or low-contrast text; standard deck text assumed readable."
+      },
+      {
+        "item": "no_overflow_clipping",
+        "passed": true,
+        "rationale": "No explicit truncation markers or cut-off content visible; however, slides 2, 3, 4, and 14 are heavily loaded, increasing overflow risk on actual rendering."
+      },
+      {
+        "item": "alignment",
+        "passed": false,
+        "rationale": "Duplicated bullet structure: sub-bullets appear twice (once nested under a heading, once again at top level) on slides 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, and 14, e.g., slide 2 repeats all five limitation items. This creates haphazard, disorganized list hierarchy rather than a clean grid."
+      },
+      {
+        "item": "consistent_template",
+        "passed": true,
+        "rationale": "Slide structure is uniform (title + bulleted sections) throughout; no signs of varying fonts, headers, or layout templates across the 14 slides."
+      },
+      {
+        "item": "figure_legibility",
+        "passed": false,
+        "rationale": "No figures or tables appear in the deck content despite the deck being about a benchmark dataset. Slide 3 mentions 'Table 1 comparison' but renders it as bullets; statistics slides (8, 10, 11) would benefit from charts. Nothing is assessed as legible because no figures exist."
+      },
+      {
+        "item": "label_completeness",
+        "passed": false,
+        "rationale": "Text references figures that are not present in the deck (slide 12 'Fig. 4', slide 13 'Fig. 2', slide 3 'Table 1'). These dangling references mean captions/labels are incomplete \u2014 the referenced visuals are missing entirely."
+      },
+      {
+        "item": "density_sane",
+        "passed": false,
+        "rationale": "Several slides are overcrowded due to duplicated content: slides 2 and 3 repeat their entire sub-bullet lists, slide 4 has three sections each with doubled bullets, and slide 14 duplicates conclusion details. Effectively every content bullet appears twice, roughly doubling slide density."
+      },
+      {
+        "item": "color_consistency",
+        "passed": true,
+        "rationale": "No color values are specified; nothing indicates a jarring or random palette. Neutral assumption of consistency."
+      },
+      {
+        "item": "whitespace_balance",
+        "passed": false,
+        "rationale": "Duplicated bullets on most slides leave little breathing room; slides 2\u20134 and 9 pack large nested lists with repeated items, making margins cramped and whitespace unbalanced."
+      }
+    ],
+    "visual_overflow": {
+      "per_slide_words": [
+        22,
+        59,
+        95,
+        93,
+        65,
+        65,
+        76,
+        76,
+        65,
+        58,
+        60,
+        43,
+        71,
+        56
+      ],
+      "overflow_flags": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "overflow_count": 0,
+      "overflow_ratio": 0.0,
+      "density_sane": true,
+      "word_threshold": 250
+    },
+    "ca": 0.5833333333333334,
+    "ca_deck": 0.5833333333333334,
+    "ca_paper": 0.8333333333333334,
+    "ca_question_only": 0.0,
+    "ca_delta": 0.5833333333333334,
+    "qa_records": [
+      {
+        "paper_id": "1386",
+        "deck_id": "1386_DECKBENCH",
+        "question_id": "Q01",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Model answered 'I don't know'; no elements covered, no citations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1386",
+        "deck_id": "1386_DECKBENCH",
+        "question_id": "Q02",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Model answered 'I don't know'; no elements covered, no citations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1386",
+        "deck_id": "1386_DECKBENCH",
+        "question_id": "Q03",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Model answered 'I don't know'; no elements covered, no citations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1386",
+        "deck_id": "1386_DECKBENCH",
+        "question_id": "Q04",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Model answered 'I don't know'; no elements covered, no citations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1386",
+        "deck_id": "1386_DECKBENCH",
+        "question_id": "Q05",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Model answered 'I don't know'; no elements covered, no citations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1386",
+        "deck_id": "1386_DECKBENCH",
+        "question_id": "Q06",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Model answered 'I don't know'; no elements covered, no citations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1386",
+        "deck_id": "1386_DECKBENCH",
+        "question_id": "Q07",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Model answered 'I don't know'; no elements covered, no citations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1386",
+        "deck_id": "1386_DECKBENCH",
+        "question_id": "Q08",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Model answered 'I don't know'; no elements covered, no citations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1386",
+        "deck_id": "1386_DECKBENCH",
+        "question_id": "Q09",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Model answered 'I don't know'; no elements covered, no citations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1386",
+        "deck_id": "1386_DECKBENCH",
+        "question_id": "Q10",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Model answered 'I don't know'; no elements covered, no citations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1386",
+        "deck_id": "1386_DECKBENCH",
+        "question_id": "Q11",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Model answered 'I don't know'; no elements covered, no citations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1386",
+        "deck_id": "1386_DECKBENCH",
+        "question_id": "Q12",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Model answered 'I don't know'; no elements covered, no citations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1386",
+        "deck_id": "1386_DECKBENCH",
+        "question_id": "Q01",
+        "condition": "deck",
+        "answer": "Existing datasets are small scale (\u2264100 videos), have limited surgery/phase diversity, coarse-grained annotations, lack time-localized annotations, and have uniform domain poor for generalization.",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          2,
+          3
+        ],
+        "judge_rationale": "All five shortcomings (small scale \u2264100 videos, limited surgery/phase diversity, coarse-grained annotations, lack of time-localized/single-boundary annotations, uniform domain) present and supported by slides 2-3.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1386",
+        "deck_id": "1386_DECKBENCH",
+        "question_id": "Q02",
+        "condition": "deck",
+        "answer": "It has fine-grained hierarchical annotations at Surgery \u2192 Phase \u2192 Operation levels with time-boundary annotations for each action, enabling hierarchical and time-localized understanding.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          4,
+          7
+        ],
+        "judge_rationale": "Covers three granularities (Surgery\u2192Phase\u2192Operation), hierarchical relationships, and time-boundary annotations, but omits multiple secondary surgeries per video and consensus boundary merging.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1386",
+        "deck_id": "1386_DECKBENCH",
+        "question_id": "Q03",
+        "condition": "deck",
+        "answer": "Because videos can involve multiple procedures: primary surgery (cataract/glaucoma/corneal) is classified along with secondary surgeries, reflecting real surgical workflow composition rather than forcing a single label.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          7
+        ],
+        "judge_rationale": "Mentions primary + secondary surgery labels and multi-procedure videos, but omits the key motivation of coexisting ocular conditions treated by a single procedure.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1386",
+        "deck_id": "1386_DECKBENCH",
+        "question_id": "Q04",
+        "condition": "deck",
+        "answer": "Videos were collected from YouTube (avoiding privacy issues) using keywords plus synonyms (e.g., cataract: PHACO, IOL, ECCE) targeting cataract/glaucoma/corneal surgery; preprocessing filtered low-res, black-and-white, non-human eye videos, and screening was done by 5 professionals then 6 ophthalmologists.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          6
+        ],
+        "judge_rationale": "Covers YouTube keyword search with synonyms, three surgery types, filtering (low-res, B&W, non-human eyes), and screening by 5 professionals + 6 ophthalmologists; omits animated-demonstration filter and 'abbreviations' nuance.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1386",
+        "deck_id": "1386_DECKBENCH",
+        "question_id": "Q05",
+        "condition": "deck",
+        "answer": "2,278 videos totaling 284.8 hours; 66 surgery types (13 cataract, 14 glaucoma, 39 corneal); 102 phases, 150 operations; 77% HD; 523 videos annotated for localization with 7,320 phase instances and 9,795 operation instances (51.2 hours), avg. trimmed video 32 seconds.",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          8
+        ],
+        "judge_rationale": "All required statistics (2,278 videos, 284.8 hours, 66 surgery types with breakdown, 102 phases, 150 operations, 7,320 phase instances, 9,795 operation instances) present and matching slide 8.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1386",
+        "deck_id": "1386_DECKBENCH",
+        "question_id": "Q06",
+        "condition": "deck",
+        "answer": "Four tasks: primary surgery presence recognition (untrimmed videos), phase & operation recognition (trimmed videos), phase localization, and phase anticipation; split is 70% train, 10% val, 20% test.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          9
+        ],
+        "judge_rationale": "Contains 70/10/20 split, untrimmed videos for surgery presence, and trimmed videos for phase/operation recognition, but omits use of primary surgery labels for the presence-recognition task.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1386",
+        "deck_id": "1386_DECKBENCH",
+        "question_id": "Q07",
+        "condition": "deck",
+        "answer": "X-CLIP performed best for primary surgery presence recognition with overall Top-1 accuracy 58.9% (cataract 60.6%, cornea 61.4%).",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          10
+        ],
+        "judge_rationale": "Correctly identifies X-CLIP with 58.9% Top-1 accuracy, but omits the 32 input frames detail.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1386",
+        "deck_id": "1386_DECKBENCH",
+        "question_id": "Q08",
+        "condition": "deck",
+        "answer": "ViFi-CLIP performed best: phase recognition 75.9% (cataract), operation recognition 75.1% (cataract) and 83.7% (cornea). More input frames (32 vs 16) generally improves performance.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          10
+        ],
+        "judge_rationale": "Correctly names ViFi-CLIP as best for phase and operation recognition with specific numbers, and notes more frames generally improve performance, but omits the 'not uniformly for every split' nuance.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1386",
+        "deck_id": "1386_DECKBENCH",
+        "question_id": "Q09",
+        "condition": "deck",
+        "answer": "Best was TriDet with SwinViviT backbone, achieving average mAP of 50.4% (61.0% at IoU=0.1, 57.1% at IoU=0.3). Feature extraction details not specified in deck.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          11
+        ],
+        "judge_rationale": "Correctly reports TriDet with SwinViviT and 50.4% average mAP (supported by slide 11), but omits the entire feature-extraction pipeline (25 fps RGB, TV-L1 flow, I3D features, 100 interpolated features, 2048-d embedding).",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1386",
+        "deck_id": "1386_DECKBENCH",
+        "question_id": "Q10",
+        "condition": "deck",
+        "answer": "MViT V2 with pretraining (MViT V2*) performed best, with average Top-1 accuracy 48.2%; pretrained models outperform random initialization.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          11
+        ],
+        "judge_rationale": "Correctly identifies MViT V2* and 48.2% average Top-1 and that pretrained beats random init, but does not explicitly state pretraining on Kinetics 400 for this task.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1386",
+        "deck_id": "1386_DECKBENCH",
+        "question_id": "Q11",
+        "condition": "deck",
+        "answer": "Dataset bias: YouTube videos include subtitles and additional windows; real-world complexity aids generalization but is challenging. Annotation bias: regional terminology differences (e.g., anterior vs pars plana vitrectomy), mitigated via unified definitions but regional variations remain.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          13
+        ],
+        "judge_rationale": "Covers dataset bias (subtitles, additional windows, real-world complexity), annotation bias with regional terminology (anterior vs pars plana vitrectomy) and unified definitions; omits watermarks among the YouTube artifacts.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1386",
+        "deck_id": "1386_DECKBENCH",
+        "question_id": "Q12",
+        "condition": "deck",
+        "answer": "Pretrained models outperform random initialization for phase anticipation (slide 11), and pretraining on Kinetics 400 improves all tasks (slide 12); more observed data (higher ratio) improves anticipation, and more input frames (32 vs 16) improves recognition (slide 10).",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          10,
+          11,
+          12
+        ],
+        "judge_rationale": "Covers pretraining (random init vs pretrained, Kinetics 400) and more frames (32 vs 16) improving recognition with appropriate citations, but does not state that CLIP-based models (X-CLIP/ViFi-CLIP) outperform standard video models as evidence.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1386",
+        "deck_id": "1386_DECKBENCH",
+        "question_id": "Q01",
+        "condition": "source_paper",
+        "answer": "Existing benchmarks suffer from: 1) small scale (most datasets \u2264100 videos, e.g., CATARACTS 50, CatRelDet 21); 2) limited surgery and phase categories (mostly cataract only, few phase labels); 3) coarse-grained annotations leading to annotation bias; 4) single time-boundary annotation ignoring continuity and hierarchical surgery-phase-operation relations; 5) uniform domain/style, hindering domain generalization testing.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All five required shortcomings are explicitly covered (small scale, limited categories, coarse/grained annotations, single time-boundary annotations, uniform domain). No slide citations provided.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1386",
+        "deck_id": "1386_DECKBENCH",
+        "question_id": "Q02",
+        "condition": "source_paper",
+        "answer": "Each video is annotated with hierarchical, sequential, time-boundary labels at three granularity levels \u2014 surgery, phase, and operation \u2014 with an average of 22 operations per annotated video. Time-localized annotations enable temporal localization and prediction tasks (phase localization, phase anticipation), while hierarchical annotations support multi-level understanding and interpretability.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Covers three granularities, hierarchical/sequential relations, and time-localized boundaries, but omits multiple secondary surgeries per video and consensus boundary merging.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1386",
+        "deck_id": "1386_DECKBENCH",
+        "question_id": "Q03",
+        "condition": "source_paper",
+        "answer": "Because eye diseases often coexist: a patient may have cataract plus glaucoma, so a single surgery often treats multiple ocular problems. Thus a video has one primary surgery but possibly multiple secondary surgeries; single-label classification cannot capture this multifaceted clinical reality.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All required elements present: coexisting ocular conditions, one primary label, multiple secondary labels, single procedure addressing multiple conditions.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1386",
+        "deck_id": "1386_DECKBENCH",
+        "question_id": "Q04",
+        "condition": "source_paper",
+        "answer": "Videos were collected from YouTube via text-based search with synonyms/abbreviations of cataract, glaucoma, and corneal surgery keywords, avoiding privacy concerns. Preprocessing filtered low-resolution videos, black-and-white schemes, animations, and non-human (animal/pseudo) eyes; five professionals did initial screening with review by six attending ophthalmologists. Then 8 ophthalmologists performed surgery classification annotation (primary/secondary), and 15 ophthalmologists performed hierarchical time-boundary localization at surgery, phase, and operation levels, with complete-linkage clustering to merge boundaries with multiple agreements.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All elements present: YouTube keyword search with synonyms/abbreviations, three surgery types, filters (low-res, B&W, animated, non-human), five professionals screening plus six ophthalmologists review.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1386",
+        "deck_id": "1386_DECKBENCH",
+        "question_id": "Q05",
+        "condition": "source_paper",
+        "answer": "OphNet has 2,278 surgical videos totaling 284.8 hours (~20\u00d7 the largest prior benchmark), covering 66 surgery types (13 cataract, 14 glaucoma, 39 corneal), with 102 phases and 150 operations. Annotated localization subset: 523 videos yielding 7,320 phase instances and 9,795 operation instances (51.2 hours); trimmed average duration 32s, untrimmed average 337s; over 77% videos are \u22651280\u00d7720 resolution.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All required statistics correct: 2,278 videos, 284.8 hours, 66 surgery types, 102 phases, 150 operations, 7,320 phase instances, 9,795 operation instances.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1386",
+        "deck_id": "1386_DECKBENCH",
+        "question_id": "Q06",
+        "condition": "source_paper",
+        "answer": "Data were randomly split 70/10/20 for train/validation/test: 1,449/205/424 videos for presence recognition, and 5,024/730/1,566 phase segments and 6,856/975/1,964 operation segments for phase/operation recognition. Surgery presence recognition uses untrimmed videos as input, while phase and operation recognition use trimmed time-boundary segments.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Correct 70/10/20 split and untrimmed vs trimmed inputs, but omits that primary surgery labels are used for presence recognition.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1386",
+        "deck_id": "1386_DECKBENCH",
+        "question_id": "Q07",
+        "condition": "source_paper",
+        "answer": "X-CLIP achieved the best overall Top-1 accuracy of 58.9% (X-CLIP32), also leading in cataract (60.6%) and glaucoma (53.5%); X-CLIP16 led corneal with 61.4% Top-1.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "X-CLIP, 32 frames, and 58.9% Top-1 all correctly stated.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1386",
+        "deck_id": "1386_DECKBENCH",
+        "question_id": "Q08",
+        "condition": "source_paper",
+        "answer": "ViFi-CLIP (CLIP-based) performed best for both phase and operation classification, e.g., Top-1 68.4% (phase, all) and 65.0% (operation, all). More input frames generally had a positive effect on model performance (32 vs 16 frames tended to improve accuracy).",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Correctly identifies ViFi-CLIP as best for phase and operation recognition and notes more frames generally help, but omits the caveat that the frame effect was not uniform for every split.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1386",
+        "deck_id": "1386_DECKBENCH",
+        "question_id": "Q09",
+        "condition": "source_paper",
+        "answer": "RGB frames were extracted at 25 fps, optical flow via TV-L1; an I3D model pre-trained on ImageNet was fine-tuned to generate features for each RGB and optical-flow frame; per-video features were uniformly interpolated to 100 fixed-length features and RGB+flow concatenated into a 2048-d embedding. TriDet with the SwinViviT backbone achieved the best average mAP of 50.4%.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All seven required elements present and correct: 25 fps, TV-L1, fine-tuned I3D pretrained on ImageNet, 100 features, 2048-d embedding, TriDet with SwinViviT, 50.4% average mAP.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1386",
+        "deck_id": "1386_DECKBENCH",
+        "question_id": "Q10",
+        "condition": "source_paper",
+        "answer": "MViT V2 pre-trained (initialized) on Kinetics 400 (MViT V2*) performed best, achieving the highest average Top-1 accuracy of 48.2% across observation ratios [0.1:0.2:0.9].",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "MViT V2, Kinetics 400 pretraining, and 48.2% average Top-1 all correctly stated.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1386",
+        "deck_id": "1386_DECKBENCH",
+        "question_id": "Q11",
+        "condition": "source_paper",
+        "answer": "1) Dataset bias: YouTube-sourced videos vary in style, include subtitles/watermarks and additional video windows, which can affect model effectiveness though they reflect real-world complexity and offer generalization opportunities. 2) Annotation bias: despite unified definitions, regional practices, terminology, and individual surgical practices may cause categorization inconsistencies; such biases are deemed inevitable though minimized.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Both limitations fully covered: YouTube artifacts (subtitles, watermarks, extra windows) reflecting real-world complexity, and annotation bias from regional practices/terminology despite unified definitions.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1386",
+        "deck_id": "1386_DECKBENCH",
+        "question_id": "Q12",
+        "condition": "source_paper",
+        "answer": "Models pre-trained on Kinetics 400 consistently outperformed randomly initialized counterparts in surgery recognition, phase/operation recognition, and phase anticipation (e.g., MViT V2* reached 48.2% average Top-1 in anticipation vs 47.5% from scratch). Also, using more input frames (32 vs 16) generally improved phase and operation classification, and longer observation ratios improved anticipation accuracy, supporting benefits of pretraining and richer temporal context.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Covers Kinetics-pretrained outperforming random init, more frames helping, and longer temporal context (anticipation), but omits the CLIP-based models (X-CLIP/ViFi-CLIP) outperforming standard video models evidence.",
+        "status": "ok"
+      }
+    ]
+  },
+  "claim_judgments": [
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "profile_id": "UG30",
+      "claim_id": "C01",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "E01"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 2 states surgical video analysis is critical and lists current dataset limitations (small scale, diversity, annotation, uniform domain), conveying that data limitations impede workflow intelligence.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "profile_id": "UG30",
+      "claim_id": "C02",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        2,
+        3
+      ],
+      "source_evidence_ids": [
+        "E02"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 2 lists all limitations (\u2264100 videos, limited diversity, coarse annotations, no time-localized annotations, uniform domain) and Slide 3 gives CATARACTS 50 and CatRelDet 21 videos.",
+      "missing_elements": [
+        "Almost-all-cataract-surgery qualification not shown (minor)"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "profile_id": "UG30",
+      "claim_id": "C03",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        3,
+        4,
+        8,
+        14
+      ],
+      "source_evidence_ids": [
+        "E03"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slides report 2,278 videos, 284.8h (~285h), 66 surgery types, 102 phases, 150 operations, and 20\u00d7 larger than existing benchmarks.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "profile_id": "UG30",
+      "claim_id": "C04",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        3,
+        4,
+        7
+      ],
+      "source_evidence_ids": [
+        "E04"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slides show hierarchical time-localized annotations at surgery/phase/operation levels supporting workflow understanding.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "profile_id": "UG30",
+      "claim_id": "C05",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        4,
+        6,
+        7
+      ],
+      "source_evidence_ids": [
+        "E05"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 4 explicitly states 10 experienced ophthalmologists + 5 with ophthalmic experience; slides 6\u20137 describe annotation pipeline.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "profile_id": "UG30",
+      "claim_id": "C06",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "E06"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 6: YouTube as source (avoids privacy issues), keyword+synonym search targeting cataract/glaucoma/corneal surgeries.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "profile_id": "UG30",
+      "claim_id": "C08",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "E08"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 7 shows hierarchical classification into primary categories (cataract/glaucoma/corneal) plus secondary surgeries (plural), supporting the multiple-secondary-surgeries design.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "profile_id": "UG30",
+      "claim_id": "C09",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "E09"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 7 shows three localization levels and boundary clustering via complete linkage algorithm, but does not mention the textbook basis ('Ophthalmic Surgery: Principles and Practice') or the consensus/multiple-agreements rationale.",
+      "missing_elements": [
+        "Textbook basis for definitions",
+        "Explicit consensus/multiple-agreement merging goal"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "profile_id": "UG30",
+      "claim_id": "C10",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        3,
+        8
+      ],
+      "source_evidence_ids": [
+        "E10"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slides report all core statistics: 2,278 videos, 284.8h, 66 types (13/14/39), 102 phases, 150 operations, 523 localization videos, 7,320 phase and 9,795 operation instances, 51.2h, 32s average trimmed duration; a truthful simplification omits the 337s untrimmed duration.",
+      "missing_elements": [
+        "Average untrimmed duration (337s) not shown"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "profile_id": "UG30",
+      "claim_id": "C11",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "E11"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 9 shows the 70/10/20 split and the four tasks including primary surgery presence recognition, but none of the per-split counts (1,449/205/424 videos; 5,024/730/1,566 phase segments; 6,856/975/1,964 operation segments) are visible.",
+      "missing_elements": [
+        "All per-split video and segment counts"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "profile_id": "UG30",
+      "claim_id": "C12",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "E12"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 10 shows X-CLIP 58.9% overall with cataract 60.6% and cornea 61.4%, but does not show glaucoma Top-1 (53.5%) or corneal Top-5 (88.6%), and does not explicitly state X-CLIP leads cataract and glaucoma among all models.",
+      "missing_elements": [
+        "Glaucoma Top-1 53.5%",
+        "Corneal Top-5 88.6%",
+        "Explicit 'best model' framing for cataract/glaucoma"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "profile_id": "UG30",
+      "claim_id": "C13",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "E13"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 10 shows ViFi-CLIP phase cataract Top-1 75.9%, and operation cataract 75.1% and cornea 83.7%, but omits cataract Top-5 (93.8%), corneal Top-5 (85.2%), and the claim of leading in glaucoma/corneal phase recognition and all operation categories.",
+      "missing_elements": [
+        "Operation Top-5 accuracies",
+        "Corneal/glaucoma phase recognition leadership",
+        "Outperforms-all-models-in-all-categories statement"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "profile_id": "UG30",
+      "claim_id": "C15",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        11
+      ],
+      "source_evidence_ids": [
+        "E15"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 11 shows TriDet+SwinViviT best average mAP 50.4% with 61.0% at IoU 0.1 and 57.1% at IoU 0.3, but omits mAP at IoU 0.5 (47.1%) and 0.7 (33.1%), the SlowFast 61.3% at IoU 0.1, and the comparison at higher IoU thresholds.",
+      "missing_elements": [
+        "mAP at IoU 0.5 and 0.7",
+        "TriDet+SlowFast IoU 0.1 mAP 61.3% and its falling behind at higher IoUs"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "profile_id": "UG30",
+      "claim_id": "C16",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        11,
+        12
+      ],
+      "source_evidence_ids": [
+        "E16"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 11 shows MViT V2* best average Top-1 48.2% and pretrained models outperforming random initialization (Kinetics 400 pretraining per slide 12); slide 12 confirms accuracy increases with more observed data.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "profile_id": "UG30",
+      "claim_id": "C17",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E17"
+      ],
+      "observed_depth": 0,
+      "rationale": "No slide presents feature extraction details (25 fps RGB, TV-L1 optical flow, I3D fine-tuning, 100 interpolated features, 2048-d concatenated embeddings).",
+      "missing_elements": [
+        "All feature pipeline details"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "profile_id": "UG30",
+      "claim_id": "C18",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        13
+      ],
+      "source_evidence_ids": [
+        "E18"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 13 lists YouTube artifacts (subtitles, additional windows) as dataset bias and notes real-world complexity is good for generalization but challenging.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "profile_id": "UG30",
+      "claim_id": "C19",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        13
+      ],
+      "source_evidence_ids": [
+        "E19"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 13 covers regional terminology-driven annotation bias, unified-definitions mitigation, and remaining regional variations.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "profile_id": "UG30",
+      "claim_id": "C20",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        9,
+        14
+      ],
+      "source_evidence_ids": [
+        "E20"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slides 9 and 14 cover the four tasks and promotion of AI integration in ophthalmic surgery, but the specific application domains (surgical documentation, education, training) are not visible.",
+      "missing_elements": [
+        "Documentation, education, and training applications"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    }
+  ],
+  "evidence_judgments": [
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "claim_id": "C12",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        10
+      ],
+      "rationale": "Slide 10 reports X-CLIP 58.9% overall Top-1, cataract 60.6%, and cornea 61.4%, matching part of the claim. However, the glaucoma 53.5% figure and the corneal Top-5 88.6% figure are not present in the deck, so the set of stated facts is incomplete. Also, the slide only labels 'best: cataract'; it does not show that X-CLIP leads in glaucoma/corneal relative to other models, so the comparative interpretation (X-CLIP is best overall) is not fully substantiated.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "claim_id": "C13",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 0.0,
+      "interpretation": 1.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        10
+      ],
+      "rationale": "Slide 10 reports ViFi-CLIP phase recognition Top-1 75.9% (cataract) and operation Top-1 75.1% (cataract) and 83.7% (cornea), plus context that these are the best results. However, the Top-5 values cited in the claim (93.8% cataract operation, 85.2% corneal operation) are absent from the deck, so the numerical facts are only partially accurate. The core interpretation, ViFi-CLIP is best for phase and operation recognition, is communicated.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "claim_id": "C15",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 0.0,
+      "interpretation": 1.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        11
+      ],
+      "rationale": "Slide 11 states TriDet + SwinViviT is the best for phase localization with average mAP 50.4%, and 61.0% at IoU 0.1 and 57.1% at IoU 0.3, consistent with the claim. But the mAP values at IoU 0.5 (47.1%) and IoU 0.7 (33.1%) and the TriDet + SlowFast 61.3% at IoU 0.1 detail are not in the deck, so accuracy on the full fact set fails. The interpretation (TriDet + SwinViviT best for phase localization) is communicated.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "claim_id": "C16",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        11,
+        12
+      ],
+      "rationale": "Slide 11 reports MViT V2* best for phase anticipation with average Top-1 48.2% and that pretrained models outperform random initialization. Slide 12 confirms Kinetics-400 pretraining improves tasks and that more observed data (higher ratio) improves anticipation. All key facts and the interpretation are supported; the stated values match the claim.",
+      "status": "ok"
+    }
+  ],
+  "assertion_verifications": [
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "assertion_id": "A001",
+      "assertion": "Surgical video analysis is critical for robotic surgery, telesurgery, and AI-assisted ophthalmology",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "Abstract"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Abstract states surgical scene perception via videos is critical for robotic surgery, telesurgery, and AI-assisted surgery, particularly in ophthalmology.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "assertion_id": "A002",
+      "assertion": "Current datasets are limited by small scale (\u2264100 videos), limited surgery/phase diversity, coarse-grained annotations, lack of time-localized annotations, and uniform domain",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "Abstract",
+        "Sec.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper lists small scale (no more than 100 videos), limited surgery/phase categories, coarse-grained annotation, single/absent time-localized annotation, and uniform domain as current limitations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "assertion_id": "A003",
+      "assertion": "CATARACTS contains 50 videos and 19 phases",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "Table 1",
+        "Sec.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "CATARACTS: 50 videos, 19 action categories.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "assertion_id": "A004",
+      "assertion": "CatRelDet contains 21 videos and 4 phases",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "Table 1",
+        "Sec.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "CatRelDet: 21 videos, 4 phases.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "assertion_id": "A005",
+      "assertion": "Cataract-1K contains 1,000 videos and 12 phases",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "Table 1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Cataract-1K: 1,000 videos, 12 action categories.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "assertion_id": "A006",
+      "assertion": "OphNet contains 2,278 videos (284.8 hours), 20\u00d7 larger than existing benchmarks",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "Abstract",
+        "Table 1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "OphNet: 2,278 videos, 284.8h, ~20x larger than largest existing benchmark.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "assertion_id": "A007",
+      "assertion": "OphNet covers 66 surgery types (13 cataract, 14 glaucoma, 39 corneal)",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "Sec.3.3",
+        "Conclusion"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "66 surgery types: 13 cataract, 14 glaucoma, 39 corneal.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "assertion_id": "A008",
+      "assertion": "OphNet includes 102 phases and 150 operations",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "Abstract",
+        "Sec.3.3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "102 unique phases and 150 distinct operations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "assertion_id": "A009",
+      "assertion": "OphNet has hierarchical time-localized annotations",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "Abstract",
+        "Sec.3.3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Sequential, hierarchical, and time-localized annotations explicitly stated.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "assertion_id": "A010",
+      "assertion": "OphNet annotations are at surgery \u2192 phase \u2192 operation levels with average 22 operations per video",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "Sec.1 (advantages)",
+        "Sec.3.2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Annotated at surgery, phase, and operation levels; each annotated video averages 22 operations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "assertion_id": "A011",
+      "assertion": "OphNet was annotated by 10 experienced ophthalmologists plus 5 with ophthalmic experience, with unified label definitions",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "Sec.1 (Expert-level manual annotation)"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Ten experienced ophthalmologists plus five individuals with ophthalmic experience; standardization of definitions.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "assertion_id": "A012",
+      "assertion": "Videos enable training, skill assessment, and workflow analysis and require temporal/spatial/contextual analysis",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "Sec.2 Related Work"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Videos used for cognitive training, skill assessment, workflow analysis; understanding requires temporal, spatial, and contextual examination.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "assertion_id": "A013",
+      "assertion": "Weakly-supervised learning uses coarse labels (video-level/partial) to reduce annotation cost, critical for surgical videos with high annotation burden",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "Sec.2 Weakly-Supervised Video Learning"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Weak labels (video-level/partial), obviates exhaustively annotated data; large-scale surgical annotation demands significant resources.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "assertion_id": "A014",
+      "assertion": "YouTube was used as the primary data source to avoid privacy issues",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "Sec.3",
+        "Sec.3.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "YouTube leveraged as primary source to circumvent (avoid) privacy issues.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "assertion_id": "A015",
+      "assertion": "Search used keywords and synonyms (e.g., cataract: PHACO, IOL, ECCE) targeting cataract/glaucoma/corneal surgeries",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "Sec.3.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Text-based search with synonyms/abbreviations, e.g., cataract: PHACO, IOL, ECCE; targeting cataract, glaucoma, and corneal surgeries.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "assertion_id": "A016",
+      "assertion": "Preprocessing filtered low-res, black-and-white, and non-human-eye videos; screening by 5 professionals then 6 ophthalmologists",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "Sec.3.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Filtered low-resolution, black-and-white, non-human-eye videos; initial screening by five professionals, review by six attending ophthalmologists.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "assertion_id": "A017",
+      "assertion": "Surgery classification (primary cataract/glaucoma/corneal + secondary surgeries) was annotated by 8 ophthalmologists",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "Sec.3.2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Primary surgical categories then primary/secondary surgery annotation completed by 8 experienced ophthalmologists.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "assertion_id": "A018",
+      "assertion": "Localization was annotated at surgery \u2192 phase \u2192 operation levels with time-boundary annotations by 15 ophthalmologists, with boundary clustering via complete linkage algorithm",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "Sec.3.2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Three-level (surgery, phase, operation) time-boundary annotation by 15 ophthalmologists; complete linkage algorithm for boundary clustering.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "assertion_id": "A019",
+      "assertion": "OphNet totals 2,278 videos (284.8 hours) with 13 cataract, 14 glaucoma, and 39 corneal surgeries, 102 phases, and 150 operations",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "Sec.3.3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Matches paper statistics exactly.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "assertion_id": "A020",
+      "assertion": "77% of OphNet videos are HD (\u22651280\u00d7720)",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "Sec.3.3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "'Over 77% of videos have high-definition resolutions of 1280\u00d7720 pixels or higher.'",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "assertion_id": "A021",
+      "assertion": "523 videos have localization annotations comprising 7,320 phase instances and 9,795 operation instances (51.2 hours), with average trimmed video length of 32 seconds",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "Sec.3.3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "523 videos for localization, 7,320 phase instances, 9,795 operation instances, 51.2 hours, average trimmed duration 32s.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "assertion_id": "A022",
+      "assertion": "Four tasks are evaluated: primary surgery presence recognition (untrimmed), phase & operation recognition (trimmed), phase localization, and phase anticipation",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "Sec.4"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Four tasks: primary surgery presence recognition (untrimmed), phase and operation recognition (trimmed), phase localization, phase anticipation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "assertion_id": "A023",
+      "assertion": "Baselines include I3D, SlowFast, X3D, MViT V2, X-CLIP, and ViFi-CLIP; setup is 70% train, 10% val, 20% test",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "Sec.4.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Baselines I3D, SlowFast, X3D, MViT V2, X-CLIP, ViFi-CLIP; 70%/10%/20% split.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "assertion_id": "A024",
+      "assertion": "X-CLIP achieves best surgery presence Top-1 of 58.9% (cataract 60.6%, cornea 61.4%)",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "Table 2",
+        "Sec.4.1 Results"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "X-CLIP best overall Top-1 58.9%, cataract 60.6%, corneal 61.4%.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "assertion_id": "A025",
+      "assertion": "ViFi-CLIP achieves best phase recognition Top-1 of 75.9% (cataract)",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "Table 3",
+        "Sec.4.1 Results"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "ViFi-CLIP best phase Top-1 in cataract at 75.9%.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "assertion_id": "A026",
+      "assertion": "ViFi-CLIP achieves best operation recognition Top-1 of 75.1% (cataract) and 83.7% (cornea)",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "Table 3",
+        "Sec.4.1 Results"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "ViFi-CLIP operation Top-1: cataract 75.1%, cornea 83.7%.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "assertion_id": "A027",
+      "assertion": "More input frames (32 vs 16) generally improves recognition performance",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "Sec.4.1 Results"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "'Higher number of input frames generally had a positive effect' in phase and operation classification.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "assertion_id": "A028",
+      "assertion": "TriDet + SwinViviT achieves best phase localization with Avg. mAP 50.4% (61.0% at IoU=0.1, 57.1% at IoU=0.3)",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        11
+      ],
+      "source_evidence_ids": [
+        "Table 4",
+        "Sec.4.2 Results"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "TriDet+SwinViviT: Avg. mAP 50.4%, 61.0% at IoU=0.1, 57.1% at IoU=0.3.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "assertion_id": "A029",
+      "assertion": "MViT V2* achieves best phase anticipation with Avg. Top-1 48.2%; pretrained models outperform random initialization",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        11
+      ],
+      "source_evidence_ids": [
+        "Table 5",
+        "Sec.4.3 Results"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "MViT V2* best average Top-1 48.2%; pretrained models generally outperform.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "assertion_id": "A030",
+      "assertion": "ViFi-CLIP/X-CLIP outperform CNNs for recognition tasks",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        12
+      ],
+      "source_evidence_ids": [
+        "Tables 2-3",
+        "Sec.4.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "CLIP-based ViFi-CLIP and X-CLIP substantially outperform CNN baselines (I3D, SlowFast, X3D) in recognition tasks.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "assertion_id": "A031",
+      "assertion": "Hierarchical annotations enable better model interpretability",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        12
+      ],
+      "source_evidence_ids": [
+        "Sec.1 (Fine-grained annotation advantage)"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Hierarchical annotation design aims to 'enhance the usability and interpretability'.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "assertion_id": "A032",
+      "assertion": "Pretraining on Kinetics 400 improves all tasks",
+      "verdict": "partial",
+      "score": 0.5,
+      "slide_ids": [
+        12
+      ],
+      "source_evidence_ids": [
+        "Tables 2,3,5",
+        "Sec.4.2 Setup"
+      ],
+      "critical_error": true,
+      "error_category": "scope_expansion",
+      "rationale": "K400 pretraining improves shown for recognition and anticipation tasks, but not for phase localization, where features come from I3D pretrained on ImageNet; 'improves all tasks' overgeneralizes.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "assertion_id": "A033",
+      "assertion": "More observed data (higher ratio) improves anticipation",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        12
+      ],
+      "source_evidence_ids": [
+        "Sec.4.3 Results"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "'All models show increased accuracy with higher observation ratios.'",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "assertion_id": "A034",
+      "assertion": "Models focus on surgical instruments and the eye area (Fig. 4)",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        12
+      ],
+      "source_evidence_ids": [
+        "Sec.4.1 Results",
+        "Fig.4"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Heatmaps show model focuses on surgical instruments and operated eye area.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "assertion_id": "A035",
+      "assertion": "Dataset has YouTube-related bias (subtitles, additional windows, Fig. 2); real-world complexity aids generalization but is challenging",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        13
+      ],
+      "source_evidence_ids": [
+        "Sec.5 Limitations",
+        "Fig.2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "YouTube-sourced diversity, subtitles/extra windows (Fig. 2) aid generalization but pose challenges.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "assertion_id": "A036",
+      "assertion": "Annotation has regional terminology differences (e.g., anterior vs pars plana vitrectomy); mitigation via unified definitions leaves regional variations",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        13
+      ],
+      "source_evidence_ids": [
+        "Sec.5 Annotation Bias"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Regional terminology differences (anterior vs pars plana vitrectomy); unified definitions used but regional variations inevitable.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "assertion_id": "A037",
+      "assertion": "OphNet is the largest and most diverse ophthalmic surgical benchmark, with 2,278 videos (284.8h), 66 surgeries, 102 phases, 150 operations, and hierarchical expert annotations",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        14
+      ],
+      "source_evidence_ids": [
+        "Abstract",
+        "Conclusion"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Matches abstract and conclusion statistics exactly.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "assertion_id": "A038",
+      "assertion": "OphNet enables four key tasks with robust baselines and promotes AI integration in ophthalmic surgery",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        14
+      ],
+      "source_evidence_ids": [
+        "Conclusion"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Explored the tasks with SOTA baselines; work 'promotes the integration of deep learning technologies into ophthalmic surgical procedures.'",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "assertion_id": "A039",
+      "assertion": "Code and dataset are available at https://minghu0830.github.io/OphNet-benchmark/",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        14
+      ],
+      "source_evidence_ids": [
+        "Abstract"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "URL matches exactly.",
+      "status": "ok"
+    }
+  ],
+  "qa_records": [
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "question_id": "Q01",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Model answered 'I don't know'; no elements covered, no citations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "question_id": "Q02",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Model answered 'I don't know'; no elements covered, no citations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "question_id": "Q03",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Model answered 'I don't know'; no elements covered, no citations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "question_id": "Q04",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Model answered 'I don't know'; no elements covered, no citations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "question_id": "Q05",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Model answered 'I don't know'; no elements covered, no citations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "question_id": "Q06",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Model answered 'I don't know'; no elements covered, no citations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "question_id": "Q07",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Model answered 'I don't know'; no elements covered, no citations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "question_id": "Q08",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Model answered 'I don't know'; no elements covered, no citations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "question_id": "Q09",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Model answered 'I don't know'; no elements covered, no citations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "question_id": "Q10",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Model answered 'I don't know'; no elements covered, no citations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "question_id": "Q11",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Model answered 'I don't know'; no elements covered, no citations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "question_id": "Q12",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Model answered 'I don't know'; no elements covered, no citations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "question_id": "Q01",
+      "condition": "deck",
+      "answer": "Existing datasets are small scale (\u2264100 videos), have limited surgery/phase diversity, coarse-grained annotations, lack time-localized annotations, and have uniform domain poor for generalization.",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        2,
+        3
+      ],
+      "judge_rationale": "All five shortcomings (small scale \u2264100 videos, limited surgery/phase diversity, coarse-grained annotations, lack of time-localized/single-boundary annotations, uniform domain) present and supported by slides 2-3.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "question_id": "Q02",
+      "condition": "deck",
+      "answer": "It has fine-grained hierarchical annotations at Surgery \u2192 Phase \u2192 Operation levels with time-boundary annotations for each action, enabling hierarchical and time-localized understanding.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        4,
+        7
+      ],
+      "judge_rationale": "Covers three granularities (Surgery\u2192Phase\u2192Operation), hierarchical relationships, and time-boundary annotations, but omits multiple secondary surgeries per video and consensus boundary merging.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "question_id": "Q03",
+      "condition": "deck",
+      "answer": "Because videos can involve multiple procedures: primary surgery (cataract/glaucoma/corneal) is classified along with secondary surgeries, reflecting real surgical workflow composition rather than forcing a single label.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        7
+      ],
+      "judge_rationale": "Mentions primary + secondary surgery labels and multi-procedure videos, but omits the key motivation of coexisting ocular conditions treated by a single procedure.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "question_id": "Q04",
+      "condition": "deck",
+      "answer": "Videos were collected from YouTube (avoiding privacy issues) using keywords plus synonyms (e.g., cataract: PHACO, IOL, ECCE) targeting cataract/glaucoma/corneal surgery; preprocessing filtered low-res, black-and-white, non-human eye videos, and screening was done by 5 professionals then 6 ophthalmologists.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        6
+      ],
+      "judge_rationale": "Covers YouTube keyword search with synonyms, three surgery types, filtering (low-res, B&W, non-human eyes), and screening by 5 professionals + 6 ophthalmologists; omits animated-demonstration filter and 'abbreviations' nuance.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "question_id": "Q05",
+      "condition": "deck",
+      "answer": "2,278 videos totaling 284.8 hours; 66 surgery types (13 cataract, 14 glaucoma, 39 corneal); 102 phases, 150 operations; 77% HD; 523 videos annotated for localization with 7,320 phase instances and 9,795 operation instances (51.2 hours), avg. trimmed video 32 seconds.",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        8
+      ],
+      "judge_rationale": "All required statistics (2,278 videos, 284.8 hours, 66 surgery types with breakdown, 102 phases, 150 operations, 7,320 phase instances, 9,795 operation instances) present and matching slide 8.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "question_id": "Q06",
+      "condition": "deck",
+      "answer": "Four tasks: primary surgery presence recognition (untrimmed videos), phase & operation recognition (trimmed videos), phase localization, and phase anticipation; split is 70% train, 10% val, 20% test.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        9
+      ],
+      "judge_rationale": "Contains 70/10/20 split, untrimmed videos for surgery presence, and trimmed videos for phase/operation recognition, but omits use of primary surgery labels for the presence-recognition task.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "question_id": "Q07",
+      "condition": "deck",
+      "answer": "X-CLIP performed best for primary surgery presence recognition with overall Top-1 accuracy 58.9% (cataract 60.6%, cornea 61.4%).",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        10
+      ],
+      "judge_rationale": "Correctly identifies X-CLIP with 58.9% Top-1 accuracy, but omits the 32 input frames detail.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "question_id": "Q08",
+      "condition": "deck",
+      "answer": "ViFi-CLIP performed best: phase recognition 75.9% (cataract), operation recognition 75.1% (cataract) and 83.7% (cornea). More input frames (32 vs 16) generally improves performance.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        10
+      ],
+      "judge_rationale": "Correctly names ViFi-CLIP as best for phase and operation recognition with specific numbers, and notes more frames generally improve performance, but omits the 'not uniformly for every split' nuance.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "question_id": "Q09",
+      "condition": "deck",
+      "answer": "Best was TriDet with SwinViviT backbone, achieving average mAP of 50.4% (61.0% at IoU=0.1, 57.1% at IoU=0.3). Feature extraction details not specified in deck.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        11
+      ],
+      "judge_rationale": "Correctly reports TriDet with SwinViviT and 50.4% average mAP (supported by slide 11), but omits the entire feature-extraction pipeline (25 fps RGB, TV-L1 flow, I3D features, 100 interpolated features, 2048-d embedding).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "question_id": "Q10",
+      "condition": "deck",
+      "answer": "MViT V2 with pretraining (MViT V2*) performed best, with average Top-1 accuracy 48.2%; pretrained models outperform random initialization.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        11
+      ],
+      "judge_rationale": "Correctly identifies MViT V2* and 48.2% average Top-1 and that pretrained beats random init, but does not explicitly state pretraining on Kinetics 400 for this task.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "question_id": "Q11",
+      "condition": "deck",
+      "answer": "Dataset bias: YouTube videos include subtitles and additional windows; real-world complexity aids generalization but is challenging. Annotation bias: regional terminology differences (e.g., anterior vs pars plana vitrectomy), mitigated via unified definitions but regional variations remain.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        13
+      ],
+      "judge_rationale": "Covers dataset bias (subtitles, additional windows, real-world complexity), annotation bias with regional terminology (anterior vs pars plana vitrectomy) and unified definitions; omits watermarks among the YouTube artifacts.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "question_id": "Q12",
+      "condition": "deck",
+      "answer": "Pretrained models outperform random initialization for phase anticipation (slide 11), and pretraining on Kinetics 400 improves all tasks (slide 12); more observed data (higher ratio) improves anticipation, and more input frames (32 vs 16) improves recognition (slide 10).",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        10,
+        11,
+        12
+      ],
+      "judge_rationale": "Covers pretraining (random init vs pretrained, Kinetics 400) and more frames (32 vs 16) improving recognition with appropriate citations, but does not state that CLIP-based models (X-CLIP/ViFi-CLIP) outperform standard video models as evidence.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "question_id": "Q01",
+      "condition": "source_paper",
+      "answer": "Existing benchmarks suffer from: 1) small scale (most datasets \u2264100 videos, e.g., CATARACTS 50, CatRelDet 21); 2) limited surgery and phase categories (mostly cataract only, few phase labels); 3) coarse-grained annotations leading to annotation bias; 4) single time-boundary annotation ignoring continuity and hierarchical surgery-phase-operation relations; 5) uniform domain/style, hindering domain generalization testing.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All five required shortcomings are explicitly covered (small scale, limited categories, coarse/grained annotations, single time-boundary annotations, uniform domain). No slide citations provided.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "question_id": "Q02",
+      "condition": "source_paper",
+      "answer": "Each video is annotated with hierarchical, sequential, time-boundary labels at three granularity levels \u2014 surgery, phase, and operation \u2014 with an average of 22 operations per annotated video. Time-localized annotations enable temporal localization and prediction tasks (phase localization, phase anticipation), while hierarchical annotations support multi-level understanding and interpretability.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Covers three granularities, hierarchical/sequential relations, and time-localized boundaries, but omits multiple secondary surgeries per video and consensus boundary merging.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "question_id": "Q03",
+      "condition": "source_paper",
+      "answer": "Because eye diseases often coexist: a patient may have cataract plus glaucoma, so a single surgery often treats multiple ocular problems. Thus a video has one primary surgery but possibly multiple secondary surgeries; single-label classification cannot capture this multifaceted clinical reality.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All required elements present: coexisting ocular conditions, one primary label, multiple secondary labels, single procedure addressing multiple conditions.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "question_id": "Q04",
+      "condition": "source_paper",
+      "answer": "Videos were collected from YouTube via text-based search with synonyms/abbreviations of cataract, glaucoma, and corneal surgery keywords, avoiding privacy concerns. Preprocessing filtered low-resolution videos, black-and-white schemes, animations, and non-human (animal/pseudo) eyes; five professionals did initial screening with review by six attending ophthalmologists. Then 8 ophthalmologists performed surgery classification annotation (primary/secondary), and 15 ophthalmologists performed hierarchical time-boundary localization at surgery, phase, and operation levels, with complete-linkage clustering to merge boundaries with multiple agreements.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All elements present: YouTube keyword search with synonyms/abbreviations, three surgery types, filters (low-res, B&W, animated, non-human), five professionals screening plus six ophthalmologists review.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "question_id": "Q05",
+      "condition": "source_paper",
+      "answer": "OphNet has 2,278 surgical videos totaling 284.8 hours (~20\u00d7 the largest prior benchmark), covering 66 surgery types (13 cataract, 14 glaucoma, 39 corneal), with 102 phases and 150 operations. Annotated localization subset: 523 videos yielding 7,320 phase instances and 9,795 operation instances (51.2 hours); trimmed average duration 32s, untrimmed average 337s; over 77% videos are \u22651280\u00d7720 resolution.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All required statistics correct: 2,278 videos, 284.8 hours, 66 surgery types, 102 phases, 150 operations, 7,320 phase instances, 9,795 operation instances.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "question_id": "Q06",
+      "condition": "source_paper",
+      "answer": "Data were randomly split 70/10/20 for train/validation/test: 1,449/205/424 videos for presence recognition, and 5,024/730/1,566 phase segments and 6,856/975/1,964 operation segments for phase/operation recognition. Surgery presence recognition uses untrimmed videos as input, while phase and operation recognition use trimmed time-boundary segments.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Correct 70/10/20 split and untrimmed vs trimmed inputs, but omits that primary surgery labels are used for presence recognition.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "question_id": "Q07",
+      "condition": "source_paper",
+      "answer": "X-CLIP achieved the best overall Top-1 accuracy of 58.9% (X-CLIP32), also leading in cataract (60.6%) and glaucoma (53.5%); X-CLIP16 led corneal with 61.4% Top-1.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "X-CLIP, 32 frames, and 58.9% Top-1 all correctly stated.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "question_id": "Q08",
+      "condition": "source_paper",
+      "answer": "ViFi-CLIP (CLIP-based) performed best for both phase and operation classification, e.g., Top-1 68.4% (phase, all) and 65.0% (operation, all). More input frames generally had a positive effect on model performance (32 vs 16 frames tended to improve accuracy).",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Correctly identifies ViFi-CLIP as best for phase and operation recognition and notes more frames generally help, but omits the caveat that the frame effect was not uniform for every split.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "question_id": "Q09",
+      "condition": "source_paper",
+      "answer": "RGB frames were extracted at 25 fps, optical flow via TV-L1; an I3D model pre-trained on ImageNet was fine-tuned to generate features for each RGB and optical-flow frame; per-video features were uniformly interpolated to 100 fixed-length features and RGB+flow concatenated into a 2048-d embedding. TriDet with the SwinViviT backbone achieved the best average mAP of 50.4%.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All seven required elements present and correct: 25 fps, TV-L1, fine-tuned I3D pretrained on ImageNet, 100 features, 2048-d embedding, TriDet with SwinViviT, 50.4% average mAP.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "question_id": "Q10",
+      "condition": "source_paper",
+      "answer": "MViT V2 pre-trained (initialized) on Kinetics 400 (MViT V2*) performed best, achieving the highest average Top-1 accuracy of 48.2% across observation ratios [0.1:0.2:0.9].",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "MViT V2, Kinetics 400 pretraining, and 48.2% average Top-1 all correctly stated.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "question_id": "Q11",
+      "condition": "source_paper",
+      "answer": "1) Dataset bias: YouTube-sourced videos vary in style, include subtitles/watermarks and additional video windows, which can affect model effectiveness though they reflect real-world complexity and offer generalization opportunities. 2) Annotation bias: despite unified definitions, regional practices, terminology, and individual surgical practices may cause categorization inconsistencies; such biases are deemed inevitable though minimized.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Both limitations fully covered: YouTube artifacts (subtitles, watermarks, extra windows) reflecting real-world complexity, and annotation bias from regional practices/terminology despite unified definitions.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1386",
+      "deck_id": "1386_DECKBENCH",
+      "question_id": "Q12",
+      "condition": "source_paper",
+      "answer": "Models pre-trained on Kinetics 400 consistently outperformed randomly initialized counterparts in surgery recognition, phase/operation recognition, and phase anticipation (e.g., MViT V2* reached 48.2% average Top-1 in anticipation vs 47.5% from scratch). Also, using more input frames (32 vs 16) generally improved phase and operation classification, and longer observation ratios improved anticipation accuracy, supporting benefits of pretraining and richer temporal context.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Covers Kinetics-pretrained outperforming random init, more frames helping, and longer temporal context (anticipation), but omits the CLIP-based models (X-CLIP/ViFi-CLIP) outperforming standard video models evidence.",
+      "status": "ok"
+    }
+  ],
+  "provenance": {
+    "git_sha": "a4f2c81",
+    "timestamp": "2026-12-05T22:32:54.819236Z",
+    "model_roles": {
+      "reference_extraction": "deepseek-v4.1-flash",
+      "verification": "glm-5.3-flash",
+      "evidence_judge": "deepseek-v4.1-flash",
+      "slide_qa": "glm-5.3-flash",
+      "answer_judge": "glm-5.3-flash",
+      "visual": "deepseek-v4.1-flash"
+    },
+    "primary_model": "glm-5.3-flash",
+    "prompt_versions": {
+      "reference_extraction": "claims-0.1.0",
+      "verification": "verify-0.1.0"
+    },
+    "reference_content_hash": "6e2837f2799458cf08cec3976e0a3a87ce7286b966caa30666718e4f7bb33dbc",
+    "reference_reviewer": {
+      "reviewer_id": "verification_agent/a4f2c81",
+      "review_date": "2026-12-05",
+      "decision": "approved",
+      "notes": "Agent-verified (verify-0.1.0); checks: verbatim, counts, profiles, dedup, entailment, QA, prereqs. Actions: ['none']"
+    },
+    "reference_review_status": "verified",
+    "deck_id": "1386_DECKBENCH",
+    "profile_id": "UG30"
+  }
+}

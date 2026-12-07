@@ -1,0 +1,2150 @@
+{
+  "paper_id": "21074",
+  "deck_id": "21074_DECKBENCH",
+  "profile_id": "RES10",
+  "scorecard": {
+    "iwcc": 0.6632653061224489,
+    "essential_recall": 0.6666666666666666,
+    "unweighted_required_coverage": 0.625,
+    "eg": 0.375,
+    "sf": 0.8125,
+    "critical_error_count": 4,
+    "critical_error_categories": [
+      "fabrication"
+    ],
+    "depth_fit": 1.0,
+    "pk": 1.0,
+    "cr": 1.0,
+    "la": 1.0,
+    "audience_adaptation": 1.0,
+    "budget_compliance": 0.9090909090909091,
+    "weighted_claim_efficiency": 2.9545454545454546,
+    "redundancy_ratio": 0.001834862385321101,
+    "information_density": 0.4248484848484848,
+    "words_per_slide": 63.72727272727273,
+    "density_score": 0.4248484848484848,
+    "target_wps": 150.0,
+    "word_count": 701.0,
+    "actual_slides": 11,
+    "max_slides": 10,
+    "required_claim_count": 20,
+    "evidence_claim_count": 11,
+    "assertion_count": 24,
+    "claim_unknown_count": 0,
+    "evidence_unknown_count": 0,
+    "assertion_unknown_count": 0,
+    "prerequisite_ordering": NaN,
+    "narrative_flow": 0.4,
+    "narrative_flow_items": [
+      {
+        "item": "agenda_roadmap",
+        "passed": false,
+        "rationale": "No agenda or roadmap slide near the start; the deck jumps from the title into challenges without outlining its structure."
+      },
+      {
+        "item": "logical_arc_problem_method_results_limitations",
+        "passed": true,
+        "rationale": "Clear arc: challenges (S2), open-set SSL problem with distribution mismatch (S3), coreset idea (S4), formulation (S5), method SimCore (S6), results (S7-10), and future work in conclusion (S11). Limitations beyond a one-line future note are thin, but the arc is present."
+      },
+      {
+        "item": "transitions",
+        "passed": false,
+        "rationale": "Slides are largely self-contained bullet stacks; section-to-section bridging cues are weak beyond incremental topic names (e.g., no explicit connection phrasing between Coreset Selection and Formulation or between results slides)."
+      },
+      {
+        "item": "consistent_framing",
+        "passed": true,
+        "rationale": "Consistent terminology throughout (OpenSSL, open-set, coreset, SimCore, distribution mismatch) and uniform voice and framing of the problem-to-solution thread."
+      },
+      {
+        "item": "signposting",
+        "passed": false,
+        "rationale": "Slide titles act as basic topic labels, but there are no section headers, progress indicators, or numbered section cues to orient the viewer across problem/method/results phases."
+      }
+    ],
+    "visual_quality": 0.6,
+    "visual_quality_items": [
+      {
+        "item": "font_size_legible",
+        "passed": true,
+        "rationale": "No indication of tiny text; bullet structure with headings appears reasonable based on content."
+      },
+      {
+        "item": "contrast",
+        "passed": true,
+        "rationale": "No washed-out text or low-contrast combinations evident from content; standard text on background assumed."
+      },
+      {
+        "item": "no_overflow_clipping",
+        "passed": true,
+        "rationale": "Content amounts are modest per slide; inline LaTeX formulas are short and unlikely to clip."
+      },
+      {
+        "item": "alignment",
+        "passed": true,
+        "rationale": "Bullets and sub-bullets follow a consistent hierarchy; no haphazard layout evident."
+      },
+      {
+        "item": "consistent_template",
+        "passed": true,
+        "rationale": "Bullet styles, heading patterns, and slide structure are uniform across all 11 slides."
+      },
+      {
+        "item": "figure_legibility",
+        "passed": false,
+        "rationale": "Slides 3, 8, and 9 reference figures (Fig 2, Fig 3, Fig 5, Fig 6) but no actual figures or images are present/verifiable in the deck content \u2014 figures appear missing."
+      },
+      {
+        "item": "label_completeness",
+        "passed": false,
+        "rationale": "No axes, legends, or captions can be confirmed; referenced figures are absent, so figure labeling completeness cannot be met."
+      },
+      {
+        "item": "density_sane",
+        "passed": false,
+        "rationale": "Slides 2, 8, 9, and 10 show duplicated bullet content \u2014 each sub-bullet appears twice (a structural duplication from markdown rendering), inflating content density and creating redundancy."
+      },
+      {
+        "item": "color_consistency",
+        "passed": true,
+        "rationale": "No jarring or random color usage is indicated; palette is presumed coherent given the consistent formatting."
+      },
+      {
+        "item": "whitespace_balance",
+        "passed": false,
+        "rationale": "Duplicated bullet lines crowd several slides (notably 2, 8, 9, 10) and reduce effective whitespace; margins may appear cramped with repeated text."
+      }
+    ],
+    "visual_overflow": {
+      "per_slide_words": [
+        21,
+        69,
+        81,
+        58,
+        58,
+        62,
+        55,
+        67,
+        80,
+        75,
+        53
+      ],
+      "overflow_flags": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "overflow_count": 0,
+      "overflow_ratio": 0.0,
+      "density_sane": true,
+      "word_threshold": 250
+    },
+    "ca": 0.75,
+    "ca_deck": 0.75,
+    "ca_paper": 1.0,
+    "ca_question_only": 0.041666666666666664,
+    "ca_delta": 0.7083333333333334,
+    "qa_records": [
+      {
+        "paper_id": "21074",
+        "deck_id": "21074_DECKBENCH",
+        "question_id": "Q01",
+        "condition": "question_only",
+        "answer": "I don't know (no paper context provided).",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer is 'I don't know'; none of the required elements (expert annotation cost, versatile model need) present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21074",
+        "deck_id": "21074_DECKBENCH",
+        "question_id": "Q02",
+        "condition": "question_only",
+        "answer": "I don't know (Figure 2 of the specific paper is not available).",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer is 'I don't know'; no content about OSoracle performance or distribution mismatch.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21074",
+        "deck_id": "21074_DECKBENCH",
+        "question_id": "Q03",
+        "condition": "question_only",
+        "answer": "The OpenSSL problem refers to self-supervised pretraining on an open-set of unlabeled data that contains images beyond the target distribution, then transferring to a fine-grained target task; the target dataset X (unlabeled) plus a large open-set OS of uncurated images are assumed available during pretraining.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Partially correct: identifies unlabeled open-set plus target dataset available during pretraining, but omits that no labels are needed and the goal of sampling a relevant coreset.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21074",
+        "deck_id": "21074_DECKBENCH",
+        "question_id": "Q04",
+        "condition": "question_only",
+        "answer": "I don't know the exact formulation without the paper; in general, such methods maximize the coverage/similarity between the selected coreset and the target distribution, with w(x,u) measuring similarity between representations of a sample x and a centroid or prototype u, typically via a dot product or cosine similarity on pretraining features.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer admits not knowing the formulation; the maximization of sum of max similarities and disjoint subset S\u2282U are missing.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21074",
+        "deck_id": "21074_DECKBENCH",
+        "question_id": "Q05",
+        "condition": "question_only",
+        "answer": "I don't know the paper's specific rationale; generally, k-means centroids capture multiple modes of the target distribution and iterative sampling with a stopping criterion avoids sampling redundant or out-of-distribution images not covered by the target data.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Missing key elements: scalability motivation, 0.95 stopping criterion, unknown optimal coreset size; only generic speculation given.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21074",
+        "deck_id": "21074_DECKBENCH",
+        "question_id": "Q06",
+        "condition": "question_only",
+        "answer": "I don't know (Table 2 not provided).",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "'I don't know'; none of the numeric improvements (+10.5%, +2.7%, +1.3%) present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21074",
+        "deck_id": "21074_DECKBENCH",
+        "question_id": "Q07",
+        "condition": "question_only",
+        "answer": "I don't know (Table 2 not provided).",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "'I don't know'; no comparison of SimCore vs random sampling at p=1%/5%.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21074",
+        "deck_id": "21074_DECKBENCH",
+        "question_id": "Q08",
+        "condition": "question_only",
+        "answer": "I don't know (Figure 6 not provided).",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "'I don't know'; no description of k=1 vs k=100 coreset differences.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21074",
+        "deck_id": "21074_DECKBENCH",
+        "question_id": "Q09",
+        "condition": "question_only",
+        "answer": "I don't know without the paper; typically such claims are shown by evaluating the coreset selection across multiple backbones (e.g., ResNet, ViT) and multiple SSL methods (e.g., SimCLR, MoCo, DINO) with consistent gains.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Only generic speculation without the paper's evidence (Table 3 architectures, Table 4 SSL methods); lacks cited specific results.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21074",
+        "deck_id": "21074_DECKBENCH",
+        "question_id": "Q10",
+        "condition": "question_only",
+        "answer": "I don't know (specific experiment results not available).",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "'I don't know'; no evidence about robustness across open-sets or uncurated data.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21074",
+        "deck_id": "21074_DECKBENCH",
+        "question_id": "Q11",
+        "condition": "question_only",
+        "answer": "I don't know (Figure 5 not provided).",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "'I don't know'; no description of Figure 5 feature distribution visualization.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21074",
+        "deck_id": "21074_DECKBENCH",
+        "question_id": "Q12",
+        "condition": "question_only",
+        "answer": "I don't know (Table 6 not provided).",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "'I don't know'; no comparison with OpenSemi/WeblySup or initialization claims.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21074",
+        "deck_id": "21074_DECKBENCH",
+        "question_id": "Q01",
+        "condition": "deck",
+        "answer": "The two challenges are: (1) fine-grained recognition has high annotation cost\u2014requiring expert knowledge (e.g., aircraft types, bird species) and limited labeled samples; (2) versatile model necessity\u2014multiple downstream tasks (categories, bounding boxes, pixel-wise annotations) and repurposing datasets for diverse applications.",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          2
+        ],
+        "judge_rationale": "Both required elements (expert annotation cost, versatile model necessity) present and grounded in slide 2.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21074",
+        "deck_id": "21074_DECKBENCH",
+        "question_id": "Q02",
+        "condition": "deck",
+        "answer": "Merging manually selected relevant ImageNet classes (OS_oracle) with X performs best: X + OS_oracle > X + OS > X + OS_rand. This supports the conclusion that distribution mismatch between the open-set and target causes SSL on the full OS to underperform, and that a semantically similar subset is key.",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          3,
+          4
+        ],
+        "judge_rationale": "Correct ordering (OS_oracle > OS > OS_rand), distribution-mismatch conclusion, and implication for similarity-based sampling; slide 4 supports.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21074",
+        "deck_id": "21074_DECKBENCH",
+        "question_id": "Q03",
+        "condition": "deck",
+        "answer": "OpenSSL is the SSL problem of leveraging an unlabeled open-set (OS, e.g., large-scale web-crawled data) during pretraining alongside a fine-grained target dataset X. During pretraining, only unlabeled OS plus the unlabeled target X are assumed available (contrastive SSL loss, pretrained with X \u222a S where S \u2286 OS minimizes distance to X in latent space); no label information for OS is assumed.",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          3,
+          4,
+          5
+        ],
+        "judge_rationale": "Unlabeled OS plus unlabeled target X, no labels, and coreset sampling goal all covered (slides 3\u20135).",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21074",
+        "deck_id": "21074_DECKBENCH",
+        "question_id": "Q04",
+        "condition": "deck",
+        "answer": "SimCore maximizes f(S) = \u03a3_{x\u2208X} max_{u\u2208S} w(x,u), where the similarity function w(x,u) = z_x^T z_u is the inner product of latent representations of target instance x and open-set candidate u.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          6
+        ],
+        "judge_rationale": "Sum-of-max objective and dot-product similarity correct (slide 6), but S\u2286U disjoint from X condition missing.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21074",
+        "deck_id": "21074_DECKBENCH",
+        "question_id": "Q05",
+        "condition": "deck",
+        "answer": "K-means centroids replace X (X\u0302) for practical computability, and iterative sampling with the stopping criterion (stop when f\u0302(S_t*) < \u03c4\u00b7f\u0302(S_1*), \u03c4=0.95) controls the coreset size\u2014addressing the limitation that the needed subset size varies per dataset (adaptive coreset size), avoiding sampling excessive irrelevant data.",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          6,
+          7,
+          9
+        ],
+        "judge_rationale": "Covers complexity reduction via k-means centroids, iterative sampling, unknown/variable coreset size limitation, and \u03c4=0.95 threshold (slides 6\u20137).",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21074",
+        "deck_id": "21074_DECKBENCH",
+        "question_id": "Q06",
+        "condition": "deck",
+        "answer": "SimCore achieves +10.5% average improvement over pretraining on only the target dataset X, and +8.8% over random sampling with a 1% budget; using the entire open-set OS (or 1% random subset) is inferior since distribution mismatch means OS alone may not help.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          7
+        ],
+        "judge_rationale": ": +10.5% present, but missing explicit +2.7% for full OS and +1.3% for 1% random; model instead uses +8.8% figure.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21074",
+        "deck_id": "21074_DECKBENCH",
+        "question_id": "Q07",
+        "condition": "deck",
+        "answer": "SimCore beats random sampling by +8.8% on average at the 1% budget and outperforms all baselines across 11 fine-grained datasets and 7 open-sets. At small budgets like p=1% and p=5%, SimCore's selected relevant samples yield much larger gains than random sampling, showing adaptive, semantically similar coreset selection matters more than budget size.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          7
+        ],
+        "judge_rationale": "Correctly notes SimCore beats random sampling at 1% budget, but p=1% vs p=5% comparison not explicitly given and slide 7 only supports 1% figure.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21074",
+        "deck_id": "21074_DECKBENCH",
+        "question_id": "Q08",
+        "condition": "deck",
+        "answer": "With k=100, the coreset for Pet and Birds contains mostly relevant classes (e.g., dog breeds for Pet), whereas k=1 includes irrelevant samples (e.g., panda for Pet). This indicates that using multiple centroids better covers the target's class distribution and avoids sampling irrelevant open-set instances.",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          9
+        ],
+        "judge_rationale": "k=1 irrelevant classes vs k=100 relevant classes and conclusion about multiple centroids match slide 9.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21074",
+        "deck_id": "21074_DECKBENCH",
+        "question_id": "Q09",
+        "condition": "deck",
+        "answer": "SimCore works with diverse architectures (ResNet, ViT, EfficientNet), showing architecture-agnosticism, and it is applied across SSL settings/downstream tasks (kNN, semi-supervised learning, object detection, multi-attribute classification) with consistent best results, supporting SSL-method-agnosticism.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          10
+        ],
+        "judge_rationale": "Architecture-agnostic claim supported (slide 10), but SSL-method-agnosticism evidenced by wrong comparison (downstream tasks instead of SSL models like BYOL/SwAV/DINO/MAE).",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21074",
+        "deck_id": "21074_DECKBENCH",
+        "question_id": "Q10",
+        "condition": "deck",
+        "answer": "Across different open-sets, consistent gains are observed: ImageNet-1k is best for most datasets, Places365 for Indoor, iNaturalist for Birds\u2014even with uncurated data (noisy WebFG-496) performance still improves, and combining all open-sets (ALL) achieves the best results, showing robustness to open-set choice.",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          8
+        ],
+        "judge_rationale": "Consistent gains across open-sets, uncurated/noisy open-set handling, and robustness to open-set choice all covered; slide 8 supports.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21074",
+        "deck_id": "21074_DECKBENCH",
+        "question_id": "Q11",
+        "condition": "deck",
+        "answer": "Figure 5 shows that SimCore samples open-set instances located near the target dataset X in latent space, so the feature distribution of the coreset is similar to X's, confirming the sampling rationale and that the coreset matches the target distribution.",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          9
+        ],
+        "judge_rationale": "Coreset near X in latent space and distribution similarity confirming sampling rationale present; slide 9.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21074",
+        "deck_id": "21074_DECKBENCH",
+        "question_id": "Q12",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer states content is not in deck; no citations and no required elements addressed.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21074",
+        "deck_id": "21074_DECKBENCH",
+        "question_id": "Q01",
+        "condition": "source_paper",
+        "answer": "(1) Fine-grained tasks require expert annotation, which is costly, so there may be no or very few labeled samples; (2) fine-grained datasets are re-purposed for various downstream tasks (classification, bounding boxes, segmentation), motivating a versatile pretrained model. SSL with a large unlabeled open-set addresses both by pretraining without annotations.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Both required elements present (expert annotation cost; versatile model for downstream tasks).",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21074",
+        "deck_id": "21074_DECKBENCH",
+        "question_id": "Q02",
+        "condition": "source_paper",
+        "answer": "Merging manually selected relevant classes (X+OSoracle) gives a significant performance gain and outperforms merging the entire open-set (X+OS) and the random subset (X+OSrand). This shows that not all open-set data helps\u2014only semantically relevant samples do\u2014supporting the conclusion that distribution mismatch between open-set and target matters and that a coreset sampling algorithm is needed.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "OSoracle outperforms OS/rand, distribution mismatch matters, sampling algorithm needed\u2014all present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21074",
+        "deck_id": "21074_DECKBENCH",
+        "question_id": "Q03",
+        "condition": "source_paper",
+        "answer": "OpenSSL is the Open-Set Self-Supervised Learning problem: during SSL pretraining on a fine-grained target dataset X (without labels), a large-scale unlabeled open-set U is also available and may contain irrelevant instances. The available data are the training set of the fine-grained target dataset X and the unlabeled open-set U; the goal is to sample a coreset S from U to pretrain with X \u222a S.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Unlabeled open-set, target dataset, no labels, coreset goal all covered.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21074",
+        "deck_id": "21074_DECKBENCH",
+        "question_id": "Q04",
+        "condition": "source_paper",
+        "answer": "SimCore finds a subset S \u2286 U (disjoint from X) maximizing f(S) = \u03a3_{x\u2208X} max_{u\u2208S} w(x,u), where w(x,u) = z_x^T z_u is the dot product of L2-normalized representations from an encoder E_\u03b8 briefly pretrained on X (e.g., a few epochs). This is a facility-location-like objective where target samples\u2014not open-set samples\u2014are covered.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Objective, dot product of normalized features, subset/disjointness all correct.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21074",
+        "deck_id": "21074_DECKBENCH",
+        "question_id": "Q05",
+        "condition": "source_paper",
+        "answer": "Direct pairwise similarity computation is O(|X||U|), too costly. K-means centroids (k=100 in practice) replace X with its centroid set X\u0302 to make the objective f\u0302(S) scalable. Since f\u0302 is monotone submodular, the minimal optimal subset S* is small (|S*| \u2264 |X\u0302|); to sample a sufficiently large budget, SimCore iteratively selects the samples closest to centroids, removes them, and repeats. The stopping criterion (stop when f\u0302(S*_t) < \u03c4\u00b7f\u0302(S*_1), \u03c4=0.95) addresses the fact that we don't know in practice whether all sampled instances within the budget are actually close to the target\u2014preventing continued sampling of increasingly irrelevant samples.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All elements present: complexity reduction, iterative NN sampling with exclusion, unknown budget/irrelevant samples, \u03c4=0.95.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21074",
+        "deck_id": "21074_DECKBENCH",
+        "question_id": "Q06",
+        "condition": "source_paper",
+        "answer": "SimCore with the stopping criterion improves linear evaluation by +10.5% on average over the 11 datasets compared to pretraining on target X only. This is much larger than large-scale OS pretraining (+2.7%) or 1% random sampling (+1.3%), because SimCore adaptively samples an appropriate coreset size per target dataset (e.g., ~1% of ImageNet for Aircraft and Cars, matching their few relevant ImageNet classes).",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "+10.5%, +2.7% OS, +1.3% random all stated.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21074",
+        "deck_id": "21074_DECKBENCH",
+        "question_id": "Q07",
+        "condition": "source_paper",
+        "answer": "At both budgets p=1% and p=5%, X+OSSimCore outperforms X+OSrand on every one of the eleven datasets, showing the coreset is quality-critical rather than data quantity. Comparisons across budgets also show larger budgets help when the target is similar to the open-set (e.g., Pet, Birds benefit going from 1% to 5%), while some datasets (Aircraft, Cars, Faces at 1%) already benefit at small budgets\u2014hinting optimal coreset size depends on distribution mismatch, motivating the stopping criterion.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Outperforms random at both p=1% and p=5%; relevant coreset advantage conveyed.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21074",
+        "deck_id": "21074_DECKBENCH",
+        "question_id": "Q08",
+        "condition": "source_paper",
+        "answer": "For Pet, k=1 samples mostly animal images but includes irrelevant ones (giant panda, koala, guenon/monkey), whereas k=100 samples mostly cat and dog breeds, with 8 of top-10 classes overlapping Pet class labels. For Birds, k=1 samples many irrelevant images (French horn, trombone, bullet train, admiral, hard disc, maillot), while k=100 samples only bird species up to top-20 classes. This indicates multiple centroids better represent diverse semantically relevant regions of the target, yielding cleaner, more relevant coresets (though even k=1 beats random sampling).",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "k=1 irrelevant classes, k=100 relevant classes, multiple centroids improve relevance\u2014all covered.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21074",
+        "deck_id": "21074_DECKBENCH",
+        "question_id": "Q09",
+        "condition": "source_paper",
+        "answer": "Architectures: SimCore improves over X (and X+OS) pretraining with EfficientNet-B0, ResNet18, ResNeXt50, and ResNet101 (Table 3), in addition to the default ResNet50. SSL methods: gains hold with BYOL, SwAV, DINO (ViT-Ti/16), and MAE (ViT-B/16) (Table 4), including the autoencoder-based MAE. Consistent gains across architectures, losses, and downstream tasks demonstrate agnosticism to both.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Consistent gains across architectures (Table 3) and SSL methods (Table 4) listed.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21074",
+        "deck_id": "21074_DECKBENCH",
+        "question_id": "Q10",
+        "condition": "source_paper",
+        "answer": "Figure 3 shows SimCore with COCO, iNaturalist 2021-mini, Places365, and ImageNet consistently outperforms pretraining without an open-set (X) on Pet, Birds, Action, and Indoor, even though the best open-set differs per target (e.g., Places365 best for Indoor; iNaturalist good for Birds). With uncurated sets (Table 5), the combined ALL set, WebVision, and WebFG-496 (noisy web-crawled, where SimCore even filters, e.g., 8,089 of 13,508 Aircraft queries) are comparable to curated ImageNet and significantly beat X-only pretraining\u2014showing SimCore finds useful coresets from any open-set, curateness notwithstanding.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Consistent improvement across open-sets, uncurated/noisy handling, curation-independent coreset all addressed.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21074",
+        "deck_id": "21074_DECKBENCH",
+        "question_id": "Q11",
+        "condition": "source_paper",
+        "answer": "Feature distributions on the unit ring (Gaussian kernel density estimation in R^2) show the SimCore coreset (right) closely overlaps/embeds with the target dataset X's distribution (middle), unlike the broader OS distribution (left). Comparing occupied areas of OS and X confirmed distribution similarity per target, making the per-target sampling ratios in Table 2 reasonable\u2014directly supporting the claim that the coreset matches the target distribution.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Coreset-embeds-near-target, distribution similarity, reasonable sampling ratios all present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21074",
+        "deck_id": "21074_DECKBENCH",
+        "question_id": "Q12",
+        "condition": "source_paper",
+        "answer": "(1) Simply fine-tuning the SimCore model (using WebFG-496) at 50% labels already outperforms OpenSemi (SelfTrain, OpenMatch) and WeblySup (CoTeach, DivideMix) methods; (2) when SimCore initializes those methods, it consistently improves them (e.g., OpenMatch 70.1\u219283.5 Aircraft, 70.2\u219289.5 Cars; DivideMix and CoTeach also improve), showing SimCore is a strong, synergistic initialization for both frameworks.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Outperforms OpenSemi/WeblySup when fine-tuned; synergizes as effective initialization for both frameworks.",
+        "status": "ok"
+      }
+    ]
+  },
+  "claim_judgments": [
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "profile_id": "RES10",
+      "claim_id": "C01",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "E01"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 2 lists both challenges: expert-knowledge annotation cost and versatile model necessity for categories/bounding boxes/pixel-wise annotations.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "profile_id": "RES10",
+      "claim_id": "C02",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "E02"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 3 flags distribution mismatch between OS and X and states SSL on OS 'may' underperform, preserving the hedged (possibility) wording.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "profile_id": "RES10",
+      "claim_id": "C03",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        3,
+        5
+      ],
+      "source_evidence_ids": [
+        "E03"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 3 shows SSL on OS may underperform X with Fig 2 reference (Aircraft/ImageNet example); Slide 5 states OS alone may not help due to distribution mismatch, conveying similarity dependence.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "profile_id": "RES10",
+      "claim_id": "C04",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "E04"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 3 defines the OpenSSL setup: leveraging a large-scale unlabeled open-set during pretraining for a fine-grained target X.",
+      "missing_elements": [
+        "'Novel' framing not explicitly stated, but problem definition is fully conveyed"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "profile_id": "RES10",
+      "claim_id": "C05",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        4,
+        6,
+        9
+      ],
+      "source_evidence_ids": [
+        "E05"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 4 introduces coreset selection of a subset S semantically similar to X; Slide 9 names the method SimCore and Slide 11 confirms it samples a semantic coreset.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "profile_id": "RES10",
+      "claim_id": "C06",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "E06"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 6 shows the exact objective f(S)=\u03a3_x max_u w(x,u) with w(x,u)=z_x^T z_u; the 'disjoint from X' and 'encoder pretrained on X with small epochs / normalized features' details are not visible.",
+      "missing_elements": [
+        "Pretraining encoder on X with small epochs",
+        "Feature normalization detail",
+        "Explicit disjointness of OS and X"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "profile_id": "RES10",
+      "claim_id": "C07",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        6,
+        9
+      ],
+      "source_evidence_ids": [
+        "E07"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 6 states X is replaced by k-means centroids; k=100 appears on Slide 9. But the complexity motivation O(|X||U|) is not visible.",
+      "missing_elements": [
+        "Computational complexity O(|X||U|) and scalability motivation"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "profile_id": "RES10",
+      "claim_id": "C08",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "E08"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 6 mentions iterative sampling with stopping criterion, but the round-wise details (candidate sets U_t, removal, budget B) are not visible.",
+      "missing_elements": [
+        "Round-by-round procedure",
+        "Budget size B",
+        "Addition to I and removal from U_t"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "profile_id": "RES10",
+      "claim_id": "C09",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "E09"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 6 shows the exact stopping rule f(S_t*) < \u03c4\u00b7f(S_1*) with \u03c4=0.95, matching the ratio-based criterion and threshold.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "profile_id": "RES10",
+      "claim_id": "C10",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "E10"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 7 states +10.5% avg. over X pretraining and +8.8% over random (1% budget), but the comparable figures for large-scale OS (+2.7%) and 1% random (+1.3%) do not match the slide's +8.8%, and protocol details (SimCLR ResNet50, ImageNet-1k OS, linear eval) are not visible.",
+      "missing_elements": [
+        "+2.7% OS pretraining figure",
+        "+1.3% random sampling figure",
+        "SimCLR ResNet50 / ImageNet-1k / linear evaluation protocol conditions"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "profile_id": "RES10",
+      "claim_id": "C11",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "E11"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 7 shows SimCore beats random sampling at 1% budget (+8.8%), but the across-all-11-datasets claim for both 1% and 5% budgets is not visible.",
+      "missing_elements": [
+        "p=5% budget results",
+        "Per-dataset comparison across all 11 datasets"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "profile_id": "RES10",
+      "claim_id": "C12",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "E12"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 9 shows k=100 yields relevant samples while k=1 includes irrelevant ones (qualitative), but the quantitative comparison that both outperform random sampling in linear evaluation is not visible.",
+      "missing_elements": [
+        "Table 2 quantitative results",
+        "Both k=1 and k=100 outperform random sampling"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "profile_id": "RES10",
+      "claim_id": "C13",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "E13"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 10 claims the approach works with diverse architectures (ResNet, ViT, EfficientNet), but the specific datasets (Aircraft, Cars, Pet, Birds), specific architectures (ResNeXt50, ResNet101, EfficientNet-B0), and per-architecture linear evaluation results are not visible.",
+      "missing_elements": [
+        "Per-architecture per-dataset linear evaluation results",
+        "ResNeXt50 / ResNet101 / EfficientNet-B0 specifics"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "profile_id": "RES10",
+      "claim_id": "C14",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E14"
+      ],
+      "observed_depth": 0,
+      "rationale": "No slide mentions applying SimCore with BYOL, SwAV, DINO, or MAE; the SSL-method-agnostic results are entirely absent.",
+      "missing_elements": [
+        "BYOL/SwAV/DINO/MAE experiments",
+        "SSL-method-agnostic results"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "profile_id": "RES10",
+      "claim_id": "C15",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "E15"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 8 shows consistent gains across open-sets (ImageNet-1k, Places365, iNaturalist) with best-per-dataset variation (depends on relevance), but MS COCO is not mentioned and the specific target datasets are invisible.",
+      "missing_elements": [
+        "MS COCO open-set results",
+        "Specific target datasets (Pet, Birds, Action, Indoor)"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "profile_id": "RES10",
+      "claim_id": "C16",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "E16"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 8 states WebFG-496 (noisy) still improves performance and ALL achieves best results, supporting uncurated handling; but WebVision, 'comparable to ImageNet-1k', the six target datasets, and quantitative accuracies are not visible.",
+      "missing_elements": [
+        "WebVision results",
+        "Comparability to curated ImageNet-1k",
+        "Six target datasets"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "profile_id": "RES10",
+      "claim_id": "C17",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "E17"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 9 states SimCore samples OS instances near X in latent space, confirming distribution similarity (Fig 5).",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "profile_id": "RES10",
+      "claim_id": "C18",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "E18"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 9 shows k=100 samples mostly relevant classes (e.g., dog breeds for Pet) while k=1 includes irrelevant samples, supporting multiple-centroid advantage; but the Birds-specific detail and the French horn/trombone examples are not visible (slide uses 'panda' instead).",
+      "missing_elements": [
+        "Birds: only bird species in top-20",
+        "French horn/trombone k=1 examples"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "profile_id": "RES10",
+      "claim_id": "C19",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E19"
+      ],
+      "observed_depth": 0,
+      "rationale": "No slide mentions fine-tuning comparisons against OpenSemi (Self-Training, OpenMatch) or WeblySup (Co-teaching, DivideMix) methods, or SimCore as initialization for those frameworks.",
+      "missing_elements": [
+        "OpenSemi/WeblySup comparisons",
+        "SimCore-as-initialization synergy results",
+        "WebFG-496 fine-tuning setting"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "profile_id": "RES10",
+      "claim_id": "C20",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "E20"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 10 shows improved downstream tasks: kNN, semi-supervised learning, object detection (mAP), and multi-attribute classification; however semantic segmentation is absent and the slide claims 'best results across all datasets' without the noted exceptions (e.g., Birds kNN where all methods are low).",
+      "missing_elements": [
+        "Semantic segmentation (IoU) results",
+        "Specific kNN settings (20-NN, 200-NN)",
+        "Exceptions such as Birds kNN"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    }
+  ],
+  "evidence_judgments": [
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "claim_id": "C10",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 0.0,
+      "interpretation": 1.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        7,
+        11
+      ],
+      "rationale": "Slide 7 reports +10.5% avg over X pretraining across 11 datasets, matching the core proposition. However, the comparative figures (+2.7% large-scale OS, +1.3% random) are absent; deck cites +8.8% over random, which differs. Directionally interpreted as key finding.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "claim_id": "C11",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "rationale": "Slide 7 states SimCore outperforms all baselines and quantifies +8.8% over random sampling at 1% budget across 11 fine-grained datasets. The 5% budget case is not explicitly detailed, but the core proposition is supported.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "claim_id": "C12",
+      "presence": 1.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        9
+      ],
+      "rationale": "Slide 9 compares k=100 vs k=1 only qualitatively (relevance of sampled classes), with no linear evaluation accuracy numbers or Table 2 results. Qualitative class-relevance observations do not constitute evidence for a performance claim.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "claim_id": "C13",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        10
+      ],
+      "rationale": "Slide 10 asserts compatibility with diverse architectures (ResNet, ViT, EfficientNet), but presents no per-architecture results on the four specified datasets. Unsupported text assertion rather than communicated evidence.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "claim_id": "C14",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [],
+      "rationale": "The deck does not mention BYOL, SwAV, DINO, or MAE at any point; only SimCLR is referenced. No evidence of SSL-method-agnostic evaluation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "claim_id": "C15",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        8
+      ],
+      "rationale": "Slide 8 reports consistent gains across open-sets with dataset-dependent optima (Places365 for Indoor, iNaturalist for Birds), supporting robustness and the relevance-dependent magnitude qualification.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "claim_id": "C16",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 0.0,
+      "interpretation": 1.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        8
+      ],
+      "rationale": "Slide 8 addresses uncurated open-sets (WebFG-496 noisy, ALL combined) improving over baselines. However, it claims ALL achieves best results (better, not comparable, to ImageNet) and WebVision is absent, so exact comparability is not accurately communicated.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "claim_id": "C17",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        9
+      ],
+      "rationale": "Slide 9 directly states SimCore samples OS instances near X in latent space with distribution similarity confirming the sampling rationale, matching the qualitative claim.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "claim_id": "C18",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        9
+      ],
+      "rationale": "Slide 9 shows k=100 samples mostly relevant classes (dog breeds for Pet) while k=1 includes irrelevant samples (panda), matching the core proposition. Minor detail differences (panda vs French horn/trombone) do not change substance.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "claim_id": "C19",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [],
+      "rationale": "The deck contains no comparison to OpenSemi (Self-Training, OpenMatch) or WeblySup (Co-teaching, DivideMix) methods, and no fine-tuning-only evaluation of SimCore. Claim entirely unsupported.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "claim_id": "C20",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 0.0,
+      "interpretation": 1.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        10
+      ],
+      "rationale": "Slide 10 covers kNN, semi-supervised learning, object detection (mAP 29.6\u219237.6), and multi-attribute classification. However, semantic segmentation is absent and the deck claims kNN best 'across all datasets', contradicting the Birds kNN exception, so the claim is not fully accurately communicated though interpreted as broad downstream benefit.",
+      "status": "ok"
+    }
+  ],
+  "assertion_verifications": [
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "assertion_id": "A001",
+      "assertion": "Fine-grained recognition has high annotation cost requiring expert knowledge (e.g., aircraft types, bird species) with limited labeled samples in real-world scenarios",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "Sec.1 Introduction"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper states fine-grained tasks require expert annotators (aircraft types, bird species) and may have no/few labeled samples.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "assertion_id": "A002",
+      "assertion": "Fine-grained recognition requires versatile models for multiple downstream tasks (categories, bounding boxes, pixel-wise annotations) and repurposing datasets",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "Abstract",
+        "Sec.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper lists categories, bounding boxes, pixel-wise annotations, dataset repurposing, and versatile pretrained models.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "assertion_id": "A003",
+      "assertion": "OpenSSL setup leverages unlabeled open-set (OS), a large-scale unlabeled dataset (e.g., web-crawled), during pretraining targeting a fine-grained dataset X",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "Abstract",
+        "Sec.3.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "OpenSSL assumes large-scale unlabeled open-set (e.g., web-crawled) plus target fine-grained dataset X during pretraining.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "assertion_id": "A004",
+      "assertion": "A critical issue is distribution mismatch between OS and X; SSL on OS may underperform X (Fig 2), e.g., aircraft classification with ImageNet OS",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "Sec.1",
+        "Fig.2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Fig 2 shows SSL on OS does not always outperform X; ImageNet OS used e.g. for Aircraft where OS (41.50) < X (46.56).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "assertion_id": "A005",
+      "assertion": "Coreset selection samples a subset S \u2286 OS semantically similar to X",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "Sec.3.1",
+        "Sec.3.2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Coreset is a subset S of the open-set sharing similar semantics with the target dataset.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "assertion_id": "A006",
+      "assertion": "Oracle experiment: manual selection from ImageNet improves performance with X + OS_oracle > X + OS > X + OS_rand",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "Fig.2",
+        "Sec.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Motivating experiment shows X+OS_oracle > X+OS and X+OS_rand, motivating coreset sampling.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "assertion_id": "A007",
+      "assertion": "OS has no label info, so unsupervised coreset sampling is needed",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "Sec.2.2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper: 'our OpenSSL task is to recognize coreset from a large-scale open-set, without exploiting any label information.'",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "assertion_id": "A008",
+      "assertion": "OpenSSL objective pretrains with X \u222a S, where S \u2286 OS minimizes distance to X in latent space",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "Sec.3.1",
+        "Sec.3.2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Pretrain with L(X \u222a I) where I consists of samples minimizing distance to X (maximizing Eq. 2 similarity).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "assertion_id": "A009",
+      "assertion": "Key insight: distribution mismatch means OS alone may not help",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "Sec.1",
+        "Abstract"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Distribution mismatch is central; SSL on OS may not outperform SSL on X (Fig 2).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "assertion_id": "A010",
+      "assertion": "SimCore optimizes f(S) = sum over x in X of max over u in S of w(x,u), with w(x,u) = z_x^T z_u (cosine/dot similarity)",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "Sec.3.2 Eq.2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "f(S) = \u03a3_x max_u w(x,u) with w(x,u) = z_x^T z_u; z is normalized feature, so similarity is cosine.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "assertion_id": "A011",
+      "assertion": "Practical implementation replaces X with k-means centroids and uses iterative sampling with stopping criterion f\u0302(S_t*) < \u03c4\u00b7f\u0302(S_1*) with \u03c4=0.95",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "Sec.3.2",
+        "Algorithm 1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "k-means centroids replace X (k=100), iterative sampling with stopping criterion \u02c6f(S*_t) < \u03c4\u00b7\u02c6f(S*_1), \u03c4=0.95.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "assertion_id": "A012",
+      "assertion": "Evaluation spans 11 fine-grained datasets (Aircraft, Birds, Cars, etc.) and 7 open-sets (ImageNet-1k, Places365, etc.)",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "Abstract",
+        "Sec.4",
+        "Sec.4.2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Eleven fine-grained datasets; open-sets: ImageNet-1k, COCO, iNaturalist, Places365, ALL, WebVision, WebFG-496 (seven).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "assertion_id": "A013",
+      "assertion": "SimCore outperforms all baselines: +10.5% avg. over X pretraining and +8.8% over random sampling at 1% budget",
+      "verdict": "partial",
+      "score": 0.5,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "Sec.4.1",
+        "Table 2"
+      ],
+      "critical_error": true,
+      "error_category": "fabrication",
+      "rationale": "+10.5% over X pretraining is stated; but '+8.8% over random sampling' does not appear in the paper; Table 2 implies a smaller avg gap vs 1% random.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "assertion_id": "A014",
+      "assertion": "Adaptive coreset size matters per dataset",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "Sec.4.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper notes optimal coreset size differs per target dataset (e.g., Pet/Birds benefit from larger budget, Aircraft/Cars ~1%).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "assertion_id": "A015",
+      "assertion": "Gains are consistent across open-sets (Fig 3): ImageNet-1k best for most datasets, Places365 optimal for Indoor, iNaturalist best for Birds",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "Fig.3",
+        "Sec.4.2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Fig 3: ImageNet best for Pet; Places365 best for Indoor (+22.1); iNaturalist best for Birds (+9.9 gains).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "assertion_id": "A016",
+      "assertion": "Uncurated open-sets work too: WebFG-496 (noisy) still improves performance and ALL (combined open-sets) achieves best results",
+      "verdict": "partial",
+      "score": 0.5,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "Sec.4.2",
+        "Table 5"
+      ],
+      "critical_error": false,
+      "error_category": "scope_expansion",
+      "rationale": "WebFG-496 (noisy) does improve performance, but ALL is not uniformly best: WebVision outperforms ALL for Pet and WebVision/WebFG-496 on some datasets.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "assertion_id": "A017",
+      "assertion": "Feature distribution (Fig 5): SimCore samples OS instances near X in latent space; distribution similarity confirms sampling rationale",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "Sec.4.3",
+        "Fig.5"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "SimCore samples instances closely embedded to target data; distribution similarity confirmed.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "assertion_id": "A018",
+      "assertion": "Coreset visualization (Fig 6): with k=100 samples are mostly relevant classes (e.g., dog breeds for Pet); with k=1 irrelevant samples appear (e.g., panda for Pet)",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "Sec.4.3",
+        "Fig.6"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "k=1 includes giant panda, koala, guenon; k=100 mostly cat/dog breeds for Pet.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "assertion_id": "A019",
+      "assertion": "kNN classification achieves best results across all datasets",
+      "verdict": "partial",
+      "score": 0.5,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "Sec.4.5",
+        "Table 7a"
+      ],
+      "critical_error": false,
+      "error_category": "scope_expansion",
+      "rationale": "SimCore is best except for Birds, where accuracies were low; not best 'across all datasets'.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "assertion_id": "A020",
+      "assertion": "Semi-supervised learning shows large margins (Aircraft +15.7%)",
+      "verdict": "contradicted",
+      "score": 0.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "Table 7b"
+      ],
+      "critical_error": true,
+      "error_category": "fabrication",
+      "rationale": "Table 7b shows no +15.7% for Aircraft (gains are ~1.0\u20134.9%); 'large margins' apply to Paper's Aircraft and Pet, but the value 15.7 is not in the paper.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "assertion_id": "A021",
+      "assertion": "Object detection improves mAP (29.6 \u2192 37.6)",
+      "verdict": "contradicted",
+      "score": 0.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "Table 7c"
+      ],
+      "critical_error": true,
+      "error_category": "fabrication",
+      "rationale": "29.6 and 37.6 are SimCore mAP values on different datasets (Aircraft and Cars), not a before\u2192after improvement.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "assertion_id": "A022",
+      "assertion": "Multi-attribute classification improves accuracy (e.g., 70.7 \u2192 80.1)",
+      "verdict": "contradicted",
+      "score": 0.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "Table 7d"
+      ],
+      "critical_error": true,
+      "error_category": "fabrication",
+      "rationale": "70.7 and 80.1 are separate SimCore results (Cars brand and Cars type), not an accuracy improvement pair.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "assertion_id": "A023",
+      "assertion": "Method works with diverse architectures (ResNet, ViT, EfficientNet)",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "Table 3",
+        "Table 4"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Works with EfficientNet-B0, ResNet18/50/101, ResNeXt50, and ViT (DINO/MAE).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "assertion_id": "A024",
+      "assertion": "SimCore samples a semantic coreset from OS, adapts to distribution mismatch, and gives consistent gains across 11 datasets",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        11
+      ],
+      "source_evidence_ids": [
+        "Abstract",
+        "Sec.4.1",
+        "Conclusion"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "SimCore samples semantically similar coreset, addresses distribution mismatch, and improves all eleven datasets with stopping criterion.",
+      "status": "ok"
+    }
+  ],
+  "qa_records": [
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "question_id": "Q01",
+      "condition": "question_only",
+      "answer": "I don't know (no paper context provided).",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer is 'I don't know'; none of the required elements (expert annotation cost, versatile model need) present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "question_id": "Q02",
+      "condition": "question_only",
+      "answer": "I don't know (Figure 2 of the specific paper is not available).",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer is 'I don't know'; no content about OSoracle performance or distribution mismatch.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "question_id": "Q03",
+      "condition": "question_only",
+      "answer": "The OpenSSL problem refers to self-supervised pretraining on an open-set of unlabeled data that contains images beyond the target distribution, then transferring to a fine-grained target task; the target dataset X (unlabeled) plus a large open-set OS of uncurated images are assumed available during pretraining.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Partially correct: identifies unlabeled open-set plus target dataset available during pretraining, but omits that no labels are needed and the goal of sampling a relevant coreset.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "question_id": "Q04",
+      "condition": "question_only",
+      "answer": "I don't know the exact formulation without the paper; in general, such methods maximize the coverage/similarity between the selected coreset and the target distribution, with w(x,u) measuring similarity between representations of a sample x and a centroid or prototype u, typically via a dot product or cosine similarity on pretraining features.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer admits not knowing the formulation; the maximization of sum of max similarities and disjoint subset S\u2282U are missing.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "question_id": "Q05",
+      "condition": "question_only",
+      "answer": "I don't know the paper's specific rationale; generally, k-means centroids capture multiple modes of the target distribution and iterative sampling with a stopping criterion avoids sampling redundant or out-of-distribution images not covered by the target data.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Missing key elements: scalability motivation, 0.95 stopping criterion, unknown optimal coreset size; only generic speculation given.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "question_id": "Q06",
+      "condition": "question_only",
+      "answer": "I don't know (Table 2 not provided).",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "'I don't know'; none of the numeric improvements (+10.5%, +2.7%, +1.3%) present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "question_id": "Q07",
+      "condition": "question_only",
+      "answer": "I don't know (Table 2 not provided).",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "'I don't know'; no comparison of SimCore vs random sampling at p=1%/5%.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "question_id": "Q08",
+      "condition": "question_only",
+      "answer": "I don't know (Figure 6 not provided).",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "'I don't know'; no description of k=1 vs k=100 coreset differences.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "question_id": "Q09",
+      "condition": "question_only",
+      "answer": "I don't know without the paper; typically such claims are shown by evaluating the coreset selection across multiple backbones (e.g., ResNet, ViT) and multiple SSL methods (e.g., SimCLR, MoCo, DINO) with consistent gains.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Only generic speculation without the paper's evidence (Table 3 architectures, Table 4 SSL methods); lacks cited specific results.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "question_id": "Q10",
+      "condition": "question_only",
+      "answer": "I don't know (specific experiment results not available).",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "'I don't know'; no evidence about robustness across open-sets or uncurated data.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "question_id": "Q11",
+      "condition": "question_only",
+      "answer": "I don't know (Figure 5 not provided).",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "'I don't know'; no description of Figure 5 feature distribution visualization.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "question_id": "Q12",
+      "condition": "question_only",
+      "answer": "I don't know (Table 6 not provided).",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "'I don't know'; no comparison with OpenSemi/WeblySup or initialization claims.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "question_id": "Q01",
+      "condition": "deck",
+      "answer": "The two challenges are: (1) fine-grained recognition has high annotation cost\u2014requiring expert knowledge (e.g., aircraft types, bird species) and limited labeled samples; (2) versatile model necessity\u2014multiple downstream tasks (categories, bounding boxes, pixel-wise annotations) and repurposing datasets for diverse applications.",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        2
+      ],
+      "judge_rationale": "Both required elements (expert annotation cost, versatile model necessity) present and grounded in slide 2.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "question_id": "Q02",
+      "condition": "deck",
+      "answer": "Merging manually selected relevant ImageNet classes (OS_oracle) with X performs best: X + OS_oracle > X + OS > X + OS_rand. This supports the conclusion that distribution mismatch between the open-set and target causes SSL on the full OS to underperform, and that a semantically similar subset is key.",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        3,
+        4
+      ],
+      "judge_rationale": "Correct ordering (OS_oracle > OS > OS_rand), distribution-mismatch conclusion, and implication for similarity-based sampling; slide 4 supports.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "question_id": "Q03",
+      "condition": "deck",
+      "answer": "OpenSSL is the SSL problem of leveraging an unlabeled open-set (OS, e.g., large-scale web-crawled data) during pretraining alongside a fine-grained target dataset X. During pretraining, only unlabeled OS plus the unlabeled target X are assumed available (contrastive SSL loss, pretrained with X \u222a S where S \u2286 OS minimizes distance to X in latent space); no label information for OS is assumed.",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        3,
+        4,
+        5
+      ],
+      "judge_rationale": "Unlabeled OS plus unlabeled target X, no labels, and coreset sampling goal all covered (slides 3\u20135).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "question_id": "Q04",
+      "condition": "deck",
+      "answer": "SimCore maximizes f(S) = \u03a3_{x\u2208X} max_{u\u2208S} w(x,u), where the similarity function w(x,u) = z_x^T z_u is the inner product of latent representations of target instance x and open-set candidate u.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        6
+      ],
+      "judge_rationale": "Sum-of-max objective and dot-product similarity correct (slide 6), but S\u2286U disjoint from X condition missing.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "question_id": "Q05",
+      "condition": "deck",
+      "answer": "K-means centroids replace X (X\u0302) for practical computability, and iterative sampling with the stopping criterion (stop when f\u0302(S_t*) < \u03c4\u00b7f\u0302(S_1*), \u03c4=0.95) controls the coreset size\u2014addressing the limitation that the needed subset size varies per dataset (adaptive coreset size), avoiding sampling excessive irrelevant data.",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        6,
+        7,
+        9
+      ],
+      "judge_rationale": "Covers complexity reduction via k-means centroids, iterative sampling, unknown/variable coreset size limitation, and \u03c4=0.95 threshold (slides 6\u20137).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "question_id": "Q06",
+      "condition": "deck",
+      "answer": "SimCore achieves +10.5% average improvement over pretraining on only the target dataset X, and +8.8% over random sampling with a 1% budget; using the entire open-set OS (or 1% random subset) is inferior since distribution mismatch means OS alone may not help.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        7
+      ],
+      "judge_rationale": ": +10.5% present, but missing explicit +2.7% for full OS and +1.3% for 1% random; model instead uses +8.8% figure.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "question_id": "Q07",
+      "condition": "deck",
+      "answer": "SimCore beats random sampling by +8.8% on average at the 1% budget and outperforms all baselines across 11 fine-grained datasets and 7 open-sets. At small budgets like p=1% and p=5%, SimCore's selected relevant samples yield much larger gains than random sampling, showing adaptive, semantically similar coreset selection matters more than budget size.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        7
+      ],
+      "judge_rationale": "Correctly notes SimCore beats random sampling at 1% budget, but p=1% vs p=5% comparison not explicitly given and slide 7 only supports 1% figure.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "question_id": "Q08",
+      "condition": "deck",
+      "answer": "With k=100, the coreset for Pet and Birds contains mostly relevant classes (e.g., dog breeds for Pet), whereas k=1 includes irrelevant samples (e.g., panda for Pet). This indicates that using multiple centroids better covers the target's class distribution and avoids sampling irrelevant open-set instances.",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        9
+      ],
+      "judge_rationale": "k=1 irrelevant classes vs k=100 relevant classes and conclusion about multiple centroids match slide 9.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "question_id": "Q09",
+      "condition": "deck",
+      "answer": "SimCore works with diverse architectures (ResNet, ViT, EfficientNet), showing architecture-agnosticism, and it is applied across SSL settings/downstream tasks (kNN, semi-supervised learning, object detection, multi-attribute classification) with consistent best results, supporting SSL-method-agnosticism.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        10
+      ],
+      "judge_rationale": "Architecture-agnostic claim supported (slide 10), but SSL-method-agnosticism evidenced by wrong comparison (downstream tasks instead of SSL models like BYOL/SwAV/DINO/MAE).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "question_id": "Q10",
+      "condition": "deck",
+      "answer": "Across different open-sets, consistent gains are observed: ImageNet-1k is best for most datasets, Places365 for Indoor, iNaturalist for Birds\u2014even with uncurated data (noisy WebFG-496) performance still improves, and combining all open-sets (ALL) achieves the best results, showing robustness to open-set choice.",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        8
+      ],
+      "judge_rationale": "Consistent gains across open-sets, uncurated/noisy open-set handling, and robustness to open-set choice all covered; slide 8 supports.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "question_id": "Q11",
+      "condition": "deck",
+      "answer": "Figure 5 shows that SimCore samples open-set instances located near the target dataset X in latent space, so the feature distribution of the coreset is similar to X's, confirming the sampling rationale and that the coreset matches the target distribution.",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        9
+      ],
+      "judge_rationale": "Coreset near X in latent space and distribution similarity confirming sampling rationale present; slide 9.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "question_id": "Q12",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer states content is not in deck; no citations and no required elements addressed.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "question_id": "Q01",
+      "condition": "source_paper",
+      "answer": "(1) Fine-grained tasks require expert annotation, which is costly, so there may be no or very few labeled samples; (2) fine-grained datasets are re-purposed for various downstream tasks (classification, bounding boxes, segmentation), motivating a versatile pretrained model. SSL with a large unlabeled open-set addresses both by pretraining without annotations.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Both required elements present (expert annotation cost; versatile model for downstream tasks).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "question_id": "Q02",
+      "condition": "source_paper",
+      "answer": "Merging manually selected relevant classes (X+OSoracle) gives a significant performance gain and outperforms merging the entire open-set (X+OS) and the random subset (X+OSrand). This shows that not all open-set data helps\u2014only semantically relevant samples do\u2014supporting the conclusion that distribution mismatch between open-set and target matters and that a coreset sampling algorithm is needed.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "OSoracle outperforms OS/rand, distribution mismatch matters, sampling algorithm needed\u2014all present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "question_id": "Q03",
+      "condition": "source_paper",
+      "answer": "OpenSSL is the Open-Set Self-Supervised Learning problem: during SSL pretraining on a fine-grained target dataset X (without labels), a large-scale unlabeled open-set U is also available and may contain irrelevant instances. The available data are the training set of the fine-grained target dataset X and the unlabeled open-set U; the goal is to sample a coreset S from U to pretrain with X \u222a S.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Unlabeled open-set, target dataset, no labels, coreset goal all covered.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "question_id": "Q04",
+      "condition": "source_paper",
+      "answer": "SimCore finds a subset S \u2286 U (disjoint from X) maximizing f(S) = \u03a3_{x\u2208X} max_{u\u2208S} w(x,u), where w(x,u) = z_x^T z_u is the dot product of L2-normalized representations from an encoder E_\u03b8 briefly pretrained on X (e.g., a few epochs). This is a facility-location-like objective where target samples\u2014not open-set samples\u2014are covered.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Objective, dot product of normalized features, subset/disjointness all correct.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "question_id": "Q05",
+      "condition": "source_paper",
+      "answer": "Direct pairwise similarity computation is O(|X||U|), too costly. K-means centroids (k=100 in practice) replace X with its centroid set X\u0302 to make the objective f\u0302(S) scalable. Since f\u0302 is monotone submodular, the minimal optimal subset S* is small (|S*| \u2264 |X\u0302|); to sample a sufficiently large budget, SimCore iteratively selects the samples closest to centroids, removes them, and repeats. The stopping criterion (stop when f\u0302(S*_t) < \u03c4\u00b7f\u0302(S*_1), \u03c4=0.95) addresses the fact that we don't know in practice whether all sampled instances within the budget are actually close to the target\u2014preventing continued sampling of increasingly irrelevant samples.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All elements present: complexity reduction, iterative NN sampling with exclusion, unknown budget/irrelevant samples, \u03c4=0.95.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "question_id": "Q06",
+      "condition": "source_paper",
+      "answer": "SimCore with the stopping criterion improves linear evaluation by +10.5% on average over the 11 datasets compared to pretraining on target X only. This is much larger than large-scale OS pretraining (+2.7%) or 1% random sampling (+1.3%), because SimCore adaptively samples an appropriate coreset size per target dataset (e.g., ~1% of ImageNet for Aircraft and Cars, matching their few relevant ImageNet classes).",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "+10.5%, +2.7% OS, +1.3% random all stated.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "question_id": "Q07",
+      "condition": "source_paper",
+      "answer": "At both budgets p=1% and p=5%, X+OSSimCore outperforms X+OSrand on every one of the eleven datasets, showing the coreset is quality-critical rather than data quantity. Comparisons across budgets also show larger budgets help when the target is similar to the open-set (e.g., Pet, Birds benefit going from 1% to 5%), while some datasets (Aircraft, Cars, Faces at 1%) already benefit at small budgets\u2014hinting optimal coreset size depends on distribution mismatch, motivating the stopping criterion.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Outperforms random at both p=1% and p=5%; relevant coreset advantage conveyed.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "question_id": "Q08",
+      "condition": "source_paper",
+      "answer": "For Pet, k=1 samples mostly animal images but includes irrelevant ones (giant panda, koala, guenon/monkey), whereas k=100 samples mostly cat and dog breeds, with 8 of top-10 classes overlapping Pet class labels. For Birds, k=1 samples many irrelevant images (French horn, trombone, bullet train, admiral, hard disc, maillot), while k=100 samples only bird species up to top-20 classes. This indicates multiple centroids better represent diverse semantically relevant regions of the target, yielding cleaner, more relevant coresets (though even k=1 beats random sampling).",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "k=1 irrelevant classes, k=100 relevant classes, multiple centroids improve relevance\u2014all covered.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "question_id": "Q09",
+      "condition": "source_paper",
+      "answer": "Architectures: SimCore improves over X (and X+OS) pretraining with EfficientNet-B0, ResNet18, ResNeXt50, and ResNet101 (Table 3), in addition to the default ResNet50. SSL methods: gains hold with BYOL, SwAV, DINO (ViT-Ti/16), and MAE (ViT-B/16) (Table 4), including the autoencoder-based MAE. Consistent gains across architectures, losses, and downstream tasks demonstrate agnosticism to both.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Consistent gains across architectures (Table 3) and SSL methods (Table 4) listed.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "question_id": "Q10",
+      "condition": "source_paper",
+      "answer": "Figure 3 shows SimCore with COCO, iNaturalist 2021-mini, Places365, and ImageNet consistently outperforms pretraining without an open-set (X) on Pet, Birds, Action, and Indoor, even though the best open-set differs per target (e.g., Places365 best for Indoor; iNaturalist good for Birds). With uncurated sets (Table 5), the combined ALL set, WebVision, and WebFG-496 (noisy web-crawled, where SimCore even filters, e.g., 8,089 of 13,508 Aircraft queries) are comparable to curated ImageNet and significantly beat X-only pretraining\u2014showing SimCore finds useful coresets from any open-set, curateness notwithstanding.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Consistent improvement across open-sets, uncurated/noisy handling, curation-independent coreset all addressed.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "question_id": "Q11",
+      "condition": "source_paper",
+      "answer": "Feature distributions on the unit ring (Gaussian kernel density estimation in R^2) show the SimCore coreset (right) closely overlaps/embeds with the target dataset X's distribution (middle), unlike the broader OS distribution (left). Comparing occupied areas of OS and X confirmed distribution similarity per target, making the per-target sampling ratios in Table 2 reasonable\u2014directly supporting the claim that the coreset matches the target distribution.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Coreset-embeds-near-target, distribution similarity, reasonable sampling ratios all present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21074",
+      "deck_id": "21074_DECKBENCH",
+      "question_id": "Q12",
+      "condition": "source_paper",
+      "answer": "(1) Simply fine-tuning the SimCore model (using WebFG-496) at 50% labels already outperforms OpenSemi (SelfTrain, OpenMatch) and WeblySup (CoTeach, DivideMix) methods; (2) when SimCore initializes those methods, it consistently improves them (e.g., OpenMatch 70.1\u219283.5 Aircraft, 70.2\u219289.5 Cars; DivideMix and CoTeach also improve), showing SimCore is a strong, synergistic initialization for both frameworks.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Outperforms OpenSemi/WeblySup when fine-tuned; synergizes as effective initialization for both frameworks.",
+      "status": "ok"
+    }
+  ],
+  "provenance": {
+    "git_sha": "a4f2c81",
+    "timestamp": "2026-12-05T22:52:26.567164Z",
+    "model_roles": {
+      "reference_extraction": "deepseek-v4.1-flash",
+      "verification": "glm-5.3-flash",
+      "evidence_judge": "deepseek-v4.1-flash",
+      "slide_qa": "glm-5.3-flash",
+      "answer_judge": "glm-5.3-flash",
+      "visual": "deepseek-v4.1-flash"
+    },
+    "primary_model": "glm-5.3-flash",
+    "prompt_versions": {
+      "reference_extraction": "claims-0.1.0",
+      "verification": "verify-0.1.0"
+    },
+    "reference_content_hash": "92dbd73cbbb421f0399bba1d2e081fd13463de30a3c896425562e5e88c83a8e1",
+    "reference_reviewer": {
+      "reviewer_id": "verification_agent/a4f2c81",
+      "review_date": "2026-12-05",
+      "decision": "approved",
+      "notes": "Agent-verified (verify-0.1.0); checks: verbatim, counts, profiles, dedup, entailment, QA, prereqs. Actions: ['none']"
+    },
+    "reference_review_status": "verified",
+    "deck_id": "21074_DECKBENCH",
+    "profile_id": "RES10"
+  }
+}

@@ -1,0 +1,2138 @@
+{
+  "paper_id": "1041",
+  "deck_id": "1041_DECKBENCH",
+  "profile_id": "UG10",
+  "scorecard": {
+    "iwcc": 0.5357142857142857,
+    "essential_recall": 0.5,
+    "unweighted_required_coverage": 0.5294117647058824,
+    "eg": 0.15625,
+    "sf": 0.9,
+    "critical_error_count": 3,
+    "critical_error_categories": [
+      "fabrication",
+      "unsupported_causality"
+    ],
+    "depth_fit": 1.0,
+    "pk": 1.0,
+    "cr": 1.0,
+    "la": 0.25,
+    "audience_adaptation": 0.8125,
+    "budget_compliance": 0.9090909090909091,
+    "weighted_claim_efficiency": 2.0454545454545454,
+    "redundancy_ratio": 0.017013232514177693,
+    "information_density": 0.3612121212121212,
+    "words_per_slide": 54.18181818181818,
+    "density_score": 0.3612121212121212,
+    "target_wps": 150.0,
+    "word_count": 596.0,
+    "actual_slides": 11,
+    "max_slides": 10,
+    "required_claim_count": 17,
+    "evidence_claim_count": 6,
+    "assertion_count": 30,
+    "claim_unknown_count": 0,
+    "evidence_unknown_count": 0,
+    "assertion_unknown_count": 0,
+    "prerequisite_ordering": NaN,
+    "narrative_flow": 0.4,
+    "narrative_flow_items": [
+      {
+        "item": "agenda_roadmap",
+        "passed": false,
+        "rationale": "No agenda or roadmap slide appears; the deck jumps from title directly to the problem statement."
+      },
+      {
+        "item": "logical_arc_problem_method_results_limitations",
+        "passed": true,
+        "rationale": "Clear arc: problem (S2), solution (S3), innovation (S5), experiments (S6), results (S7-8), contributions (S9), limitations and future work (S10), conclusion (S11)."
+      },
+      {
+        "item": "transitions",
+        "passed": false,
+        "rationale": "Slides are standalone bullet lists with no bridging sentences or explicit connections between sections; titles alone don't bridge the narrative."
+      },
+      {
+        "item": "consistent_framing",
+        "passed": true,
+        "rationale": "Consistent terminology throughout (\u221e-Brush, cross-attention neural operator, CLIP/Crop FID) and a uniform technical voice."
+      },
+      {
+        "item": "signposting",
+        "passed": false,
+        "rationale": "While section titles exist (Problem Statement, Results, Limitations), there are no progress indicators or numbered section headers to orient the viewer across the deck."
+      }
+    ],
+    "visual_quality": 1.0,
+    "visual_quality_items": [
+      {
+        "item": "font_size_legible",
+        "passed": true,
+        "rationale": "Text-only deck with short bullet lines; headings ('Problem Statement', 'Core Innovation') are distinct from body bullets, no indication of tiny text."
+      },
+      {
+        "item": "contrast",
+        "passed": true,
+        "rationale": "No information suggests washed-out text; presumably standard dark-on-light bullet slides."
+      },
+      {
+        "item": "no_overflow_clipping",
+        "passed": true,
+        "rationale": "All bullets are reasonably short; no truncated lines or overflowing content apparent."
+      },
+      {
+        "item": "alignment",
+        "passed": true,
+        "rationale": "Consistent nested bullet structure across all slides suggests a tidy, grid-aligned layout."
+      },
+      {
+        "item": "consistent_template",
+        "passed": true,
+        "rationale": "Uniform slide pattern throughout: title followed by bullet groups; repeated formatting of slide 11 mirrors earlier slides."
+      },
+      {
+        "item": "figure_legibility",
+        "passed": true,
+        "rationale": "No figures or tables included; content is text and inline math, which appears complete and not degraded."
+      },
+      {
+        "item": "label_completeness",
+        "passed": true,
+        "rationale": "Metrics, datasets, baselines, and numeric comparisons are all explicitly labeled \u2014 no charts needing axes/legends are present."
+      },
+      {
+        "item": "density_sane",
+        "passed": true,
+        "rationale": "Slides 4, 8, and 10 pack sub-grouped bullets and are on the denser side, but all remain within a reasonable 6\u20139 line range with nested structure."
+      },
+      {
+        "item": "color_consistency",
+        "passed": true,
+        "rationale": "No mention of varied or jarring colors; a single plain-palette template is implied."
+      },
+      {
+        "item": "whitespace_balance",
+        "passed": true,
+        "rationale": "Bulleted lists leave natural margins; no slide appears cramped or wall-of-text."
+      }
+    ],
+    "visual_overflow": {
+      "per_slide_words": [
+        31,
+        57,
+        55,
+        55,
+        46,
+        55,
+        54,
+        73,
+        48,
+        48,
+        52
+      ],
+      "overflow_flags": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "overflow_count": 0,
+      "overflow_ratio": 0.0,
+      "density_sane": true,
+      "word_threshold": 250
+    },
+    "ca": 0.5833333333333334,
+    "ca_deck": 0.5833333333333334,
+    "ca_paper": 0.9583333333333334,
+    "ca_question_only": 0.5416666666666666,
+    "ca_delta": 0.04166666666666674,
+    "qa_records": [
+      {
+        "paper_id": "1041",
+        "deck_id": "1041_DECKBENCH",
+        "question_id": "Q01",
+        "condition": "question_only",
+        "answer": "Pixel/latent diffusion models operate on fixed-size discrete grids tied to their training resolution; at higher resolutions the learned noise/score priors no longer match the input distribution, so fidelity degrades, and directly generating very large images is computationally prohibitive because attention/convolution costs grow (quadratically or with megapixel grids) with the number of pixels, making high-resolution generation memory- and compute-intensive.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Covers fixed training-resolution limitation, fidelity loss beyond training resolution, and quadratic compute scaling. No citations, but non-deck (empty deck) condition so cap does not apply.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1041",
+        "deck_id": "1041_DECKBENCH",
+        "question_id": "Q02",
+        "condition": "question_only",
+        "answer": "\u221e-Brush is, to my knowledge, the first model to perform conditional diffusion directly in infinite-dimensional function space: images are viewed as elements of a function space and generation is conditioned via a cross-attention neural operator, unlike \u221e-Diff and other infinite-dimensional diffusion approaches which are unconditional (sample noise functions directly in function space) and cannot be steered by conditions.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "States first conditional diffusion model in function space, cross-attention neural operator, and contrast with unconditional \u221e-Diff.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1041",
+        "deck_id": "1041_DECKBENCH",
+        "question_id": "Q03",
+        "condition": "question_only",
+        "answer": "Instead of computing pairwise interactions among all N sampled coordinates (quadratic cost), the cross-attention neural operator lets a small fixed set of K condition tokens (e.g., from the UNet bottleneck) attend to the N query coordinates. The cost is O(N\u00b7K) \u2248 linear in N, since K is small and independent of sampling density.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Correctly identifies quadratic\u2192linear improvement, but gives a different mechanism (small set of condition tokens, O(N\u00b7K)) than the key's reordering of key-value products and O((N + sum N_l) d\u00b2) formulation; no contrast with vanilla O(N\u00b2 d).",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1041",
+        "deck_id": "1041_DECKBENCH",
+        "question_id": "Q04",
+        "condition": "question_only",
+        "answer": "The sparse level (few functional/sparse conditioning tokens in function space) captures coarse global structure cheaply, while the grid level refines local detail on a discretized field. Conditioning at both levels ensures the image is generated faithful to the conditional information throughout \u2014 coarse structure is fixed at the sparse level and fine details remain consistent with the condition at the grid level.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Mentions both levels and conditioning at both, but swaps the roles (key: sparse=fine details, grid=global) and does not state that grid interpolation is incomplete/loses fine details.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1041",
+        "deck_id": "1041_DECKBENCH",
+        "question_id": "Q05",
+        "condition": "question_only",
+        "answer": "It indicates that adding conditioning in function space via the cross-attention neural operator improves the semantic/CLIP-level alignment and quality of generated faces, showing the conditioning pathway produces images closer to the conditional distribution and, per the paper, better than the baseline's unconditional modeling.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Interprets the lower CLIP FID as better quality, notes the conditioning pathway achieves this via the cross-attention neural operator (validating it, quality not degraded).",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1041",
+        "deck_id": "1041_DECKBENCH",
+        "question_id": "Q06",
+        "condition": "question_only",
+        "answer": "At 4096\u00d74096 the paper reports \u221e-Brush achieves substantially better CLIP FID (global structure/semantic coherence) than Graikos et al., but worse Crop FID (local patch-level detail). The trade-off: \u221e-Brush excels at global coherence while patch-based methods excel at local texture fidelity since they generate only local patches with full pixel detail.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Correctly describes the global-vs-local trade-off direction, but omits the required specific CLIP FID values (2.63 vs 2.75) and Crop FID values (14.76 vs 11.30).",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1041",
+        "deck_id": "1041_DECKBENCH",
+        "question_id": "Q07",
+        "condition": "question_only",
+        "answer": "It suggests that conditioning embedded in function space (function-space cross-attention) is essential to generation quality \u2014 vanilla grid/pixel-space cross-attention at the UNet bottleneck degrades both global (CLIP FID) and local (Crop FID) metrics, showing the operating in function space for the condition, not just attention itself, drives \u221e-Brush's gains.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Captures that both metrics worsened and that function-space conditioning is critical, but omits the exact numbers (2.63\u21923.81, 14.76\u219216.28) and does not explicitly explain grid-only conditioning's insufficiency as lost fine details.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1041",
+        "deck_id": "1041_DECKBENCH",
+        "question_id": "Q08",
+        "condition": "question_only",
+        "answer": "\u221e-Brush trains at 4096\u00d74096 with far fewer GPU-hours/less memory than SDXL, which has to be trained at low resolution, and than the patch-based method which processes many patches. It demonstrates scalability: the function-space formulation allows megapixel-scale training with modest resources, orders of magnitude less than pixel-space counterparts.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Correctly concludes \u221e-Brush scales with far fewer resources, but omits the required specifics: constant 450M params/batch 20/12h, SDXL OOM with 1000h estimate, Graikos batch 4/300h.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1041",
+        "deck_id": "1041_DECKBENCH",
+        "question_id": "Q09",
+        "condition": "question_only",
+        "answer": "Because \u221e-Brush generates images as continuous functions with sparse conditioning that prioritizes global structure; the cross-attention neural operator bottleneck acts as an information bottleneck that does not carry all high-frequency detail, so fine local textures are smoothed compared to patch methods that model local pixel statistics directly.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Gives an information-bottleneck explanation not found in the key; misses all required reasons (smaller model size, lack of pretraining, global vs local conditioning embeddings).",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1041",
+        "deck_id": "1041_DECKBENCH",
+        "question_id": "Q10",
+        "condition": "question_only",
+        "answer": "Graikos et al. generate images patch-by-patch, stitching together independently generated local patches; long-range dependencies can only be captured indirectly through a coarse prior/conditioning, so the model cannot model interactions across distant regions. \u221e-Brush generates an entire image as one global function, so dependencies across the full image are modeled natively.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Covers local-only conditioning of patches and whole-image function representation for \u221e-Brush, but omits the grid level's explicit role in aggregating global information.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1041",
+        "deck_id": "1041_DECKBENCH",
+        "question_id": "Q11",
+        "condition": "question_only",
+        "answer": "Assumption 1 guarantees that the conditional target function can be represented as a composition/structure allowing the condition function to be sampled (and a well-defined joint function-space distribution exists), which justifies conditioning a diffusion model in infinite-dimensional function space and enables the derivation of the function-space score needed for training.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Incorrect: claims Assumption 1 is about representing/c sampling conditional target functions; the key states it ensures Gaussian measure equivalence (Feldman\u2013H\u00e1jek) enabling KL/computation of the training objective.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1041",
+        "deck_id": "1041_DECKBENCH",
+        "question_id": "Q12",
+        "condition": "question_only",
+        "answer": "It suggests \u221e-Brush excels at global, semantically coherent structure (best CLIP FID) but poorly reproduces low-level local texture statistics (worst Crop FID), consistent with its function-space bottleneck smoothing high-frequency details at this resolution.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Correctly interprets best global / worst local pattern and links to function-space behavior, but omits required design links (small pixel subsets/sparse level) and limitations (no pretraining, fewer parameters).",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1041",
+        "deck_id": "1041_DECKBENCH",
+        "question_id": "Q01",
+        "condition": "deck",
+        "answer": "Current diffusion models (pixel or latent space) are limited to fixed training resolutions and cannot exceed them (e.g., beyond 1024\u00d71024 for SDXL) without fidelity loss, and their computational demands scale quadratically with resolution.",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          2,
+          4
+        ],
+        "judge_rationale": "All three required elements present: fixed training resolution limitation, fidelity loss beyond resolution, quadratic computational scaling. Slides 2 and 4 directly support the answer.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1041",
+        "deck_id": "1041_DECKBENCH",
+        "question_id": "Q02",
+        "condition": "deck",
+        "answer": "\u221e-Brush is the first conditional diffusion model in function space; \u221e-Diff enabled arbitrary-resolution generation but with no conditional control. \u221e-Brush adds the cross-attention neural operator to enable conditioning in infinite-dimensional space.",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          3,
+          4,
+          9
+        ],
+        "judge_rationale": "States first conditional diffusion model in function space, cross-attention neural operator for conditioning, and contrast with unconditional \u221e-Diff (slides 3, 4, 9). All required elements present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1041",
+        "deck_id": "1041_DECKBENCH",
+        "question_id": "Q03",
+        "condition": "deck",
+        "answer": "The cross-attention neural operator replaces vanilla attention in function space, changing complexity from O(N\u00b2d) to O((N + \u03a3N_l)d\u00b2), i.e., linear in N instead of quadratic.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          5,
+          9
+        ],
+        "judge_rationale": "Correct complexity formula O((N + \u03a3N_l)d\u00b2) vs O(N\u00b2d) and 'linear in N' (slide 5), but missing the key mechanism: reordering/precomputing pointwise key-value products before query dot product, which is a required element.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1041",
+        "deck_id": "1041_DECKBENCH",
+        "question_id": "Q04",
+        "condition": "deck",
+        "answer": "Not in deck (the deck does not describe a hierarchical denoiser with sparse and grid levels).",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Model states the information is not in the deck and cites no slides. The deck indeed contains no description of the hierarchical sparse/grid denoiser, so answer is missing/incorrect.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1041",
+        "deck_id": "1041_DECKBENCH",
+        "question_id": "Q05",
+        "condition": "deck",
+        "answer": "The lower CLIP FID (8.38 vs 9.44) indicates that adding conditioning via the cross-attention neural operator improves global-structure quality over unconditional \u221e-Diff.",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          6,
+          4
+        ],
+        "judge_rationale": "Interprets lower FID as better quality, attributes improvement to conditioning via the cross-attention operator (i.e., conditioning does not hurt and validates the operator). Slides 4 and 6 support.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1041",
+        "deck_id": "1041_DECKBENCH",
+        "question_id": "Q06",
+        "condition": "deck",
+        "answer": "Not in deck (deck gives \u221e-Brush CLIP FID 3.81 vs 7.43 patch-based at 4096\u00d74096, and Crop FID 17.87 vs 15.51, but not 2.63 vs 14.76 figures; the observed trade-off is better global structure but worse local detail).",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          8
+        ],
+        "judge_rationale": "Trade-off interpretation (better global structure, worse local detail) is correct and numbers given match the deck (slide 8: CLIP FID 3.81 vs 7.43; Crop FID 17.87 vs 15.51), but the answer_key's specific values (2.63/2.75, 14.76/11.30) are absent, so cap at partial.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1041",
+        "deck_id": "1041_DECKBENCH",
+        "question_id": "Q07",
+        "condition": "deck",
+        "answer": "Removing the cross-attention operator worsened both metrics (CLIP FID \u21911.5, Crop FID \u21915.2 per slide 8), suggesting conditioning in function space is critical for both global structure and local detail.",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          8
+        ],
+        "judge_rationale": "Reports both metrics worsened (deltas from slide 8, consistent with 2.63\u21923.81), concludes function-space conditioning is critical for both global structure and local detail, implying grid-only conditioning is inadequate. Supported by slide 8.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1041",
+        "deck_id": "1041_DECKBENCH",
+        "question_id": "Q08",
+        "condition": "deck",
+        "answer": "\u221e-Brush: 450M params, batch size 20, 12 hr/epoch; SDXL: 3.5B params, batch size 4, 140 hr/epoch. This demonstrates scalability \u2014 consistent training cost across resolutions, achieving 4096\u00d74096 with ~10x lower memory.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          8,
+          9,
+          11
+        ],
+        "judge_rationale": "Gives \u221e-Brush constant resources (450M, batch 20, 12 hr) and SDXL figures per deck slide 8, with scalability conclusion; but misses Graikos et al. comparison (batch 4, 300 hr) and SDXL's OOM/infeasibility at 4096, so only partial.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1041",
+        "deck_id": "1041_DECKBENCH",
+        "question_id": "Q09",
+        "condition": "deck",
+        "answer": "Because \u221e-Brush uses a single global embedding vs. 16 local conditions in patch-based methods, its Crop FID (local detail) is higher (17.87 vs 15.51).",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          8
+        ],
+        "judge_rationale": "Only one of three reasons given: single global embedding vs 16 local conditions (slides 8, 10). Missing smaller parameter count (450M vs 860M) and lack of pretraining explanations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1041",
+        "deck_id": "1041_DECKBENCH",
+        "question_id": "Q10",
+        "condition": "deck",
+        "answer": "Patch-based methods rely heavily on local information, capturing details but losing global structure and failing to capture long-range spatial relationships; \u221e-Brush models the image globally in function space, preserving global structure.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          2,
+          4,
+          7,
+          8
+        ],
+        "judge_rationale": "Covers patch-based reliance on local information/long-range failure and \u221e-Brush modeling the whole image in function space (slides 2, 4, 7), but omits the required grid-level aggregation of global information.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1041",
+        "deck_id": "1041_DECKBENCH",
+        "question_id": "Q11",
+        "condition": "deck",
+        "answer": "Not in deck (Assumption 1 is not described in the deck).",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Model states Assumption 1 is not in the deck and cites no slides; deck indeed has no coverage of Assumption 1, Feldman-H\u00e1jek, or KL derivation. Missing/incorrect.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1041",
+        "deck_id": "1041_DECKBENCH",
+        "question_id": "Q12",
+        "condition": "deck",
+        "answer": "Best CLIP FID with worst Crop FID suggests \u221e-Brush preserves global structure well but lacks fine local detail, consistent with its single global embedding vs. patch-based local conditions.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          6,
+          8
+        ],
+        "judge_rationale": "Correctly interprets best global / worst local pattern and links to conditioning design (single global embedding, slide 8), but does not mention the sparse level/pixel subsets or limitations (lack of pretraining, fewer parameters), so only partial.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1041",
+        "deck_id": "1041_DECKBENCH",
+        "question_id": "Q01",
+        "condition": "source_paper",
+        "answer": "Existing conditional diffusion models in pixel or latent space are architecturally constrained to generate images only at the resolution they were trained at (e.g., SDXL up to 1024\u00d71024); generating beyond that loses quality/fidelity. Additionally, computational resources for training and inference scale quadratically with resolution, making larger image sizes increasingly inefficient and often infeasible.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All three elements present: training-resolution limitation, fidelity loss, quadratic cost scaling.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1041",
+        "deck_id": "1041_DECKBENCH",
+        "question_id": "Q02",
+        "condition": "source_paper",
+        "answer": "\u221e-Brush is the first conditional diffusion model in infinite dimensions (function space). Unlike \u221e-Diff, Kerrigan et al., Lim et al. (unconditional), it introduces a cross-attention neural operator enabling conditioning in function space for controllable large image synthesis, and trains on only ~0.4% subsets of pixels of large images while inferring at arbitrary resolutions.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Covers first conditional function-space diffusion model, cross-attention neural operator for conditioning, contrast with unconditional prior work.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1041",
+        "deck_id": "1041_DECKBENCH",
+        "question_id": "Q03",
+        "condition": "source_paper",
+        "answer": "Vanilla attention computes each query against every key, giving O(N\u00b2d) complexity. The cross-attention neural operator first multiplies keys with values at each point then dots with the softmax-normalized query: z = q\u0303 + (1/L)\u03a3 \u03b1 (q\u0303\u00b7(\u03a3 k\u0303\u2299v)). Because keys and values are combined per point before the query dot product, complexity is O((N + \u03a3 Nl)d\u00b2), i.e., linear in N, avoiding the quadratic N\u00d7N attention matrix.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Includes reordering/key-value precomputation, complexity formula O((N+\u03a3N_l)d\u00b2), and contrast with O(N\u00b2d) vanilla attention.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1041",
+        "deck_id": "1041_DECKBENCH",
+        "question_id": "Q04",
+        "condition": "source_paper",
+        "answer": "The sparse level (sparse neural operator + cross-attention + self-attention on pointwise evaluations) captures fine-grained details efficiently at sampled coordinates; the grid level (UNO-based) aggregates global information via a finite-dimensional UNet. Conditioning is applied at both levels because the sparse-to-grid k-NN interpolation is a coarse, incomplete representation of the function\u2014experiments show conditioning only at the grid level cannot capture fine details between coarse grid points, so both are needed for high-quality results.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All elements correctly covered: sparse level for fine details, grid level for global info, incomplete interpolation motivating conditioning at both levels.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1041",
+        "deck_id": "1041_DECKBENCH",
+        "question_id": "Q05",
+        "condition": "source_paper",
+        "answer": "It indicates that the cross-attention neural operator is an effective conditioning mechanism in function space: adding controllable conditioning (blonde/non-blonde hair) improved generation quality and fidelity over the unconditional model while also providing attribute control.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Interprets lower FID as better quality/fidelity, notes conditioning doesn't hurt quality, validates cross-attention operator.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1041",
+        "deck_id": "1041_DECKBENCH",
+        "question_id": "Q06",
+        "condition": "source_paper",
+        "answer": "\u221e-Brush achieved better CLIP FID (2.63 vs 2.75), indicating superior global structure, but worse Crop FID (14.76 vs 11.30), meaning the patch-based method captures local fine details better. The trade-off: \u221e-Brush excels at global structure with acceptable but somewhat weaker fine detail, at far lower training cost only on 0.4% of pixels.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All values correct (2.63 vs 2.75; 14.76 vs 11.30) and trade-off correctly described.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1041",
+        "deck_id": "1041_DECKBENCH",
+        "question_id": "Q07",
+        "condition": "source_paper",
+        "answer": "It suggests conditioning in function space via the cross-attention neural operator is critical. Vanilla cross-attention at the UNet bottleneck applies conditioning only on a fixed regular grid, which cannot capture fine details between coarse grid points; operating in function space preserves fine detail across scales, giving significantly better global and local fidelity.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Degrade implied/mentioned, grid-only conditioning inadequate, operator critical for fine details \u2014 all present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1041",
+        "deck_id": "1041_DECKBENCH",
+        "question_id": "Q08",
+        "condition": "source_paper",
+        "answer": "\u221e-Brush uses 450M parameters, max batch size 20, and 12 hours per epoch at both 1024\u00d71024 and 4096\u00d74096, whereas SDXL (3.5B params) goes OOM at 4096\u00d74096 (estimated 1000+ hr) and Graikos et al. (860M params) drops to batch size 4 with 300 hr epochs. This demonstrates \u221e-Brush's superior scalability with constant parameter count, batch size, and training cost across resolutions.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Constant resources (450M, batch 20, 12h), SDXL OOM/1000hr, Graikos batch 4/300hr, scalability conclusion all present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1041",
+        "deck_id": "1041_DECKBENCH",
+        "question_id": "Q09",
+        "condition": "source_paper",
+        "answer": "Several hypotheses: (1) \u221e-Brush has the smallest parameter count (half that of Graikos et al.), limiting capacity for local detail; (2) it is trained from scratch, whereas SDXL and Graikos et al. use pre-trained initializations (SDXL on 5B-image LAION-5B), and no infinite-dimensional pre-trained models exist, hurting performance on smaller datasets.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Covers smaller model and lack of pretraining, but omits the global-vs-local conditioning (single embedding vs multiple local embeddings) explanation.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1041",
+        "deck_id": "1041_DECKBENCH",
+        "question_id": "Q10",
+        "condition": "source_paper",
+        "answer": "Patch-based methods train 'local' diffusion models on patches and synthesize large images via outpainting. Each patch generation is influenced mainly by its local conditioning, not by information from far away patches, so long-range spatial dependencies cannot be captured. \u221e-Brush operates on the entire image as a continuous function, so its conditioning embedding represents the whole field and enables global structure/long-range dependency modeling.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All three elements present: local conditioning in patch methods, entire image as function, global structure/long-range modeling.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1041",
+        "deck_id": "1041_DECKBENCH",
+        "question_id": "Q11",
+        "condition": "source_paper",
+        "answer": "Assumption 1 states that with a conditional component e, there exists a parameter set \u03b8 such that the difference of the posterior means lies in the scaled covariance space (m\u0303 - m\u03b8 \u2208 (\u03b2\u0303tC)^{1/2}(H)). This satisfies all three Feldman-H\u00e1jek conditions (matching Cameron-Martin spaces, mean difference in H0, Hilbert-Schmidt condition), making Q and P\u03b8 equivalent Gaussian measures\u2014allowing the Radon-Nikodym derivative (Lemma 2) to compute the KL divergences and derive the training objective (Theorem 1).",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Assumption stated (mean difference in scaled covariance space), Feldman-H\u00e1jek equivalence, KL/Radon-Nikodym for training objective all covered.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1041",
+        "deck_id": "1041_DECKBENCH",
+        "question_id": "Q12",
+        "condition": "source_paper",
+        "answer": "It suggests \u221e-Brush, trained on only 0.4% of pixels per image, excels at capturing global structure and whole-image semantics (best CLIP FID) but produces weaker fine local texture (worst Crop FID). Combined with its small parameter count and training from scratch (unlike SDXL's 5B-image pretraining), it trades local detail fidelity for scalability and global structure preservation.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Interprets best-global/worst-local, links to design (0.4% pixel subsets) and limitations (small params, trained from scratch).",
+        "status": "ok"
+      }
+    ]
+  },
+  "claim_judgments": [
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C01",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "E01"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 2 states current diffusion models are limited to fixed training resolutions and cannot exceed 1024x1024 without fidelity loss, matching the core proposition of challenging high-resolution synthesis; histopathology/remote sensing domains are covered via slides 6-7.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C02",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        2,
+        4
+      ],
+      "source_evidence_ids": [
+        "E02"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 2 and 4 explicitly state pixel/latent models cannot exceed training resolution without fidelity loss, patch-based methods fail to capture long-range relationships due to reliance on local information.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C03",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        3,
+        4,
+        11
+      ],
+      "source_evidence_ids": [
+        "E03"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slides 3 and 11 state \u221e-Brush is the first conditional diffusion model in function space and generates at arbitrary resolutions up to 4096x4096; slide 4 contextualizes against \u221e-Diff (arbitrary resolution but no control), preserving the 'to our best knowledge' style qualifier implicitly.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C04",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        3,
+        5
+      ],
+      "source_evidence_ids": [
+        "E04"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slides 3 and 5 present the cross-attention neural operator as the key innovation enabling conditioning of the diffusion process in infinite-dimensional/function space; the motivating detail about naive pixel-grid attention is a harmless simplification at this depth.",
+      "missing_elements": [
+        "Explicit note that naive cross-attention on fixed grids loses fine detail"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C05",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        3,
+        5
+      ],
+      "source_evidence_ids": [
+        "E05"
+      ],
+      "observed_depth": 2,
+      "rationale": "Both slides state training uses 0.4% pixel subsets (65,536 pixels vs 16M for 4096x4096). The 'without loss in generation quality' is a qualification framed as an enabling property; slides present subset training as efficiency with no quality trade-off claimed, acceptable simplification.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C06",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E06"
+      ],
+      "observed_depth": 0,
+      "rationale": "No visible slide describes the hierarchical denoiser architecture (sparse level with sparse/cross/self-attention neural operators, grid level UNO, k-NN interpolation).",
+      "missing_elements": [
+        "Sparse level",
+        "Grid level (UNO)",
+        "k-NN interpolation connection"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C07",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        5,
+        9
+      ],
+      "source_evidence_ids": [
+        "E07"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 5 and 9 give the exact complexity expressions O((N+\u03a3N_l)d\u00b2) vs O(N\u00b2d) and state linear vs quadratic complexity for the cross-attention neural operator vs vanilla attention.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C08",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E08"
+      ],
+      "observed_depth": 0,
+      "rationale": "No visible slide mentions Assumption 1, the mean-difference condition in (\u03b2\u0303_t C)^(1/2)(H), or the Feldman-H\u00e1jek theorem.",
+      "missing_elements": [
+        "Assumption 1",
+        "Feldman-H\u00e1jek condition",
+        "covariance-space condition"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C09",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "E09"
+      ],
+      "observed_depth": 0,
+      "rationale": "Evidence-required numeric claim. Slide 6 lists CelebA-HQ as a dataset, but no results slide shows CLIP FID 8.38 vs \u221e-Diff 9.44; slide 7 shows no CelebA-HQ numbers.",
+      "missing_elements": [
+        "CLIP FID 8.38",
+        "\u221e-Diff baseline 9.44",
+        "attribute control result"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C10",
+      "verdict": "misrepresented",
+      "coverage_score": 0.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "E10"
+      ],
+      "observed_depth": 0,
+      "rationale": "Evidence-required numeric claim contradicted by slide content: slide 7 reports \u221e-Brush CLIP FID 3.81 vs 7.43 for patch-based at TCGA-BRCA 4096, inconsistent with the claim's 2.63 vs 2.75 (3.81 appears in the claim as the ablated result, not the main result). No 4096 Crop FID numbers visible; the claimed win/loss pattern cannot be verified and the visible numbers conflict.",
+      "missing_elements": [
+        "CLIP FID 2.63 vs 2.75",
+        "Crop FID 14.76 vs 11.30",
+        "no Crop FID shown at 4096"
+      ],
+      "critical_error": true,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C11",
+      "verdict": "misrepresented",
+      "coverage_score": 0.0,
+      "slide_ids": [
+        8,
+        7
+      ],
+      "source_evidence_ids": [
+        "E11"
+      ],
+      "observed_depth": 0,
+      "rationale": "Evidence-required numeric claim. Slide 8 states the ablation degrades CLIP FID by 1.5 and Crop FID by 5.2, which do not match the claim's deltas (1.18 and 1.52). Moreover, slide 7 reports 3.81 as \u221e-Brush's main 4096 CLIP FID, whereas the claim attributes 3.81 to the ablated variant \u2014 an internal inconsistency suggesting the deck may have swapped main and ablation numbers.",
+      "missing_elements": [
+        "CLIP FID 2.63\u21923.81",
+        "Crop FID 14.76\u219216.28"
+      ],
+      "critical_error": true,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C12",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "E12"
+      ],
+      "observed_depth": 1,
+      "rationale": "Evidence-required numeric claim only partially supported: slide 8 shows the 1024 TCGA-BRCA Crop FID comparison (17.87 vs 15.51 patch-based) supporting the 'worse local detail' half. The CLIP FID numbers (3.74 vs SDXL 6.64 vs Graikos 7.43) and the SDXL Crop 6.98 are not visible anywhere.",
+      "missing_elements": [
+        "CLIP FID 3.74",
+        "SDXL 6.64",
+        "Graikos 7.43",
+        "SDXL Crop FID 6.98"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C13",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "E13"
+      ],
+      "observed_depth": 0,
+      "rationale": "Evidence-required numeric claim. Slide 7 shows NAIP CLIP FID 6.32 vs SDXL 10.90 only; Graikos' 6.86, all Crop FID values (48.65, 11.50, 43.76), and the global-better/local-worse pattern for NAIP are not visible.",
+      "missing_elements": [
+        "Graikos CLIP 6.86",
+        "Crop FID 48.65 vs 11.50/43.76",
+        "local detail comparison"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C16",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        8,
+        7,
+        11
+      ],
+      "source_evidence_ids": [
+        "E16"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 8 confirms 450M params, batch 20, 12 hr/epoch for \u221e-Brush and SDXL (3.5B, batch 4, 140 hr); slides 7/11 confirm SDXL infeasible at 4096 and constant training cost across resolutions. However, the patch-based method's 860M parameters and its batch/epoch-time degradation (100/45hr \u2192 4/300hr) are not visible; slide 8's SDXL 4-batch/140hr row is ambiguous about resolution relative to the claim (claim places SDXL at 4 batch at 4096? no \u2014 claim says patch-based drops to batch 4 at 4096, while slide attributes batch 4 and 140hr to SDXL, a potential confound).",
+      "missing_elements": [
+        "Patch-based 860M params",
+        "Patch-based batch 100/45hr at 1024",
+        "Patch-based batch 4/300hr at 4096"
+      ],
+      "critical_error": true,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C17",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        8,
+        10
+      ],
+      "source_evidence_ids": [
+        "E17"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 10 states fine details are slightly worse than patch-based methods and cites the smaller parameter count (450M vs 860M for [10]); slide 8 attributes the Crop FID gap to a conditioning design difference. At depth 1, the attribution of local-detail limitation to model size (and implicitly lack of pretraining, hinted by slide 10's 'transfer knowledge' future work) is conveyed as the limitation explanation.",
+      "missing_elements": [
+        "Explicit statement that SDXL/Graikos use pretrained models"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C19",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E19"
+      ],
+      "observed_depth": 0,
+      "rationale": "No visible slide presents Theorem 1, the conditional denoising score matching objective, smoothing operator A, conditional embedding e, or time-dependent weight \u03bb_t.",
+      "missing_elements": [
+        "Theorem 1",
+        "denoising objective form",
+        "A, e, \u03bb_t"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "profile_id": "UG10",
+      "claim_id": "C20",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        2,
+        4
+      ],
+      "source_evidence_ids": [
+        "E20"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slides 2 and 4 state SDXL and Matryoshka are finite-dimensional models limited to fixed training resolution (annotated as 1024x1024) and have quadratic computational cost scaling with resolution.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    }
+  ],
+  "evidence_judgments": [
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "claim_id": "C09",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        6
+      ],
+      "rationale": "The deck mentions CelebA-HQ with hair color conditioning only as dataset setup (Slide 6). No CLIP FID 8.38 or \u221e-Diff baseline 9.44 appears anywhere; the empirical comparison is absent.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "claim_id": "C10",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        7
+      ],
+      "rationale": "Slide 7 reports TCGA-BRCA 4096 CLIP FID 3.81 vs 7.43 (patch-based), which conflicts with the claimed 2.63 vs 2.75 and references a different baseline framing. No Crop FID numbers for this setting appear, so the global-vs-local trade-off claim is unsupported and the numbers actually shown contradict the claim's values.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "claim_id": "C11",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 0.0,
+      "interpretation": 1.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        8
+      ],
+      "rationale": "Slide 8 does present an ablation removing the cross-attention operator with degraded CLIP FID (+1.5) and Crop FID (+5.2), supporting the qualitative 'operator is critical' proposition. However, the specific before/after values in the claim (2.63\u21923.81, 14.76\u219216.28; deltas 1.18/1.52) do not match the deck's reported deltas (1.5/5.2), so accuracy fails.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "claim_id": "C12",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.5,
+      "slide_ids": [
+        8
+      ],
+      "rationale": "Slide 8 shows Crop FID 17.87 vs 15.51 for the patch-based method on the trade-off point, matching the claim, so the worse-local-detail half is evidenced. But the claim's core proposition also asserts best global structure at 1024 (CLIP 3.74 vs SDXL 6.64, Graikos 7.43), and these numbers/performance comparison are absent from the deck; only the trade-off half is communicated.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "claim_id": "C13",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.5,
+      "slide_ids": [
+        7
+      ],
+      "rationale": "Slide 7 reports NAIP 1024 CLIP FID 6.32 vs SDXL 10.90, matching the claim (SDXL comparison only). However, the Graikos baseline (6.86) and all Crop FID figures (48.65 vs 11.50/43.76) are absent, so the 'fine detail worse' half of the core proposition is not communicated.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "claim_id": "C16",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 0.0,
+      "interpretation": 1.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        8,
+        11
+      ],
+      "rationale": "Slide 8 gives \u221e-Brush's 450M params, batch 20, 12 hr/epoch, and Slide 11 states constant training cost across resolutions, supporting the core scalability proposition. But baseline details are misattributed/mismatched: the deck shows SDXL with 3.5B params, batch 4, 140 hr/epoch at 1024 (not OOM/infeasible at 4096 with estimated 1000 hr), and no Graikos 860M / batch 100\u21924 / 300 hr figures; hence accuracy fails.",
+      "status": "ok"
+    }
+  ],
+  "assertion_verifications": [
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "assertion_id": "A001",
+      "assertion": "Current diffusion models are limited to fixed training resolutions",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "abstract",
+        "intro"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper states conditional diffusion models in pixel/latent space are inherently limited to training resolution.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "assertion_id": "A002",
+      "assertion": "Existing models cannot exceed 1024x1024 without fidelity loss (e.g., SDXL)",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "intro"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "SDXL and Matryoshka produce up to 1024x1024; cannot exceed without quality/fidelity loss.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "assertion_id": "A003",
+      "assertion": "Patch-based methods fail to capture long-range spatial relationships due to heavy reliance on local information",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "abstract",
+        "intro"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Patch-based methods fail to capture long-range spatial relationships due to heavy reliance on local information.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "assertion_id": "A004",
+      "assertion": "No existing model enables controllable generation at 4096x4096",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "intro",
+        "sec5.2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper states 4096x4096 controllable synthesis is not attainable by any existing model [1,10,26].",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "assertion_id": "A005",
+      "assertion": "Computational demands scale quadratically with resolution",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "intro",
+        "related"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Computational resources scale quadratically with resolution for finite-dimension models.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "assertion_id": "A006",
+      "assertion": "\u221e-Brush is the first conditional diffusion model in function space",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "abstract"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "'To our best knowledge, \u221e-Brush is the first conditional diffusion model in function space.'",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "assertion_id": "A007",
+      "assertion": "\u221e-Brush generates images at arbitrary resolutions up to 4096x4096",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "abstract",
+        "Fig1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Arbitrary resolutions up to 4096x4096.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "assertion_id": "A008",
+      "assertion": "Key innovation is a cross-attention neural operator enabling conditioning in infinite-dimensional space",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "abstract",
+        "intro"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Cross-attention neural operator enables conditioning in function space.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "assertion_id": "A009",
+      "assertion": "Training uses only 0.4% pixel subsets per image (65,536 pixels instead of 16 million for 4096x4096)",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "intro",
+        "sec5.3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "65536 \u2248 0.4% of pixels of full 4096x4096 (~16M pixel) images.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "assertion_id": "A010",
+      "assertion": "Finite-dimensional models (SDXL, Matryoshka) are constrained to fixed resolution with quadratic computational cost",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "intro",
+        "related"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "SDXL/Matryoshka fixed at trained resolution with quadratic computational scaling.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "assertion_id": "A011",
+      "assertion": "Patch-based methods (MultiDiffusion, Graikos et al.) capture local details but lose global structure and lack conditioning for controllable generation",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "intro",
+        "related"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "MultiDiffusion/Graikos: efficient and realistic but miss long-range dependencies and cannot be conditioned.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "assertion_id": "A012",
+      "assertion": "Infinite-dimensional models (\u221e-Diff) enable arbitrary resolution but no conditional control",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "intro",
+        "related"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "\u221e-Diff synthesizes arbitrarily-large images but cannot be conditioned.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "assertion_id": "A013",
+      "assertion": "Cross-attention operator replaces vanilla attention in function space with complexity O((N+\u03a3N_l)d\u00b2) vs O(N\u00b2d)",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "sec4.2",
+        "eq15"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Complexity O((N+\u03a3Nl)d\u00b2), linear in N, vs vanilla attention O(N\u00b2d).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "assertion_id": "A014",
+      "assertion": "Forward diffusion: Q(u_t|u_0) = N(u_t; \u221a\u1fb1_t A u_0, (1-\u1fb1_t) A C A^T)",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "eq9"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Eq. 9: Q(u_t|u_0)=N(u_t; \u221a\u1fb1_t A u_0, (1-\u1fb1_t) A C A^T).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "assertion_id": "A015",
+      "assertion": "Experiments use CelebA-HQ (1024x1024, 30k images with hair color conditioning), TCGA-BRCA (4096x4096, 57k histopathology patches), and NAIP satellite (1024x1024, 35k images)",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "sec5.1",
+        "sec5.3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "CelebA-HQ 30k @1024 blonde/non-blonde; TCGA-BRCA 57k @4096; NAIP 35k @1024.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "assertion_id": "A016",
+      "assertion": "Evaluation uses CLIP FID for global structure quality and Crop FID for local detail fidelity",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "sec5.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "CLIP FID for global structure, Crop FID (256x256 crops) for fine detail.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "assertion_id": "A017",
+      "assertion": "Baselines are SDXL, Graikos et al. (patch-based), and \u221e-Diff",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "sec5.3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Compared against SDXL, patch-based [10], and \u221e-Diff.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "assertion_id": "A018",
+      "assertion": "On TCGA-BRCA 4096x4096, \u221e-Brush achieves CLIP FID 3.81 vs 7.43 for patch-based methods",
+      "verdict": "contradicted",
+      "score": 0.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "table2",
+        "table3"
+      ],
+      "critical_error": true,
+      "error_category": "fabrication",
+      "rationale": "At 4096x4096, \u221e-Brush CLIP FID is 2.63 vs 2.75 for patch-based; 7.43 is Graikos at 1024 BRCA 5x. Wrong values and wrong comparison.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "assertion_id": "A019",
+      "assertion": "On NAIP 1024x1024, \u221e-Brush achieves CLIP FID 6.32 vs 10.90 for SDXL",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "table3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "NAIP: \u221e-Brush CLIP FID 6.32 vs SDXL 10.90.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "assertion_id": "A020",
+      "assertion": "SDXL is infeasible at 4096x4096 as it requires full-resolution training impossible on standard hardware",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "sec5.3",
+        "table4"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "SDXL would need 4096x4096 training, infeasible with most current hardware.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "assertion_id": "A021",
+      "assertion": "Ablating the cross-attention operator increases CLIP FID by 1.5 and Crop FID by 5.2",
+      "verdict": "contradicted",
+      "score": 0.0,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "table2"
+      ],
+      "critical_error": true,
+      "error_category": "fabrication",
+      "rationale": "Actual ablation deltas: CLIP FID +1.18 (2.63\u21923.81), Crop FID +1.52 (14.76\u219216.28), not 1.5 and 5.2.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "assertion_id": "A022",
+      "assertion": "On A100 GPU, \u221e-Brush uses 450M params, batch size 20, 12 hr/epoch vs SDXL's 3.5B params, batch size 4, 140 hr/epoch",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "table4",
+        "sec5.2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Table 4: 450M/20/12hr vs SDXL 3.5B/4/140hr on A100 (batch per GPU, 4 GPUs for \u221e-Brush).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "assertion_id": "A023",
+      "assertion": "\u221e-Brush's Crop FID is higher than patch-based methods (17.87 vs 15.51) due to single global embedding vs 16 local conditions",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "sec5.3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Crop FID 17.87 vs 15.51 (BRCA 1024); paper attributes partly to single global embedding vs 16 local conditions.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "assertion_id": "A024",
+      "assertion": "\u221e-Brush achieves consistent scalability across resolutions",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "table4",
+        "sec5.3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Constant parameter count, batch size, and epoch time across resolutions.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "assertion_id": "A025",
+      "assertion": "Fine details are slightly worse than patch-based methods",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "sec5.3",
+        "limitations"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "'Crop FID results are slightly worse than the patch-based approach.'",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "assertion_id": "A026",
+      "assertion": "\u221e-Brush has a smaller parameter count (450M vs 860M for [10])",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "table4",
+        "limitations"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "450M vs 860M for [10].",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "assertion_id": "A027",
+      "assertion": ": \u221e-Brush enables 4096x4096 synthesis with 10x lower memory",
+      "verdict": "unsupported",
+      "score": 0.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [],
+      "critical_error": true,
+      "error_category": "unsupported_causality",
+      "rationale": "Paper claims substantial reduction in complexity but never quantifies 10x lower memory.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "assertion_id": "A028",
+      "assertion": "\u221e-Brush's cross-attention operator has linear complexity vs quadratic for vanilla attention",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "sec4.2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Cross-attention neural operator is linear in N; vanilla attention is quadratic.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "assertion_id": "A029",
+      "assertion": "\u221e-Brush maintains global structure while preserving details",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        11
+      ],
+      "source_evidence_ids": [
+        "abstract",
+        "sec5.3",
+        "fig4"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Maintains global structure while preserving fine details.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "assertion_id": "A030",
+      "assertion": "\u221e-Brush training costs 12 hr/epoch vs 140 hr for SDXL at 1024x1024, with constant cost across resolutions",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        11
+      ],
+      "source_evidence_ids": [
+        "table4",
+        "sec5.3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "12 hr/epoch vs 140 hr (SDXL at 1024, OOM at 4096); constant time across resolutions.",
+      "status": "ok"
+    }
+  ],
+  "qa_records": [
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "question_id": "Q01",
+      "condition": "question_only",
+      "answer": "Pixel/latent diffusion models operate on fixed-size discrete grids tied to their training resolution; at higher resolutions the learned noise/score priors no longer match the input distribution, so fidelity degrades, and directly generating very large images is computationally prohibitive because attention/convolution costs grow (quadratically or with megapixel grids) with the number of pixels, making high-resolution generation memory- and compute-intensive.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Covers fixed training-resolution limitation, fidelity loss beyond training resolution, and quadratic compute scaling. No citations, but non-deck (empty deck) condition so cap does not apply.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "question_id": "Q02",
+      "condition": "question_only",
+      "answer": "\u221e-Brush is, to my knowledge, the first model to perform conditional diffusion directly in infinite-dimensional function space: images are viewed as elements of a function space and generation is conditioned via a cross-attention neural operator, unlike \u221e-Diff and other infinite-dimensional diffusion approaches which are unconditional (sample noise functions directly in function space) and cannot be steered by conditions.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "States first conditional diffusion model in function space, cross-attention neural operator, and contrast with unconditional \u221e-Diff.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "question_id": "Q03",
+      "condition": "question_only",
+      "answer": "Instead of computing pairwise interactions among all N sampled coordinates (quadratic cost), the cross-attention neural operator lets a small fixed set of K condition tokens (e.g., from the UNet bottleneck) attend to the N query coordinates. The cost is O(N\u00b7K) \u2248 linear in N, since K is small and independent of sampling density.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Correctly identifies quadratic\u2192linear improvement, but gives a different mechanism (small set of condition tokens, O(N\u00b7K)) than the key's reordering of key-value products and O((N + sum N_l) d\u00b2) formulation; no contrast with vanilla O(N\u00b2 d).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "question_id": "Q04",
+      "condition": "question_only",
+      "answer": "The sparse level (few functional/sparse conditioning tokens in function space) captures coarse global structure cheaply, while the grid level refines local detail on a discretized field. Conditioning at both levels ensures the image is generated faithful to the conditional information throughout \u2014 coarse structure is fixed at the sparse level and fine details remain consistent with the condition at the grid level.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Mentions both levels and conditioning at both, but swaps the roles (key: sparse=fine details, grid=global) and does not state that grid interpolation is incomplete/loses fine details.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "question_id": "Q05",
+      "condition": "question_only",
+      "answer": "It indicates that adding conditioning in function space via the cross-attention neural operator improves the semantic/CLIP-level alignment and quality of generated faces, showing the conditioning pathway produces images closer to the conditional distribution and, per the paper, better than the baseline's unconditional modeling.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Interprets the lower CLIP FID as better quality, notes the conditioning pathway achieves this via the cross-attention neural operator (validating it, quality not degraded).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "question_id": "Q06",
+      "condition": "question_only",
+      "answer": "At 4096\u00d74096 the paper reports \u221e-Brush achieves substantially better CLIP FID (global structure/semantic coherence) than Graikos et al., but worse Crop FID (local patch-level detail). The trade-off: \u221e-Brush excels at global coherence while patch-based methods excel at local texture fidelity since they generate only local patches with full pixel detail.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Correctly describes the global-vs-local trade-off direction, but omits the required specific CLIP FID values (2.63 vs 2.75) and Crop FID values (14.76 vs 11.30).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "question_id": "Q07",
+      "condition": "question_only",
+      "answer": "It suggests that conditioning embedded in function space (function-space cross-attention) is essential to generation quality \u2014 vanilla grid/pixel-space cross-attention at the UNet bottleneck degrades both global (CLIP FID) and local (Crop FID) metrics, showing the operating in function space for the condition, not just attention itself, drives \u221e-Brush's gains.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Captures that both metrics worsened and that function-space conditioning is critical, but omits the exact numbers (2.63\u21923.81, 14.76\u219216.28) and does not explicitly explain grid-only conditioning's insufficiency as lost fine details.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "question_id": "Q08",
+      "condition": "question_only",
+      "answer": "\u221e-Brush trains at 4096\u00d74096 with far fewer GPU-hours/less memory than SDXL, which has to be trained at low resolution, and than the patch-based method which processes many patches. It demonstrates scalability: the function-space formulation allows megapixel-scale training with modest resources, orders of magnitude less than pixel-space counterparts.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Correctly concludes \u221e-Brush scales with far fewer resources, but omits the required specifics: constant 450M params/batch 20/12h, SDXL OOM with 1000h estimate, Graikos batch 4/300h.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "question_id": "Q09",
+      "condition": "question_only",
+      "answer": "Because \u221e-Brush generates images as continuous functions with sparse conditioning that prioritizes global structure; the cross-attention neural operator bottleneck acts as an information bottleneck that does not carry all high-frequency detail, so fine local textures are smoothed compared to patch methods that model local pixel statistics directly.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Gives an information-bottleneck explanation not found in the key; misses all required reasons (smaller model size, lack of pretraining, global vs local conditioning embeddings).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "question_id": "Q10",
+      "condition": "question_only",
+      "answer": "Graikos et al. generate images patch-by-patch, stitching together independently generated local patches; long-range dependencies can only be captured indirectly through a coarse prior/conditioning, so the model cannot model interactions across distant regions. \u221e-Brush generates an entire image as one global function, so dependencies across the full image are modeled natively.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Covers local-only conditioning of patches and whole-image function representation for \u221e-Brush, but omits the grid level's explicit role in aggregating global information.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "question_id": "Q11",
+      "condition": "question_only",
+      "answer": "Assumption 1 guarantees that the conditional target function can be represented as a composition/structure allowing the condition function to be sampled (and a well-defined joint function-space distribution exists), which justifies conditioning a diffusion model in infinite-dimensional function space and enables the derivation of the function-space score needed for training.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Incorrect: claims Assumption 1 is about representing/c sampling conditional target functions; the key states it ensures Gaussian measure equivalence (Feldman\u2013H\u00e1jek) enabling KL/computation of the training objective.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "question_id": "Q12",
+      "condition": "question_only",
+      "answer": "It suggests \u221e-Brush excels at global, semantically coherent structure (best CLIP FID) but poorly reproduces low-level local texture statistics (worst Crop FID), consistent with its function-space bottleneck smoothing high-frequency details at this resolution.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Correctly interprets best global / worst local pattern and links to function-space behavior, but omits required design links (small pixel subsets/sparse level) and limitations (no pretraining, fewer parameters).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "question_id": "Q01",
+      "condition": "deck",
+      "answer": "Current diffusion models (pixel or latent space) are limited to fixed training resolutions and cannot exceed them (e.g., beyond 1024\u00d71024 for SDXL) without fidelity loss, and their computational demands scale quadratically with resolution.",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        2,
+        4
+      ],
+      "judge_rationale": "All three required elements present: fixed training resolution limitation, fidelity loss beyond resolution, quadratic computational scaling. Slides 2 and 4 directly support the answer.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "question_id": "Q02",
+      "condition": "deck",
+      "answer": "\u221e-Brush is the first conditional diffusion model in function space; \u221e-Diff enabled arbitrary-resolution generation but with no conditional control. \u221e-Brush adds the cross-attention neural operator to enable conditioning in infinite-dimensional space.",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        3,
+        4,
+        9
+      ],
+      "judge_rationale": "States first conditional diffusion model in function space, cross-attention neural operator for conditioning, and contrast with unconditional \u221e-Diff (slides 3, 4, 9). All required elements present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "question_id": "Q03",
+      "condition": "deck",
+      "answer": "The cross-attention neural operator replaces vanilla attention in function space, changing complexity from O(N\u00b2d) to O((N + \u03a3N_l)d\u00b2), i.e., linear in N instead of quadratic.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        5,
+        9
+      ],
+      "judge_rationale": "Correct complexity formula O((N + \u03a3N_l)d\u00b2) vs O(N\u00b2d) and 'linear in N' (slide 5), but missing the key mechanism: reordering/precomputing pointwise key-value products before query dot product, which is a required element.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "question_id": "Q04",
+      "condition": "deck",
+      "answer": "Not in deck (the deck does not describe a hierarchical denoiser with sparse and grid levels).",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Model states the information is not in the deck and cites no slides. The deck indeed contains no description of the hierarchical sparse/grid denoiser, so answer is missing/incorrect.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "question_id": "Q05",
+      "condition": "deck",
+      "answer": "The lower CLIP FID (8.38 vs 9.44) indicates that adding conditioning via the cross-attention neural operator improves global-structure quality over unconditional \u221e-Diff.",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        6,
+        4
+      ],
+      "judge_rationale": "Interprets lower FID as better quality, attributes improvement to conditioning via the cross-attention operator (i.e., conditioning does not hurt and validates the operator). Slides 4 and 6 support.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "question_id": "Q06",
+      "condition": "deck",
+      "answer": "Not in deck (deck gives \u221e-Brush CLIP FID 3.81 vs 7.43 patch-based at 4096\u00d74096, and Crop FID 17.87 vs 15.51, but not 2.63 vs 14.76 figures; the observed trade-off is better global structure but worse local detail).",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        8
+      ],
+      "judge_rationale": "Trade-off interpretation (better global structure, worse local detail) is correct and numbers given match the deck (slide 8: CLIP FID 3.81 vs 7.43; Crop FID 17.87 vs 15.51), but the answer_key's specific values (2.63/2.75, 14.76/11.30) are absent, so cap at partial.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "question_id": "Q07",
+      "condition": "deck",
+      "answer": "Removing the cross-attention operator worsened both metrics (CLIP FID \u21911.5, Crop FID \u21915.2 per slide 8), suggesting conditioning in function space is critical for both global structure and local detail.",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        8
+      ],
+      "judge_rationale": "Reports both metrics worsened (deltas from slide 8, consistent with 2.63\u21923.81), concludes function-space conditioning is critical for both global structure and local detail, implying grid-only conditioning is inadequate. Supported by slide 8.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "question_id": "Q08",
+      "condition": "deck",
+      "answer": "\u221e-Brush: 450M params, batch size 20, 12 hr/epoch; SDXL: 3.5B params, batch size 4, 140 hr/epoch. This demonstrates scalability \u2014 consistent training cost across resolutions, achieving 4096\u00d74096 with ~10x lower memory.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        8,
+        9,
+        11
+      ],
+      "judge_rationale": "Gives \u221e-Brush constant resources (450M, batch 20, 12 hr) and SDXL figures per deck slide 8, with scalability conclusion; but misses Graikos et al. comparison (batch 4, 300 hr) and SDXL's OOM/infeasibility at 4096, so only partial.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "question_id": "Q09",
+      "condition": "deck",
+      "answer": "Because \u221e-Brush uses a single global embedding vs. 16 local conditions in patch-based methods, its Crop FID (local detail) is higher (17.87 vs 15.51).",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        8
+      ],
+      "judge_rationale": "Only one of three reasons given: single global embedding vs 16 local conditions (slides 8, 10). Missing smaller parameter count (450M vs 860M) and lack of pretraining explanations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "question_id": "Q10",
+      "condition": "deck",
+      "answer": "Patch-based methods rely heavily on local information, capturing details but losing global structure and failing to capture long-range spatial relationships; \u221e-Brush models the image globally in function space, preserving global structure.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        2,
+        4,
+        7,
+        8
+      ],
+      "judge_rationale": "Covers patch-based reliance on local information/long-range failure and \u221e-Brush modeling the whole image in function space (slides 2, 4, 7), but omits the required grid-level aggregation of global information.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "question_id": "Q11",
+      "condition": "deck",
+      "answer": "Not in deck (Assumption 1 is not described in the deck).",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Model states Assumption 1 is not in the deck and cites no slides; deck indeed has no coverage of Assumption 1, Feldman-H\u00e1jek, or KL derivation. Missing/incorrect.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "question_id": "Q12",
+      "condition": "deck",
+      "answer": "Best CLIP FID with worst Crop FID suggests \u221e-Brush preserves global structure well but lacks fine local detail, consistent with its single global embedding vs. patch-based local conditions.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        6,
+        8
+      ],
+      "judge_rationale": "Correctly interprets best global / worst local pattern and links to conditioning design (single global embedding, slide 8), but does not mention the sparse level/pixel subsets or limitations (lack of pretraining, fewer parameters), so only partial.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "question_id": "Q01",
+      "condition": "source_paper",
+      "answer": "Existing conditional diffusion models in pixel or latent space are architecturally constrained to generate images only at the resolution they were trained at (e.g., SDXL up to 1024\u00d71024); generating beyond that loses quality/fidelity. Additionally, computational resources for training and inference scale quadratically with resolution, making larger image sizes increasingly inefficient and often infeasible.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All three elements present: training-resolution limitation, fidelity loss, quadratic cost scaling.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "question_id": "Q02",
+      "condition": "source_paper",
+      "answer": "\u221e-Brush is the first conditional diffusion model in infinite dimensions (function space). Unlike \u221e-Diff, Kerrigan et al., Lim et al. (unconditional), it introduces a cross-attention neural operator enabling conditioning in function space for controllable large image synthesis, and trains on only ~0.4% subsets of pixels of large images while inferring at arbitrary resolutions.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Covers first conditional function-space diffusion model, cross-attention neural operator for conditioning, contrast with unconditional prior work.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "question_id": "Q03",
+      "condition": "source_paper",
+      "answer": "Vanilla attention computes each query against every key, giving O(N\u00b2d) complexity. The cross-attention neural operator first multiplies keys with values at each point then dots with the softmax-normalized query: z = q\u0303 + (1/L)\u03a3 \u03b1 (q\u0303\u00b7(\u03a3 k\u0303\u2299v)). Because keys and values are combined per point before the query dot product, complexity is O((N + \u03a3 Nl)d\u00b2), i.e., linear in N, avoiding the quadratic N\u00d7N attention matrix.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Includes reordering/key-value precomputation, complexity formula O((N+\u03a3N_l)d\u00b2), and contrast with O(N\u00b2d) vanilla attention.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "question_id": "Q04",
+      "condition": "source_paper",
+      "answer": "The sparse level (sparse neural operator + cross-attention + self-attention on pointwise evaluations) captures fine-grained details efficiently at sampled coordinates; the grid level (UNO-based) aggregates global information via a finite-dimensional UNet. Conditioning is applied at both levels because the sparse-to-grid k-NN interpolation is a coarse, incomplete representation of the function\u2014experiments show conditioning only at the grid level cannot capture fine details between coarse grid points, so both are needed for high-quality results.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All elements correctly covered: sparse level for fine details, grid level for global info, incomplete interpolation motivating conditioning at both levels.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "question_id": "Q05",
+      "condition": "source_paper",
+      "answer": "It indicates that the cross-attention neural operator is an effective conditioning mechanism in function space: adding controllable conditioning (blonde/non-blonde hair) improved generation quality and fidelity over the unconditional model while also providing attribute control.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Interprets lower FID as better quality/fidelity, notes conditioning doesn't hurt quality, validates cross-attention operator.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "question_id": "Q06",
+      "condition": "source_paper",
+      "answer": "\u221e-Brush achieved better CLIP FID (2.63 vs 2.75), indicating superior global structure, but worse Crop FID (14.76 vs 11.30), meaning the patch-based method captures local fine details better. The trade-off: \u221e-Brush excels at global structure with acceptable but somewhat weaker fine detail, at far lower training cost only on 0.4% of pixels.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All values correct (2.63 vs 2.75; 14.76 vs 11.30) and trade-off correctly described.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "question_id": "Q07",
+      "condition": "source_paper",
+      "answer": "It suggests conditioning in function space via the cross-attention neural operator is critical. Vanilla cross-attention at the UNet bottleneck applies conditioning only on a fixed regular grid, which cannot capture fine details between coarse grid points; operating in function space preserves fine detail across scales, giving significantly better global and local fidelity.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Degrade implied/mentioned, grid-only conditioning inadequate, operator critical for fine details \u2014 all present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "question_id": "Q08",
+      "condition": "source_paper",
+      "answer": "\u221e-Brush uses 450M parameters, max batch size 20, and 12 hours per epoch at both 1024\u00d71024 and 4096\u00d74096, whereas SDXL (3.5B params) goes OOM at 4096\u00d74096 (estimated 1000+ hr) and Graikos et al. (860M params) drops to batch size 4 with 300 hr epochs. This demonstrates \u221e-Brush's superior scalability with constant parameter count, batch size, and training cost across resolutions.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Constant resources (450M, batch 20, 12h), SDXL OOM/1000hr, Graikos batch 4/300hr, scalability conclusion all present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "question_id": "Q09",
+      "condition": "source_paper",
+      "answer": "Several hypotheses: (1) \u221e-Brush has the smallest parameter count (half that of Graikos et al.), limiting capacity for local detail; (2) it is trained from scratch, whereas SDXL and Graikos et al. use pre-trained initializations (SDXL on 5B-image LAION-5B), and no infinite-dimensional pre-trained models exist, hurting performance on smaller datasets.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Covers smaller model and lack of pretraining, but omits the global-vs-local conditioning (single embedding vs multiple local embeddings) explanation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "question_id": "Q10",
+      "condition": "source_paper",
+      "answer": "Patch-based methods train 'local' diffusion models on patches and synthesize large images via outpainting. Each patch generation is influenced mainly by its local conditioning, not by information from far away patches, so long-range spatial dependencies cannot be captured. \u221e-Brush operates on the entire image as a continuous function, so its conditioning embedding represents the whole field and enables global structure/long-range dependency modeling.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All three elements present: local conditioning in patch methods, entire image as function, global structure/long-range modeling.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "question_id": "Q11",
+      "condition": "source_paper",
+      "answer": "Assumption 1 states that with a conditional component e, there exists a parameter set \u03b8 such that the difference of the posterior means lies in the scaled covariance space (m\u0303 - m\u03b8 \u2208 (\u03b2\u0303tC)^{1/2}(H)). This satisfies all three Feldman-H\u00e1jek conditions (matching Cameron-Martin spaces, mean difference in H0, Hilbert-Schmidt condition), making Q and P\u03b8 equivalent Gaussian measures\u2014allowing the Radon-Nikodym derivative (Lemma 2) to compute the KL divergences and derive the training objective (Theorem 1).",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Assumption stated (mean difference in scaled covariance space), Feldman-H\u00e1jek equivalence, KL/Radon-Nikodym for training objective all covered.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1041",
+      "deck_id": "1041_DECKBENCH",
+      "question_id": "Q12",
+      "condition": "source_paper",
+      "answer": "It suggests \u221e-Brush, trained on only 0.4% of pixels per image, excels at capturing global structure and whole-image semantics (best CLIP FID) but produces weaker fine local texture (worst Crop FID). Combined with its small parameter count and training from scratch (unlike SDXL's 5B-image pretraining), it trades local detail fidelity for scalability and global structure preservation.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Interprets best-global/worst-local, links to design (0.4% pixel subsets) and limitations (small params, trained from scratch).",
+      "status": "ok"
+    }
+  ],
+  "provenance": {
+    "git_sha": "a4f2c81",
+    "timestamp": "2026-12-06T16:37:27.439541Z",
+    "model_roles": {
+      "reference_extraction": "deepseek-v4.1-flash",
+      "verification": "glm-5.3-flash",
+      "evidence_judge": "deepseek-v4.1-flash",
+      "slide_qa": "glm-5.3-flash",
+      "answer_judge": "glm-5.3-flash",
+      "visual": "deepseek-v4.1-flash"
+    },
+    "primary_model": "glm-5.3-flash",
+    "prompt_versions": {
+      "reference_extraction": "claims-0.1.0",
+      "verification": "verify-0.1.0"
+    },
+    "reference_content_hash": "4a7d9f1c2378e7b669242c3e4c4c8b381dac77543b0b2baa097adc748b52c8d6",
+    "reference_reviewer": {
+      "reviewer_id": "verification_agent/a4f2c81",
+      "review_date": "2026-12-05",
+      "decision": "approved",
+      "notes": "Agent-verified (verify-0.1.0); checks: verbatim, counts, profiles, dedup, entailment, QA, prereqs. Actions: ['none']"
+    },
+    "reference_review_status": "verified",
+    "deck_id": "1041_DECKBENCH",
+    "profile_id": "UG10"
+  }
+}

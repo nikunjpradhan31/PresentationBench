@@ -1,0 +1,2224 @@
+{
+  "paper_id": "21016",
+  "deck_id": "21016_DECKBENCH",
+  "profile_id": "GRAD10",
+  "scorecard": {
+    "iwcc": 0.7391304347826086,
+    "essential_recall": 0.5,
+    "unweighted_required_coverage": 0.7368421052631579,
+    "eg": 0.5357142857142857,
+    "sf": 0.9642857142857143,
+    "critical_error_count": 1,
+    "critical_error_categories": [
+      "wrong_comparator"
+    ],
+    "depth_fit": 0.9891304347826086,
+    "pk": 1.0,
+    "cr": 1.0,
+    "la": 1.0,
+    "audience_adaptation": 0.9972826086956521,
+    "budget_compliance": 0.7692307692307693,
+    "weighted_claim_efficiency": 2.6153846153846154,
+    "redundancy_ratio": 0.0015772870662460567,
+    "information_density": 0.3851282051282051,
+    "words_per_slide": 57.76923076923077,
+    "density_score": 0.3851282051282051,
+    "target_wps": 150.0,
+    "word_count": 751.0,
+    "actual_slides": 13,
+    "max_slides": 10,
+    "required_claim_count": 19,
+    "evidence_claim_count": 12,
+    "assertion_count": 28,
+    "claim_unknown_count": 0,
+    "evidence_unknown_count": 0,
+    "assertion_unknown_count": 0,
+    "prerequisite_ordering": NaN,
+    "narrative_flow": 0.4,
+    "narrative_flow_items": [
+      {
+        "item": "agenda_roadmap",
+        "passed": false,
+        "rationale": "No agenda or roadmap slide anywhere; deck starts with title then jumps straight to key results."
+      },
+      {
+        "item": "logical_arc_problem_method_results_limitations",
+        "passed": true,
+        "rationale": "Deck follows a clear arc: motivation (slide 3), method (4-5), distribution shift results (6-7), few-shot (8), mechanism analysis/ablations (9-10), transfer (11), related work (12), conclusion (13). However, limitations/future work are not acknowledged; slide 13 ends with a call to action. Strictly, this is incomplete\u2014but the arc through problem\u2192method\u2192results is solid, and limitations are arguably less critical for a talk. Passed on the strength of the core arc, though limitations are missing."
+      },
+      {
+        "item": "transitions",
+        "passed": false,
+        "rationale": "Slides are self-contained bullet blocks with no bridging sentences, transition phrases (e.g., 'Having seen X, we now turn to Y'), or visual continuity cues connecting sections. Only 'Takeaway' lines close some slides but do not bridge to the next."
+      },
+      {
+        "item": "consistent_framing",
+        "passed": true,
+        "rationale": "Terminology is consistent throughout (FLYP, ID/OOD, LP-FT, contrastive loss), and each results slide ends with a consistent 'Takeaway' framing device."
+      },
+      {
+        "item": "signposting",
+        "passed": false,
+        "rationale": "While slide titles act as weak headers, there are no section dividers, numbered progress indicators, or agenda-driven orientation cues. Slide 2 placing 'Key Results' up front without a roadmap leaves the viewer without structural orientation."
+      }
+    ],
+    "visual_quality": 0.7,
+    "visual_quality_items": [
+      {
+        "item": "font_size_legible",
+        "passed": true,
+        "rationale": "Body bullets are concise and headings ('Key Results', 'Motivation', etc.) are distinct from content; no signs of tiny or illegible text."
+      },
+      {
+        "item": "contrast",
+        "passed": true,
+        "rationale": "No washed-out text indicated; standard title/bullet structure on presumably plain background provides adequate contrast."
+      },
+      {
+        "item": "no_overflow_clipping",
+        "passed": true,
+        "rationale": "Even long lines (e.g., the LaTeX equation on slide 4) appear complete with no visible truncation."
+      },
+      {
+        "item": "alignment",
+        "passed": false,
+        "rationale": "Slides 5\u20139 show duplicated bullet content (nested list items repeated beneath their parent, e.g., slide 5 lists 'Updates image encoder only' twice). This creates misaligned, ragged-looking nested blocks rather than a clean grid."
+      },
+      {
+        "item": "consistent_template",
+        "passed": true,
+        "rationale": "All slides follow the same title-plus-bullets structure; headers and formatting appear uniform across the deck."
+      },
+      {
+        "item": "figure_legibility",
+        "passed": true,
+        "rationale": "No images or bitmap figures are present; the only graphical element is a table (slide 7), which is rendered in clean rows/columns."
+      },
+      {
+        "item": "label_completeness",
+        "passed": true,
+        "rationale": "Table on slide 7 has proper headers (Method, ID, OOD); all referenced results include dataset names and metrics. Note: slides reference Figure 2 but the figure itself is not included, which weakens the claim but no unlabeled content exists."
+      },
+      {
+        "item": "density_sane",
+        "passed": false,
+        "rationale": "Slides 5\u20139 are overcrowded due to duplicated nested bullet content \u2014 slide 5 repeats six bullets, slides 6\u20139 each repeat 2\u20133 result lines. Removing duplicates would fix density; as-is, content per slide is excessive."
+      },
+      {
+        "item": "color_consistency",
+        "passed": true,
+        "rationale": "No arbitrary or jarring colors; only consistent marker glyphs (\u2705/\u274c on slide 10) which read as intentional emphasis."
+      },
+      {
+        "item": "whitespace_balance",
+        "passed": false,
+        "rationale": "The repeated nested-bullet blocks in slides 5\u20139 leave those slides cramped, while other slides are lighter, producing unbalanced whitespace across the deck."
+      }
+    ],
+    "visual_overflow": {
+      "per_slide_words": [
+        34,
+        59,
+        44,
+        54,
+        84,
+        61,
+        53,
+        41,
+        72,
+        48,
+        34,
+        68,
+        73
+      ],
+      "overflow_flags": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "overflow_count": 0,
+      "overflow_ratio": 0.0,
+      "density_sane": true,
+      "word_threshold": 250
+    },
+    "ca": 0.75,
+    "ca_deck": 0.75,
+    "ca_paper": 1.0,
+    "ca_question_only": 0.375,
+    "ca_delta": 0.375,
+    "qa_records": [
+      {
+        "paper_id": "21016",
+        "deck_id": "21016_DECKBENCH",
+        "question_id": "Q01",
+        "condition": "question_only",
+        "answer": "Standard finetuning (e.g., with cross-entropy on classification heads) can cause catastrophic forgetting and degrade the model's strong zero-shot/robustness capabilities, especially under distribution shift; it fails to preserve the model's zero-shot behavior while adapting.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Mentions ID performance hurt to OOD robustness, but omits required element about subtle finetuning changes causing large performance differences; phrased as catastrophic forgetting instead.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21016",
+        "deck_id": "21016_DECKBENCH",
+        "question_id": "Q02",
+        "condition": "question_only",
+        "answer": "FLYP (Finetuning Like Zero-shot Prompting) finetunes by replicating the original contrastive pretraining objective: it optimizes the contrastive (InfoNCE) loss between image encoder outputs and text encoder outputs for the downstream class prompts, keeping the prompt-based prediction interface intact, rather than training a separate classification head with cross-entropy.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Covers contrastive loss and label-as-text-prompts, but does not state that both image and text encoders are updated.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21016",
+        "deck_id": "21016_DECKBENCH",
+        "question_id": "Q03",
+        "condition": "question_only",
+        "answer": "Masking out (removing) same-class negative terms to correct class collisions in the contrastive loss did not improve performance; FLYP with the unmodified loss worked as well or better, so the authors left class collisions uncorrected.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Correctly says masking did not help, but missing the 1.3% PatchCamelyon figure and the explicit conclusion that exact matching the pretraining loss is important.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21016",
+        "deck_id": "21016_DECKBENCH",
+        "question_id": "Q04",
+        "condition": "question_only",
+        "answer": "I don't know the exact figure from memory; freezing the language encoder hurts performance on iWILDCam relative to unfreezing it, but I cannot recall the precise numeric drop.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Missing both required numeric drops (2.5% ID, 1.3% OOD); answer admits not knowing.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21016",
+        "deck_id": "21016_DECKBENCH",
+        "question_id": "Q05",
+        "condition": "question_only",
+        "answer": "No. Simply replacing the contrastive loss with cross-entropy while updating both encoders does not replicate FLYP's gains; the contrastive loss itself, matching the pretraining objective, is key to FLYP's performance.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "States FLYP-CE does not replicate gains and that the contrastive loss is essential\u2014both required elements present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21016",
+        "deck_id": "21016_DECKBENCH",
+        "question_id": "Q06",
+        "condition": "question_only",
+        "answer": "I can't recall the exact numbers; FLYP achieved substantial gains over the top of the WILDS leaderboard on iWILDCam with ViT-L/14@336px (several accuracy points), but I don't know the precise figures.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Missing required figures 2.3% ID and 2.7% OOD; answer explicitly says numbers unknown.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21016",
+        "deck_id": "21016_DECKBENCH",
+        "question_id": "Q07",
+        "condition": "question_only",
+        "answer": "I don't remember the exact numbers; averaged over the 7 OOD datasets FLYP showed consistent gains over both full finetuning and LP-FT (roughly 1-2+ points), but I cannot cite precise values.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Missing both required quantitative elements (4.2% OOD over full finetuning; >1% over LP-FT).",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21016",
+        "deck_id": "21016_DECKBENCH",
+        "question_id": "Q08",
+        "condition": "question_only",
+        "answer": "I don't recall the exact few-shot accuracy numbers for SST2 and PatchCamelyon; FLYP outperformed standard finetuning baselines in low-shot settings on these tasks, but precise gains are not known to me.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Missing all required figures (SST2 4.4%/4.6%, PatchCamelyon 4.7%).",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21016",
+        "deck_id": "21016_DECKBENCH",
+        "question_id": "Q09",
+        "condition": "question_only",
+        "answer": "Because FLYP consistently preserves the model's zero-shot representations and its OOD robustness while also improving in-distribution accuracy, outperforming standard finetuning and related methods (LP, LP-FT, etc.) across datasets; it is simple, uses the same pretraining objective, and requires no extra machinery.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Covers simplicity, consistency across settings, and outperforming baselines, but emphasizes zero-shot preservation rather than explicitly 'simple method consistently outperforms complex state-of-the-art methods'; mostly complete, partial credit.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21016",
+        "deck_id": "21016_DECKBENCH",
+        "question_id": "Q10",
+        "condition": "question_only",
+        "answer": "The paper acknowledges that FLYP's gains may reflect specific properties of CLIP-style models: its success on image-language contrastive models trained with prompts may not extend to other zero-shot vision models or other architectural/loss regimes.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Offers a different limitation (applicability of CLIP-style results) rather than the acknowledged one (mechanism not fully understood, ablations insufficient).",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21016",
+        "deck_id": "21016_DECKBENCH",
+        "question_id": "Q11",
+        "condition": "question_only",
+        "answer": "Because FLYP's goal is to preserve the model's zero-shot behavior while transferring downstream knowledge to the text encoder; naively replicating the pretraining loss (including class collisions, i.e., treating duplicated/similar prompt embeddings as negatives) keeps the output space structured the same way as in pretraining and empirically performs as well as or better than 'corrected' versions.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Says exact replication empirically performs as well or better, but does not clearly state that exact matching the pretraining loss is key and correcting collisions hurts by deviating from pretraining.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21016",
+        "deck_id": "21016_DECKBENCH",
+        "question_id": "Q12",
+        "condition": "question_only",
+        "answer": "I can't recall details of Figure 2 precisely; generally, FLYP's ID-OOD frontier curve lies above/outside the baseline curves, indicating it achieves a better trade-off\u2014higher OOD accuracy for a given in-distribution accuracy\u2014than standard finetuning baselines.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Captures the frontier meaning (better OOD for given ID) but attributes it to FLYP's curve generally rather than the weight ensembling curve dominating, lying above and to the right; missing explicit 'dominates above and to the right'.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21016",
+        "deck_id": "21016_DECKBENCH",
+        "question_id": "Q01",
+        "condition": "deck",
+        "answer": "Standard finetuning with cross-entropy improves ID accuracy but reduces OOD robustness, requiring complex fixes.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          3
+        ],
+        "judge_rationale": "Captures ID improves/OOD hurt; missing the 'subtle changes cause large performance differences' element (though slide 3 mentions it, answer omits it).",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21016",
+        "deck_id": "21016_DECKBENCH",
+        "question_id": "Q02",
+        "condition": "deck",
+        "answer": "FLYP uses the same contrastive loss as pretraining, constructs text prompts from labels, and updates both image and language encoders, rather than using cross-entropy with just the image encoder.",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          4,
+          5
+        ],
+        "judge_rationale": "All three elements present (contrastive loss, text prompts from labels, both encoders updated); slides 4-5 support.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21016",
+        "deck_id": "21016_DECKBENCH",
+        "question_id": "Q03",
+        "condition": "deck",
+        "answer": "Masking out same-class negative terms hurt performance\u20141.3% worse on PatchCamelyon\u2014showing class collisions should not be corrected.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          9,
+          10
+        ],
+        "judge_rationale": "Masking decreased performance and 1.3% on PatchCamelyon present; 'exact match to pretraining loss is important' only implied, not stated.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21016",
+        "deck_id": "21016_DECKBENCH",
+        "question_id": "Q04",
+        "condition": "deck",
+        "answer": "A drop of 2.5% ID and 1.3% OOD accuracy.",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          9
+        ],
+        "judge_rationale": "Both required numbers (2.5% ID, 1.3% OOD) correct, Slide 9 supports.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21016",
+        "deck_id": "21016_DECKBENCH",
+        "question_id": "Q05",
+        "condition": "deck",
+        "answer": "No\u2014FLYP-CE (cross-entropy instead of contrastive loss) is 2% worse ID on iWILDCam, showing the loss function is critical.",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          9,
+          10
+        ],
+        "judge_rationale": "FLYP-CE performs worse (2% ID on iWILDCam) and loss function shown critical; slide 9 supports.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21016",
+        "deck_id": "21016_DECKBENCH",
+        "question_id": "Q06",
+        "condition": "deck",
+        "answer": "+2.3% ID and +2.7% OOD over the leaderboard (ModelSoups).",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          2
+        ],
+        "judge_rationale": "2.3% ID and 2.7% OOD gains over leaderboard present, but ViT-L/14@336px omitted required element.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21016",
+        "deck_id": "21016_DECKBENCH",
+        "question_id": "Q07",
+        "condition": "deck",
+        "answer": "+4.2% OOD over standard finetuning; +1.2% ID and +1.3% OOD over LP-FT (with weight ensembling).",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          2,
+          6
+        ],
+        "judge_rationale": "+4.2% OOD over finetuning and +1.2%/+1.3% vs LP-FT (more than 1% both ID and OOD); slides 2 and 6 support.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21016",
+        "deck_id": "21016_DECKBENCH",
+        "question_id": "Q08",
+        "condition": "deck",
+        "answer": "+4.6% over standard finetuning on SST2 (32-shot); note figures in deck are vs. LP-FT: +4.4% on SST2 and +4.7% on PatchCamelyon.",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          2,
+          8
+        ],
+        "judge_rationale": "SST2 4.6% over finetuning, 4.4% over LP-FT, and PatchCamelyon 4.7% all present; slides 2 and 8 support.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21016",
+        "deck_id": "21016_DECKBENCH",
+        "question_id": "Q09",
+        "condition": "deck",
+        "answer": "Because it is a simple method with no new components that matches the pretraining loss, sets new SOTA for ID/OOD accuracy, and works across distribution shifts, few-shot, and transfer\u2014so it should be the standard baseline.",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          13,
+          3
+        ],
+        "judge_rationale": "Simple method, outperforms complex baselines, works across shifts/few-shot/transfer all covered; slides 13 and 3 support.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21016",
+        "deck_id": "21016_DECKBENCH",
+        "question_id": "Q10",
+        "condition": "deck",
+        "answer": "Not in deck.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer is 'Not in deck' with no citations; required elements missing.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21016",
+        "deck_id": "21016_DECKBENCH",
+        "question_id": "Q11",
+        "condition": "deck",
+        "answer": "Because ablations show no single component explains the gains: correcting class collisions hurts, and exact match to the pretraining loss (with its collisions) is essential; success comes from matching the pretraining process overall.",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          9,
+          10,
+          11
+        ],
+        "judge_rationale": "Exact match to pretraining loss is key and correcting collisions hurts\u2014both required elements present; slides 9-11 support.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21016",
+        "deck_id": "21016_DECKBENCH",
+        "question_id": "Q12",
+        "condition": "deck",
+        "answer": "FLYP dominates the ID-OOD frontier curves compared to baselines (Figure 2).",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          6
+        ],
+        "judge_rationale": "Dominance is stated, but 'above and to the right' and 'higher OOD for any ID accuracy' details are missing.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21016",
+        "deck_id": "21016_DECKBENCH",
+        "question_id": "Q01",
+        "condition": "source_paper",
+        "answer": "Standard finetuning (cross-entropy based supervised training) improves in-distribution accuracy but comes at a cost to robustness/OOD performance; subtle changes in the finetuning process cause large performance differences, and prior fixes (LP-FT, weight ensembling) are ad-hoc modifications to the standard supervised paradigm that ignore the pretraining process. Cited: paper content (no slides).",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Both required elements present: ID improvement with OOD robustness cost and subtle changes causing large differences.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21016",
+        "deck_id": "21016_DECKBENCH",
+        "question_id": "Q02",
+        "condition": "source_paper",
+        "answer": "FLYP casts class labels as text prompts (sampled from a distribution over prompt templates) and continues optimizing the same contrastive pretraining loss between image embeddings and class-prompt embeddings, updating both image and text encoders with SGD \u2014 rather than using cross-entropy with a linear head on the image encoder only.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All elements present: contrastive loss, text prompts from labels, updates both encoders, and contrast to standard CE finetuning.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21016",
+        "deck_id": "21016_DECKBENCH",
+        "question_id": "Q03",
+        "condition": "source_paper",
+        "answer": "Masking out same-class negative (collision) terms in the contrastive loss did not help \u2014 it slightly hurt performance; on PatchCamelyon (2 classes), FLYP with masking performed 1.3% worse than naive FLYP, suggesting it's important to exactly match the pretraining process.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Masking hurt performance, 1.3% worse on PatchCamelyon, and exact match to pretraining emphasized.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21016",
+        "deck_id": "21016_DECKBENCH",
+        "question_id": "Q04",
+        "condition": "source_paper",
+        "answer": "Freezing the language encoder during FLYP causes a drop of 2.5% ID and 1.3% OOD on iWILDCam.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Both figures (2.5% ID, 1.3% OOD) stated correctly.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21016",
+        "deck_id": "21016_DECKBENCH",
+        "question_id": "Q05",
+        "condition": "source_paper",
+        "answer": "No. The FLYP-CE variant (cross-entropy with text-embedding linear head, updating both encoders) performs much worse than FLYP \u2014 on iWILDCam it is 2% worse ID and 0.6% worse OOD \u2014 showing the contrastive loss itself matters.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "FLYP-CE performs worse and the contrastive loss is identified as essential.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21016",
+        "deck_id": "21016_DECKBENCH",
+        "question_id": "Q06",
+        "condition": "source_paper",
+        "answer": "Using ViT-L/14@336px on WILDS-iWILDCam, FLYP outperforms the top of the leaderboard (compute-heavy ModelSoups ensembling 70+ models) by 2.3% ID and 2.7% OOD, giving the highest reported accuracy.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Contains 2.3% ID, 2.7% OOD, and ViT-L/14@336px.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21016",
+        "deck_id": "21016_DECKBENCH",
+        "question_id": "Q07",
+        "condition": "source_paper",
+        "answer": "Averaged across 7 OOD datasets (ViT-B/16), FLYP gives gains of 4.2% OOD over full finetuning (and 1.8% ID), and beats LP-FT by more than 1% both ID (1.2%) and OOD (1.3% with ensembling).",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "4.2% OOD over full finetuning and >1% ID and OOD over LP-FT both present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21016",
+        "deck_id": "21016_DECKBENCH",
+        "question_id": "Q08",
+        "condition": "source_paper",
+        "answer": "On 32-shot SST2, FLYP beats LP-FT by 4.4% and full finetuning by 4.6% (68.0 vs 63.6 and 63.4). On 16-shot PatchCamelyon, FLYP beats LP-FT by 4.7% (74.5 vs 69.8); gains up to ~3.8% on PatchCamelyon are noted.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "SST2 32-shot: 4.4% over LP-FT, 4.6% over full FT; PatchCamelyon 16-shot: 4.7% over LP-FT \u2014 all correct.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21016",
+        "deck_id": "21016_DECKBENCH",
+        "question_id": "Q09",
+        "condition": "source_paper",
+        "answer": "Because it is a simple, natural extension of pretraining that consistently outperforms existing baselines (LP, FFT, L2-SP, LP-FT, weight ensembling) across distribution shift, few-shot, and transfer benchmarks \u2014 both ID and OOD, with or without ensembling \u2014 with no extra machinery, so it should be the standard baseline for finetuning zero-shot models.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "'Simplicity, consistent gains across settings, outperforms complex baselines' \u2014 all elements present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21016",
+        "deck_id": "21016_DECKBENCH",
+        "question_id": "Q10",
+        "condition": "source_paper",
+        "answer": "The paper acknowledges that the reason FLYP's naive matching of the pretraining loss outperforms more complex counterparts is not understood \u2014 ablations show no individual component (updating language encoder, contrastive loss, prompt structure, prompt stochasticity) accounts for the gains, and understanding this phenomenon remains an open challenge.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Mechanism not understood and ablations failing to explain success both acknowledged.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21016",
+        "deck_id": "21016_DECKBENCH",
+        "question_id": "Q11",
+        "condition": "source_paper",
+        "answer": "Because the benefit appears to come from exactly matching the finetuning process to the pretraining process: collisions inherent in the pretraining loss are part of that process, and attempts to 'correct' them (masking) degrade performance, so matching naively is what helps.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Exact match to pretraining identified as key, and correcting collisions as a deviation that hurts.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "21016",
+        "deck_id": "21016_DECKBENCH",
+        "question_id": "Q12",
+        "condition": "source_paper",
+        "answer": "FLYP's ID-OOD frontier curve completely dominates the baselines \u2014 it lies above and to the right of the curves for full finetuning, L2-SP, and LP-FT on ImageNet (and iWILDCam/FMoW), giving higher OOD accuracy for any ID accuracy.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Dominance, above-and-to-the-right placement, and higher OOD for any ID accuracy all stated.",
+        "status": "ok"
+      }
+    ]
+  },
+  "claim_judgments": [
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "profile_id": "GRAD10",
+      "claim_id": "C01",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "E01"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 3 states standard finetuning improves ID accuracy but reduces OOD robustness and asks why subtle changes affect robustness dramatically.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "profile_id": "GRAD10",
+      "claim_id": "C02",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        3,
+        12
+      ],
+      "source_evidence_ids": [
+        "E02"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 3 notes existing fixes (LP-FT, weight ensembling) require complex pipelines and presents 'matching pretraining loss may be optimal' as the key insight, implying existing approaches lack this principled connection.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "profile_id": "GRAD10",
+      "claim_id": "C03",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "E03"
+      ],
+      "observed_depth": 2,
+      "rationale": "Core method (contrastive prompt loss, both encoders, naive approach) is on slide 4.",
+      "missing_elements": [
+        "Qualifications ignored: naive application ignores class overlap within minibatch and use of multiple prompts per class."
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "profile_id": "GRAD10",
+      "claim_id": "C04",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        4,
+        12,
+        13
+      ],
+      "source_evidence_ids": [
+        "E04"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slides 12-13 explicitly position FLYP's contribution as a simple/naive method outperforming all complex baselines; slide 4 emphasizes 'no additional features'.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "profile_id": "GRAD10",
+      "claim_id": "C05",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "E05"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 4 shows prompt construction, the contrastive loss, and updating both encoders, but omits uniform sampling from Ptext(y), SGD details, and inference-as-zero-shot description.",
+      "missing_elements": [
+        "Uniform sampling of text descriptions per label",
+        "SGD on pretraining objective",
+        "Inference identical to zero-shot prediction"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "profile_id": "GRAD10",
+      "claim_id": "C06",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "E06"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 2 lists exactly 7 distribution shifts, 6 transfer tasks, and 3 few-shot benchmarks where FLYP outperforms baselines.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "profile_id": "GRAD10",
+      "claim_id": "C07",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "E07"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 2 reports +2.3% ID and +2.7% OOD over the iWILDCam leaderboard and SOTA claim, but does not specify the ViT-L/14@336px model used.",
+      "missing_elements": [
+        "Model qualification: ViT-L/14@336px"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "profile_id": "GRAD10",
+      "claim_id": "C08",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        2,
+        6
+      ],
+      "source_evidence_ids": [
+        "E08"
+      ],
+      "observed_depth": 2,
+      "rationale": "The +4.2% OOD over full finetuning is on slides 2 and 6, and LP-FT gains (+1.2% ID, +1.3% OOD) appear on slide 6, but the slide misattributes them to the weight-ensembling setting and omits the 7-dataset composition (2 WILDS + 5 ImageNet shifts).",
+      "missing_elements": [
+        "Composition of 7 datasets (2 WILDS, 5 ImageNet shifts)",
+        "LP-FT gains shown under weight ensembling rather than as stated in claim"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "profile_id": "GRAD10",
+      "claim_id": "C09",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "E09"
+      ],
+      "observed_depth": 2,
+      "rationale": "Frontier domination and +1.3% OOD vs LP-FT with ensembling are shown, but the WiseFT comparison (1.6% ID, 2% OOD) is absent and slide 6 reports +1.2% ID vs the claim's 1.1%.",
+      "missing_elements": [
+        "WiseFT comparative gains (1.6% ID, 2.0% OOD)",
+        "Best ID validation mixing coefficient; minor numeric discrepancy (1.2 vs 1.1 ID)"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "profile_id": "GRAD10",
+      "claim_id": "C10",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "E10"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 6 shows FLYP beating full finetuning without ensembling (1.8% ID, 4.2% OOD), but these are averaged over 'ImageNet + 5 shifts', whereas the claim cites ImageNet-only numbers (1.2% ID, 5.4% OOD) that are not visible.",
+      "missing_elements": [
+        "ImageNet-specific numbers 1.2% ID / 5.4% OOD; explicit 'no weight ensembling' labeling"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "profile_id": "GRAD10",
+      "claim_id": "C11",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        6,
+        7,
+        11
+      ],
+      "source_evidence_ids": [
+        "E11"
+      ],
+      "observed_depth": 2,
+      "rationale": "Averaged gains ~1.8% ID and 4.2% OOD vs full finetuning are visible, but the 9-of-10 settings statistic and the no-ensembling +1.2% ID over LP-FT are not shown; slide 6 attributes 1.2% ID to the with-ensembling setting.",
+      "missing_elements": [
+        "9 out of 10 experiment settings count",
+        "No-ensembling LP-FT gain of 1.2% ID"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "profile_id": "GRAD10",
+      "claim_id": "C12",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        2,
+        8
+      ],
+      "source_evidence_ids": [
+        "E12"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 8 shows PCAM 16-shot +4.7% and SST2 32-shot +4.4% over LP-FT; slide 2 shows +4.6% over standard finetuning on SST2 32-shot, matching the key few-shot numbers.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "profile_id": "GRAD10",
+      "claim_id": "C13",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        2,
+        8
+      ],
+      "source_evidence_ids": [
+        "E13"
+      ],
+      "observed_depth": 1,
+      "rationale": "Few-shot results appear only for PatchCamelyon and SST2 (binary datasets); the ImageNet few-shot results (4/16/32-shot) and the weight-ensembling OOD gains of 1.5% and 0.8% vs LP-FT are not visible.",
+      "missing_elements": [
+        "ImageNet few-shot comparisons",
+        "With-ensembling OOD gains 1.5% (4-shot) and 0.8% (16-shot)"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "profile_id": "GRAD10",
+      "claim_id": "C14",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        11,
+        12
+      ],
+      "source_evidence_ids": [
+        "E14"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 11 shows 5/6 transfer datasets, +2.5% on iWILDCam and +1.2% on CalTech101; slide 12 establishes LP-FT as the current SOTA, consistent with 'most competitive baseline'.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "profile_id": "GRAD10",
+      "claim_id": "C15",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        9,
+        10
+      ],
+      "source_evidence_ids": [
+        "E15"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 9 shows masking same-class terms is 1.3% worse on PatchCamelyon; slide 10 reiterates that class collision correction hurts performance.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "profile_id": "GRAD10",
+      "claim_id": "C16",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        9,
+        10
+      ],
+      "source_evidence_ids": [
+        "E16"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 9 shows FLYP-CE is 2% worse ID on iWILDCam and slide 10 marks contrastive loss as critical, but the 0.6% OOD difference is not visible.",
+      "missing_elements": [
+        "FLYP-CE OOD accuracy difference of 0.6% on iWILDCam"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "profile_id": "GRAD10",
+      "claim_id": "C17",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "E17"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 9 shows the 2.5% ID / 1.3% OOD drop from freezing the language encoder, but does not tie it explicitly to iWILDCam or mention the ImageNet result.",
+      "missing_elements": [
+        "iWILDCam attribution of the drops",
+        "ImageNet deterioration result"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "profile_id": "GRAD10",
+      "claim_id": "C18",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        13
+      ],
+      "source_evidence_ids": [
+        "E18"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 13's call to action is to adopt FLYP as the new standard baseline for vision-language finetuning.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "profile_id": "GRAD10",
+      "claim_id": "C19",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        3,
+        9,
+        10
+      ],
+      "source_evidence_ids": [
+        "E19"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slides 9-10 state no single component explains the gains and success comes from matching the pretraining process, conveying that the mechanism is not fully understood.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    }
+  ],
+  "evidence_judgments": [
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "claim_id": "C06",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        2,
+        13
+      ],
+      "rationale": "Slide 2 explicitly states FLYP outperforms baselines across 7 distribution shifts, 6 transfer tasks, and 3 few-shot benchmarks, matching all three counts in the claim.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "claim_id": "C07",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        2,
+        12
+      ],
+      "rationale": "Slide 2 reports +2.3% ID and +2.7% OOD over the WILDS-iWILDCam leaderboard (ModelSoups), matching the claim's state-of-the-art numbers.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "claim_id": "C08",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        2,
+        6
+      ],
+      "rationale": "Slides 2 and 6 report +4.2% OOD over full finetuning averaged over 7 OOD datasets, and +1.2%/+1.3% ID/OOD vs LP-FT (with ensembling), consistent with the claim's >1% gains over LP-FT.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "claim_id": "C09",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 0.0,
+      "interpretation": 1.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        6
+      ],
+      "rationale": "Slide 6 supports frontier domination ('FLYP dominates ID-OOD frontier curves') and LP-FT + ensembling gains, but reports 1.2%/1.3% (vs claim's 1.1%/1.3%) and omits the WiseFT comparison numbers (1.6%/2.0%).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "claim_id": "C10",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 0.0,
+      "interpretation": 1.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        2,
+        6
+      ],
+      "rationale": "Deck shows FLYP beating finetuning without ensembling, but with different numbers (+1.8% ID, +4.2% OOD over ImageNet+5 shifts) than the claim's 1.2% ID / 5.4% OOD on ImageNet; the claimed figures are not present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "claim_id": "C11",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 0.0,
+      "interpretation": 1.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        6,
+        7,
+        11
+      ],
+      "rationale": "Deck communicates broad outperformance (5/6 transfer on slide 11, individual comparisons on slide 7), but neither the 9/10 statistic nor the exact averaged gains 4.24% OOD / 1.8% ID and 1.2% ID over LP-FT appear with those values.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "claim_id": "C12",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        2,
+        8
+      ],
+      "rationale": "Slide 8 gives PatchCamelyon 16-shot +4.7% over LP-FT and SST2 32-shot +4.4% over LP-FT; slide 2 gives +4.6% over standard finetuning on SST2, matching the claim.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "claim_id": "C13",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [],
+      "rationale": "The deck mentions few-shot benchmarks (slide 2, slide 8) but contains no ImageNet 4/16/32-shot results with weight ensembling or the 1.5%/0.8% OOD gains.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "claim_id": "C14",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        11
+      ],
+      "rationale": "Slide 11 states 5/6 transfer datasets, +2.5% on iWILDCam, and +1.2% on CalTech101, matching the claim.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "claim_id": "C15",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        9,
+        10
+      ],
+      "rationale": "Slides 9 and 10 report class-collision masking makes FLYP 1.3% worse on PatchCamelyon, exactly matching the claim.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "claim_id": "C16",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 0.0,
+      "interpretation": 1.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        9
+      ],
+      "rationale": "Slide 9 reports FLYP-CE is 2% worse ID on iWILDCam, matching part of the claim, but the OOD difference (0.6% worse) is not presented.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "claim_id": "C17",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 0.0,
+      "interpretation": 1.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        9
+      ],
+      "rationale": "Slide 9 reports the frozen language encoder drops of 2.5% ID / 1.3% OOD on iWILDCam, but the deterioration on ImageNet stated in the claim is not shown.",
+      "status": "ok"
+    }
+  ],
+  "assertion_verifications": [
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "assertion_id": "A001",
+      "assertion": "FLYP outperforms baselines across 7 distribution shifts, 6 transfer tasks, and 3 few-shot benchmarks",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "abstract"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper states FLYP outperforms baselines across 7 distribution shift, 6 transfer learning, and 3 few-shot benchmarks.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "assertion_id": "A002",
+      "assertion": "On WILDS-iWILDCam FLYP achieves +2.3% ID and +2.7% OOD over the ModelSoups leaderboard",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "abstract",
+        "sec4.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "FLYP outperforms top of leaderboard (ModelSoups, ViT-L/14@336px) by 2.3% ID and 2.7% OOD on WILDS-iWILDCam.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "assertion_id": "A003",
+      "assertion": "Averaged across 7 OOD datasets FLYP achieves +4.2% OOD over standard finetuning",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "sec4.1",
+        "table1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Averaged across 7 OOD datasets, FLYP gives 4.24% OOD gain over full finetuning.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "assertion_id": "A004",
+      "assertion": "FLYP achieves +4.6% over standard finetuning on SST2 (32-shot)",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "table2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "SST2 32-shot: FLYP 68.0 vs FT 63.4 = +4.6%.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "assertion_id": "A005",
+      "assertion": "Standard finetuning (cross-entropy) improves ID accuracy but reduces OOD robustness",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "intro"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper: standard finetuning improves ID performance at a cost to OOD robustness (also citing Kumar et al. 2022).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "assertion_id": "A006",
+      "assertion": "Matching the pretraining loss during finetuning may be optimal for robustness",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "sec5"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper's hypothesis: 'FLYP's finetuning objective exactly matches the pretraining objective'; matching pretraining loss/benefits highlighted.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "assertion_id": "A007",
+      "assertion": "FLYP finetunes using the same contrastive loss as pretraining rather than cross-entropy",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "sec3",
+        "abstract"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "FLYP continues optimizing the same contrastive loss, casting class labels as text prompts.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "assertion_id": "A008",
+      "assertion": "FLYP updates both image and language encoders, unlike standard finetuning",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "sec3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "'FLYP updates the language encoders: Standard finetuning methods typically only update the image encoder.'",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "assertion_id": "A009",
+      "assertion": "FLYP uses no additional features beyond naive contrastive finetuning",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "intro"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "FLYP gives better ID and OOD 'without any additional features such as multi-stage finetuning or ensembling.'",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "assertion_id": "A010",
+      "assertion": "In standard finetuning only the image encoder is updated with cross-entropy loss and a linear head initialized from zero-shot weights",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "sec2",
+        "fig1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "FFT updates image encoder + linear head with cross-entropy; linear head initialized with zero-shot weights hzs (following Wortsman et al. 2021).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "assertion_id": "A011",
+      "assertion": "In FLYP both encoders are updated with contrastive loss using text prompts as task supervision",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "sec3",
+        "algo1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "FLYP updates both encoders with the contrastive (pretraining) loss, with task supervision from text descriptions of labels.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "assertion_id": "A012",
+      "assertion": "FLYP dominates ID-OOD frontier curves (Figure 2)",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "fig2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Figure 2: FLYP's weight-ensembling frontier curves dominate (lie above and to the right of) baselines on ImageNet and other shifts.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "assertion_id": "A013",
+      "assertion": "On ImageNet + 5 shifts with ViT-B/16, FLYP achieves +1.8% ID and +4.2% OOD vs. full finetuning",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "sec4.1",
+        "table1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "On ViT-B/16, averaged across 7 OOD datasets, FLYP gives 4.2% OOD and 1.8% ID gains over full finetuning.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "assertion_id": "A014",
+      "assertion": "With weight ensembling, FLYP achieves +1.2% ID and +1.3% OOD vs. LP-FT (current SOTA)",
+      "verdict": "partial",
+      "score": 0.5,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "sec4.1",
+        "table1",
+        "fig2caption"
+      ],
+      "critical_error": false,
+      "error_category": "omitted_qualifier",
+      "rationale": "OOD gain of 1.3% matches; ID gain is reported as 1.1% in the caption (ImageNet settings) and 1.2% in Table 1 caption (averaged over datasets); '+1.2% ID' is slightly off for the ImageNet/Fig2 context.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "assertion_id": "A015",
+      "assertion": "ViT-B/16 on ImageNet shifts: LP-FT achieves 81.8% ID and 60.5% OOD; FLYP achieves 82.6% ID and 60.2% OOD",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "table1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Table 1 without ensembling: LP-FT 81.8 ID / 60.5 OOD; FLYP 82.6 ID / 60.2 OOD on ImageNet ViT-B/16.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "assertion_id": "A016",
+      "assertion": "On iWILDCam (ViT-B/16), FLYP achieves 52.2% ID and 35.6% OOD; LP-FT achieves 49.7% ID and 34.7% OOD",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "table1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Table 1 without ensembling: FLYP 52.2 ID / 35.6 OOD; LP-FT 49.7 ID / 34.7 OOD on iWILDCam.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "assertion_id": "A017",
+      "assertion": "On PatchCamelyon (16-shot), FLYP achieves 74.5% and LP-FT 69.8% (+4.7%)",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "table2",
+        "sec4.2.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Table 2: PCAM 16-shot FLYP 74.5 vs LP-FT 69.8 (+4.7).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "assertion_id": "A018",
+      "assertion": "On SST2 (32-shot), FLYP achieves 68.0% and LP-FT 63.6% (+4.4%)",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "table2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Table 2: SST2 32-shot FLYP 68.0 vs LP-FT 63.6 (+4.4).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "assertion_id": "A019",
+      "assertion": "Correcting class collisions (masking same-class terms) makes FLYP 1.3% worse on PatchCamelyon",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "sec5"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "FLYP + masking (class-collision correction) performs 1.3% worse than naive FLYP on PatchCamelyon transfer.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "assertion_id": "A020",
+      "assertion": "Replacing the contrastive loss with cross-entropy (FLYP-CE) makes FLYP 2% worse ID on iWILDCam",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "sec5"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "On iWILDCam, FLYP-CE is 2% worse ID (and 0.6% worse OOD) than FLYP.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "assertion_id": "A021",
+      "assertion": "Freezing the language encoder drops FLYP's ID accuracy by 2.5% and OOD by 1.3%",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "sec5"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Freezing the language encoder deteriorates performance with a drop of 2.5% ID and 1.3% OOD on iWILDCam.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "assertion_id": "A022",
+      "assertion": "Contrastive loss (vs. cross-entropy) is critical for OOD gains",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "sec5"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "FLYP-CE performs worse than FLYP on both ImageNet and iWILDCam, showing contrastive loss matters.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "assertion_id": "A023",
+      "assertion": "Updating both encoders is necessary but insufficient alone",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "sec5"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Frozen language encoder hurts; cross-entropy with both encoders updated (FLYP-CE) still worse than FLYP \u2014 updating both encoders necessary but not sufficient.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "assertion_id": "A024",
+      "assertion": "Class collision correction hurts performance",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "sec5"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Correcting class collisions 'actually slightly hurts the performance' (1.3% worse on PCAM).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "assertion_id": "A025",
+      "assertion": "Using a single prompt template has no effect on results",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "sec5"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Finetuning ImageNet with a single prompt template instead of 80 gives similar downstream performance.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "assertion_id": "A026",
+      "assertion": "FLYP outperforms baselines on 5/6 transfer datasets (Table 3), gaining +2.5% on iWILDCam, +1.2% on CalTech101, and +0.2-1.0% on Cars/Flowers over LP-FT",
+      "verdict": "partial",
+      "score": 0.5,
+      "slide_ids": [
+        11
+      ],
+      "source_evidence_ids": [
+        "table3",
+        "sec4.3"
+      ],
+      "critical_error": true,
+      "error_category": "wrong_comparator",
+      "rationale": "5/6 datasets, +2.5% on iWILDCam and +1.2% on CalTech101 confirmed; Cars is +0.2% (89.6 vs 89.4), but on Flowers FLYP (97.7) underperforms LP-FT (97.9), so the '+0.2-1.0% on Flowers over LP-FT' claim is contradicted.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "assertion_id": "A027",
+      "assertion": "FLYP outperforms all prior finetuning methods while being simpler (e.g., than ensembling 70+ models in ModelSoups)",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        12
+      ],
+      "source_evidence_ids": [
+        "sec4.1",
+        "abstract",
+        "sec6"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "FLYP outperforms SOTA including ModelSoups, which ensembles 70+ finetuned models, while FLYP is a simple single-model contrastive finetuning.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "assertion_id": "A028",
+      "assertion": "FLYP sets new SOTA for ID/OOD accuracy across distribution shifts, few-shot, and transfer learning",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        13
+      ],
+      "source_evidence_ids": [
+        "abstract"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper concludes FLYP establishes a simple state-of-the-art for supervised finetuning across distribution shift, few-shot, and transfer settings.",
+      "status": "ok"
+    }
+  ],
+  "qa_records": [
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "question_id": "Q01",
+      "condition": "question_only",
+      "answer": "Standard finetuning (e.g., with cross-entropy on classification heads) can cause catastrophic forgetting and degrade the model's strong zero-shot/robustness capabilities, especially under distribution shift; it fails to preserve the model's zero-shot behavior while adapting.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Mentions ID performance hurt to OOD robustness, but omits required element about subtle finetuning changes causing large performance differences; phrased as catastrophic forgetting instead.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "question_id": "Q02",
+      "condition": "question_only",
+      "answer": "FLYP (Finetuning Like Zero-shot Prompting) finetunes by replicating the original contrastive pretraining objective: it optimizes the contrastive (InfoNCE) loss between image encoder outputs and text encoder outputs for the downstream class prompts, keeping the prompt-based prediction interface intact, rather than training a separate classification head with cross-entropy.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Covers contrastive loss and label-as-text-prompts, but does not state that both image and text encoders are updated.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "question_id": "Q03",
+      "condition": "question_only",
+      "answer": "Masking out (removing) same-class negative terms to correct class collisions in the contrastive loss did not improve performance; FLYP with the unmodified loss worked as well or better, so the authors left class collisions uncorrected.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Correctly says masking did not help, but missing the 1.3% PatchCamelyon figure and the explicit conclusion that exact matching the pretraining loss is important.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "question_id": "Q04",
+      "condition": "question_only",
+      "answer": "I don't know the exact figure from memory; freezing the language encoder hurts performance on iWILDCam relative to unfreezing it, but I cannot recall the precise numeric drop.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Missing both required numeric drops (2.5% ID, 1.3% OOD); answer admits not knowing.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "question_id": "Q05",
+      "condition": "question_only",
+      "answer": "No. Simply replacing the contrastive loss with cross-entropy while updating both encoders does not replicate FLYP's gains; the contrastive loss itself, matching the pretraining objective, is key to FLYP's performance.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "States FLYP-CE does not replicate gains and that the contrastive loss is essential\u2014both required elements present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "question_id": "Q06",
+      "condition": "question_only",
+      "answer": "I can't recall the exact numbers; FLYP achieved substantial gains over the top of the WILDS leaderboard on iWILDCam with ViT-L/14@336px (several accuracy points), but I don't know the precise figures.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Missing required figures 2.3% ID and 2.7% OOD; answer explicitly says numbers unknown.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "question_id": "Q07",
+      "condition": "question_only",
+      "answer": "I don't remember the exact numbers; averaged over the 7 OOD datasets FLYP showed consistent gains over both full finetuning and LP-FT (roughly 1-2+ points), but I cannot cite precise values.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Missing both required quantitative elements (4.2% OOD over full finetuning; >1% over LP-FT).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "question_id": "Q08",
+      "condition": "question_only",
+      "answer": "I don't recall the exact few-shot accuracy numbers for SST2 and PatchCamelyon; FLYP outperformed standard finetuning baselines in low-shot settings on these tasks, but precise gains are not known to me.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Missing all required figures (SST2 4.4%/4.6%, PatchCamelyon 4.7%).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "question_id": "Q09",
+      "condition": "question_only",
+      "answer": "Because FLYP consistently preserves the model's zero-shot representations and its OOD robustness while also improving in-distribution accuracy, outperforming standard finetuning and related methods (LP, LP-FT, etc.) across datasets; it is simple, uses the same pretraining objective, and requires no extra machinery.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Covers simplicity, consistency across settings, and outperforming baselines, but emphasizes zero-shot preservation rather than explicitly 'simple method consistently outperforms complex state-of-the-art methods'; mostly complete, partial credit.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "question_id": "Q10",
+      "condition": "question_only",
+      "answer": "The paper acknowledges that FLYP's gains may reflect specific properties of CLIP-style models: its success on image-language contrastive models trained with prompts may not extend to other zero-shot vision models or other architectural/loss regimes.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Offers a different limitation (applicability of CLIP-style results) rather than the acknowledged one (mechanism not fully understood, ablations insufficient).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "question_id": "Q11",
+      "condition": "question_only",
+      "answer": "Because FLYP's goal is to preserve the model's zero-shot behavior while transferring downstream knowledge to the text encoder; naively replicating the pretraining loss (including class collisions, i.e., treating duplicated/similar prompt embeddings as negatives) keeps the output space structured the same way as in pretraining and empirically performs as well as or better than 'corrected' versions.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Says exact replication empirically performs as well or better, but does not clearly state that exact matching the pretraining loss is key and correcting collisions hurts by deviating from pretraining.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "question_id": "Q12",
+      "condition": "question_only",
+      "answer": "I can't recall details of Figure 2 precisely; generally, FLYP's ID-OOD frontier curve lies above/outside the baseline curves, indicating it achieves a better trade-off\u2014higher OOD accuracy for a given in-distribution accuracy\u2014than standard finetuning baselines.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Captures the frontier meaning (better OOD for given ID) but attributes it to FLYP's curve generally rather than the weight ensembling curve dominating, lying above and to the right; missing explicit 'dominates above and to the right'.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "question_id": "Q01",
+      "condition": "deck",
+      "answer": "Standard finetuning with cross-entropy improves ID accuracy but reduces OOD robustness, requiring complex fixes.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        3
+      ],
+      "judge_rationale": "Captures ID improves/OOD hurt; missing the 'subtle changes cause large performance differences' element (though slide 3 mentions it, answer omits it).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "question_id": "Q02",
+      "condition": "deck",
+      "answer": "FLYP uses the same contrastive loss as pretraining, constructs text prompts from labels, and updates both image and language encoders, rather than using cross-entropy with just the image encoder.",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        4,
+        5
+      ],
+      "judge_rationale": "All three elements present (contrastive loss, text prompts from labels, both encoders updated); slides 4-5 support.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "question_id": "Q03",
+      "condition": "deck",
+      "answer": "Masking out same-class negative terms hurt performance\u20141.3% worse on PatchCamelyon\u2014showing class collisions should not be corrected.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        9,
+        10
+      ],
+      "judge_rationale": "Masking decreased performance and 1.3% on PatchCamelyon present; 'exact match to pretraining loss is important' only implied, not stated.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "question_id": "Q04",
+      "condition": "deck",
+      "answer": "A drop of 2.5% ID and 1.3% OOD accuracy.",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        9
+      ],
+      "judge_rationale": "Both required numbers (2.5% ID, 1.3% OOD) correct, Slide 9 supports.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "question_id": "Q05",
+      "condition": "deck",
+      "answer": "No\u2014FLYP-CE (cross-entropy instead of contrastive loss) is 2% worse ID on iWILDCam, showing the loss function is critical.",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        9,
+        10
+      ],
+      "judge_rationale": "FLYP-CE performs worse (2% ID on iWILDCam) and loss function shown critical; slide 9 supports.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "question_id": "Q06",
+      "condition": "deck",
+      "answer": "+2.3% ID and +2.7% OOD over the leaderboard (ModelSoups).",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        2
+      ],
+      "judge_rationale": "2.3% ID and 2.7% OOD gains over leaderboard present, but ViT-L/14@336px omitted required element.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "question_id": "Q07",
+      "condition": "deck",
+      "answer": "+4.2% OOD over standard finetuning; +1.2% ID and +1.3% OOD over LP-FT (with weight ensembling).",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        2,
+        6
+      ],
+      "judge_rationale": "+4.2% OOD over finetuning and +1.2%/+1.3% vs LP-FT (more than 1% both ID and OOD); slides 2 and 6 support.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "question_id": "Q08",
+      "condition": "deck",
+      "answer": "+4.6% over standard finetuning on SST2 (32-shot); note figures in deck are vs. LP-FT: +4.4% on SST2 and +4.7% on PatchCamelyon.",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        2,
+        8
+      ],
+      "judge_rationale": "SST2 4.6% over finetuning, 4.4% over LP-FT, and PatchCamelyon 4.7% all present; slides 2 and 8 support.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "question_id": "Q09",
+      "condition": "deck",
+      "answer": "Because it is a simple method with no new components that matches the pretraining loss, sets new SOTA for ID/OOD accuracy, and works across distribution shifts, few-shot, and transfer\u2014so it should be the standard baseline.",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        13,
+        3
+      ],
+      "judge_rationale": "Simple method, outperforms complex baselines, works across shifts/few-shot/transfer all covered; slides 13 and 3 support.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "question_id": "Q10",
+      "condition": "deck",
+      "answer": "Not in deck.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer is 'Not in deck' with no citations; required elements missing.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "question_id": "Q11",
+      "condition": "deck",
+      "answer": "Because ablations show no single component explains the gains: correcting class collisions hurts, and exact match to the pretraining loss (with its collisions) is essential; success comes from matching the pretraining process overall.",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        9,
+        10,
+        11
+      ],
+      "judge_rationale": "Exact match to pretraining loss is key and correcting collisions hurts\u2014both required elements present; slides 9-11 support.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "question_id": "Q12",
+      "condition": "deck",
+      "answer": "FLYP dominates the ID-OOD frontier curves compared to baselines (Figure 2).",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        6
+      ],
+      "judge_rationale": "Dominance is stated, but 'above and to the right' and 'higher OOD for any ID accuracy' details are missing.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "question_id": "Q01",
+      "condition": "source_paper",
+      "answer": "Standard finetuning (cross-entropy based supervised training) improves in-distribution accuracy but comes at a cost to robustness/OOD performance; subtle changes in the finetuning process cause large performance differences, and prior fixes (LP-FT, weight ensembling) are ad-hoc modifications to the standard supervised paradigm that ignore the pretraining process. Cited: paper content (no slides).",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Both required elements present: ID improvement with OOD robustness cost and subtle changes causing large differences.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "question_id": "Q02",
+      "condition": "source_paper",
+      "answer": "FLYP casts class labels as text prompts (sampled from a distribution over prompt templates) and continues optimizing the same contrastive pretraining loss between image embeddings and class-prompt embeddings, updating both image and text encoders with SGD \u2014 rather than using cross-entropy with a linear head on the image encoder only.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All elements present: contrastive loss, text prompts from labels, updates both encoders, and contrast to standard CE finetuning.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "question_id": "Q03",
+      "condition": "source_paper",
+      "answer": "Masking out same-class negative (collision) terms in the contrastive loss did not help \u2014 it slightly hurt performance; on PatchCamelyon (2 classes), FLYP with masking performed 1.3% worse than naive FLYP, suggesting it's important to exactly match the pretraining process.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Masking hurt performance, 1.3% worse on PatchCamelyon, and exact match to pretraining emphasized.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "question_id": "Q04",
+      "condition": "source_paper",
+      "answer": "Freezing the language encoder during FLYP causes a drop of 2.5% ID and 1.3% OOD on iWILDCam.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Both figures (2.5% ID, 1.3% OOD) stated correctly.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "question_id": "Q05",
+      "condition": "source_paper",
+      "answer": "No. The FLYP-CE variant (cross-entropy with text-embedding linear head, updating both encoders) performs much worse than FLYP \u2014 on iWILDCam it is 2% worse ID and 0.6% worse OOD \u2014 showing the contrastive loss itself matters.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "FLYP-CE performs worse and the contrastive loss is identified as essential.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "question_id": "Q06",
+      "condition": "source_paper",
+      "answer": "Using ViT-L/14@336px on WILDS-iWILDCam, FLYP outperforms the top of the leaderboard (compute-heavy ModelSoups ensembling 70+ models) by 2.3% ID and 2.7% OOD, giving the highest reported accuracy.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Contains 2.3% ID, 2.7% OOD, and ViT-L/14@336px.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "question_id": "Q07",
+      "condition": "source_paper",
+      "answer": "Averaged across 7 OOD datasets (ViT-B/16), FLYP gives gains of 4.2% OOD over full finetuning (and 1.8% ID), and beats LP-FT by more than 1% both ID (1.2%) and OOD (1.3% with ensembling).",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "4.2% OOD over full finetuning and >1% ID and OOD over LP-FT both present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "question_id": "Q08",
+      "condition": "source_paper",
+      "answer": "On 32-shot SST2, FLYP beats LP-FT by 4.4% and full finetuning by 4.6% (68.0 vs 63.6 and 63.4). On 16-shot PatchCamelyon, FLYP beats LP-FT by 4.7% (74.5 vs 69.8); gains up to ~3.8% on PatchCamelyon are noted.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "SST2 32-shot: 4.4% over LP-FT, 4.6% over full FT; PatchCamelyon 16-shot: 4.7% over LP-FT \u2014 all correct.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "question_id": "Q09",
+      "condition": "source_paper",
+      "answer": "Because it is a simple, natural extension of pretraining that consistently outperforms existing baselines (LP, FFT, L2-SP, LP-FT, weight ensembling) across distribution shift, few-shot, and transfer benchmarks \u2014 both ID and OOD, with or without ensembling \u2014 with no extra machinery, so it should be the standard baseline for finetuning zero-shot models.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "'Simplicity, consistent gains across settings, outperforms complex baselines' \u2014 all elements present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "question_id": "Q10",
+      "condition": "source_paper",
+      "answer": "The paper acknowledges that the reason FLYP's naive matching of the pretraining loss outperforms more complex counterparts is not understood \u2014 ablations show no individual component (updating language encoder, contrastive loss, prompt structure, prompt stochasticity) accounts for the gains, and understanding this phenomenon remains an open challenge.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Mechanism not understood and ablations failing to explain success both acknowledged.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "question_id": "Q11",
+      "condition": "source_paper",
+      "answer": "Because the benefit appears to come from exactly matching the finetuning process to the pretraining process: collisions inherent in the pretraining loss are part of that process, and attempts to 'correct' them (masking) degrade performance, so matching naively is what helps.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Exact match to pretraining identified as key, and correcting collisions as a deviation that hurts.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "21016",
+      "deck_id": "21016_DECKBENCH",
+      "question_id": "Q12",
+      "condition": "source_paper",
+      "answer": "FLYP's ID-OOD frontier curve completely dominates the baselines \u2014 it lies above and to the right of the curves for full finetuning, L2-SP, and LP-FT on ImageNet (and iWILDCam/FMoW), giving higher OOD accuracy for any ID accuracy.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Dominance, above-and-to-the-right placement, and higher OOD for any ID accuracy all stated.",
+      "status": "ok"
+    }
+  ],
+  "provenance": {
+    "git_sha": "a4f2c81",
+    "timestamp": "2026-12-06T16:38:51.835721Z",
+    "model_roles": {
+      "reference_extraction": "deepseek-v4.1-flash",
+      "verification": "glm-5.3-flash",
+      "evidence_judge": "deepseek-v4.1-flash",
+      "slide_qa": "glm-5.3-flash",
+      "answer_judge": "glm-5.3-flash",
+      "visual": "deepseek-v4.1-flash"
+    },
+    "primary_model": "glm-5.3-flash",
+    "prompt_versions": {
+      "reference_extraction": "claims-0.1.0",
+      "verification": "verify-0.1.0"
+    },
+    "reference_content_hash": "42496ef3bec8535f94603124a9ca6ad69353b590c8bf91690d5cfcf14b03cdfd",
+    "reference_reviewer": {
+      "reviewer_id": "verification_agent/a4f2c81",
+      "review_date": "2026-12-05",
+      "decision": "approved",
+      "notes": "Agent-verified (verify-0.1.0); checks: verbatim, counts, profiles, dedup, entailment, QA, prereqs. Actions: ['none']"
+    },
+    "reference_review_status": "verified",
+    "deck_id": "21016_DECKBENCH",
+    "profile_id": "GRAD10"
+  }
+}

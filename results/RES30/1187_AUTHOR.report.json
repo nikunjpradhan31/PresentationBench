@@ -1,0 +1,1955 @@
+{
+  "paper_id": "1187",
+  "deck_id": "1187_AUTHOR",
+  "profile_id": "RES30",
+  "scorecard": {
+    "iwcc": 0.6447368421052632,
+    "essential_recall": 0.8333333333333334,
+    "unweighted_required_coverage": 0.59375,
+    "eg": 0.4,
+    "sf": 1.0,
+    "critical_error_count": 0,
+    "critical_error_categories": [],
+    "depth_fit": 0.9553571428571429,
+    "pk": 1.0,
+    "cr": 1.0,
+    "la": 1.0,
+    "audience_adaptation": 0.9888392857142857,
+    "budget_compliance": 1.0,
+    "weighted_claim_efficiency": 2.0416666666666665,
+    "redundancy_ratio": 0.005170630816959669,
+    "information_density": 0.7805555555555556,
+    "words_per_slide": 93.66666666666667,
+    "density_score": 0.7805555555555556,
+    "target_wps": 120.0,
+    "word_count": 1124.0,
+    "actual_slides": 12,
+    "max_slides": 25,
+    "required_claim_count": 16,
+    "evidence_claim_count": 6,
+    "assertion_count": 25,
+    "claim_unknown_count": 0,
+    "evidence_unknown_count": 0,
+    "assertion_unknown_count": 0,
+    "prerequisite_ordering": NaN,
+    "narrative_flow": 0.8,
+    "narrative_flow_items": [
+      {
+        "item": "agenda_roadmap",
+        "passed": true,
+        "rationale": "Slide 2 is an explicit Table of Contents (Introduction, Motivation, Observation, Method, Results, Conclusion) placed immediately after the title slide."
+      },
+      {
+        "item": "logical_arc_problem_method_results_limitations",
+        "passed": true,
+        "rationale": "Deck follows a clear arc: motivation (calibration degradation, slide 3), diagnosis/observation (logit range, slide 4), method (formulation and three solutions, slides 5-6), results (slides 7-9), and conclusion reiterating findings (slide 10). Limitations/future work are not explicitly acknowledged, but results and conclusion are substantive, so the arc is adequate overall."
+      },
+      {
+        "item": "transitions",
+        "passed": false,
+        "rationale": "Slides carry only bare section titles with no bridging sentences or cues connecting sections beyond the agenda; jumps from observation to formulation (slide 4 to 5) and results tables appear without connective framing."
+      },
+      {
+        "item": "consistent_framing",
+        "passed": true,
+        "rationale": "Terminology (logit range, SaLS, ZS-Norm, Penalty, zero-shot) is used consistently across motivation, method, results, and conclusion; narrative voice is uniform academic style."
+      },
+      {
+        "item": "signposting",
+        "passed": true,
+        "rationale": "Slide numbers (x/10) plus clear section titles (Motivation, Observation, Formulation, Solution, Results, Conclusion) orient the viewer; the agenda maps sections to talks. Minor flaw: references slides reuse '10/10' numbering, but navigation aids remain present."
+      }
+    ],
+    "visual_quality": 0.8,
+    "visual_quality_items": [
+      {
+        "item": "font_size_legible",
+        "passed": true,
+        "rationale": "Body text and headings are consistently legible; section titles are clearly distinct from body text."
+      },
+      {
+        "item": "contrast",
+        "passed": true,
+        "rationale": "Dark blue/black text on white/off-white background provides strong contrast throughout."
+      },
+      {
+        "item": "no_overflow_clipping",
+        "passed": true,
+        "rationale": "No truncated text or clipped figures observed; content fits within slide bounds on all slides."
+      },
+      {
+        "item": "alignment",
+        "passed": true,
+        "rationale": "Text blocks, equations, tables, and figures follow a consistent grid; bullets and table columns are orderly."
+      },
+      {
+        "item": "consistent_template",
+        "passed": false,
+        "rationale": "Slide numbering is broken: the deck has 12 slides but the footer counters on the two reference slides still read '10/10', and the content implies only 10 slides; remaining template elements (Beamer theme, footline) are consistent otherwise."
+      },
+      {
+        "item": "figure_legibility",
+        "passed": false,
+        "rationale": "Reliability plots on slide 9 are very small: axis tick labels, legends (Accuracy / Avg. confidence), and inset text are barely readable. Slide 3 reliability diagrams are also somewhat small but mostly readable; slide 9 clearly crosses the threshold."
+      },
+      {
+        "item": "label_completeness",
+        "passed": true,
+        "rationale": "Charts have axis labels, legends, and panel titles; tables have column headers and row labels; equations use a 'where' clause."
+      },
+      {
+        "item": "density_sane",
+        "passed": true,
+        "rationale": "Slide 8 is a dense results table (22 rows x 12 columns) but is an acceptable results-table layout; other slides have modest content."
+      },
+      {
+        "item": "color_consistency",
+        "passed": true,
+        "rationale": "Consistent blue heading color and Beamer palette; figures use coherent red/blue/orange schemes with color-coded arrows between variants."
+      },
+      {
+        "item": "whitespace_balance",
+        "passed": true,
+        "rationale": "Margins and spacing are adequate; the table of contents leaves some empty space on the right but this is minor and not cramped anywhere."
+      }
+    ],
+    "visual_overflow": {
+      "per_slide_words": [
+        20,
+        14,
+        162,
+        38,
+        92,
+        91,
+        124,
+        270,
+        3,
+        62,
+        119,
+        105
+      ],
+      "overflow_flags": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true,
+        false,
+        false,
+        false,
+        false
+      ],
+      "overflow_count": 1,
+      "overflow_ratio": 0.08333333333333333,
+      "density_sane": false,
+      "word_threshold": 250
+    },
+    "ca": 0.375,
+    "ca_deck": 0.375,
+    "ca_paper": 1.0,
+    "ca_question_only": 0.2916666666666667,
+    "ca_delta": 0.08333333333333331,
+    "qa_records": [
+      {
+        "paper_id": "1187",
+        "deck_id": "1187_AUTHOR",
+        "question_id": "Q01",
+        "condition": "question_only",
+        "answer": "The reliability diagrams of zero-shot CLIP are close to the diagonal (well calibrated), whereas CoOp, CLIP-Adapter, and TPT show large deviations with overconfident predictions (high confidence, low accuracy), especially off-diagonal bars. This indicates that test-time/training-based CLIP adaptation improves accuracy but severely miscalibrates the model, increasing confidence beyond what accuracy warrants.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Text correct with all key ideas (ECE/overconfidence increase after adaptation, accuracy-confidence gap, calibrated zero-shot), but missing deck citation caps at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1187",
+        "deck_id": "1187_AUTHOR",
+        "question_id": "Q02",
+        "condition": "question_only",
+        "answer": "The core idea is that adaptation drastically enlarges the norm (and hence the range/spread) of the logits, which inflates softmax confidence. The authors propose SaLS, a post-hoc calibration method that constrains the adapted model's logits to stay within the zero-shot logit range, e.g., by shifting (adding a constant) and scaling the logits, so confidence matches accuracy without requiring retraining.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Covers range scaling using zero-shot logits, but misses that it can be applied during training or inference; no citation so capped.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1187",
+        "deck_id": "1187_AUTHOR",
+        "question_id": "Q03",
+        "condition": "question_only",
+        "answer": "Proposition 1 states that adding a positive constant to all logits increases the logit norm (since each logit is enlarged in magnitude for a norm like L1 or when the constant dominates) but leaves the softmax probabilities unchanged, because softmax is invariant to a uniform additive shift. Thus confidence does not change while the norm grows, showing logit norm alone doesn't cause higher confidence.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All three required elements present (shift-invariant softmax, norm increases, confidence unchanged), but no slide citation so capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1187",
+        "deck_id": "1187_AUTHOR",
+        "question_id": "Q04",
+        "condition": "question_only",
+        "answer": "Proposition 2 shows that scaling all logits by a factor greater than one preserves the argmax (predictions unchanged) but makes the softmax distribution more 'peaked,' increasing confidence of the top class and generally decreasing entropy; this temperature-like amplification maps toward one-hot predictions. This relates to miscalibration because adaptation increases logit scale (e.g., learned adapters/projects multiplying features), which inflates confidence beyond actual accuracy, producing overconfidence.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Captures increased confidence/peaked softmax and link to overconfidence, but does not explicitly state logit range increases; no citation caps at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1187",
+        "deck_id": "1187_AUTHOR",
+        "question_id": "Q05",
+        "condition": "question_only",
+        "answer": "ZS-Norm normalizes the training logits by a factor derived from the zero-shot logits \u2014 specifically it rescales (standardizes) the logits computed during adaptation so their statistics (norm/range) match those of the zero-shot model, typically by dividing by the ratio of the zero-shot logit norm to the adapted logit norm, then applies the cross-entropy loss on these normalized logits.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Describes rescaling to zero-shot statistics but not the exact min-max mapping; partially correct, capped by missing citation.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1187",
+        "deck_id": "1187_AUTHOR",
+        "question_id": "Q06",
+        "condition": "question_only",
+        "answer": "The Penalty variant adds a regularization term to the adaptation loss that penalizes deviations of the adapted logits from the zero-shot logit range: it penalizes logits that are too large or too small (below/above the min/max of zero-shot logits), e.g., a hinge-like penalty L = CE + \u03bb * (penalty for logits exceeding the zero-shot range), enforcing the constraint softly during training.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Hinge-like penalties for logits outside zero-shot bounds and added to training loss present, but \u03bb=10 not stated; no citation.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1187",
+        "deck_id": "1187_AUTHOR",
+        "question_id": "Q07",
+        "condition": "question_only",
+        "answer": "The baseline CLIP-Adapter has a high average OOD ECE (roughly around 0.20\u20130.30), while ZS-Norm, Penalty, and SaLS reduce it substantially (SaLS typically lowest, near zero-shot levels, around ~0.03\u20130.05, Penalty and ZS-Norm intermediate). This indicates all three proposed strategies mitigate miscalibration, with SaLS the most consistent for CLIP-Adapter (ZS-Norm can even hurt some adapters). Exact numbers not certain from memory.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Numbers wrong/unfounded (estimates instead of 15.45/21.27/11.22/8.95) and wrongly claims all strategies help.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1187",
+        "deck_id": "1187_AUTHOR",
+        "question_id": "Q08",
+        "condition": "question_only",
+        "answer": "I don't know the exact number, but qualitatively the Penalty method reduces TIP-Adapter(f)'s logit range/norm and lowers ECE substantially (often reducing it to near or below zero-shot levels) with negligible change in accuracy, demonstrating the penalty's constraint takes effect during adaptation. Exact quantitative value from memory is uncertain.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Admits not knowing required values; qualitative answer misses both ECE change (63.63\u219240.98) and accuracy change.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1187",
+        "deck_id": "1187_AUTHOR",
+        "question_id": "Q09",
+        "condition": "question_only",
+        "answer": "Because adaptation changes the feature space and the direction of logits, not just their scale: normalizing scale alone doesn't restore calibration, and for adapters whose logits were already within a compatible range, forcing zero-shot-norm scaling distorts their confidence (rescaling by a wrong factor amplifies relative confidence differences), sometimes worsening ECE, e.g., for CLIP-Adapter.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Reasoning does not match key: misses re-parameterization not regularizing pre-normalization logits and overfitting to support samples.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1187",
+        "deck_id": "1187_AUTHOR",
+        "question_id": "Q10",
+        "condition": "question_only",
+        "answer": "Table 4 shows SaLS is robust to the choice of the zero-shot logit range: halving or quartering the range still yields low ECE comparable to the full range (and possibly lower overconfidence), indicating calibration improvements are not highly sensitive to the exact range constraint, though extreme shrinkage can shift toward underconfidence.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Contradicts the answer key: claims ECE stays low/robust, whereas key says ECE increases substantially (e.g., 8.95\u219221.31\u219231.51).",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1187",
+        "deck_id": "1187_AUTHOR",
+        "question_id": "Q11",
+        "condition": "question_only",
+        "answer": "Figure 3 shows that before SaLS, the adapted models' logit norms and ranges are much larger (more spread) than zero-shot CLIP's, causing overconfidence; after applying SaLS, the logit norm and range are pulled back to closely match the zero-shot distribution, which coincides with improved calibration across CLIP-Adapter, CoOp, and TPT.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Incorrect: claims norm decreases/'pulled back', key states norm typically increases while range decreases.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1187",
+        "deck_id": "1187_AUTHOR",
+        "question_id": "Q12",
+        "condition": "question_only",
+        "answer": "Evidence includes: (1) miscalibration diagnosed across diverse adapters (CoOp, TPT, CLIP-Adapter, Tip-Adapter, ProDA, etc.) and datasets (OOD ImageNet variants and fine-grained datasets) with models/encoders (ResNet-50, ViT-B/16); (2) the theoretical propositions linking logit scaling to overconfidence; (3) multiple realizations (ZS-Norm, Penalty, post-hoc SaLS) that consistently reduce ECE while preserving accuracy; and (4) robustness analyses (range choice, Figure 3 norm/range analysis) showing the logit-range alignment explains and generalizes the gains \u2014 demonstrating broad applicability of constraining logits to the zero-shot range for reliable CLIP adaptation.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All required applicability elements present textually, but missing citation caps at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1187",
+        "deck_id": "1187_AUTHOR",
+        "question_id": "Q01",
+        "condition": "deck",
+        "answer": "On ImageNet-V2, calibration progressively degrades as adaptation is added: zero-shot CLIP has ECE = 2.87, CoOp 3.94, CLIP-Adapter 9.40, and TPT 13.77, showing adaptation methods improve accuracy but significantly degrade calibration (i.e., overconfidence) relative to the zero-shot baseline.",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          3
+        ],
+        "judge_rationale": "ECE numbers for ImageNet-V2 (2.87\u21923.94\u21929.40\u219213.77) match slide 3; all required elements (ECE increases after adaptation, accuracy improves but gap grows, overconfidence) are present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1187",
+        "deck_id": "1187_AUTHOR",
+        "question_id": "Q02",
+        "condition": "deck",
+        "answer": "The core idea is that miscalibration is caused by the increase of the logit range (not the logit norm) during adaptation, so the authors constrain/adapt the training logits to stay within the min/max logit magnitudes of the corresponding zero-shot prediction.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          4,
+          5
+        ],
+        "judge_rationale": "Correctly identifies sample-wise logit range scaling using zero-shot min/max logits (slide 5 supports), but omits that the approach can also be applied at inference time (only training is mentioned).",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1187",
+        "deck_id": "1187_AUTHOR",
+        "question_id": "Q03",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer says 'Not in deck'; no content and no citation.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1187",
+        "deck_id": "1187_AUTHOR",
+        "question_id": "Q04",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer says 'Not in deck'; no content and no citation.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1187",
+        "deck_id": "1187_AUTHOR",
+        "question_id": "Q05",
+        "condition": "deck",
+        "answer": "ZS-Norm rescales the logits as l'_i = ((l^ZS-max_i - l^ZS-min_i)/(l^max_i - l^min_i)) * ((l_i - l^min_i)/1) + l^ZS-min_i/1 \u2014 i.e., it affinely maps the adapter logits into the zero-shot logit range [l^ZS-min, l^ZS-max] \u2014 and these normalized logits l' are used in the cross-entropy loss H(Y, P).",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          6
+        ],
+        "judge_rationale": "Formula matches slide 6's SaLS/ZS-Norm mapping into the zero-shot min/max logit range and its use in cross-entropy H(Y,P); all required elements present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1187",
+        "deck_id": "1187_AUTHOR",
+        "question_id": "Q06",
+        "condition": "deck",
+        "answer": "The Penalty variant adds to the training loss a term \u03bb * \u03a3_i \u03a3_k [ReLU(l_ik \u2212 l^ZS-max_i) + ReLU(l^ZS-min_i \u2212 l_ik)], which penalizes logits exceeding the zero-shot upper bound or falling below the zero-shot lower bound.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          6
+        ],
+        "judge_rationale": "ReLU penalty formula for exceeding zero-shot bounds correctly matches slide 6, but the fixed \u03bb=10 is omitted.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1187",
+        "deck_id": "1187_AUTHOR",
+        "question_id": "Q07",
+        "condition": "deck",
+        "answer": "Avg. OOD ECE: baseline CLIP-Ad 15.45, w/ ZS-Norm 21.27, w/ Penalty 11.22, w/ SaLS 8.95. This indicates ZS-Norm can even worsen calibration, while Penalty and especially SaLS substantially reduce miscalibration (SaLS giving the largest ECE reduction, \u22126.50).",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          7
+        ],
+        "judge_rationale": "All four ECE values (15.45, 21.27, 11.22, 8.95) match slide 7 for CLIP-Adapter, and the interpretation (ZS-Norm worsens, SaLS best) matches required elements.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1187",
+        "deck_id": "1187_AUTHOR",
+        "question_id": "Q08",
+        "condition": "deck",
+        "answer": "It reduces the average OOD ECE from 19.04 to 12.18 (\u22126.86) while improving accuracy by +2.28 (41.45 \u2192 43.73).",
+        "grade": 0.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          7
+        ],
+        "judge_rationale": "Answer cites TIP-Ad(f) average values (19.04\u219212.18) rather than the ViT-B/16 Table 1(b) values required (63.63\u219240.98, 25.86\u219249.23); wrong data.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1187",
+        "deck_id": "1187_AUTHOR",
+        "question_id": "Q09",
+        "condition": "deck",
+        "answer": "The deck shows that ZS-Norm fails on CLIP-Adapter \u2014 accuracy drops by 4.01 and ECE worsens to 21.27 (+5.82) \u2014 and even hurts TIP-Adapter(f) ECE, but it does not explicitly explain the underlying reason for this failure.",
+        "grade": 0.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          7
+        ],
+        "judge_rationale": "The answer explicitly lacks an explanation of why ZS-Norm fails; required elements (re-parameterization issue, overfitting to support samples) are absent.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1187",
+        "deck_id": "1187_AUTHOR",
+        "question_id": "Q10",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer says 'Not in deck'; no content and no citation.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1187",
+        "deck_id": "1187_AUTHOR",
+        "question_id": "Q11",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer says 'Not in deck'; no content and no citation.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1187",
+        "deck_id": "1187_AUTHOR",
+        "question_id": "Q12",
+        "condition": "deck",
+        "answer": "The solutions reduce miscalibration error across popular OOD classification benchmarks for adapters (CLIP-Ad, TIP-Ad(f), TaskRes), few-shot prompt learning (CoOp, CoCoOp, ProGrad), and test-time prompt tuning (TPT, C-TPT), with Penalty and SaLS consistently lowering ECE, supporting broad applicability to reliable CLIP adaptation.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          7,
+          8,
+          10
+        ],
+        "judge_rationale": "Covers the three method families, OOD benchmarks, and consistent ECE reduction (supported by slides 7, 8, 10), but omits mention of multiple backbones (ResNet-50 and ViT-B/16), leaving one required element incomplete.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1187",
+        "deck_id": "1187_AUTHOR",
+        "question_id": "Q01",
+        "condition": "source_paper",
+        "answer": "The zero-shot reliability diagrams are much closer to the diagonal (ECE = 2.87 on ImageNet-V2 and 3.14 on ImageNet-S), while the adapted models show large accuracy\u2013confidence gaps: CoOp (ECE 3.94 / 6.97), CLIP-Adapter (9.40 / 13.28), and TPT (13.77 / 15.28). This indicates that CLIP adaptation methods, despite improving accuracy, become severely over-confident and miscalibrated on OOD samples relative to the zero-shot baseline.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "ECE values correct (2.87/3.14, TPT 13.77/15.28), all three required elements: ECE increases after adaptation, accuracy improves but confidence gap grows, overconfident predictions.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1187",
+        "deck_id": "1187_AUTHOR",
+        "question_id": "Q02",
+        "condition": "source_paper",
+        "answer": "The core idea is to constrain (scale) the logit range of each sample's predictions to the logit range of its zero-shot prediction. Formally, they solve a constrained problem that enforces l_i^ZS-min \u2264 l_i \u2264 l_i^ZS-max for every sample, approximated via three model-agnostic alternatives: ZS-Norm (logit normalization in training), a ReLU-based Penalty in the training objective, and SaLS (sample-adaptive logit scaling at inference).",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Covers sample-wise logit range scaling, uses ZS min/max logits, applied during training (ZS-Norm, Penalty) or inference (SaLS).",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1187",
+        "deck_id": "1187_AUTHOR",
+        "question_id": "Q03",
+        "condition": "source_paper",
+        "answer": "Because softmax is shift-invariant: adding the same positive scalar a to all logits leaves every softmax probability \u03c3_k(l) unchanged, but the Euclidean norm strictly increases, \u2225l + a\u00b71\u2225 > \u2225l\u2225. Thus a larger logit norm does not imply higher confidence, refuting the claim that the logit norm is the cause of miscalibration.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "States softmax shift-invariance, norm strictly increases, confidence/probabilities unchanged.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1187",
+        "deck_id": "1187_AUTHOR",
+        "question_id": "Q04",
+        "condition": "source_paper",
+        "answer": "Proposition 2 shows that scaling the logits by a > 1 increases both the top-class softmax probability, \u03c3_k(a\u00b7l) > \u03c3_k(l) for k = argmax, and the logit range, R(a\u00b7l) > R(l). This means magnifying the logit distance/range directly makes predictions more confident, implying that the increase of the logit range (not the norm) during adaptation is the underlying cause of miscalibration.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Range increases, max softmax probability increases, more confident predictions all present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1187",
+        "deck_id": "1187_AUTHOR",
+        "question_id": "Q05",
+        "condition": "source_paper",
+        "answer": "ZS-Norm rescales each sample's logits with a min\u2013max normalization (Eq. 5): l'_i = (l_i^ZS-max \u2212 l_i^ZS-min)/(l_i^max \u2212 l_i^min) \u00b7 (l_i \u2212 l_i^min\u00b71) + l_i^ZS-min\u00b71, mapping the adapted logits from [l_i^min, l_i^max] into the sample's zero-shot logit range [l_i^ZS-min, l_i^ZS-max]. The CE loss is then computed on these normalized logits l'_i.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Correct Eq. 5 min-max rescaling to ZS range, applied before CE loss during training.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1187",
+        "deck_id": "1187_AUTHOR",
+        "question_id": "Q06",
+        "condition": "source_paper",
+        "answer": "The Penalty variant replaces the constrained problem with an unconstrained objective (Eq. 6): minimize H(Y,P) + \u03bb \u03a3_i \u03a3_k [ReLU(l_ik \u2212 l_i^ZS-max) + ReLU(l_i^ZS-min \u2212 l_ik)], where \u03bb (set to 10) trades off the main loss against the penalties. ReLU penalties activate (and backpropagate gradient corrections) whenever logits fall outside the zero-shot logit range, avoiding unstable Lagrangian-dual optimization.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "ReLU penalties for out-of-range logits, \u03bb=10, added to main objective during training.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1187",
+        "deck_id": "1187_AUTHOR",
+        "question_id": "Q07",
+        "condition": "source_paper",
+        "answer": "For CLIP-Adapter with ResNet-50 (Table 1a): baseline ECE = 15.45; ZS-Norm = 21.27 (+5.82, worse); Penalty = 11.22 (\u22124.23); SaLS = 8.95 (\u22126.50). This indicates that ZS-Norm fails for this adapter, while the Penalty consistently improves calibration and SaLS provides the best calibration without modifying the adaptation method or affecting accuracy.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All four ECE values (15.45, 21.27, 11.22, 8.95) correct, notes SaLS best and ZS-Norm worsens.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1187",
+        "deck_id": "1187_AUTHOR",
+        "question_id": "Q08",
+        "condition": "source_paper",
+        "answer": "The Penalty method reduces the average OOD ECE from 63.63 to 40.98 (\u221222.65) while dramatically improving accuracy from 25.86 to 49.23 (+23.37). So it simultaneously yields a large calibration improvement and a large accuracy gain for this strongly miscalibrated adapter.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "ECE 63.63\u219240.98 and accuracy 25.86\u219249.23 both correct.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1187",
+        "deck_id": "1187_AUTHOR",
+        "question_id": "Q09",
+        "condition": "source_paper",
+        "answer": "Because ZS-Norm only renormalizes the logits after the CE loss has already shaped them\u2014the re-parameterization in Eq. 4 may not properly prevent logit-range de-adjustment before normalization, allowing the model to overfit to the few support samples. In contrast, the Penalty directly regularizes logit values during training, and SaLS rescales at inference, which is why these two approaches improve calibration more consistently.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Re-parameterization does not prevent pre-normalization range de-adjustment, overfitting to few support samples, ECE increase all present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1187",
+        "deck_id": "1187_AUTHOR",
+        "question_id": "Q10",
+        "condition": "source_paper",
+        "answer": "Table 4 shows that shrinking the ZS logit range to 1/2 or 1/4 substantially increases ECE\u2014for example, CLIP-Ad rises from 8.95 to 21.31 (1/2) and 31.51 (1/4); CoOp from 7.82 to 24.44 and 37.72; TPT from 16.74 to 25.15 and 40.7 (RN50). This confirms that over-decreasing the logit range pushes predictions toward maximum entropy, magnifying miscalibration and degrading meaningful discrimination.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "ECE increases with reduced range, correct example values (CLIP-Ad 8.95\u219221.31\u219231.51), concludes over-constraining harms calibration.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1187",
+        "deck_id": "1187_AUTHOR",
+        "question_id": "Q11",
+        "condition": "source_paper",
+        "answer": "Figure 3 shows that after applying SaLS (which improves calibration), the logit ranges of predictions (bottom) are reduced back toward zero-shot levels, whereas the logit norms (top) typically increase. This empirically confirms that logit range, not logit norm, correlates with miscalibration in adapted CLIP models.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Range decreases after SaLS, norm typically increases, supports range-not-norm as cause of miscalibration.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1187",
+        "deck_id": "1187_AUTHOR",
+        "question_id": "Q12",
+        "condition": "source_paper",
+        "answer": "Evidence includes: (i) consistent ECE reductions across Prompt Learning methods (Tables 2a/2b, e.g., CoOp \u22122.91 with Penalty RN50, CoCoOp \u22120.94 with Penalty ViT), (ii) across Adapters (Table 1, e.g., TIP-Ad(f) \u221222.65 with Penalty ViT, \u221210.91 with SaLS), (iii) across test-time adaptation (Table 3: TPT and C-TPT improved with all three variants, e.g., SaLS \u22122.0 and \u22120.9 ECE), (iv) improvements often come without sacrificing, and sometimes while improving, accuracy, and (v) the analysis in Fig. 2/Fig. 3 linking logit-range increases to miscalibration. This supports the claim that the approach is model-agnostic and broadly applicable across families and settings.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Covers evaluation across prompt learning, adapters, and test-time adaptation; multiple backbones and OOD benchmarks (implied in tables); consistent ECE reduction without sacrificing accuracy.",
+        "status": "ok"
+      }
+    ]
+  },
+  "claim_judgments": [
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "profile_id": "RES30",
+      "claim_id": "C01",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "E01"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 3 states adapters, prompt learning, and TPT improve discriminative performance but calibration is significantly degraded, with ECE plots showing the contrast (ZS 2.87 vs CoOp 3.94, ClipA 9.40, TPT 13.77).",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "profile_id": "RES30",
+      "claim_id": "C02",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        3,
+        4
+      ],
+      "source_evidence_ids": [
+        "E02"
+      ],
+      "observed_depth": 1,
+      "rationale": "Deck presents the calibration degradation as a novel exposure ('We expose that...'), implying the issue was overlooked; no prior work on CLIP adaptation calibration is cited.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "profile_id": "RES30",
+      "claim_id": "C03",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        5,
+        6,
+        10
+      ],
+      "source_evidence_ids": [
+        "E03"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slides 5-6 show a model-agnostic constrained problem (logits constrained to zero-shot range) and three solutions: ZS-Norm, Penalty, SaLS; slide 10 confirms the approach.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "profile_id": "RES30",
+      "claim_id": "C04",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "E04"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 4 explicitly contrasts with recent literature [Wei+22] attributing miscalibration to logit norm, and states the cause is increase of logit ranges instead.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "profile_id": "RES30",
+      "claim_id": "C05",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E05"
+      ],
+      "observed_depth": 0,
+      "rationale": "No slide presents the theoretical argument that adding a positive constant to non-negative logits increases norm but leaves softmax probabilities unchanged.",
+      "missing_elements": [
+        "Lemma on constant shift of non-negative logits"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "profile_id": "RES30",
+      "claim_id": "C06",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E06"
+      ],
+      "observed_depth": 0,
+      "rationale": "No slide contains the proposition that scaling logits by a>1 increases range and max softmax probability.",
+      "missing_elements": [
+        "Scaling proposition"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "profile_id": "RES30",
+      "claim_id": "C07",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "E07"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 6 shows ZS-Norm applying min-max normalized logits l' within the cross-entropy loss during training, matching the description.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "profile_id": "RES30",
+      "claim_id": "C08",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "E08"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 6 shows the ReLU-based penalty enforcing the zero-shot range, but the value \u03bb=10 and its fixed status across all settings are not shown.",
+      "missing_elements": [
+        "\u03bb=10 fixed across settings"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "profile_id": "RES30",
+      "claim_id": "C09",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        6,
+        10
+      ],
+      "source_evidence_ids": [
+        "E09"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 6 gives the per-sample min-max scaling formula to the zero-shot range (SaLS), and slide 10 describes it as an unsupervised inference-time scaling; sample-adaptivity and no-validation-data nature are conveyed.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "profile_id": "RES30",
+      "claim_id": "C10",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "E10"
+      ],
+      "observed_depth": 3,
+      "rationale": "CLIP-Ad row: ACC 34.07, ECE 15.45; w/ SaLS ACC 34.07, ECE 8.95 (\u22126.50), matching the claim.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "profile_id": "RES30",
+      "claim_id": "C11",
+      "verdict": "misrepresented",
+      "coverage_score": 0.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "E11"
+      ],
+      "observed_depth": 0,
+      "rationale": "Slide 7 shows TIP-Ad(f) ECE 19.04 reduced to 12.18 by Penalty, not 63.63 to 40.98; the quoted figures do not appear anywhere in the deck, and accuracy improvement is 41.45\u219243.73, not 25.86\u219249.23.",
+      "missing_elements": [],
+      "critical_error": true,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "profile_id": "RES30",
+      "claim_id": "C12",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "E12"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 7 shows CLIP-Ad ECE 15.45 \u2192 21.27 (+5.82) with ZS-Norm, supporting that ZS-Norm can worsen calibration. The explanatory mechanism (re-parameterization, overfitting to support samples) is not visible, but the core proposition and numbers are; attribution detail absent \u2192 keep complete as numbers match with mild qualitative claim.",
+      "missing_elements": [
+        "Attribution mechanism for the degradation"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "profile_id": "RES30",
+      "claim_id": "C13",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        7,
+        10
+      ],
+      "source_evidence_ids": [
+        "E13"
+      ],
+      "observed_depth": 2,
+      "rationale": "Tables show SaLS achieves lowest ECE for CLIP-Ad, TIP-Ad, TaskRes, and prompt-learning rows, and slide 10 notes it is an unsupervised inference-time method requiring no training modification. However, an explicit 'best among three' statement is not directly made and in some settings (e.g., CoOp SaLS 7.82 vs Penalty 8.06 varies; TPT table ZS-Norm sometimes lower), so the unqualified 'best' claim is only partly supported.",
+      "missing_elements": [
+        "Explicit statement that SaLS is the best method"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "profile_id": "RES30",
+      "claim_id": "C14",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E14"
+      ],
+      "observed_depth": 0,
+      "rationale": "No slide shows the ablation reducing the zero-shot range to half/quarter with ECE 21.31 and 31.51.',",
+      "missing_elements": [
+        "Range-shrinking ablation numbers"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "profile_id": "RES30",
+      "claim_id": "C15",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E15"
+      ],
+      "observed_depth": 0,
+      "rationale": "No slide shows logit range/norm statistics after applying SaLS empirically confirming range-not-norm.",
+      "missing_elements": [
+        "Empirical range/norm measurements under SaLS"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "profile_id": "RES30",
+      "claim_id": "C16",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        5,
+        7,
+        10
+      ],
+      "source_evidence_ids": [
+        "E16"
+      ],
+      "observed_depth": 1,
+      "rationale": "Results across adapters, prompt learning, and TPT plus slide 10's conclusion convey broad applicability, but the deck never explicitly states 'model-agnostic' nor mentions safety-critical OOD scenarios.",
+      "missing_elements": [
+        "Model-agnostic label",
+        "safety-critical framing"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    }
+  ],
+  "evidence_judgments": [
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "claim_id": "C04",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        4,
+        10
+      ],
+      "rationale": "Slide 4 directly states the logit range (not norm) causes miscalibration, contrasting with Wei+22; conclusion restates it. Conceptual claim supported by the deck's stated observation (empirical backing detail, e.g., plots, appears only as slide 9 title).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "claim_id": "C10",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "rationale": "Slide 7 table shows CLIP-Ad 34.07/15.45 improving with SaLS to 34.07/8.95 (-6.50), exactly matching the claim for ResNet-50 (CLIP-Ad backbone).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "claim_id": "C11",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [],
+      "rationale": "Slide 7 TIP-Ad(f) results appear with a different backbone (table values ~41.45 ACC, not 25.86/49.23 for ViT-B/16, ECE 63.63->40.98 not shown). The claimed ViT-B/16 numbers are not communicated.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "claim_id": "C13",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [],
+      "rationale": "Slides show SaLS results, but no explicit comparison establishing SaLS as 'best' among variants or its flexibility claim (no such stated claim or comparative evidence). TIP-Ad(f): SaLS is best, but Penalty best elsewhere; claim itself not supported.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "claim_id": "C14",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [],
+      "rationale": "No slide shows ablation on reducing zero-shot range to half/quarter; the ECE values 21.31/31.51 are not communicated.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "claim_id": "C15",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [],
+      "rationale": "SaLS formula implies range scaling (slide 6) and slide 4 asserts range-not-norm, but no empirical data showing norms typically increase with SaLS is presented; the empirical confirmation is not in the deck.",
+      "status": "ok"
+    }
+  ],
+  "assertion_verifications": [
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "assertion_id": "A001",
+      "assertion": "Deep learning is undergoing a paradigm shift with pre-trained large-scale language-vision models such as CLIP.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "Intro"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper: 'Deep learning is undergoing a paradigm shift with the emergence of pre-training large-scale language-vision models, such as CLIP.'",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "assertion_id": "A002",
+      "assertion": "Adapters, Prompt Learning, and TPT methods have been developed to generalize for unseen related-domains.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "Intro"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Adapters and Prompt Learning 'with the hope that it will generalize properly to unseen related-domains'; TPT is inference-time adaptation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "assertion_id": "A003",
+      "assertion": "These adaptation methods improve discriminative performance over the zero-shot baseline but calibration is significantly degraded.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "Intro",
+        "Fig1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper states adaptation improves discriminative performance while calibration 'is significantly degraded'.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "assertion_id": "A004",
+      "assertion": "Zero-shot calibration on ImageNet-V2 has ECE of 2.87.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "Fig1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Fig. 1 shows ECE=2.87 for ZS ImageNet-V2.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "assertion_id": "A005",
+      "assertion": "CoOp calibration on ImageNet-V2 has ECE of 3.94.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "Fig1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Fig. 1 shows ECE=3.94 for CoOp ImageNet-V2.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "assertion_id": "A006",
+      "assertion": "ClipA calibration on ImageNet-V2 has ECE of 9.40.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "Fig1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Fig. 1 shows ECE=9.40 for ClipA ImageNet-V2.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "assertion_id": "A007",
+      "assertion": "TPT calibration on ImageNet-V2 has ECE of 13.77.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "Fig1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Fig. 1 shows ECE=13.77 for TPT ImageNet-V2.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "assertion_id": "A008",
+      "assertion": "Recent literature (Wei+22) suggests miscalibration is caused by increasing the logit norm during training.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "Contribution 2",
+        "Sec 4.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Recent work (Wei+22 [56]) suggests miscalibration originates from increase of logit norm.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "assertion_id": "A009",
+      "assertion": "The underlying cause of miscalibration is the increase of the logit ranges instead of the norm.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "Contribution 2",
+        "Sec 4.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper refutes the norm argument: 'the underlying cause of miscalibration is, in fact, the increase of the logit ranges.'",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "assertion_id": "A010",
+      "assertion": "The method constrains training logits to the range of the zero-shot prediction via a constrained optimization problem (minimize H(Y,P) subject to l_ZS-min_i \u2264 l_i \u2264 l_ZS-max_i for all i in D).",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "Eq 3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Eq. (3) matches exactly: minimize H(Y,P) subject to l_i^ZS-min 1 \u2264 l_i \u2264 l_i^ZS-max 1, \u2200i\u2208D.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "assertion_id": "A011",
+      "assertion": "Proposes sample-adaptive logit scaling (SaLS) scaling logits so they fall within the zero-shot logit range.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "Sec 4.5"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "SaLS uses Eq. (5) at inference to scale each sample's logits into the zero-shot logit range.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "assertion_id": "A012",
+      "assertion": "Proposes zero-shot logit normalization during training (ZS-Norm) using rescaled logits l'_i in the cross-entropy objective.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "Sec 4.3",
+        "Eq 4-5"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "ZS-Norm transforms logits (l'_i) before computing CE loss.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "assertion_id": "A013",
+      "assertion": "Proposes integrating explicit constraints in the objective via a penalty term with ReLU violations scaled by \u03bb.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "Sec 4.4",
+        "Eq 6"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Penalty uses ReLU violations weighted by \u03bb (set to 10).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "assertion_id": "A014",
+      "assertion": "Applied to CoOp over OOD benchmarks: Zero-Shot 40.62 ACC / 7.18 ECE; CoOp 40.86 / 10.97; w/ ZS-Norm 41.59 / 10.19; w/ Penalty 41.87 / 8.06; w/ SaLS 40.86 / 7.82.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "Table 2a"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "All CoOp values match Table 2(a): 40.62/7.18; 40.86/10.97; 41.59/10.19; 41.87/8.06; 40.86/7.82.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "assertion_id": "A015",
+      "assertion": "Applied to CoCoOp: CoCoOp 43.36 / 7.69; w/ ZS-Norm 43.70 / 7.12; w/ Penalty 43.86 / 6.15; w/ SaLS 43.36 / 6.82 (avg OOD ACC/ECE).",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "Table 2a"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "CoCoOp values match Table 2(a) exactly.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "assertion_id": "A016",
+      "assertion": "Applied to ProGrad: ProGrad 42.32 / 7.66; w/ ZS-Norm 42.21 / 7.98; w/ Penalty 42.57 / 6.84; w/ SaLS 42.32 / 6.90 (avg OOD ACC/ECE).",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "Table 2a"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "ProGrad values match Table 2(a) exactly.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "assertion_id": "A017",
+      "assertion": "Applied to CLIP-Ad: CLIP-Ad 34.07 / 15.45; w/ ZS-Norm 30.06 / 21.27; w/ Penalty 35.20 / 11.22; w/ SaLS 34.07 / 8.95 (avg OOD ACC/ECE).",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "Table 1a"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "CLIP-Ad values match Table 1(a) RN50 exactly.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "assertion_id": "A018",
+      "assertion": "Applied to TIP-Ad(f): TIP-Ad(f) 41.45 / 19.04; w/ ZS-Norm 41.73 / 19.80; w/ Penalty 43.73 / 12.18; w/ SaLS 41.45 / 8.13 (avg OOD ACC/ECE).",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "Table 1a"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "TIP-Ad(f) values match Table 1(a) RN50 exactly.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "assertion_id": "A019",
+      "assertion": "Applied to TaskRes: TaskRes 41.18 / 11.25; w/ ZS-Norm 41.30 / 9.07; w/ Penalty 41.29 / 10.62; w/ SaLS 41.18 / 9.03 (avg OOD ACC/ECE).",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "Table 1a"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "TaskRes values match Table 1(a) RN50 exactly.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "assertion_id": "A020",
+      "assertion": "For TPT: TPT achieves 60.61 avg ACC and 11.20 ECE; w/ ZS-Norm 60.59 / 10.49; w/ Penalty 60.35 / 9.78; w/ SaLS 60.61 / 9.05 across 11 datasets.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "Table 3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "TPT avg ACC/ECE row matches Table 3: 60.61/11.20; 60.59/10.49; 60.35/9.78; 60.61/9.05 across 11 datasets.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "assertion_id": "A021",
+      "assertion": "For C-TPT: C-TPT achieves 60.01 avg ACC and 2.88 ECE; w/ ZS-Norm 60.27 / 2.65; w/ Penalty 60.32 / 2.51; w/ SaLS 60.01 / 2.71 across 11 datasets.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "Table 3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "C-TPT row matches Table 3: 60.01/2.88; 60.27/2.65; 60.32/2.51; 60.01/2.71.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "assertion_id": "A022",
+      "assertion": "Zero-shot baseline achieves 58.90 avg ACC and 2.66 avg ECE across the 11 OOD datasets.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "Table 3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Zero-shot avg ACC 58.90 and avg ECE 2.66 match Table 3.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "assertion_id": "A023",
+      "assertion": "Provided two solutions (normalization, penalty) during training and an unsupervised scaling at inference time to constrain logit range based on zero-shot logits.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "Sec 4",
+        "Conclusions"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Two training-time alternatives (ZS-Norm, Penalty) and unsupervised inference-time sample-wise scaling (SaLS).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "assertion_id": "A024",
+      "assertion": "The solutions reduce miscalibration error in popular OOD classification benchmarks for adapters, prompt learning, and test-time prompt tuning.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "Conclusions",
+        "Sec 5.2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper claims effectiveness in reducing miscalibration for adapters, prompt learning, and TPT on OOD benchmarks.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "assertion_id": "A025",
+      "assertion": "Zero-shot ImageNet ACC 56.03 and ECE 5.04; per-dataset ACC values given for ImageNet-A 58.17, Caltech 85.68, Pets 83.62, Flowers 55.75, Food 61.67, Air 73.96, Sun 15.69, DTD 58.82, SAT 40.43, UCF 23.69.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "Table 3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Zero-shot avg ECE 5.04, avg ACC 56.03 and all per-dataset ACC values match Table 3 exactly.",
+      "status": "ok"
+    }
+  ],
+  "qa_records": [
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "question_id": "Q01",
+      "condition": "question_only",
+      "answer": "The reliability diagrams of zero-shot CLIP are close to the diagonal (well calibrated), whereas CoOp, CLIP-Adapter, and TPT show large deviations with overconfident predictions (high confidence, low accuracy), especially off-diagonal bars. This indicates that test-time/training-based CLIP adaptation improves accuracy but severely miscalibrates the model, increasing confidence beyond what accuracy warrants.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Text correct with all key ideas (ECE/overconfidence increase after adaptation, accuracy-confidence gap, calibrated zero-shot), but missing deck citation caps at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "question_id": "Q02",
+      "condition": "question_only",
+      "answer": "The core idea is that adaptation drastically enlarges the norm (and hence the range/spread) of the logits, which inflates softmax confidence. The authors propose SaLS, a post-hoc calibration method that constrains the adapted model's logits to stay within the zero-shot logit range, e.g., by shifting (adding a constant) and scaling the logits, so confidence matches accuracy without requiring retraining.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Covers range scaling using zero-shot logits, but misses that it can be applied during training or inference; no citation so capped.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "question_id": "Q03",
+      "condition": "question_only",
+      "answer": "Proposition 1 states that adding a positive constant to all logits increases the logit norm (since each logit is enlarged in magnitude for a norm like L1 or when the constant dominates) but leaves the softmax probabilities unchanged, because softmax is invariant to a uniform additive shift. Thus confidence does not change while the norm grows, showing logit norm alone doesn't cause higher confidence.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All three required elements present (shift-invariant softmax, norm increases, confidence unchanged), but no slide citation so capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "question_id": "Q04",
+      "condition": "question_only",
+      "answer": "Proposition 2 shows that scaling all logits by a factor greater than one preserves the argmax (predictions unchanged) but makes the softmax distribution more 'peaked,' increasing confidence of the top class and generally decreasing entropy; this temperature-like amplification maps toward one-hot predictions. This relates to miscalibration because adaptation increases logit scale (e.g., learned adapters/projects multiplying features), which inflates confidence beyond actual accuracy, producing overconfidence.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Captures increased confidence/peaked softmax and link to overconfidence, but does not explicitly state logit range increases; no citation caps at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "question_id": "Q05",
+      "condition": "question_only",
+      "answer": "ZS-Norm normalizes the training logits by a factor derived from the zero-shot logits \u2014 specifically it rescales (standardizes) the logits computed during adaptation so their statistics (norm/range) match those of the zero-shot model, typically by dividing by the ratio of the zero-shot logit norm to the adapted logit norm, then applies the cross-entropy loss on these normalized logits.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Describes rescaling to zero-shot statistics but not the exact min-max mapping; partially correct, capped by missing citation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "question_id": "Q06",
+      "condition": "question_only",
+      "answer": "The Penalty variant adds a regularization term to the adaptation loss that penalizes deviations of the adapted logits from the zero-shot logit range: it penalizes logits that are too large or too small (below/above the min/max of zero-shot logits), e.g., a hinge-like penalty L = CE + \u03bb * (penalty for logits exceeding the zero-shot range), enforcing the constraint softly during training.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Hinge-like penalties for logits outside zero-shot bounds and added to training loss present, but \u03bb=10 not stated; no citation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "question_id": "Q07",
+      "condition": "question_only",
+      "answer": "The baseline CLIP-Adapter has a high average OOD ECE (roughly around 0.20\u20130.30), while ZS-Norm, Penalty, and SaLS reduce it substantially (SaLS typically lowest, near zero-shot levels, around ~0.03\u20130.05, Penalty and ZS-Norm intermediate). This indicates all three proposed strategies mitigate miscalibration, with SaLS the most consistent for CLIP-Adapter (ZS-Norm can even hurt some adapters). Exact numbers not certain from memory.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Numbers wrong/unfounded (estimates instead of 15.45/21.27/11.22/8.95) and wrongly claims all strategies help.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "question_id": "Q08",
+      "condition": "question_only",
+      "answer": "I don't know the exact number, but qualitatively the Penalty method reduces TIP-Adapter(f)'s logit range/norm and lowers ECE substantially (often reducing it to near or below zero-shot levels) with negligible change in accuracy, demonstrating the penalty's constraint takes effect during adaptation. Exact quantitative value from memory is uncertain.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Admits not knowing required values; qualitative answer misses both ECE change (63.63\u219240.98) and accuracy change.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "question_id": "Q09",
+      "condition": "question_only",
+      "answer": "Because adaptation changes the feature space and the direction of logits, not just their scale: normalizing scale alone doesn't restore calibration, and for adapters whose logits were already within a compatible range, forcing zero-shot-norm scaling distorts their confidence (rescaling by a wrong factor amplifies relative confidence differences), sometimes worsening ECE, e.g., for CLIP-Adapter.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Reasoning does not match key: misses re-parameterization not regularizing pre-normalization logits and overfitting to support samples.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "question_id": "Q10",
+      "condition": "question_only",
+      "answer": "Table 4 shows SaLS is robust to the choice of the zero-shot logit range: halving or quartering the range still yields low ECE comparable to the full range (and possibly lower overconfidence), indicating calibration improvements are not highly sensitive to the exact range constraint, though extreme shrinkage can shift toward underconfidence.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Contradicts the answer key: claims ECE stays low/robust, whereas key says ECE increases substantially (e.g., 8.95\u219221.31\u219231.51).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "question_id": "Q11",
+      "condition": "question_only",
+      "answer": "Figure 3 shows that before SaLS, the adapted models' logit norms and ranges are much larger (more spread) than zero-shot CLIP's, causing overconfidence; after applying SaLS, the logit norm and range are pulled back to closely match the zero-shot distribution, which coincides with improved calibration across CLIP-Adapter, CoOp, and TPT.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Incorrect: claims norm decreases/'pulled back', key states norm typically increases while range decreases.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "question_id": "Q12",
+      "condition": "question_only",
+      "answer": "Evidence includes: (1) miscalibration diagnosed across diverse adapters (CoOp, TPT, CLIP-Adapter, Tip-Adapter, ProDA, etc.) and datasets (OOD ImageNet variants and fine-grained datasets) with models/encoders (ResNet-50, ViT-B/16); (2) the theoretical propositions linking logit scaling to overconfidence; (3) multiple realizations (ZS-Norm, Penalty, post-hoc SaLS) that consistently reduce ECE while preserving accuracy; and (4) robustness analyses (range choice, Figure 3 norm/range analysis) showing the logit-range alignment explains and generalizes the gains \u2014 demonstrating broad applicability of constraining logits to the zero-shot range for reliable CLIP adaptation.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All required applicability elements present textually, but missing citation caps at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "question_id": "Q01",
+      "condition": "deck",
+      "answer": "On ImageNet-V2, calibration progressively degrades as adaptation is added: zero-shot CLIP has ECE = 2.87, CoOp 3.94, CLIP-Adapter 9.40, and TPT 13.77, showing adaptation methods improve accuracy but significantly degrade calibration (i.e., overconfidence) relative to the zero-shot baseline.",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        3
+      ],
+      "judge_rationale": "ECE numbers for ImageNet-V2 (2.87\u21923.94\u21929.40\u219213.77) match slide 3; all required elements (ECE increases after adaptation, accuracy improves but gap grows, overconfidence) are present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "question_id": "Q02",
+      "condition": "deck",
+      "answer": "The core idea is that miscalibration is caused by the increase of the logit range (not the logit norm) during adaptation, so the authors constrain/adapt the training logits to stay within the min/max logit magnitudes of the corresponding zero-shot prediction.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        4,
+        5
+      ],
+      "judge_rationale": "Correctly identifies sample-wise logit range scaling using zero-shot min/max logits (slide 5 supports), but omits that the approach can also be applied at inference time (only training is mentioned).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "question_id": "Q03",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer says 'Not in deck'; no content and no citation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "question_id": "Q04",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer says 'Not in deck'; no content and no citation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "question_id": "Q05",
+      "condition": "deck",
+      "answer": "ZS-Norm rescales the logits as l'_i = ((l^ZS-max_i - l^ZS-min_i)/(l^max_i - l^min_i)) * ((l_i - l^min_i)/1) + l^ZS-min_i/1 \u2014 i.e., it affinely maps the adapter logits into the zero-shot logit range [l^ZS-min, l^ZS-max] \u2014 and these normalized logits l' are used in the cross-entropy loss H(Y, P).",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        6
+      ],
+      "judge_rationale": "Formula matches slide 6's SaLS/ZS-Norm mapping into the zero-shot min/max logit range and its use in cross-entropy H(Y,P); all required elements present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "question_id": "Q06",
+      "condition": "deck",
+      "answer": "The Penalty variant adds to the training loss a term \u03bb * \u03a3_i \u03a3_k [ReLU(l_ik \u2212 l^ZS-max_i) + ReLU(l^ZS-min_i \u2212 l_ik)], which penalizes logits exceeding the zero-shot upper bound or falling below the zero-shot lower bound.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        6
+      ],
+      "judge_rationale": "ReLU penalty formula for exceeding zero-shot bounds correctly matches slide 6, but the fixed \u03bb=10 is omitted.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "question_id": "Q07",
+      "condition": "deck",
+      "answer": "Avg. OOD ECE: baseline CLIP-Ad 15.45, w/ ZS-Norm 21.27, w/ Penalty 11.22, w/ SaLS 8.95. This indicates ZS-Norm can even worsen calibration, while Penalty and especially SaLS substantially reduce miscalibration (SaLS giving the largest ECE reduction, \u22126.50).",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        7
+      ],
+      "judge_rationale": "All four ECE values (15.45, 21.27, 11.22, 8.95) match slide 7 for CLIP-Adapter, and the interpretation (ZS-Norm worsens, SaLS best) matches required elements.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "question_id": "Q08",
+      "condition": "deck",
+      "answer": "It reduces the average OOD ECE from 19.04 to 12.18 (\u22126.86) while improving accuracy by +2.28 (41.45 \u2192 43.73).",
+      "grade": 0.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        7
+      ],
+      "judge_rationale": "Answer cites TIP-Ad(f) average values (19.04\u219212.18) rather than the ViT-B/16 Table 1(b) values required (63.63\u219240.98, 25.86\u219249.23); wrong data.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "question_id": "Q09",
+      "condition": "deck",
+      "answer": "The deck shows that ZS-Norm fails on CLIP-Adapter \u2014 accuracy drops by 4.01 and ECE worsens to 21.27 (+5.82) \u2014 and even hurts TIP-Adapter(f) ECE, but it does not explicitly explain the underlying reason for this failure.",
+      "grade": 0.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        7
+      ],
+      "judge_rationale": "The answer explicitly lacks an explanation of why ZS-Norm fails; required elements (re-parameterization issue, overfitting to support samples) are absent.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "question_id": "Q10",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer says 'Not in deck'; no content and no citation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "question_id": "Q11",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer says 'Not in deck'; no content and no citation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "question_id": "Q12",
+      "condition": "deck",
+      "answer": "The solutions reduce miscalibration error across popular OOD classification benchmarks for adapters (CLIP-Ad, TIP-Ad(f), TaskRes), few-shot prompt learning (CoOp, CoCoOp, ProGrad), and test-time prompt tuning (TPT, C-TPT), with Penalty and SaLS consistently lowering ECE, supporting broad applicability to reliable CLIP adaptation.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        7,
+        8,
+        10
+      ],
+      "judge_rationale": "Covers the three method families, OOD benchmarks, and consistent ECE reduction (supported by slides 7, 8, 10), but omits mention of multiple backbones (ResNet-50 and ViT-B/16), leaving one required element incomplete.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "question_id": "Q01",
+      "condition": "source_paper",
+      "answer": "The zero-shot reliability diagrams are much closer to the diagonal (ECE = 2.87 on ImageNet-V2 and 3.14 on ImageNet-S), while the adapted models show large accuracy\u2013confidence gaps: CoOp (ECE 3.94 / 6.97), CLIP-Adapter (9.40 / 13.28), and TPT (13.77 / 15.28). This indicates that CLIP adaptation methods, despite improving accuracy, become severely over-confident and miscalibrated on OOD samples relative to the zero-shot baseline.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "ECE values correct (2.87/3.14, TPT 13.77/15.28), all three required elements: ECE increases after adaptation, accuracy improves but confidence gap grows, overconfident predictions.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "question_id": "Q02",
+      "condition": "source_paper",
+      "answer": "The core idea is to constrain (scale) the logit range of each sample's predictions to the logit range of its zero-shot prediction. Formally, they solve a constrained problem that enforces l_i^ZS-min \u2264 l_i \u2264 l_i^ZS-max for every sample, approximated via three model-agnostic alternatives: ZS-Norm (logit normalization in training), a ReLU-based Penalty in the training objective, and SaLS (sample-adaptive logit scaling at inference).",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Covers sample-wise logit range scaling, uses ZS min/max logits, applied during training (ZS-Norm, Penalty) or inference (SaLS).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "question_id": "Q03",
+      "condition": "source_paper",
+      "answer": "Because softmax is shift-invariant: adding the same positive scalar a to all logits leaves every softmax probability \u03c3_k(l) unchanged, but the Euclidean norm strictly increases, \u2225l + a\u00b71\u2225 > \u2225l\u2225. Thus a larger logit norm does not imply higher confidence, refuting the claim that the logit norm is the cause of miscalibration.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "States softmax shift-invariance, norm strictly increases, confidence/probabilities unchanged.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "question_id": "Q04",
+      "condition": "source_paper",
+      "answer": "Proposition 2 shows that scaling the logits by a > 1 increases both the top-class softmax probability, \u03c3_k(a\u00b7l) > \u03c3_k(l) for k = argmax, and the logit range, R(a\u00b7l) > R(l). This means magnifying the logit distance/range directly makes predictions more confident, implying that the increase of the logit range (not the norm) during adaptation is the underlying cause of miscalibration.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Range increases, max softmax probability increases, more confident predictions all present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "question_id": "Q05",
+      "condition": "source_paper",
+      "answer": "ZS-Norm rescales each sample's logits with a min\u2013max normalization (Eq. 5): l'_i = (l_i^ZS-max \u2212 l_i^ZS-min)/(l_i^max \u2212 l_i^min) \u00b7 (l_i \u2212 l_i^min\u00b71) + l_i^ZS-min\u00b71, mapping the adapted logits from [l_i^min, l_i^max] into the sample's zero-shot logit range [l_i^ZS-min, l_i^ZS-max]. The CE loss is then computed on these normalized logits l'_i.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Correct Eq. 5 min-max rescaling to ZS range, applied before CE loss during training.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "question_id": "Q06",
+      "condition": "source_paper",
+      "answer": "The Penalty variant replaces the constrained problem with an unconstrained objective (Eq. 6): minimize H(Y,P) + \u03bb \u03a3_i \u03a3_k [ReLU(l_ik \u2212 l_i^ZS-max) + ReLU(l_i^ZS-min \u2212 l_ik)], where \u03bb (set to 10) trades off the main loss against the penalties. ReLU penalties activate (and backpropagate gradient corrections) whenever logits fall outside the zero-shot logit range, avoiding unstable Lagrangian-dual optimization.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "ReLU penalties for out-of-range logits, \u03bb=10, added to main objective during training.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "question_id": "Q07",
+      "condition": "source_paper",
+      "answer": "For CLIP-Adapter with ResNet-50 (Table 1a): baseline ECE = 15.45; ZS-Norm = 21.27 (+5.82, worse); Penalty = 11.22 (\u22124.23); SaLS = 8.95 (\u22126.50). This indicates that ZS-Norm fails for this adapter, while the Penalty consistently improves calibration and SaLS provides the best calibration without modifying the adaptation method or affecting accuracy.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All four ECE values (15.45, 21.27, 11.22, 8.95) correct, notes SaLS best and ZS-Norm worsens.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "question_id": "Q08",
+      "condition": "source_paper",
+      "answer": "The Penalty method reduces the average OOD ECE from 63.63 to 40.98 (\u221222.65) while dramatically improving accuracy from 25.86 to 49.23 (+23.37). So it simultaneously yields a large calibration improvement and a large accuracy gain for this strongly miscalibrated adapter.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "ECE 63.63\u219240.98 and accuracy 25.86\u219249.23 both correct.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "question_id": "Q09",
+      "condition": "source_paper",
+      "answer": "Because ZS-Norm only renormalizes the logits after the CE loss has already shaped them\u2014the re-parameterization in Eq. 4 may not properly prevent logit-range de-adjustment before normalization, allowing the model to overfit to the few support samples. In contrast, the Penalty directly regularizes logit values during training, and SaLS rescales at inference, which is why these two approaches improve calibration more consistently.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Re-parameterization does not prevent pre-normalization range de-adjustment, overfitting to few support samples, ECE increase all present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "question_id": "Q10",
+      "condition": "source_paper",
+      "answer": "Table 4 shows that shrinking the ZS logit range to 1/2 or 1/4 substantially increases ECE\u2014for example, CLIP-Ad rises from 8.95 to 21.31 (1/2) and 31.51 (1/4); CoOp from 7.82 to 24.44 and 37.72; TPT from 16.74 to 25.15 and 40.7 (RN50). This confirms that over-decreasing the logit range pushes predictions toward maximum entropy, magnifying miscalibration and degrading meaningful discrimination.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "ECE increases with reduced range, correct example values (CLIP-Ad 8.95\u219221.31\u219231.51), concludes over-constraining harms calibration.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "question_id": "Q11",
+      "condition": "source_paper",
+      "answer": "Figure 3 shows that after applying SaLS (which improves calibration), the logit ranges of predictions (bottom) are reduced back toward zero-shot levels, whereas the logit norms (top) typically increase. This empirically confirms that logit range, not logit norm, correlates with miscalibration in adapted CLIP models.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Range decreases after SaLS, norm typically increases, supports range-not-norm as cause of miscalibration.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1187",
+      "deck_id": "1187_AUTHOR",
+      "question_id": "Q12",
+      "condition": "source_paper",
+      "answer": "Evidence includes: (i) consistent ECE reductions across Prompt Learning methods (Tables 2a/2b, e.g., CoOp \u22122.91 with Penalty RN50, CoCoOp \u22120.94 with Penalty ViT), (ii) across Adapters (Table 1, e.g., TIP-Ad(f) \u221222.65 with Penalty ViT, \u221210.91 with SaLS), (iii) across test-time adaptation (Table 3: TPT and C-TPT improved with all three variants, e.g., SaLS \u22122.0 and \u22120.9 ECE), (iv) improvements often come without sacrificing, and sometimes while improving, accuracy, and (v) the analysis in Fig. 2/Fig. 3 linking logit-range increases to miscalibration. This supports the claim that the approach is model-agnostic and broadly applicable across families and settings.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Covers evaluation across prompt learning, adapters, and test-time adaptation; multiple backbones and OOD benchmarks (implied in tables); consistent ECE reduction without sacrificing accuracy.",
+      "status": "ok"
+    }
+  ],
+  "provenance": {
+    "git_sha": "a4f2c81",
+    "timestamp": "2026-12-05T22:57:06.094127Z",
+    "model_roles": {
+      "reference_extraction": "deepseek-v4.1-flash",
+      "verification": "glm-5.3-flash",
+      "evidence_judge": "deepseek-v4.1-flash",
+      "slide_qa": "glm-5.3-flash",
+      "answer_judge": "glm-5.3-flash",
+      "visual": "deepseek-v4.1-flash"
+    },
+    "primary_model": "glm-5.3-flash",
+    "prompt_versions": {
+      "reference_extraction": "claims-0.1.0",
+      "verification": "verify-0.1.0"
+    },
+    "reference_content_hash": "81352f8e2797b81158e70e9cbef6bb8667dbae28d9c8d5ebc03658722f919afb",
+    "reference_reviewer": {
+      "reviewer_id": "verification_agent/a4f2c81",
+      "review_date": "2026-12-05",
+      "decision": "approved",
+      "notes": "Agent-verified (verify-0.1.0); checks: verbatim, counts, profiles, dedup, entailment, QA, prereqs. Actions: ['none']"
+    },
+    "reference_review_status": "verified",
+    "deck_id": "1187_AUTHOR",
+    "profile_id": "RES30"
+  }
+}

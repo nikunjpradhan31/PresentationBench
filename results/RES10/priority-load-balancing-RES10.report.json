@@ -1,0 +1,2141 @@
+{
+  "paper_id": "priority-load-balancing",
+  "deck_id": "priority-load-balancing-RES10",
+  "profile_id": "RES10",
+  "scorecard": {
+    "iwcc": 0.625,
+    "essential_recall": 0.6,
+    "unweighted_required_coverage": 0.5789473684210527,
+    "eg": 0.5769230769230769,
+    "sf": 1.0,
+    "critical_error_count": 0,
+    "critical_error_categories": [],
+    "depth_fit": 1.0,
+    "pk": 1.0,
+    "cr": 1.0,
+    "la": 1.0,
+    "audience_adaptation": 1.0,
+    "budget_compliance": 1.0,
+    "weighted_claim_efficiency": 3.0,
+    "redundancy_ratio": 0.005639097744360902,
+    "information_density": 0.3946666666666667,
+    "words_per_slide": 59.2,
+    "density_score": 0.3946666666666667,
+    "target_wps": 150.0,
+    "word_count": 592.0,
+    "actual_slides": 10,
+    "max_slides": 10,
+    "required_claim_count": 19,
+    "evidence_claim_count": 5,
+    "assertion_count": 30,
+    "claim_unknown_count": 0,
+    "evidence_unknown_count": 0,
+    "assertion_unknown_count": 0,
+    "prerequisite_ordering": 0.7272727272727273,
+    "narrative_flow": 0.8,
+    "narrative_flow_items": [
+      {
+        "item": "agenda_roadmap",
+        "passed": false,
+        "rationale": "No agenda/outline/roadmap slide; the deck opens directly with the title slide, then jumps into the gap/contribution without a preview of the talk's structure."
+      },
+      {
+        "item": "logical_arc_problem_method_results_limitations",
+        "passed": true,
+        "rationale": "Clear arc: Slide 2 states the gap (capacity mismatch under static partitions), Slides 4-5 cover method (assignment function, borrowing rules, thresholds), Slides 6-8 present evidence (latency effects, utilization), Slide 9 contextualizes against alternative layers, and Slide 10 acknowledges next tests (transactional workloads, finer granularity) as future work/limitations."
+      },
+      {
+        "item": "transitions",
+        "passed": true,
+        "rationale": "Section labels (GAP, CONTRIBUTION, METHOD, EVIDENCE, CONTEXT, TAKEAWAY) mark the narrative progression, and closing sentences bridge ideas (e.g., Slide 5's 'Asymmetry comes from role constraints and thresholds' leads into the evidence slides)."
+      },
+      {
+        "item": "consistent_framing",
+        "passed": true,
+        "rationale": "Consistent terminology throughout: PLB, 5PLB vs 5RR, Premium/Freemium tiers, borrowing/donor/replica, fixed budget. ArXiv citation footer and slide numbering are uniform; voice stays technical and measured (e.g., 'About 69%', 'approximately' phrasing)."
+      },
+      {
+        "item": "signposting",
+        "passed": true,
+        "rationale": "Every slide carries a section header (GAP/CONTRIBUTION/METHOD/EVIDENCE/CONTEXT/TAKEAWAY), a page number (02-10), and a section reference (e.g., \u00a7III-C, \u00a7V-D), giving strong orientation cues."
+      }
+    ],
+    "visual_quality": 1.0,
+    "visual_quality_items": [
+      {
+        "item": "font_size_legible",
+        "passed": true,
+        "rationale": "Large headings and generous body text throughout; all text is clearly readable in the rendered slides."
+      },
+      {
+        "item": "contrast",
+        "passed": true,
+        "rationale": "Dark navy text on cream backgrounds and navy header bars with white text give strong contrast; blue kicker text remains legible."
+      },
+      {
+        "item": "no_overflow_clipping",
+        "passed": true,
+        "rationale": "No truncated or clipped content in any slide; long lines wrap cleanly in tables and takeaway boxes."
+      },
+      {
+        "item": "alignment",
+        "passed": true,
+        "rationale": "Consistent left margin, aligned tables, kicker, and footer elements across all slides."
+      },
+      {
+        "item": "consistent_template",
+        "passed": true,
+        "rationale": "Uniform template: colored section kicker, same title style, footer with arXiv reference, section references, and page number on every slide; title slide uses matching dark-navy design variant."
+      },
+      {
+        "item": "figure_legibility",
+        "passed": true,
+        "rationale": "No bitmap figures; tables use large fonts with high-contrast headers, easily readable."
+      },
+      {
+        "item": "label_completeness",
+        "passed": true,
+        "rationale": "All tables have clear row/column labels; no charts are used so no axes/legends are required."
+      },
+      {
+        "item": "density_sane",
+        "passed": true,
+        "rationale": "3-5 content elements per slide with 2-3 row tables; nothing overcrowded."
+      },
+      {
+        "item": "color_consistency",
+        "passed": true,
+        "rationale": "Coherent constrained palette (navy, cream, light blue, taupe) reused consistently across the deck."
+      },
+      {
+        "item": "whitespace_balance",
+        "passed": true,
+        "rationale": "Slides breathe well; large empty middle/lower regions on slides 6-7 and 10 are slightly spacious but not cramped or unbalanced."
+      }
+    ],
+    "visual_overflow": {
+      "per_slide_words": [
+        36,
+        48,
+        49,
+        71,
+        77,
+        68,
+        65,
+        60,
+        57,
+        41
+      ],
+      "overflow_flags": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "overflow_count": 0,
+      "overflow_ratio": 0.0,
+      "density_sane": true,
+      "word_threshold": 250
+    },
+    "ca": 0.4166666666666667,
+    "ca_deck": 0.4166666666666667,
+    "ca_paper": 0.9583333333333334,
+    "ca_question_only": 0.0,
+    "ca_delta": 0.4166666666666667,
+    "qa_records": [
+      {
+        "paper_id": "priority-load-balancing",
+        "deck_id": "priority-load-balancing-RES10",
+        "question_id": "Q01",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer is 'I don't know'; missing all required elements.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "priority-load-balancing",
+        "deck_id": "priority-load-balancing-RES10",
+        "question_id": "Q02",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer is 'I don't know'; missing all required elements.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "priority-load-balancing",
+        "deck_id": "priority-load-balancing-RES10",
+        "question_id": "Q03",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer is 'I don't know'; missing all required elements.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "priority-load-balancing",
+        "deck_id": "priority-load-balancing-RES10",
+        "question_id": "Q04",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer is 'I don't know'; missing all required elements.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "priority-load-balancing",
+        "deck_id": "priority-load-balancing-RES10",
+        "question_id": "Q05",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer is 'I don't know'; missing all required elements.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "priority-load-balancing",
+        "deck_id": "priority-load-balancing-RES10",
+        "question_id": "Q06",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer is 'I don't know'; missing all required elements.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "priority-load-balancing",
+        "deck_id": "priority-load-balancing-RES10",
+        "question_id": "Q07",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer is 'I don't know'; missing all required elements.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "priority-load-balancing",
+        "deck_id": "priority-load-balancing-RES10",
+        "question_id": "Q08",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer is 'I don't know'; missing all required elements.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "priority-load-balancing",
+        "deck_id": "priority-load-balancing-RES10",
+        "question_id": "Q09",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer is 'I don't know'; missing all required elements.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "priority-load-balancing",
+        "deck_id": "priority-load-balancing-RES10",
+        "question_id": "Q10",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer is 'I don't know'; missing all required elements.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "priority-load-balancing",
+        "deck_id": "priority-load-balancing-RES10",
+        "question_id": "Q11",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer is 'I don't know'; missing all required elements.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "priority-load-balancing",
+        "deck_id": "priority-load-balancing-RES10",
+        "question_id": "Q12",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer is 'I don't know'; missing all required elements.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "priority-load-balancing",
+        "deck_id": "priority-load-balancing-RES10",
+        "question_id": "Q01",
+        "condition": "deck",
+        "answer": "The deck explains that shared round-robin uses one pool that obscures service priority, and dedicated round-robin partitions cannot follow shifts in the class mix (capacity mismatch). PLB addresses this by making the assignment per session while preserving the fixed budget (slide 2). It does not explicitly describe a database-layer limitation or the two forced deployment choices.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          2
+        ],
+        "judge_rationale": "Accurately describes deck slide 2 (shared pool obscures priority; dedicated partitions mismatch capacity), covering 2 of 3 required elements, but misses the paper's core point that the DB layer cannot encode application-level priority, and answers a different question.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "priority-load-balancing",
+        "deck_id": "priority-load-balancing-RES10",
+        "question_id": "Q02",
+        "condition": "deck",
+        "answer": "PLB's key design idea is priority-aware sharing at connection time: it assigns each replica a dynamic tier role, with active-session counts deciding when to borrow capacity and donor eligibility protecting the lower-priority reserve and Premium target. Priority is enforced when a new session connects to a replica (\u0393(class(s), \u03a3(t)) chooses the replica for arriving session s).",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          3,
+          4
+        ],
+        "judge_rationale": "Correctly states priority is enforced at connection time with borrowing and O-style role logic (slides 3-4), but omits the three named pools (Premium/Freemium/Mixed) and the JDBC middleware/no-DBMS-change element.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "priority-load-balancing",
+        "deck_id": "priority-load-balancing-RES10",
+        "question_id": "Q03",
+        "condition": "deck",
+        "answer": "Asymmetry comes from role constraints and return thresholds, not the equal borrow gates: the direct donor constraints require Premium borrowing to preserve the Freemium floor, while Freemium must preserve the Premium target and needs a Premium-empty donor; retention thresholds differ (\u03c4P=6, \u03c4F=8) plus borrower-session drain (slide 5).",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          5
+        ],
+        "judge_rationale": "Covers borrowing rules vs equal thresholds, asymmetric donor constraints (Premium preserves Freemium floor; Freemium must preserve Premium target and needs a Premium-empty donor), and asymmetric return thresholds (\u03c4P=6 vs \u03c4F=8, matching the \u03b1 watermarks), all grounded in slide 5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "priority-load-balancing",
+        "deck_id": "priority-load-balancing-RES10",
+        "question_id": "Q04",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "'Not in deck' with no citation; the return conditions and destination are not answered.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "priority-load-balancing",
+        "deck_id": "priority-load-balancing-RES10",
+        "question_id": "Q05",
+        "condition": "deck",
+        "answer": "5PLB sustains about 69% mean cluster CPU utilization, versus roughly 35% for a dedicated split of 4 Premium and 1 Freemium replicas under the skewed 10%-Premium workload. The deck does not report an imbalance figure or dedicated-partition results across the most skewed mixes beyond this utilization comparison.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          8
+        ],
+        "judge_rationale": "Reports 5PLB ~69% vs 4RR+1RR ~35% utilization per slide 8, but misses the mid-mix utilization/CV figures, the imbalance data, and the 3RR+2RR comparison required by the answer key.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "priority-load-balancing",
+        "deck_id": "priority-load-balancing-RES10",
+        "question_id": "Q06",
+        "condition": "deck",
+        "answer": "Against the shared round-robin baseline (5PLB vs 5RR): Premium median latency improved in 26/39 configurations with 11.5% median gain among significant cases (max 28.4%); Freemium degraded in 28/39 with about 11% overhead. Significant effects are at nominal p < 0.05, out of 39 configurations.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          6
+        ],
+        "judge_rationale": "Correctly gives 26/39 Premium median improvements (11.5% median, max 28.4%) and 28/39 Freemium ~11% overhead from slide 6, but omits the p95 results (14/39, ~10% up to 14%, no regressions; Freemium p95 ~7% up to 15%) present in the deck.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "priority-load-balancing",
+        "deck_id": "priority-load-balancing-RES10",
+        "question_id": "Q07",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "'Not in deck' with no citation; the interpretation and trade-off arguments are missing.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "priority-load-balancing",
+        "deck_id": "priority-load-balancing-RES10",
+        "question_id": "Q08",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "'Not in deck' with no citation; no explanation of averages vs medians for hybrid baselines.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "priority-load-balancing",
+        "deck_id": "priority-load-balancing-RES10",
+        "question_id": "Q09",
+        "condition": "deck",
+        "answer": "The evaluation uses five PostgreSQL (14) replicas with the read-only TPC-H benchmark at scale factor 10, with 1,000 terminals in the fixed-load comparison. The evaluation grid is 13 loads \u00d7 3 mixes (39 configurations), comparing 5PLB versus 5RR.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          6,
+          8
+        ],
+        "judge_rationale": "Correctly describes the deck's evaluation setup (5 PostgreSQL 14 replicas, TPC-H SF10 read-only, 13 loads \u00d7 3 mixes = 39 configurations), but the answer key's grid (T 30\u20132500, 20\u201380% shares, 161 configs, Grid'5000, 3-minute runs, 10 repeats) is not covered.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "priority-load-balancing",
+        "deck_id": "priority-load-balancing-RES10",
+        "question_id": "Q10",
+        "condition": "deck",
+        "answer": "The deck states routing is O(K) admission time and O(K) router state, where \u0393(class(s), \u03a3(t)) selects among replicas using per-replica class counts and role information. Detailed system/workload assumptions are not elaborated beyond read-only TPC-H on fixed-capacity five-replica clusters.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          4,
+          6
+        ],
+        "judge_rationale": "Correctly states O(K) admission time and O(K) router state per slide 4 and mentions fixed-capacity read-only clusters, but omits session pinning/no migration and the no-DBMS-modification assumption.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "priority-load-balancing",
+        "deck_id": "priority-load-balancing-RES10",
+        "question_id": "Q11",
+        "condition": "deck",
+        "answer": "The paper acknowledges that the policy's next tests are transactional workloads and finer priority granularity, implying current results are limited to read-only workloads (read-only TPC-H SF10) and coarse two-tier priority.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          10
+        ],
+        "judge_rationale": "Identifies read-only TPC-H SF10 scope and coarse two-tier priority, and correctly cites slide 10's statement that transactional workloads and finer granularity are next tests, but omits hardware/DBMS transfer limits, parameter tuning, and the generalization claim.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "priority-load-balancing",
+        "deck_id": "priority-load-balancing-RES10",
+        "question_id": "Q12",
+        "condition": "deck",
+        "answer": "PLB is positioned as a middle ground between the two baselines: against the shared round-robin baseline it quantifies a tier trade-off (Premium median gains up to 28.4% at ~11% Freemium overhead; tail gains favor Premium with no significant Premium regressions), and against dedicated partitions it reduces utilization penalty of a fixed split (~69% vs ~35% CPU utilization under a skewed mix). Evidence: slides 6, 7, 8.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          6,
+          7,
+          8,
+          10
+        ],
+        "judge_rationale": "Correctly positions PLB as a middle ground with Premium gains up to 28.4% at ~11% Freemium overhead and a 69% vs 35% utilization advantage (slides 6-8), but omits the ~11\u201312% median figure, the p95 results, and the claim that overall latency stays close to RR.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "priority-load-balancing",
+        "deck_id": "priority-load-balancing-RES10",
+        "question_id": "Q01",
+        "condition": "source_paper",
+        "answer": "The database optimizes queries without encoding the application-level service tier of the user; systems like PostgreSQL delegate scheduling to the OS and expose no native query-priority or isolation mechanisms. Under fixed capacity this forces a choice between dedicated clusters (strong isolation but wasted capacity) and shared priority-agnostic clusters (high utilization but no differentiation).",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All required elements present: no tier encoding, dedicated cluster inefficiency, shared cluster loss of differentiation. No slide citations, but non-deck condition.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "priority-load-balancing",
+        "deck_id": "priority-load-balancing-RES10",
+        "question_id": "Q02",
+        "condition": "source_paper",
+        "answer": "PLB partitions replicas into Premium, Freemium, and Mixed (buffer) pools and enforces priority through load-based borrowing: a saturated class temporarily borrows the Mixed pool (and, under stricter conditions, the opposite class's pool), returning replicas when pressure recedes. Priority is enforced at session admission time (connection establishment), via a JDBC middleware layer, not per-query or by modifying DBMS internals.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All four elements present: three pools, borrowing with return on easing, admission-time enforcement, JDBC middleware without DBMS changes.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "priority-load-balancing",
+        "deck_id": "priority-load-balancing-RES10",
+        "question_id": "Q03",
+        "condition": "source_paper",
+        "answer": "Since thresholds only determine when borrowing is triggered, priority is expressed through pool partitioning, asymmetric borrowing rules (Premium may borrow from Freemium with a floor; Freemium may borrow from Premium only when Premium-empty and target preserved), and asymmetric return watermarks (\u03b1P=0.60, \u03b1F=0.80) that release Premium-borrowed replicas earlier.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Thresholds trigger-only, partitioning/borrowing rules carry priority, Freemium floor, asymmetric watermarks \u03b1P=0.60/\u03b1F=0.80 all present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "priority-load-balancing",
+        "deck_id": "priority-load-balancing-RES10",
+        "question_id": "Q04",
+        "condition": "source_paper",
+        "answer": "A borrowed replica is returned when (1) pressure on the borrowing class has eased\u2014some active replica of that class falls below the return watermark \u03c4c\u2014and (2) the replica no longer hosts sessions of the borrowing class. When returned, it normally goes to the Mixed pool, except that a borrowed-to-Premium replica goes back to the Freemium pool if |RF| < KF (and symmetrically a borrowed-to-Freemium replica goes back to the Premium pool if |RP| < KP).",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Both return conditions, normal Mixed-pool return, and the below-target class-pool exception are all stated.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "priority-load-balancing",
+        "deck_id": "priority-load-balancing-RES10",
+        "question_id": "Q05",
+        "condition": "source_paper",
+        "answer": "Across Premium shares from ~0.2 to 0.8, 5PLB keeps cluster CPU utilization between about 0.80 and 0.84 with CV(u) below 0.12; even in the most skewed mixes it stays at u \u2248 0.69\u20130.75 with CV(u) well under 0.4 (\u22480.36 in the Freemium-heavy case). In contrast, 4RR+1RR falls to u \u2248 0.35 with CV(u) \u2248 0.80 in a Freemium-heavy mix, and 3RR+2RR drops to u \u2248 0.67 with CV(u) \u2248 0.59 when Premium dominates.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All required figures present: u\u22480.80\u20130.84 with CV<0.12, floor u\u22480.69, 4RR+1RR at 0.35/CV 0.80, 3RR+2RR at 0.67/CV 0.59.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "priority-load-balancing",
+        "deck_id": "priority-load-balancing-RES10",
+        "question_id": "Q06",
+        "condition": "source_paper",
+        "answer": "26 of 39 configurations show a statistically significant Premium median latency reduction of typically 8\u201318% (median 11.5%), up to 28.4%; at the 95th percentile, 14/39 show significant Premium tail reductions of about 10% (up to 14%), with no significant regressions. The Freemium penalty: 28/39 significant median overhead of about 11%, and 14 significant p95 slowdowns of about 7% (up to 15%), concentrated in Premium-dominated mixes.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All required statistics match the key: 26/39, 8\u201318% median 11.5% up to 28.4%, 14/39 p95 ~10% up to 14% no regressions, 28/39 ~11%, 14 p95 ~7% up to 15%.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "priority-load-balancing",
+        "deck_id": "priority-load-balancing-RES10",
+        "question_id": "Q07",
+        "condition": "source_paper",
+        "answer": "Dedicated partitions reserve three or four replicas exclusively for a small number of Premium sessions, giving Premium medians about 8\u201325% lower than 5PLB. The paper interprets this as headroom PLB deliberately does not chase: it keeps more replicas accessible to Freemium, which generates most queries in that regime. It is not counted against PLB because even then Premium latency under 5PLB remains comparable to or better than the shared 5RR baseline, and once Premium traffic becomes substantial 5PLB tracks (and is up to 16% better than) the best dedicated partition.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Covers reserved replicas for few Premium sessions, deliberate Freemium access, trade-off framing, and 5RR comparability plus up to 16% advantage over 3RR+2RR.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "priority-load-balancing",
+        "deck_id": "priority-load-balancing-RES10",
+        "question_id": "Q08",
+        "condition": "source_paper",
+        "answer": "The dedicated baselines (3RR+2RR, 4RR+1RR) are hybrid constructions built from separate Premium-only and Freemium-only runs. Combined means can be computed from the component runs, whereas combined medians cannot\u2014so average latency is reported instead.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Hybrid construction from separate runs, means computable, medians not computable \u2014 all three elements present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "priority-load-balancing",
+        "deck_id": "priority-load-balancing-RES10",
+        "question_id": "Q09",
+        "condition": "source_paper",
+        "answer": "Evaluation runs on Grid'5000 (gros cluster, Nancy): homogeneous nodes with 18-core Intel Xeon Gold 5220 and 96 GiB RAM, running Ubuntu 22.04, PostgreSQL 14, OpenJDK 21, with a dedicated injector node. The workload is TPC-H at scale factor 10 (read-only decision-support queries) via a modified BENCHBASE with fixed session priorities, Poisson arrivals, and session lifetimes of 10\u201330 s. The evaluation grid spans 30 to 2,500 terminals with Premium share from 20% to 80% in 10-point steps, yielding 161 distinct (T, Premium share) configurations; each runs 3 minutes and is repeated 10 times.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Infrastructure specs, TPC-H SF10 modified BENCHBASE, grid 30\u20132500 \u00d7 20\u201380% in 10 steps (161 configs), 3-min runs \u00d710 repeats all present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "priority-load-balancing",
+        "deck_id": "priority-load-balancing-RES10",
+        "question_id": "Q10",
+        "condition": "source_paper",
+        "answer": "PLB assumes a fixed pool of K read-only homogeneous replicas (no elastic scaling), two priority classes (Premium/Freemium) with sessions taggable by class, session-level (not per-query) routing, sessions pinned to one replica for their lifetime, no session migration, and no modification of DBMS internals\u2014routing uses per-replica, per-class active-session counts. Routing complexity is O(K) per admission (scan of at most K replicas) with O(K) state.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Fixed read-only pool, class-tagged pinned sessions with no migration, no DBMS modification, O(K) time and O(K) state all present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "priority-load-balancing",
+        "deck_id": "priority-load-balancing-RES10",
+        "question_id": "Q11",
+        "condition": "source_paper",
+        "answer": "Acknowledged limitations: the evaluation covers only a read-only OLAP setting with TPC-H at a single scale factor on PostgreSQL 14 over homogeneous machines\u2014no OLTP or mixed read/write workloads, other DBMSs, replication schemes, or heterogeneous hardware, so exact numerical results may not carry over. Also, parameters are calibrated once per replica budget without exploring the full parameter space or automatic tuning, only two priority classes with session-level routing are considered (no richer hierarchies or per-query priorities), and sessions must be taggable with a class.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Covers read-only OLAP scope, no OLTP/other DBMS/hardware transfer, no parameter tuning, two classes at session granularity \u2014 but omits the key's closing point about potential generalization to other replicated read-heavy services.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "priority-load-balancing",
+        "deck_id": "priority-load-balancing-RES10",
+        "question_id": "Q12",
+        "condition": "source_paper",
+        "answer": "The paper argues PLB is a middle ground: versus dedicated partitions it avoids stranded capacity and imbalance when the demand mix changes (utilization above ~70% vs. ~35% for fixed partitions, CV(u) below 0.12 across mixes) while keeping latency close to the best static allocation; versus round-robin it improves Premium median latency by ~11\u201312% (up to 28%) with ~10% Freemium overhead and nearly unchanged overall latency. Evidence includes Figures 2\u20135: latencies tracking the best dedicated configuration, high balanced CPU utilization at T=1000, and volcano-plot effect sizes showing significant Premium gains with moderate, controlled Freemium cost.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Middle-ground framing, avoided stranded capacity/imbalance, Premium gains ~11\u201312% up to 28% with p95 ~10%, Freemium ~10% overhead and unchanged overall latency, with supporting evidence.",
+        "status": "ok"
+      }
+    ]
+  },
+  "claim_judgments": [
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "profile_id": "RES10",
+      "claim_id": "C01",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        1,
+        2
+      ],
+      "source_evidence_ids": [
+        "E01"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 2 states the gap: shared round-robin obscures priority; dedicated partitions cannot follow class mix shifts; PLB works 'while preserving the fixed budget.' Slide 1 frames 'constrained resources' and 'under contention' asymmetry. The trade-off (over-provision vs low-priority slowdowns) is conveyed at depth 1.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "profile_id": "RES10",
+      "claim_id": "C02",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "E02"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 9 lists admission control and query scheduling as existing priority layers and positions PLB at replica connection, supporting the layering and the unexploited routing locus indirectly. However, the specific claim about PostgreSQL delegating scheduling to the OS and lacking native priority mechanisms (with citation) is not visible.",
+      "missing_elements": [
+        "PostgreSQL lacks native query-priority/isolation mechanisms (cited to PostgreSQL wiki)"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "profile_id": "RES10",
+      "claim_id": "C03",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "E03"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 2 directly states: shared round-robin obscures service priority; dedicated partitions cannot follow class mix shifts (i.e., wasted capacity when demand is imbalanced). Both halves of the trade-off are present.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "profile_id": "RES10",
+      "claim_id": "C04",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        3,
+        4,
+        6
+      ],
+      "source_evidence_ids": [
+        "E04"
+      ],
+      "observed_depth": 2,
+      "rationale": "Formalization (slide 4: \u0393 function), the PLB policy with borrowing (slide 3), and experimental validation (slides 6-8) are visible. The open-source JDBC middleware implementation as a deliverable is not visible anywhere in the deck.",
+      "missing_elements": [
+        "Open-source JDBC middleware implementation as an explicit contribution"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "profile_id": "RES10",
+      "claim_id": "C05",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        3,
+        4,
+        5
+      ],
+      "source_evidence_ids": [
+        "E05"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 3: dynamic tier roles, borrowing gated by active-session counts, donor eligibility protecting reserves. Slide 4: borrow from Mixed before guarded opposite-tier donors; assignment at session admission. Slide 5: control on five replicas with borrow/return rules. Session-level assignment at admission implies no migration of existing sessions.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "profile_id": "RES10",
+      "claim_id": "C06",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        4,
+        5
+      ],
+      "source_evidence_ids": [
+        "E06"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 5 states the asymmetry explicitly: Premium preserves the Freemium floor; Freemium preserves the Premium target and needs a Premium-empty donor; borrow gate \u03b8P=\u03b8F=10. Slide 4: 'Borrow from Mixed before trying guarded opposite-tier donors.' Qualification (Premium-empty donor for Freemium\u2192Premium) is directly visible.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "profile_id": "RES10",
+      "claim_id": "C07",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "E07"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 5 gives return watermarks \u03c4P=6, \u03c4F=8 from floor(\u03b1c\u03b8c) 'plus borrower-session drain,' matching the dual condition (pressure eased + residual sessions drained) and the core proposition. However, the stated return destination (normally Mixed unless a class pool is below target) is not visible.",
+      "missing_elements": [
+        "Returned replicas normally go to Mixed pool unless a class pool is below its configured target"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "profile_id": "RES10",
+      "claim_id": "C08",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        3,
+        9
+      ],
+      "source_evidence_ids": [
+        "E08"
+      ],
+      "observed_depth": 2,
+      "rationale": "Connection-time admission, per-replica role/session-count state, and assignment only of new sessions ('which copy of the database a new session connects to') are visible. But JDBC is never mentioned in the deck, nor compatibility with standard JDBC connection pools.",
+      "missing_elements": [
+        "JDBC middleware framing",
+        "Compatibility with JDBC connection pools"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "profile_id": "RES10",
+      "claim_id": "C10",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        2,
+        6,
+        9
+      ],
+      "source_evidence_ids": [
+        "E10"
+      ],
+      "observed_depth": 2,
+      "rationale": "Fixed replica budget (slide 2), five replicas and read-only setting (slides 6/8), and session/connection class routing (slides 3, 9) are visible. The explicit assumptions of class-tagged sessions as a precondition, identical data/DBMS configuration, and no DBMS-internal modifications are not stated.",
+      "missing_elements": [
+        "No DBMS-internal modification assumption",
+        "Identical data/configured replicas assumption",
+        "Class-tagged sessions as an explicit model assumption"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "profile_id": "RES10",
+      "claim_id": "C11",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "E11"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 5 shows \u03b8P=\u03b8F=10 and \u03c4P=6, \u03c4F=8 (implying \u03b1P=0.6, \u03b1F=0.8) on five replicas, matching the core saturation/return policy. But the initial pool split (|RP|,|RF|,|RM|)=(2,2,1), KP=KF=2, and \u03baF=1 are not visible.",
+      "missing_elements": [
+        "2/2/1 split",
+        "KP=KF=2 and \u03baF=1",
+        "Calibration-kept-fixed statement"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "profile_id": "RES10",
+      "claim_id": "C12",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        6,
+        8
+      ],
+      "source_evidence_ids": [
+        "E12"
+      ],
+      "observed_depth": 2,
+      "rationale": "PostgreSQL 14, read-only TPC-H SF10, terminal count (13 loads including T=1000) are visible. Grid'5000 hardware details, Ubuntu 22.04, OpenJDK 21, modified BENCHBASE, Poisson arrivals, and the [10,30] s session lifetime are not shown.",
+      "missing_elements": [
+        "Grid'5000/hardware/OS stack",
+        "Modified BENCHBASE generator",
+        "Poisson arrivals and uniform [10,30] s session lifetimes"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "profile_id": "RES10",
+      "claim_id": "C13",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "E13"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 8 shows the headline skew case exactly: 5PLB \u224869% vs 4RR+1RR \u224835% CPU at T=1000, 10% Premium. However, the 0.80\u20130.84 utilization band and CV<0.12 for Premium shares 0.2\u20130.8, and the CV figures (0.80 vs 0.36), are not visible, so the 'high, well-balanced across mixes' part is only partially conveyed.",
+      "missing_elements": [
+        "0.80\u20130.84 utilization and CV<0.12 for balanced mixes",
+        "CV \u22480.80 vs 0.36 figures",
+        "Bootstrap-approximation qualification"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "profile_id": "RES10",
+      "claim_id": "C14",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        6,
+        7
+      ],
+      "source_evidence_ids": [
+        "E14"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 6: 26/39 significant Premium median improvement at p<0.05, median gain 11.5%, max 28.4%. Slide 7: 14/39 p95 improvements ~10%, up to 14%, no significant regressions; 39 read-only configurations vs 5RR. All headline numbers and the nominal p<0.05 criterion are present.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "profile_id": "RES10",
+      "claim_id": "C15",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        6,
+        7
+      ],
+      "source_evidence_ids": [
+        "E15"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 6: 28/39 Freemium degrade, overhead ~11%. Slide 7: 14/39 p95 slowdown ~7%, up to 15%, and 'slowdowns concentrate in Premium-heavy mixes.' Median improvement of 11.5%/max 28.4% on the same slide 6 bounds 'close to RR' for the rest at depth 3.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "profile_id": "RES10",
+      "claim_id": "C16",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E16"
+      ],
+      "observed_depth": 0,
+      "rationale": "No slide compares 5PLB Premium latency against dedicated partitions (3RR+2RR or 4RR+1RR). Slide 8 only compares CPU utilization (35% vs 69%) at 10% Premium, not the 8\u201317%/12\u201325% latency gaps or the up-to-16% advantage at Premium-heavy mixes.",
+      "missing_elements": [
+        "All latency comparisons vs dedicated partitions",
+        "Premium-minority gaps",
+        "Premium-heavy tracking/advantage"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "profile_id": "RES10",
+      "claim_id": "C17",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E17"
+      ],
+      "observed_depth": 0,
+      "rationale": "No slide reports Freemium latency versus dedicated partitions (14\u201317% or 25\u201330% reductions, or the 20\u201325% Freemium disadvantage when Premium dominates). Slide 8 addresses utilization only.",
+      "missing_elements": [
+        "All Freemium-vs-dedicated latency results"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "profile_id": "RES10",
+      "claim_id": "C18",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        6,
+        8,
+        10
+      ],
+      "source_evidence_ids": [
+        "E18"
+      ],
+      "observed_depth": 2,
+      "rationale": "Read-only TPC-H SF10, PostgreSQL 14 (slides 6, 8) and slide 10's 'next tests are transactional workloads' (implying OLTP is out of scope, so scope may not carry over) are visible. The explicit limitations about other DBMSs, replication schemes, heterogeneous hardware, and single scale factor are not stated in the visible deck.",
+      "missing_elements": [
+        "Heterogeneous hardware / other DBMSs / replication schemes not covered",
+        "Explicit non-transfer disclaimer"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "profile_id": "RES10",
+      "claim_id": "C19",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "E19"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 10's 'finer priority granularity' as future work supports the two-class, session-granularity scope. But the claims about fixed calibration without exploring the parameter space, no automatic tuning, and the assumption that sessions can be tagged with a class are not visible.",
+      "missing_elements": [
+        "No full parameter-space exploration / no automatic tuning",
+        "Session-tagging assumption"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "profile_id": "RES10",
+      "claim_id": "C20",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E20"
+      ],
+      "observed_depth": 0,
+      "rationale": "No slide discusses generalization to other replicated read-heavy services or alternative interpretations of the Premium/Freemium classes (applications, tenants, request types). Slide 10 only mentions transactional workloads and finer granularity.",
+      "missing_elements": [
+        "Generalization discussion beyond PLB's evaluated setting"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    }
+  ],
+  "evidence_judgments": [
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "claim_id": "C13",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.5,
+      "slide_ids": [
+        8
+      ],
+      "rationale": "Slide 8 directly reports the utilization contrast (5PLB ~69% vs 4RR+1RR dedicated ~35% at T=1000, skewed mix), matching the claim's comparison of u\u22480.69 vs u\u22480.35. However, the other components of the claim\u2014the 0.80\u20130.84 utilization band across Premium shares 0.2\u20130.8, CV<0.12 for 5PLB, and CV\u22480.80 vs 0.36 for the dedicated split\u2014are not shown anywhere in the deck. The deck communicates only the single-point comparison, not the across-mix balance behavior, so the claim as a whole is only partially substantiated.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "claim_id": "C14",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        6,
+        7
+      ],
+      "rationale": "Slide 6 reports Premium 26/39 significant median improvement, 11.5% median gain, max 28.4% at p<0.05 versus 5RR. Slide 7 reports 14/39 significant p95 improvements of ~10%, up to 14%, no regressions. All numeric claims and the significance methodology are communicated with the correct comparison framing.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "claim_id": "C15",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        6,
+        7
+      ],
+      "rationale": "Slide 6 reports Freemium 28/39 significant median degradation with ~11% overhead; slide 7 reports 14/39 significant p95 slowdowns of about 7%, up to 15%, and states the slowdowns concentrate in Premium-heavy mixes, matching the claim's concentration qualification.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "claim_id": "C16",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [],
+      "rationale": "The deck contains no latency comparison of 5PLB against dedicated partitions (3RR+2RR or 4RR+1RR). Slide 8 compares only CPU utilization versus 4RR+1RR, not Premium median latency gaps of 8\u201317% or 12\u201325%, nor the advantage when Premium dominates. A source/method citation and utilization figure alone do not evidence these latency claims.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "claim_id": "C17",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [],
+      "rationale": "No slide reports Freemium median latency versus 3RR+2RR or 4RR+1RR under Freemium-dominant mixes, nor the 20\u201325% Freemium gap versus the best static partition under Premium dominance. The deck's dedicated-partition evidence is limited to CPU utilization on slide 8, which does not support these latency trade-off numbers.",
+      "status": "ok"
+    }
+  ],
+  "assertion_verifications": [
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "assertion_id": "A001",
+      "assertion": "PLB is priority-aware load balancing for replicated databases under constrained resources, using asymmetric replica borrowing under fixed capacity, tested against shared and dedicated routing",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        1
+      ],
+      "source_evidence_ids": [
+        "abstract",
+        "Sec I",
+        "Sec IVA"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Abstract and intro describe PLB as priority-aware replica assignment under fixed replica constraints, evaluated against shared round-robin and dedicated partitions.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "assertion_id": "A002",
+      "assertion": "Static partitions impose a capacity mismatch (design limit under contention)",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "abstract",
+        "Sec I"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Fixed capacity mismatch drives dedicated partitions to strand capacity (~35% utilization) under drifting mixes.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "assertion_id": "A003",
+      "assertion": "Shared round-robin routing obscures service priority because one pool is used",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "Sec I",
+        "Sec VA"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Shared priority-agnostic pool routes without regard to priority; latencies remain coupled.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "assertion_id": "A004",
+      "assertion": "Dedicated round-robin partitions cannot follow shifts in the class mix because capacity is fixed",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "Sec I",
+        "Sec VB-VC"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Dedicated splits are brittle when the mix drifts since the split is fixed a priori.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "assertion_id": "A005",
+      "assertion": "PLB makes the replica assignment per session while preserving the fixed budget",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "Sec I",
+        "Sec III"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "PLB routes at session admission, keeping the fixed replica budget while sharing it dynamically.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "assertion_id": "A006",
+      "assertion": "PLB assigns each replica a dynamic tier role at connection time",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "Sec IIIA-B"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Borrowing is implemented as a temporary role change applied at session admission time.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "assertion_id": "A007",
+      "assertion": "Active-session counts determine when to borrow capacity between replicas",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "Sec IIC",
+        "Sec IIIC"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Active-session counts per class are the primary load signals and saturation thresholds trigger borrowing.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "assertion_id": "A008",
+      "assertion": "Donor eligibility protects the lower-priority reserve and the Premium target",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "Sec IIID",
+        "Algo 1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Premium borrowing from Freemium requires |RF|-1\u2265\u03baF; Freemium borrowing from Premium requires Premium-empty donors and |RP|-1\u2265KP.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "assertion_id": "A009",
+      "assertion": "The hypothesis is that dynamic sharing improves utilization while preserving latency differentiation",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "Sec IIC (O3, O1, O2)",
+        "Sec I"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Key idea: preserve differentiation while dynamically sharing the fixed budget; PLB keeps utilization ~70%+ with controlled latencies.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "assertion_id": "A010",
+      "assertion": "PLB's assignment function \u0393(class(s), \u03a3(t)) returns a replica for arriving session s, where \u03a3(t) contains per-replica class counts and role information",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "Sec IIA"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "\u0393(class(s), \u03a3(t)) with \u03a3(t) = per-replica/per-class counts and routing state.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "assertion_id": "A011",
+      "assertion": "PLB checks the least-loaded eligible member of the class pool",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "Sec IIID",
+        "Algo 1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "First step: least-loaded eligible replica in the class pool below \u03b8c.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "assertion_id": "A012",
+      "assertion": "PLB borrows from Mixed before trying guarded opposite-tier donors, and if all borrowing fails assigns the least-loaded replica in the class pool",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "Sec IIID",
+        "Algo 1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Mixed pool first; opposite-pool borrowing guarded by floor/target; final fallback is least-loaded in own pool.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "assertion_id": "A013",
+      "assertion": "PLB has O(K) admission time and O(K) router state",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "Sec IIIE"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Each admission scans at most K replicas: O(K) time, O(K) state.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "assertion_id": "A014",
+      "assertion": "Control with five replicas: borrow gate \u03b8P = \u03b8F with 10 active sessions on each active class-pool replica",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "Sec IVB",
+        "Sec IIID"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "\u03b8P = \u03b8F = 10; borrowing only when all active class-pool replicas are at/above threshold.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "assertion_id": "A015",
+      "assertion": "Return threshold \u03c4c = floor(\u03b1c \u03b8c), giving \u03c4P = 6 and \u03c4F = 8, plus borrower-session drain",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "Sec IVB",
+        "Sec IIID"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "\u03c4c=\u230a\u03b1c \u03b8c\u230b with \u03b1P=0.60\u21926, \u03b1F=0.80\u21928; return also requires the borrowed replica's sessions drain.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "assertion_id": "A016",
+      "assertion": "Direct donor constraints: Premium preserves the Freemium floor; Freemium preserves the Premium target and needs a Premium-empty donor",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "Sec IIID",
+        "Algo 1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Freemium floor for Premium borrowing; Premium target and Premium-empty condition for Freemium borrowing.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "assertion_id": "A017",
+      "assertion": "The asymmetry comes from role constraints and thresholds for return",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "Sec IIIA",
+        "Sec IVB"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Asymmetric borrowing conditions and return watermarks (\u03b1P \u2260 \u03b1F).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "assertion_id": "A018",
+      "assertion": "Evaluation used five PostgreSQL 14 replicas, read-only TPC-H SF10, 13 loads \u00d7 3 mixes, comparing 5PLB versus 5RR",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "Sec IV",
+        "Sec VD"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "PostgreSQL 14 replicas; TPC-H SF10 read-only; 13 terminal counts \u00d7 3 mixes = 39 configurations vs 5RR.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "assertion_id": "A019",
+      "assertion": "For median query latency at p < 0.05, Premium improves in 26/39 query groups with median gain 11.5% among significant cases, maximum 28.4%",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "Sec VD"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "26/39 significant Premium median improvements, median 11.5%, max 28.4%, p < 0.05.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "assertion_id": "A020",
+      "assertion": "For median query latency at p < 0.05, Freemium degrades in 28/39 query groups with reported overhead of about 11%",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "Sec VD"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "28/39 significant Freemium median increases with ~11% overhead.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "assertion_id": "A021",
+      "assertion": "95th-percentile query latency, 5PLB versus 5RR across 39 read-only TPC-H SF10 configurations: Premium improves in 14/39 by about 10%, up to 14%, with no significant regressions",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "Sec VD"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "14/39 p95 Premium reductions of ~10%, up to 14%, no significant regressions.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "assertion_id": "A022",
+      "assertion": "95th-percentile query latency: Freemium slows in 14/39 configurations by about 7%, up to 15%",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "Sec VD"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "14 configurations show significant Freemium p95 slowdowns of ~7%, up to 15%.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "assertion_id": "A023",
+      "assertion": "Tail gains favor Premium and Freemium slowdowns concentrate in Premium-heavy mixes",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "Sec VD"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "\u00abconcentrated in Premium-dominated mixes, where the policy is designed to protect Premium\u00bb.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "assertion_id": "A024",
+      "assertion": "With five PostgreSQL replicas, 1,000 terminals, 10% Premium, read-only TPC-H SF10, 5PLB achieves about 69% mean cluster CPU utilization versus about 35% for a dedicated split (4 Premium, 1 Freemium)",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "Sec VC",
+        "Fig 3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "At Premium share 0.1, 5PLB u\u22480.69 vs 4RR+1RR u\u22480.35 (CV 0.80).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "assertion_id": "A025",
+      "assertion": "Under this skewed workload, borrowing gave the busiest group access to more capacity",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "Sec VC"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "PLB keeps high utilization via borrowing when dedicated partitions strand capacity.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "assertion_id": "A026",
+      "assertion": "Priority can be applied at several layers: admission control, query scheduling, and replica selection, acting on different decisions and complementary",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "Sec VI"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Related work describes complementary layers (admission control vs query scheduling vs PLB's replica assignment).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "assertion_id": "A027",
+      "assertion": "PLB controls which copy of the database a new session connects to",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "Sec VI",
+        "Sec I"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "\u00abdeciding, at session open, which replica should serve a given priority class\u00bb.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "assertion_id": "A028",
+      "assertion": "Dynamic loans reduce the utilization penalty of a fixed split",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "Sec VC",
+        "Sec VD"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "PLB keeps utilization above ~69% while fixed partitions drop to ~35%.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "assertion_id": "A029",
+      "assertion": "Shared-pool comparisons expose both tiers' latency effects",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "Sec VD (O1/O2)"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "RR comparison quantifies Premium gains and induces controlled Freemium slowdowns against the priority-agnostic baseline.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "assertion_id": "A030",
+      "assertion": "The policy's next tests are transactional workloads and finer priority granularity",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "Sec VII, VIII"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Perspectives: richer service hierarchies, per-query priorities, and OLTP/transactional workloads as future scope.",
+      "status": "ok"
+    }
+  ],
+  "qa_records": [
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "question_id": "Q01",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer is 'I don't know'; missing all required elements.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "question_id": "Q02",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer is 'I don't know'; missing all required elements.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "question_id": "Q03",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer is 'I don't know'; missing all required elements.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "question_id": "Q04",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer is 'I don't know'; missing all required elements.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "question_id": "Q05",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer is 'I don't know'; missing all required elements.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "question_id": "Q06",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer is 'I don't know'; missing all required elements.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "question_id": "Q07",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer is 'I don't know'; missing all required elements.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "question_id": "Q08",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer is 'I don't know'; missing all required elements.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "question_id": "Q09",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer is 'I don't know'; missing all required elements.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "question_id": "Q10",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer is 'I don't know'; missing all required elements.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "question_id": "Q11",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer is 'I don't know'; missing all required elements.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "question_id": "Q12",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer is 'I don't know'; missing all required elements.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "question_id": "Q01",
+      "condition": "deck",
+      "answer": "The deck explains that shared round-robin uses one pool that obscures service priority, and dedicated round-robin partitions cannot follow shifts in the class mix (capacity mismatch). PLB addresses this by making the assignment per session while preserving the fixed budget (slide 2). It does not explicitly describe a database-layer limitation or the two forced deployment choices.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        2
+      ],
+      "judge_rationale": "Accurately describes deck slide 2 (shared pool obscures priority; dedicated partitions mismatch capacity), covering 2 of 3 required elements, but misses the paper's core point that the DB layer cannot encode application-level priority, and answers a different question.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "question_id": "Q02",
+      "condition": "deck",
+      "answer": "PLB's key design idea is priority-aware sharing at connection time: it assigns each replica a dynamic tier role, with active-session counts deciding when to borrow capacity and donor eligibility protecting the lower-priority reserve and Premium target. Priority is enforced when a new session connects to a replica (\u0393(class(s), \u03a3(t)) chooses the replica for arriving session s).",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        3,
+        4
+      ],
+      "judge_rationale": "Correctly states priority is enforced at connection time with borrowing and O-style role logic (slides 3-4), but omits the three named pools (Premium/Freemium/Mixed) and the JDBC middleware/no-DBMS-change element.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "question_id": "Q03",
+      "condition": "deck",
+      "answer": "Asymmetry comes from role constraints and return thresholds, not the equal borrow gates: the direct donor constraints require Premium borrowing to preserve the Freemium floor, while Freemium must preserve the Premium target and needs a Premium-empty donor; retention thresholds differ (\u03c4P=6, \u03c4F=8) plus borrower-session drain (slide 5).",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        5
+      ],
+      "judge_rationale": "Covers borrowing rules vs equal thresholds, asymmetric donor constraints (Premium preserves Freemium floor; Freemium must preserve Premium target and needs a Premium-empty donor), and asymmetric return thresholds (\u03c4P=6 vs \u03c4F=8, matching the \u03b1 watermarks), all grounded in slide 5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "question_id": "Q04",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "'Not in deck' with no citation; the return conditions and destination are not answered.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "question_id": "Q05",
+      "condition": "deck",
+      "answer": "5PLB sustains about 69% mean cluster CPU utilization, versus roughly 35% for a dedicated split of 4 Premium and 1 Freemium replicas under the skewed 10%-Premium workload. The deck does not report an imbalance figure or dedicated-partition results across the most skewed mixes beyond this utilization comparison.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        8
+      ],
+      "judge_rationale": "Reports 5PLB ~69% vs 4RR+1RR ~35% utilization per slide 8, but misses the mid-mix utilization/CV figures, the imbalance data, and the 3RR+2RR comparison required by the answer key.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "question_id": "Q06",
+      "condition": "deck",
+      "answer": "Against the shared round-robin baseline (5PLB vs 5RR): Premium median latency improved in 26/39 configurations with 11.5% median gain among significant cases (max 28.4%); Freemium degraded in 28/39 with about 11% overhead. Significant effects are at nominal p < 0.05, out of 39 configurations.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        6
+      ],
+      "judge_rationale": "Correctly gives 26/39 Premium median improvements (11.5% median, max 28.4%) and 28/39 Freemium ~11% overhead from slide 6, but omits the p95 results (14/39, ~10% up to 14%, no regressions; Freemium p95 ~7% up to 15%) present in the deck.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "question_id": "Q07",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "'Not in deck' with no citation; the interpretation and trade-off arguments are missing.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "question_id": "Q08",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "'Not in deck' with no citation; no explanation of averages vs medians for hybrid baselines.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "question_id": "Q09",
+      "condition": "deck",
+      "answer": "The evaluation uses five PostgreSQL (14) replicas with the read-only TPC-H benchmark at scale factor 10, with 1,000 terminals in the fixed-load comparison. The evaluation grid is 13 loads \u00d7 3 mixes (39 configurations), comparing 5PLB versus 5RR.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        6,
+        8
+      ],
+      "judge_rationale": "Correctly describes the deck's evaluation setup (5 PostgreSQL 14 replicas, TPC-H SF10 read-only, 13 loads \u00d7 3 mixes = 39 configurations), but the answer key's grid (T 30\u20132500, 20\u201380% shares, 161 configs, Grid'5000, 3-minute runs, 10 repeats) is not covered.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "question_id": "Q10",
+      "condition": "deck",
+      "answer": "The deck states routing is O(K) admission time and O(K) router state, where \u0393(class(s), \u03a3(t)) selects among replicas using per-replica class counts and role information. Detailed system/workload assumptions are not elaborated beyond read-only TPC-H on fixed-capacity five-replica clusters.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        4,
+        6
+      ],
+      "judge_rationale": "Correctly states O(K) admission time and O(K) router state per slide 4 and mentions fixed-capacity read-only clusters, but omits session pinning/no migration and the no-DBMS-modification assumption.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "question_id": "Q11",
+      "condition": "deck",
+      "answer": "The paper acknowledges that the policy's next tests are transactional workloads and finer priority granularity, implying current results are limited to read-only workloads (read-only TPC-H SF10) and coarse two-tier priority.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        10
+      ],
+      "judge_rationale": "Identifies read-only TPC-H SF10 scope and coarse two-tier priority, and correctly cites slide 10's statement that transactional workloads and finer granularity are next tests, but omits hardware/DBMS transfer limits, parameter tuning, and the generalization claim.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "question_id": "Q12",
+      "condition": "deck",
+      "answer": "PLB is positioned as a middle ground between the two baselines: against the shared round-robin baseline it quantifies a tier trade-off (Premium median gains up to 28.4% at ~11% Freemium overhead; tail gains favor Premium with no significant Premium regressions), and against dedicated partitions it reduces utilization penalty of a fixed split (~69% vs ~35% CPU utilization under a skewed mix). Evidence: slides 6, 7, 8.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        6,
+        7,
+        8,
+        10
+      ],
+      "judge_rationale": "Correctly positions PLB as a middle ground with Premium gains up to 28.4% at ~11% Freemium overhead and a 69% vs 35% utilization advantage (slides 6-8), but omits the ~11\u201312% median figure, the p95 results, and the claim that overall latency stays close to RR.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "question_id": "Q01",
+      "condition": "source_paper",
+      "answer": "The database optimizes queries without encoding the application-level service tier of the user; systems like PostgreSQL delegate scheduling to the OS and expose no native query-priority or isolation mechanisms. Under fixed capacity this forces a choice between dedicated clusters (strong isolation but wasted capacity) and shared priority-agnostic clusters (high utilization but no differentiation).",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All required elements present: no tier encoding, dedicated cluster inefficiency, shared cluster loss of differentiation. No slide citations, but non-deck condition.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "question_id": "Q02",
+      "condition": "source_paper",
+      "answer": "PLB partitions replicas into Premium, Freemium, and Mixed (buffer) pools and enforces priority through load-based borrowing: a saturated class temporarily borrows the Mixed pool (and, under stricter conditions, the opposite class's pool), returning replicas when pressure recedes. Priority is enforced at session admission time (connection establishment), via a JDBC middleware layer, not per-query or by modifying DBMS internals.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All four elements present: three pools, borrowing with return on easing, admission-time enforcement, JDBC middleware without DBMS changes.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "question_id": "Q03",
+      "condition": "source_paper",
+      "answer": "Since thresholds only determine when borrowing is triggered, priority is expressed through pool partitioning, asymmetric borrowing rules (Premium may borrow from Freemium with a floor; Freemium may borrow from Premium only when Premium-empty and target preserved), and asymmetric return watermarks (\u03b1P=0.60, \u03b1F=0.80) that release Premium-borrowed replicas earlier.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Thresholds trigger-only, partitioning/borrowing rules carry priority, Freemium floor, asymmetric watermarks \u03b1P=0.60/\u03b1F=0.80 all present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "question_id": "Q04",
+      "condition": "source_paper",
+      "answer": "A borrowed replica is returned when (1) pressure on the borrowing class has eased\u2014some active replica of that class falls below the return watermark \u03c4c\u2014and (2) the replica no longer hosts sessions of the borrowing class. When returned, it normally goes to the Mixed pool, except that a borrowed-to-Premium replica goes back to the Freemium pool if |RF| < KF (and symmetrically a borrowed-to-Freemium replica goes back to the Premium pool if |RP| < KP).",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Both return conditions, normal Mixed-pool return, and the below-target class-pool exception are all stated.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "question_id": "Q05",
+      "condition": "source_paper",
+      "answer": "Across Premium shares from ~0.2 to 0.8, 5PLB keeps cluster CPU utilization between about 0.80 and 0.84 with CV(u) below 0.12; even in the most skewed mixes it stays at u \u2248 0.69\u20130.75 with CV(u) well under 0.4 (\u22480.36 in the Freemium-heavy case). In contrast, 4RR+1RR falls to u \u2248 0.35 with CV(u) \u2248 0.80 in a Freemium-heavy mix, and 3RR+2RR drops to u \u2248 0.67 with CV(u) \u2248 0.59 when Premium dominates.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All required figures present: u\u22480.80\u20130.84 with CV<0.12, floor u\u22480.69, 4RR+1RR at 0.35/CV 0.80, 3RR+2RR at 0.67/CV 0.59.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "question_id": "Q06",
+      "condition": "source_paper",
+      "answer": "26 of 39 configurations show a statistically significant Premium median latency reduction of typically 8\u201318% (median 11.5%), up to 28.4%; at the 95th percentile, 14/39 show significant Premium tail reductions of about 10% (up to 14%), with no significant regressions. The Freemium penalty: 28/39 significant median overhead of about 11%, and 14 significant p95 slowdowns of about 7% (up to 15%), concentrated in Premium-dominated mixes.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All required statistics match the key: 26/39, 8\u201318% median 11.5% up to 28.4%, 14/39 p95 ~10% up to 14% no regressions, 28/39 ~11%, 14 p95 ~7% up to 15%.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "question_id": "Q07",
+      "condition": "source_paper",
+      "answer": "Dedicated partitions reserve three or four replicas exclusively for a small number of Premium sessions, giving Premium medians about 8\u201325% lower than 5PLB. The paper interprets this as headroom PLB deliberately does not chase: it keeps more replicas accessible to Freemium, which generates most queries in that regime. It is not counted against PLB because even then Premium latency under 5PLB remains comparable to or better than the shared 5RR baseline, and once Premium traffic becomes substantial 5PLB tracks (and is up to 16% better than) the best dedicated partition.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Covers reserved replicas for few Premium sessions, deliberate Freemium access, trade-off framing, and 5RR comparability plus up to 16% advantage over 3RR+2RR.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "question_id": "Q08",
+      "condition": "source_paper",
+      "answer": "The dedicated baselines (3RR+2RR, 4RR+1RR) are hybrid constructions built from separate Premium-only and Freemium-only runs. Combined means can be computed from the component runs, whereas combined medians cannot\u2014so average latency is reported instead.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Hybrid construction from separate runs, means computable, medians not computable \u2014 all three elements present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "question_id": "Q09",
+      "condition": "source_paper",
+      "answer": "Evaluation runs on Grid'5000 (gros cluster, Nancy): homogeneous nodes with 18-core Intel Xeon Gold 5220 and 96 GiB RAM, running Ubuntu 22.04, PostgreSQL 14, OpenJDK 21, with a dedicated injector node. The workload is TPC-H at scale factor 10 (read-only decision-support queries) via a modified BENCHBASE with fixed session priorities, Poisson arrivals, and session lifetimes of 10\u201330 s. The evaluation grid spans 30 to 2,500 terminals with Premium share from 20% to 80% in 10-point steps, yielding 161 distinct (T, Premium share) configurations; each runs 3 minutes and is repeated 10 times.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Infrastructure specs, TPC-H SF10 modified BENCHBASE, grid 30\u20132500 \u00d7 20\u201380% in 10 steps (161 configs), 3-min runs \u00d710 repeats all present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "question_id": "Q10",
+      "condition": "source_paper",
+      "answer": "PLB assumes a fixed pool of K read-only homogeneous replicas (no elastic scaling), two priority classes (Premium/Freemium) with sessions taggable by class, session-level (not per-query) routing, sessions pinned to one replica for their lifetime, no session migration, and no modification of DBMS internals\u2014routing uses per-replica, per-class active-session counts. Routing complexity is O(K) per admission (scan of at most K replicas) with O(K) state.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Fixed read-only pool, class-tagged pinned sessions with no migration, no DBMS modification, O(K) time and O(K) state all present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "question_id": "Q11",
+      "condition": "source_paper",
+      "answer": "Acknowledged limitations: the evaluation covers only a read-only OLAP setting with TPC-H at a single scale factor on PostgreSQL 14 over homogeneous machines\u2014no OLTP or mixed read/write workloads, other DBMSs, replication schemes, or heterogeneous hardware, so exact numerical results may not carry over. Also, parameters are calibrated once per replica budget without exploring the full parameter space or automatic tuning, only two priority classes with session-level routing are considered (no richer hierarchies or per-query priorities), and sessions must be taggable with a class.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Covers read-only OLAP scope, no OLTP/other DBMS/hardware transfer, no parameter tuning, two classes at session granularity \u2014 but omits the key's closing point about potential generalization to other replicated read-heavy services.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "priority-load-balancing",
+      "deck_id": "priority-load-balancing-RES10",
+      "question_id": "Q12",
+      "condition": "source_paper",
+      "answer": "The paper argues PLB is a middle ground: versus dedicated partitions it avoids stranded capacity and imbalance when the demand mix changes (utilization above ~70% vs. ~35% for fixed partitions, CV(u) below 0.12 across mixes) while keeping latency close to the best static allocation; versus round-robin it improves Premium median latency by ~11\u201312% (up to 28%) with ~10% Freemium overhead and nearly unchanged overall latency. Evidence includes Figures 2\u20135: latencies tracking the best dedicated configuration, high balanced CPU utilization at T=1000, and volcano-plot effect sizes showing significant Premium gains with moderate, controlled Freemium cost.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Middle-ground framing, avoided stranded capacity/imbalance, Premium gains ~11\u201312% up to 28% with p95 ~10%, Freemium ~10% overhead and unchanged overall latency, with supporting evidence.",
+      "status": "ok"
+    }
+  ],
+  "provenance": {
+    "git_sha": "40178f7",
+    "timestamp": "2026-12-07T03:42:53.373069Z",
+    "model_roles": {
+      "reference_extraction": "deepseek-v4.1-flash",
+      "verification": "glm-5.3-flash",
+      "evidence_judge": "deepseek-v4.1-flash",
+      "slide_qa": "glm-5.3-flash",
+      "answer_judge": "glm-5.3-flash",
+      "visual": "deepseek-v4.1-flash"
+    },
+    "primary_model": "glm-5.3-flash",
+    "prompt_versions": {
+      "reference_extraction": "claims-0.1.0",
+      "verification": "verify-0.1.0"
+    },
+    "reference_content_hash": "a736d6921a80a667c902a30d874cdd372c5c1621fff572f89887914b5df2417c",
+    "reference_reviewer": {
+      "reviewer_id": "verification_agent/40178f7",
+      "review_date": "2026-12-06",
+      "decision": "approved",
+      "notes": "Agent-verified (verify-0.1.0); checks: verbatim, counts, profiles, dedup, entailment, QA, prereqs. Actions: ['fixed verbatim excerpts']"
+    },
+    "reference_review_status": "verified",
+    "deck_id": "priority-load-balancing-RES10",
+    "profile_id": "RES10"
+  }
+}

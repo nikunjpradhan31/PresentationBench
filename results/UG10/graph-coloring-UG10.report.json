@@ -1,0 +1,1797 @@
+{
+  "paper_id": "graph-coloring",
+  "deck_id": "graph-coloring-UG10",
+  "profile_id": "UG10",
+  "scorecard": {
+    "iwcc": 0.3723404255319149,
+    "essential_recall": 0.3333333333333333,
+    "unweighted_required_coverage": 0.34210526315789475,
+    "eg": 0.14705882352941177,
+    "sf": 1.0,
+    "critical_error_count": 0,
+    "critical_error_categories": [],
+    "depth_fit": 1.0,
+    "pk": 1.0,
+    "cr": 1.0,
+    "la": 1.0,
+    "audience_adaptation": 1.0,
+    "budget_compliance": 1.0,
+    "weighted_claim_efficiency": 1.75,
+    "redundancy_ratio": 0.0,
+    "information_density": 0.3853333333333333,
+    "words_per_slide": 57.8,
+    "density_score": 0.3853333333333333,
+    "target_wps": 150.0,
+    "word_count": 578.0,
+    "actual_slides": 10,
+    "max_slides": 10,
+    "required_claim_count": 19,
+    "evidence_claim_count": 7,
+    "assertion_count": 13,
+    "claim_unknown_count": 0,
+    "evidence_unknown_count": 0,
+    "assertion_unknown_count": 0,
+    "prerequisite_ordering": 0.4,
+    "narrative_flow": 0.8,
+    "narrative_flow_items": [
+      {
+        "item": "agenda_roadmap",
+        "passed": false,
+        "rationale": "No agenda/outline/roadmap slide exists. Slide 1 is a title slide and the deck immediately dives into PROBLEM on slide 2. Section labels exist but no upfront overview of the talk's structure."
+      },
+      {
+        "item": "logical_arc_problem_method_results_limitations",
+        "passed": true,
+        "rationale": "Clear arc: PROBLEM (slide 2), BACKGROUND (3-4), GAP/motivation (5), METHOD (6-8), EVIDENCE/results with quantified improvement (9), TAKEAWAY with explicit open question and remaining 'room' (10). The 'room remaining' and 'open question for discussion' adequately acknowledge limitations/future work for a 10-minute research talk."
+      },
+      {
+        "item": "transitions",
+        "passed": true,
+        "rationale": "Categories (PROBLEM, BACKGROUND, GAP, METHOD, CONTRIBUTION, EVIDENCE, TAKEAWAY) create a visible progression, footers show section numbers (\u00a71, \u00a72.1) for visual continuity, and several slides contain bridging sentences (e.g., slide 5 'The improvement concerns how quickly the color budget grows' leads into METHOD; slide 8 builds on slide 7's failed sample)."
+      },
+      {
+        "item": "consistent_framing",
+        "passed": true,
+        "rationale": "Terminology is consistent (vertices, edges, colors/slots, independent set, color group, color budget), narrative voice stays uniform across slides, and the persistent footer (arXiv ID, section, page number) reinforces a single framing."
+      },
+      {
+        "item": "signposting",
+        "passed": true,
+        "rationale": "Every slide carries a category label (PROBLEM/METHOD/etc.), a page number, and a section reference (\u00a71, \u00a72.1, Thm 1.1), which orient the viewer. No explicit progress bar, but the consistent header/numbering scheme functions as adequate signposting."
+      }
+    ],
+    "visual_quality": 1.0,
+    "visual_quality_items": [
+      {
+        "item": "font_size_legible",
+        "passed": true,
+        "rationale": "Body text is large and headings are clearly distinct from kickers and footers."
+      },
+      {
+        "item": "contrast",
+        "passed": true,
+        "rationale": "Dark text on light backgrounds and light text on dark panels have strong contrast throughout."
+      },
+      {
+        "item": "no_overflow_clipping",
+        "passed": true,
+        "rationale": "No truncated or clipped text visible on any slide; bullets, tables, and callouts fit their boxes."
+      },
+      {
+        "item": "alignment",
+        "passed": true,
+        "rationale": "Content sits on a consistent left margin; three-column layouts (slides 4, 7, 8) align headers and arrows on a grid."
+      },
+      {
+        "item": "consistent_template",
+        "passed": true,
+        "rationale": "Uniform kicker/header, footer (arXiv ref + page number), callout bar, and typography across all slides."
+      },
+      {
+        "item": "figure_legibility",
+        "passed": true,
+        "rationale": "Title-slide graph illustration is clean and crisp; tables are rendered sharply with clear row shading."
+      },
+      {
+        "item": "label_completeness",
+        "passed": true,
+        "rationale": "Tables have headers, footers cite sections/figures/themes; the title graph is decorative and needs no axis labels."
+      },
+      {
+        "item": "density_sane",
+        "passed": true,
+        "rationale": "Each slide carries ~3-4 points or a small table; nothing is overcrowded."
+      },
+      {
+        "item": "color_consistency",
+        "passed": true,
+        "rationale": "Coherent dark-green/mint palette used consistently; slide 10's inverted dark callout is a deliberate emphasis within the same palette."
+      },
+      {
+        "item": "whitespace_balance",
+        "passed": true,
+        "rationale": "Generous margins and vertical breathing room; some slides (e.g., 2, 9) are airy under the middle band but not unbalanced."
+      }
+    ],
+    "visual_overflow": {
+      "per_slide_words": [
+        28,
+        52,
+        57,
+        59,
+        59,
+        58,
+        55,
+        60,
+        75,
+        55
+      ],
+      "overflow_flags": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "overflow_count": 0,
+      "overflow_ratio": 0.0,
+      "density_sane": true,
+      "word_threshold": 250
+    },
+    "ca": 0.16666666666666666,
+    "ca_deck": 0.16666666666666666,
+    "ca_paper": 0.9583333333333334,
+    "ca_question_only": 0.0,
+    "ca_delta": 0.16666666666666666,
+    "qa_records": [
+      {
+        "paper_id": "graph-coloring",
+        "deck_id": "graph-coloring-UG10",
+        "question_id": "Q01",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer is 'I don't know'; no required elements present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "graph-coloring",
+        "deck_id": "graph-coloring-UG10",
+        "question_id": "Q02",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer is 'I don't know'; missing all required elements.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "graph-coloring",
+        "deck_id": "graph-coloring-UG10",
+        "question_id": "Q03",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer is 'I don't know'; missing all required elements.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "graph-coloring",
+        "deck_id": "graph-coloring-UG10",
+        "question_id": "Q04",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer is 'I don't know'; missing all required elements.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "graph-coloring",
+        "deck_id": "graph-coloring-UG10",
+        "question_id": "Q05",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer is 'I don't know'; missing all required elements.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "graph-coloring",
+        "deck_id": "graph-coloring-UG10",
+        "question_id": "Q06",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer is 'I don't know'; missing all required elements.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "graph-coloring",
+        "deck_id": "graph-coloring-UG10",
+        "question_id": "Q07",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer is 'I don't know'; missing all required elements.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "graph-coloring",
+        "deck_id": "graph-coloring-UG10",
+        "question_id": "Q08",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer is 'I don't know'; missing all required elements.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "graph-coloring",
+        "deck_id": "graph-coloring-UG10",
+        "question_id": "Q09",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer is 'I don't know'; missing all required elements.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "graph-coloring",
+        "deck_id": "graph-coloring-UG10",
+        "question_id": "Q10",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer is 'I don't know'; missing all required elements.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "graph-coloring",
+        "deck_id": "graph-coloring-UG10",
+        "question_id": "Q11",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer is 'I don't know'; missing all required elements.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "graph-coloring",
+        "deck_id": "graph-coloring-UG10",
+        "question_id": "Q12",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer is 'I don't know'; missing all required elements.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "graph-coloring",
+        "deck_id": "graph-coloring-UG10",
+        "question_id": "Q01",
+        "condition": "deck",
+        "answer": "The paper studies how few colors a fast algorithm can guarantee for a promised 3-colorable graph (vertices as tasks, edges as conflicts). Its new bound O(n^0.19539) improves the exponent on n from the previous 0.19747 (with log factors), giving a tighter worst-case color budget for large graphs.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          2,
+          5,
+          9
+        ],
+        "judge_rationale": "Correctly states the problem (coloring 3-colorable graphs with few colors, slide 2) and the improvement over the 0.19747 bound (slide 9), but omits 'long-standing open problem' explicitly and misses 'first SDP-based improvement in nearly two decades'.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "graph-coloring",
+        "deck_id": "graph-coloring-UG10",
+        "question_id": "Q02",
+        "condition": "deck",
+        "answer": "A key new mechanism is looking one step farther: starting from a failed sample, it identifies structured neighborhoods, extends selected two-step walks by one edge, and uses endpoint directions to extract an independent set/color group, making progress in both possible neighborhood cases.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          8
+        ],
+        "judge_rationale": "Matches slide 8's mechanism description (extend two-step walks, endpoint directions, win-win), which is the deck-level summary, but lacks key elements: new vector 5/2-coloring, SoS local distributions, normalized differences, three-step walks detail; capped since deck-level summary only.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "graph-coloring",
+        "deck_id": "graph-coloring-UG10",
+        "question_id": "Q03",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer says 'Not in deck'; no information given, no citations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "graph-coloring",
+        "deck_id": "graph-coloring-UG10",
+        "question_id": "Q04",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer says 'Not in deck'; no information given, no citations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "graph-coloring",
+        "deck_id": "graph-coloring-UG10",
+        "question_id": "Q05",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer says 'Not in deck'; no information given, no citations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "graph-coloring",
+        "deck_id": "graph-coloring-UG10",
+        "question_id": "Q06",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer says 'Not in deck'; no information given, no citations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "graph-coloring",
+        "deck_id": "graph-coloring-UG10",
+        "question_id": "Q07",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer says 'Not in deck'; no information given, no citations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "graph-coloring",
+        "deck_id": "graph-coloring-UG10",
+        "question_id": "Q08",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer says 'Not in deck'; no information given, no citations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "graph-coloring",
+        "deck_id": "graph-coloring-UG10",
+        "question_id": "Q09",
+        "condition": "deck",
+        "answer": "The deck notes a limitation implied by the open question \u2014 how much further the guaranteed color count can fall \u2014 and suggests future work is determining the extent of further improvement; the result improves worst-case extra-color bounds but leaves room remaining.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          10
+        ],
+        "judge_rationale": "Loosely grounded on slide 10, but only vaguely describes limitations/future directions (open question of how much further counts can fall) and misses all specific required elements (exact SDP assumption, numerical precision, SoS strictness, four-step analysis, 5/2-coloring applications).",
+        "status": "ok"
+      },
+      {
+        "paper_id": "graph-coloring",
+        "deck_id": "graph-coloring-UG10",
+        "question_id": "Q10",
+        "condition": "deck",
+        "answer": "The previous best (2024) achieved a color budget of n^0.19747 with extra logarithmic factors.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          9
+        ],
+        "judge_rationale": "Correctly states the previous best n^0.19747 with log factors per slide 9, but omits that it was achieved by combining combinatorial and second-level SDP progress.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "graph-coloring",
+        "deck_id": "graph-coloring-UG10",
+        "question_id": "Q11",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer says 'Not in deck'; no information given, no citations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "graph-coloring",
+        "deck_id": "graph-coloring-UG10",
+        "question_id": "Q12",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer says 'Not in deck'; no information given, no citations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "graph-coloring",
+        "deck_id": "graph-coloring-UG10",
+        "question_id": "Q01",
+        "condition": "source_paper",
+        "answer": "The paper studies polynomial-time coloring of 3-colorable graphs with as few colors as possible. It gives the first SDP-based progress in nearly two decades: a polynomial-time algorithm coloring any 3-colorable n-vertex graph with O(n^0.19539) colors (Theorem 1.1), improving on the previous best e^{O(n^0.19747)} of Kawarabayashi\u2013Thorup\u2013Yoneda (STOC 2024).",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All four required elements present: polynomial-time coloring of 3-colorable graphs, long-standing open progress framing, improvement over e^{O(n^0.19747)}, and first SDP-based improvement in ~two decades. No slides cited; deck is empty so correctness-based grading applies.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "graph-coloring",
+        "deck_id": "graph-coloring-UG10",
+        "question_id": "Q02",
+        "condition": "source_paper",
+        "answer": "The key mechanism is extending the second-level neighborhood analysis of ACC06/Chlamt\u00e1\u010d to third-level neighborhoods: assuming KMS' fails, they show the third-level neighborhood N^(3)(i) of some vertex is large and 'random-like' (vi\u00b7v\u2113 \u2248 -1/8), and they design a new vector 5/2-coloring on N^(3)(i) (via the SoS hierarchy's local distributions) which, combined with a win-win cover-composition argument, yields a large independent set from N^(3)(i).",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Covers third-level neighborhood analysis, three-step walks/random-like neighborhoods, new vector 5/2-coloring via SoS local distributions, and win-win cover argument. Normalized differences are implicit but the mechanism is fully correct.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "graph-coloring",
+        "deck_id": "graph-coloring-UG10",
+        "question_id": "Q03",
+        "condition": "source_paper",
+        "answer": "With c = 0.0393241 and D = n^((3+3c)/(5+3c)), if KMS' fails with \u00af\u03a6(t) = D^(-1/(3(1+c))), choosing c' = 0.0258187, \u03b7 = 2.0035790, \u03bb = 2.1956003 gives an independent set of size \u03a9(n^0.8046102) (Corollary 5.11). Since 1 \u2212 1/(5+3c) < 0.8046102, both the KMS-succeeds and KMS-fails cases make progress toward an O(n^(1/(5+3c)))-coloring; Corollary 2.7 then gives O(n^0.19539) colors.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "States \u03a9(n^0.8046102) independent set in bounded-degree case and uses the black-box combination (Corollary 2.7, i.e., KT17 combination theorem) to get O(n^0.19539). All required elements present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "graph-coloring",
+        "deck_id": "graph-coloring-UG10",
+        "question_id": "Q04",
+        "condition": "source_paper",
+        "answer": "Without pruning, a naive analysis only gives vi\u00b7v\u2113 = -1/8 + \u0398(\u221ac) for generic \u2113 \u2208 N^(3)(i). Even mildly small c (e.g., 0.01) can push this inner product to 0, degrading the vector coloring from Lemma 3.2 to a vector 3-coloring with no progress. Three-step pruning (extending Chlamt\u00e1\u010d's pruning to three-step walks, Section 5.1) improves the error to \u0398(c), preserving a vector (5\u2212o(1))-coloring.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Includes naive bound -1/8 + \u0398(\u221ac), potential push to 0, degradation to vector 3-coloring, no progress, and that pruning keeps inner product near -1/8. Complete and correct.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "graph-coloring",
+        "deck_id": "graph-coloring-UG10",
+        "question_id": "Q05",
+        "condition": "source_paper",
+        "answer": "In Theorem 5.10, if |W| \u2265 (\u00af\u03a6(\u03b70 t \u2212 o(t)))^{-(1+c')}, the two-step cover is very inefficient, meaning N^(2)(i) is much larger than previously estimated, and the existing vector (2+o(1))-coloring (Lemma 4.17) yields an independent set corresponding to f_{c'}(n,\u03b7). Otherwise |W| is at most c'-inefficient, so cover composition (Lemma 5.9) applies without much loss, showing N^(3)(i) grows and giving the bound g_{c'}(n,\u03bb). Thus min{f_{c'}, g_{c'}} is always guaranteed.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Correctly states min{f_c', g_c'} independent set guaranteed when KMS' fails, with f for inefficient (large) two-step cover and g for efficient cover extending to third level. All elements present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "graph-coloring",
+        "deck_id": "graph-coloring-UG10",
+        "question_id": "Q06",
+        "condition": "source_paper",
+        "answer": "Theorem 2.3: for a vector \u03ba-coloring of a graph with maximum degree \u0394(G), KMS produces an independent set of size e^{\u03a9(|V|\u00b7\u0394(G)^{-(\u03ba-2)/\u03ba})}. For \u03ba = 3 this is e^{\u03a9(n\u00b7\u0394^{-1/3})}, with the threshold chosen so Pr[r\u00b7vi \u2265 t] \u2248 \u0394^{-1/3}.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Gives e^{\u03a9(n\u00b7\u0394^{-1/3})} for vector 3-colorings (general \u03ba formula, \u03ba=3), including degree dependence. Correct.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "graph-coloring",
+        "deck_id": "graph-coloring-UG10",
+        "question_id": "Q07",
+        "condition": "source_paper",
+        "answer": "From the SoS/Lasserre local distributions, conditioning on i being red, Pr[\u2113 is red] \u2248 1/4 for generic \u2113 \u2208 N^(3)(i), and adjacent \u21131, \u21132 cannot share a color. They set u\u2113 = (v(\u2113,G) \u2212 v(\u2113,B))/\u2016v(\u2113,G) \u2212 v(\u2113,B)\u2016 (\u03b1R = 0, \u03b1G = -\u03b1B, which minimizes the expected product per the local distribution). Since \u2016v(\u2113,G)\u2212v(\u2113,B)\u2016 \u2248 \u221a(3/4) and Pr[\u21131 is G, \u21132 is B] + Pr[\u21131 is B, \u21132 is G] = 1/3\u00b7(approx), one gets u\u21131\u00b7u\u21132 = -2/3, a vector 5/2-coloring.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Provides the definition u_\u2113 = (v(\u2113,G)\u2212v(\u2113,B))/\u2016\u00b7\u2016 from SoS vectors, normalized difference of color vectors, inner product \u22122/3, and vector 5/2-coloring. All elements present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "graph-coloring",
+        "deck_id": "graph-coloring-UG10",
+        "question_id": "Q08",
+        "condition": "source_paper",
+        "answer": "The cover composition lemma (Lemma 4.14) lets one compose two covers to show large neighborhoods; it is used both at the second level and to add a third step. Its analysis uses Borell's Gaussian isoperimetry, which is only tight for half-spaces, whereas cover geometry is different; this incurs the main loss term O(\u221a(c' t)) (or O(\u221ac\u00b7s1)), identified in the conclusion (Section 6) as the main source of loss. Improving it (e.g., via Conjecture 1 of ACC06) would improve parameters.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Covers composing covers to show large third-level neighborhood, Gaussian isoperimetry (Borell's) as main source of loss, and that improving it would improve parameters (may be improvable). Correct.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "graph-coloring",
+        "deck_id": "graph-coloring-UG10",
+        "question_id": "Q09",
+        "condition": "source_paper",
+        "answer": "Limitations: the cover composition lemma's loss (Gaussian isoperimetry tight only for half-spaces) dominates; therefore extending to four-step walks, while believed possible, would likely not pay off without improving that loss. Future directions: (1) prove or use ACC06's Conjecture 1 to improve cover composition parameters; (2) extend the analysis to four steps; (3) investigate whether the new vector 5/2-coloring can help combinatorial coloring algorithms (e.g., via Lemma 3.3).",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Missing two required elements: the assumptions that SDPs are solvable exactly (ignoring numerical precision) and that vector 3-colorings come from the SoS relaxation and are strict. The four-step and vector 5/2-coloring application points are covered, so partial credit.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "graph-coloring",
+        "deck_id": "graph-coloring-UG10",
+        "question_id": "Q10",
+        "condition": "source_paper",
+        "answer": "The previous best bound was e^{O(n^0.19747)} by Kawarabayashi, Thorup, and Yoneda (STOC 2024), achieved by combining KTY's combinatorial progress theorem (Theorem 1.2) with the second-level-neighborhood SDP analysis of Arora\u2013Chlamt\u00e1\u010d\u2013Charikar (STOC 2006) and Chlamt\u00e1\u010d (FOCS 2007), which extracts large independent sets from random-looking second-level neighborhoods when KMS fails.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "States e^{O(n^0.19747)} (Kawarabayashi\u2013Thorup\u2013Yoneda, STOC 2024) achieved by combining combinatorial progress with second-level SDP analysis. All elements present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "graph-coloring",
+        "deck_id": "graph-coloring-UG10",
+        "question_id": "Q11",
+        "condition": "source_paper",
+        "answer": "The SoS/Lasserre relaxation gives local distributions whose probabilities are inner products of vectors v(i,C). Conditioning on vertex i being a fixed color (say red), one constructs vectors uj from v(i,R),(j,*) combinations: e.g., Lemma 3.2 (assuming vi\u00b7vj \u2264 t) defines uj = (v(i,R),(j,G) \u2212 v(i,R),(j,B))/norm, giving a vector ((3\u22126t)/(1\u22124t))-coloring on V\u2216{i}; similarly Lemma 3.4 handles positively correlated cases (giving vector 2-coloring at t = 1/4). With vi\u00b7v\u2113 \u2248 -1/8 this yields a vector \u22485/2-coloring on the third-level neighborhood.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Includes SoS local distributions, negative correlation improved vector coloring (Lemma 3.2), positive correlation coloring (Lemma 3.4), and t=1/4 giving vector 2-coloring. All required elements present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "graph-coloring",
+        "deck_id": "graph-coloring-UG10",
+        "question_id": "Q12",
+        "condition": "source_paper",
+        "answer": "KMS' is a variant of KMS (Figure 4): in Step 3, instead of returning isolated points of the induced subgraph on S, it finds a maximal matching M in S and removes every vertex of M, returning the rest\u2014still an independent set. This modification allows defining a symmetric packing measure \u00b5i(j) = Pr[{i,j} in M | r\u00b7vi \u2265 t] with \u00b5i(j) = \u00b5j(i) (Example 4.7), turning the graph into a weighted graph, which is crucial for pruning/spreading arguments and the cover analysis; no analogous symmetric packing is available for original KMS.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Describes KMS' replacing isolated-points return with maximal matching vertex removal, enabling the symmetric edge packing \u03bc_i(j)=\u03bc_j(i), crucial for pruning/cover analysis. All required elements present.",
+        "status": "ok"
+      }
+    ]
+  },
+  "claim_judgments": [
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "profile_id": "UG10",
+      "claim_id": "C01",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        1,
+        2,
+        3,
+        5,
+        10
+      ],
+      "source_evidence_ids": [
+        "E01"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slides 1-3 and 5 present the problem (coloring a 3-colorable graph with as few colors as possible with a fast/efficient algorithm), the promise-based setup, and the hardness of finding the 3-coloring; this captures the core proposition including the long-standing nature of the problem.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "profile_id": "UG10",
+      "claim_id": "C02",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "E02"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 9 states the previous best result of 2024 with exponent 0.19747 and logarithmic factors, matching the tilde qualification. However, the attribution to Kawarabayashi/Thorup/Yoneda and especially the claim that SDP-based approaches had been stagnant since Chlamt\u00e1\u010d 2007 are not visible.",
+      "missing_elements": [
+        "author attribution [KTY24]",
+        "no SDP progress since 2007"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "profile_id": "UG10",
+      "claim_id": "C03",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        9,
+        10
+      ],
+      "source_evidence_ids": [
+        "E03"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 9 shows prior best exponent 0.19747 with logarithmic factors and the new result 0.19539 'up to a constant multiplier' for fast algorithms on 3-colorable graphs, matching the core proposition and the Big-O qualification.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "profile_id": "UG10",
+      "claim_id": "C04",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "E04"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 8 ('Look one step farther', extending two-step walks by one edge, structured neighborhoods) conveys the extension from two-step/third-level neighborhood analysis, but the 'first SDP-based progress in nearly two decades' aspect and the ACC/Chlamt\u00e1\u010d connection are not visible.",
+      "missing_elements": [
+        "'first progress in nearly two decades' claim",
+        "ACC/Chlamt\u00e1\u010d attribution"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "profile_id": "UG10",
+      "claim_id": "C05",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "E05"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 8 describes starting from failures of two-step walks, extending them by one edge (three-step walks), using structured neighborhoods, and extracting a set of vertices that can share a color (independent set) from endpoint directions \u2014 matching the core proposition at the appropriate depth.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "profile_id": "UG10",
+      "claim_id": "C06",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E06"
+      ],
+      "observed_depth": 0,
+      "rationale": "No visible slide content about a vector 5/2-coloring, SoS/Lasserre local distributions, normalized difference vectors, or the -2/3 edge inner product.",
+      "missing_elements": [
+        "vector 5/2-coloring construction",
+        "SoS local distributions",
+        "-2/3 inner product"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "profile_id": "UG10",
+      "claim_id": "C07",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "E07"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 8's 'progress in both possible neighborhood cases' gestures at the win-win structure, and 'look farther / recover a color group' matches the N3 branch. But the specifics (inefficient two-step cover, vector 2-coloring on a large N2, cover composition loss term) are absent.",
+      "missing_elements": [
+        "vector 2-coloring branch",
+        "cover composition and loss terms"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "profile_id": "UG10",
+      "claim_id": "C08",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E08"
+      ],
+      "observed_depth": 0,
+      "rationale": "No visible content about the pruning technique, the -1/8 inner product, O(c) vs O(sqrt(c)) deviation, or the c=0.01 example.",
+      "missing_elements": [
+        "pruning extension",
+        "-1/8 inner product analysis",
+        "c=0.01 example"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "profile_id": "UG10",
+      "claim_id": "C09",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E09"
+      ],
+      "observed_depth": 0,
+      "rationale": "No visible content about KMS' failure analysis, f/g bounds, exponents like eta^2(1+c')/(3(1+c)), or the c<1/5 conditions.",
+      "missing_elements": [
+        "KMS' failure win-win bound",
+        "f_c' and g_c' expressions"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "profile_id": "UG10",
+      "claim_id": "C10",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E10"
+      ],
+      "observed_depth": 0,
+      "rationale": "No visible content about c=0.0393241, D=n^{(3+3c)/(5+3c)}, or the independent set of size Omega(n^0.8046102).",
+      "missing_elements": [
+        "parameter choices",
+        "Omega(n^0.8046102) independent set"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "profile_id": "UG10",
+      "claim_id": "C11",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "E11"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 9 cites Thms. 1.1/1.4 giving the 0.19539 coloring, but the derivation chain (1/(5+3c) < 0.19539, Corollary 2.7, KT17 black-box combination, slightly smaller constant) is not visible.",
+      "missing_elements": [
+        "1/(5+3c) computation",
+        "Cor. 2.7 / KT17 combination theorem"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "profile_id": "UG10",
+      "claim_id": "C12",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E12"
+      ],
+      "observed_depth": 0,
+      "rationale": "No visible content about the KMS algorithm's guarantee of an independent set of size ~n * Delta^{-1/3} from a vector 3-coloring or the vector kappa-coloring generalization.",
+      "missing_elements": [
+        "KMS independent-set guarantee",
+        "vector kappa-coloring generalization"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "profile_id": "UG10",
+      "claim_id": "C13",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "E13"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 9 shows the previous best result (2024) with exponent 0.19747 for fast algorithms, but the mechanism (combining combinatorial Theorem 1.2 with second-level SDP analysis) and the KTY24 attribution are not visible.",
+      "missing_elements": [
+        "KTY24 attribution",
+        "combinatorial + SDP combination mechanism"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "profile_id": "UG10",
+      "claim_id": "C14",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E14"
+      ],
+      "observed_depth": 0,
+      "rationale": "No visible content about Lemma 3.2 or the vector ((3-6t)/(1-4t))-coloring result.",
+      "missing_elements": [
+        "Lemma 3.2 statement"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "profile_id": "UG10",
+      "claim_id": "C15",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E15"
+      ],
+      "observed_depth": 0,
+      "rationale": "No visible content about Lemma 3.4, positive correlation with a fixed vertex, or the t=1/4 yielding vector 2-coloring.",
+      "missing_elements": [
+        "Lemma 3.4 statement"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "profile_id": "UG10",
+      "claim_id": "C17",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "E17"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 6 describes an SDP with unit vectors where connected vertices point far apart, and three evenly spaced arrows encoding a 3-coloring \u2014 a vague match to vector 3-coloring with negative edge inner products. But nothing about the 3-round SoS/Lasserre relaxation, the v(i,R) formula, strictness (vi\u00b7vj = -1/2), or the color-symmetry normalization is visible.",
+      "missing_elements": [
+        "3-round SoS/Lasserre relaxation",
+        "v(i,R) formula",
+        "strictness (vi\u00b7vj = -1/2)"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "profile_id": "UG10",
+      "claim_id": "C18",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E18"
+      ],
+      "observed_depth": 0,
+      "rationale": "No visible content about the KMS' variant, maximal matching removal, or symmetric packings.",
+      "missing_elements": [
+        "KMS' variant steps",
+        "symmetric packing"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "profile_id": "UG10",
+      "claim_id": "C19",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "E19"
+      ],
+      "observed_depth": 0,
+      "rationale": "Slide 6 conveys that the SDP gives a solvable geometric problem, weakly supporting polynomial solvability, but the k-round SoS/Lasserre specifics and the local-distribution inner-product interpretation are absent.",
+      "missing_elements": [
+        "constant-round SoS solvability",
+        "local-distribution interpretation of inner products"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "profile_id": "UG10",
+      "claim_id": "C20",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E20"
+      ],
+      "observed_depth": 0,
+      "rationale": "No visible content about the cover composition lemma, Gaussian isoperimetry, sources of loss, or the ACC06 conjecture.",
+      "missing_elements": [
+        "cover composition lemma",
+        "Gaussian isoperimetry discussion"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    }
+  ],
+  "evidence_judgments": [
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "claim_id": "C09",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [],
+      "rationale": "Slide 8 gestures at 'progress in both possible neighborhood cases' but the deck never states the win-win independent-set bound \u03a9(min{f_c\u2032, g_c\u2032}), the parameter regime 0<c<1/5, or the conditions on \u03b7 and \u03bb. A vague method description is not evidence for this quantitative theorem.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "claim_id": "C10",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [],
+      "rationale": "The deck only presents the final coloring exponent 0.19539 (slide 9); it never states the \u03a9(n^0.8046102) independent-set intermediate result, the choice of c, D, or t, so no evidence for this concrete bounded-degree bound appears.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "claim_id": "C11",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.5,
+      "slide_ids": [
+        9
+      ],
+      "rationale": "Slide 9 states the new result's exponent is 0.19539 (citing Thms. 1.1 and 1.4), consistent with the claim's conclusion. However, the deck gives none of the derivation -- not the inequality 1/(5+3c)<0.19539, nor the role of Corollary 2.7/KT17 as the combination theorem -- so the reasoning asserted in the claim is supported only as an asserted result, not demonstrated; interpretation fails.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "claim_id": "C12",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [],
+      "rationale": "The deck never mentions the KMS algorithm, vector 3-coloring-based independent sets of size n\u00b7\u0394^{-1/3}, or the general vector \u03ba-coloring bound. Nothing corresponds to this claim.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "claim_id": "C13",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.5,
+      "slide_ids": [
+        9
+      ],
+      "rationale": "Slide 9 correctly reports the previous best exponent 0.19747 with logarithmic factors (KTY24, 2024). But the deck does not describe the mechanism -- combining a combinatorial theorem with a second-level SDP analysis -- so only the numerical statement of the prior best result appears; the claimed combination reasoning is not evidenced.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "claim_id": "C14",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [],
+      "rationale": "Lemma 3.2's conditional vector-coloring improvement, the inner-product condition vi\u00b7vj \u2264 t, and the ((3\u22126t)/(1\u22124t)) parameter never appear in the deck; the SDP geometric discussion on slide 6 carries none of these specifics.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "claim_id": "C15",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [],
+      "rationale": "Lemma 3.4, the positive-correlation condition vi\u00b7vj \u2265 t, the ((4+8t)/(1+8t)) bound, and the t=1/4 vector 2-coloring special case are entirely absent from the deck.",
+      "status": "ok"
+    }
+  ],
+  "assertion_verifications": [
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "assertion_id": "A001",
+      "assertion": "The paper studies coloring 3-colorable graphs: how few colors a fast algorithm can guarantee.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        1
+      ],
+      "source_evidence_ids": [
+        "abstract"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper studies coloring 3-colorable graphs with the fewest colors in polynomial time.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "assertion_id": "A002",
+      "assertion": "Graph coloring models assignments where some pairs of tasks cannot share a slot: each vertex is a task, an edge marks two conflicting tasks, each color stands for a separate slot.",
+      "verdict": "external_context",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Standard graph-coloring interpretation as task/slot assignment is audience-oriented background, not a paper-specific finding.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "assertion_id": "A003",
+      "assertion": "A proper coloring assigns different colors to the endpoints of every edge; 3-colorable means at least one proper coloring uses at most three colors; the input includes the graph and the promise such a coloring exists.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "Sec. 2.1, Definition 2.2, Sec. 1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Definitions of proper coloring, 3-colorability promise, and the input graph align with the paper.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "assertion_id": "A004",
+      "assertion": "The three-color assignment itself can still be hard to find even when guaranteed to exist.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "Sec. 1: 'coloring 3-colorable graphs with three colors was proved to be NP-hard in 1974'"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Finding the 3-coloring is NP-hard even when promised to exist.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "assertion_id": "A005",
+      "assertion": "An independent set is a group of vertices with no edges between them; such a group can be given one color, and larger groups let one color cover more vertices.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "Sec. 1.1, KMS algorithm, Type 1 progress"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Independent set = no edges among vertices; one color class; larger independent set means progress toward fewer colors.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "assertion_id": "A006",
+      "assertion": "Finding a valid three-color assignment is computationally hard in general; the paper assumes a graph guaranteed to admit three colors and allows the algorithm to use more colors, improving how quickly the color budget grows while respecting every edge.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "Sec. 1, Theorem 1.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "3-coloring is NP-hard; paper assumes 3-colorable input and the algorithm uses more colors, improving the bound.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "assertion_id": "A007",
+      "assertion": "A semidefinite program assigns unit vectors (arrows) to vertices with connected vertices' arrows pointing far apart and unconnected vertices allowed to point in similar directions; three evenly spaced arrows encode a valid three-color assignment, and allowing more directions yields a solvable geometric problem.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "Sec. 1.1, Definition 2.2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "SDP assigns unit vectors with adjacent vertices far apart (negative dot product); 3-simplex vertices encode proper 3-coloring; relaxation is solvable.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "assertion_id": "A008",
+      "assertion": "The method picks a random direction, selects vertices whose arrows point strongly in that direction, and removes edges to obtain an independent set that can share a color.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "Fig. 1, KMS algorithm"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "KMS samples Gaussian r, selects vertices with r\u00b7vi \u2265 t, and returns isolated points (removing edges) to obtain an independent set.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "assertion_id": "A009",
+      "assertion": "The paper's contribution identifies structured neighborhoods from a failed sample, extends selected two-step walks by one edge, and uses endpoint directions to extract a color group, improving the guarantee via progress in both neighborhood cases.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "Sec. 1.1, Sec. 4-5, Theorem 5.1, Abstract"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Contribution: from KMS' failure infer cover structure; extend two-step walks to third-level neighborhood; use vector directions to extract a large independent set; win-win over both cases (fc' and gc').",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "assertion_id": "A010",
+      "assertion": "Previous best result (2024): worst-case color budget for n-vertex 3-colorable graphs grows as n^0.19747 with extra logarithmic factors.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "abstract, Theorem 1.4"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Previous best: eO(n^0.19747) by Kawarabayashi, Thorup, Yoneda [STOC 2024], with logarithmic factors suppressed.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "assertion_id": "A011",
+      "assertion": "New result in this paper: worst-case color budget grows as n^0.19539, up to a constant multiplier.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "abstract, Theorem 1.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "New result: O(n^0.19539) colors.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "assertion_id": "A012",
+      "assertion": "The smaller exponent 0.19539 gives a tighter guarantee for very large graphs; the input graph must admit a proper three-color assignment and the result improves the worst-case bound on extra colors, with neighborhood geometry enabling larger color groups.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "abstract, Theorem 1.1, Sec. 5"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Smaller exponent improves worst-case bound for 3-colorable graphs; neighborhood geometry (third-level covers, vector 5/2-coloring) enables larger color groups.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "assertion_id": "A013",
+      "assertion": "Open question: how much further can the guaranteed color count fall?",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "Sec. 6 Conclusion"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Conclusion lists future directions including extending to four steps and improving loss terms, implying the open question of how much further the color count can fall.",
+      "status": "ok"
+    }
+  ],
+  "qa_records": [
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "question_id": "Q01",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer is 'I don't know'; no required elements present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "question_id": "Q02",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer is 'I don't know'; missing all required elements.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "question_id": "Q03",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer is 'I don't know'; missing all required elements.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "question_id": "Q04",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer is 'I don't know'; missing all required elements.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "question_id": "Q05",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer is 'I don't know'; missing all required elements.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "question_id": "Q06",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer is 'I don't know'; missing all required elements.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "question_id": "Q07",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer is 'I don't know'; missing all required elements.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "question_id": "Q08",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer is 'I don't know'; missing all required elements.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "question_id": "Q09",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer is 'I don't know'; missing all required elements.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "question_id": "Q10",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer is 'I don't know'; missing all required elements.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "question_id": "Q11",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer is 'I don't know'; missing all required elements.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "question_id": "Q12",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer is 'I don't know'; missing all required elements.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "question_id": "Q01",
+      "condition": "deck",
+      "answer": "The paper studies how few colors a fast algorithm can guarantee for a promised 3-colorable graph (vertices as tasks, edges as conflicts). Its new bound O(n^0.19539) improves the exponent on n from the previous 0.19747 (with log factors), giving a tighter worst-case color budget for large graphs.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        2,
+        5,
+        9
+      ],
+      "judge_rationale": "Correctly states the problem (coloring 3-colorable graphs with few colors, slide 2) and the improvement over the 0.19747 bound (slide 9), but omits 'long-standing open problem' explicitly and misses 'first SDP-based improvement in nearly two decades'.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "question_id": "Q02",
+      "condition": "deck",
+      "answer": "A key new mechanism is looking one step farther: starting from a failed sample, it identifies structured neighborhoods, extends selected two-step walks by one edge, and uses endpoint directions to extract an independent set/color group, making progress in both possible neighborhood cases.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        8
+      ],
+      "judge_rationale": "Matches slide 8's mechanism description (extend two-step walks, endpoint directions, win-win), which is the deck-level summary, but lacks key elements: new vector 5/2-coloring, SoS local distributions, normalized differences, three-step walks detail; capped since deck-level summary only.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "question_id": "Q03",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer says 'Not in deck'; no information given, no citations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "question_id": "Q04",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer says 'Not in deck'; no information given, no citations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "question_id": "Q05",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer says 'Not in deck'; no information given, no citations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "question_id": "Q06",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer says 'Not in deck'; no information given, no citations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "question_id": "Q07",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer says 'Not in deck'; no information given, no citations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "question_id": "Q08",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer says 'Not in deck'; no information given, no citations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "question_id": "Q09",
+      "condition": "deck",
+      "answer": "The deck notes a limitation implied by the open question \u2014 how much further the guaranteed color count can fall \u2014 and suggests future work is determining the extent of further improvement; the result improves worst-case extra-color bounds but leaves room remaining.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        10
+      ],
+      "judge_rationale": "Loosely grounded on slide 10, but only vaguely describes limitations/future directions (open question of how much further counts can fall) and misses all specific required elements (exact SDP assumption, numerical precision, SoS strictness, four-step analysis, 5/2-coloring applications).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "question_id": "Q10",
+      "condition": "deck",
+      "answer": "The previous best (2024) achieved a color budget of n^0.19747 with extra logarithmic factors.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        9
+      ],
+      "judge_rationale": "Correctly states the previous best n^0.19747 with log factors per slide 9, but omits that it was achieved by combining combinatorial and second-level SDP progress.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "question_id": "Q11",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer says 'Not in deck'; no information given, no citations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "question_id": "Q12",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer says 'Not in deck'; no information given, no citations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "question_id": "Q01",
+      "condition": "source_paper",
+      "answer": "The paper studies polynomial-time coloring of 3-colorable graphs with as few colors as possible. It gives the first SDP-based progress in nearly two decades: a polynomial-time algorithm coloring any 3-colorable n-vertex graph with O(n^0.19539) colors (Theorem 1.1), improving on the previous best e^{O(n^0.19747)} of Kawarabayashi\u2013Thorup\u2013Yoneda (STOC 2024).",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All four required elements present: polynomial-time coloring of 3-colorable graphs, long-standing open progress framing, improvement over e^{O(n^0.19747)}, and first SDP-based improvement in ~two decades. No slides cited; deck is empty so correctness-based grading applies.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "question_id": "Q02",
+      "condition": "source_paper",
+      "answer": "The key mechanism is extending the second-level neighborhood analysis of ACC06/Chlamt\u00e1\u010d to third-level neighborhoods: assuming KMS' fails, they show the third-level neighborhood N^(3)(i) of some vertex is large and 'random-like' (vi\u00b7v\u2113 \u2248 -1/8), and they design a new vector 5/2-coloring on N^(3)(i) (via the SoS hierarchy's local distributions) which, combined with a win-win cover-composition argument, yields a large independent set from N^(3)(i).",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Covers third-level neighborhood analysis, three-step walks/random-like neighborhoods, new vector 5/2-coloring via SoS local distributions, and win-win cover argument. Normalized differences are implicit but the mechanism is fully correct.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "question_id": "Q03",
+      "condition": "source_paper",
+      "answer": "With c = 0.0393241 and D = n^((3+3c)/(5+3c)), if KMS' fails with \u00af\u03a6(t) = D^(-1/(3(1+c))), choosing c' = 0.0258187, \u03b7 = 2.0035790, \u03bb = 2.1956003 gives an independent set of size \u03a9(n^0.8046102) (Corollary 5.11). Since 1 \u2212 1/(5+3c) < 0.8046102, both the KMS-succeeds and KMS-fails cases make progress toward an O(n^(1/(5+3c)))-coloring; Corollary 2.7 then gives O(n^0.19539) colors.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "States \u03a9(n^0.8046102) independent set in bounded-degree case and uses the black-box combination (Corollary 2.7, i.e., KT17 combination theorem) to get O(n^0.19539). All required elements present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "question_id": "Q04",
+      "condition": "source_paper",
+      "answer": "Without pruning, a naive analysis only gives vi\u00b7v\u2113 = -1/8 + \u0398(\u221ac) for generic \u2113 \u2208 N^(3)(i). Even mildly small c (e.g., 0.01) can push this inner product to 0, degrading the vector coloring from Lemma 3.2 to a vector 3-coloring with no progress. Three-step pruning (extending Chlamt\u00e1\u010d's pruning to three-step walks, Section 5.1) improves the error to \u0398(c), preserving a vector (5\u2212o(1))-coloring.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Includes naive bound -1/8 + \u0398(\u221ac), potential push to 0, degradation to vector 3-coloring, no progress, and that pruning keeps inner product near -1/8. Complete and correct.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "question_id": "Q05",
+      "condition": "source_paper",
+      "answer": "In Theorem 5.10, if |W| \u2265 (\u00af\u03a6(\u03b70 t \u2212 o(t)))^{-(1+c')}, the two-step cover is very inefficient, meaning N^(2)(i) is much larger than previously estimated, and the existing vector (2+o(1))-coloring (Lemma 4.17) yields an independent set corresponding to f_{c'}(n,\u03b7). Otherwise |W| is at most c'-inefficient, so cover composition (Lemma 5.9) applies without much loss, showing N^(3)(i) grows and giving the bound g_{c'}(n,\u03bb). Thus min{f_{c'}, g_{c'}} is always guaranteed.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Correctly states min{f_c', g_c'} independent set guaranteed when KMS' fails, with f for inefficient (large) two-step cover and g for efficient cover extending to third level. All elements present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "question_id": "Q06",
+      "condition": "source_paper",
+      "answer": "Theorem 2.3: for a vector \u03ba-coloring of a graph with maximum degree \u0394(G), KMS produces an independent set of size e^{\u03a9(|V|\u00b7\u0394(G)^{-(\u03ba-2)/\u03ba})}. For \u03ba = 3 this is e^{\u03a9(n\u00b7\u0394^{-1/3})}, with the threshold chosen so Pr[r\u00b7vi \u2265 t] \u2248 \u0394^{-1/3}.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Gives e^{\u03a9(n\u00b7\u0394^{-1/3})} for vector 3-colorings (general \u03ba formula, \u03ba=3), including degree dependence. Correct.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "question_id": "Q07",
+      "condition": "source_paper",
+      "answer": "From the SoS/Lasserre local distributions, conditioning on i being red, Pr[\u2113 is red] \u2248 1/4 for generic \u2113 \u2208 N^(3)(i), and adjacent \u21131, \u21132 cannot share a color. They set u\u2113 = (v(\u2113,G) \u2212 v(\u2113,B))/\u2016v(\u2113,G) \u2212 v(\u2113,B)\u2016 (\u03b1R = 0, \u03b1G = -\u03b1B, which minimizes the expected product per the local distribution). Since \u2016v(\u2113,G)\u2212v(\u2113,B)\u2016 \u2248 \u221a(3/4) and Pr[\u21131 is G, \u21132 is B] + Pr[\u21131 is B, \u21132 is G] = 1/3\u00b7(approx), one gets u\u21131\u00b7u\u21132 = -2/3, a vector 5/2-coloring.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Provides the definition u_\u2113 = (v(\u2113,G)\u2212v(\u2113,B))/\u2016\u00b7\u2016 from SoS vectors, normalized difference of color vectors, inner product \u22122/3, and vector 5/2-coloring. All elements present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "question_id": "Q08",
+      "condition": "source_paper",
+      "answer": "The cover composition lemma (Lemma 4.14) lets one compose two covers to show large neighborhoods; it is used both at the second level and to add a third step. Its analysis uses Borell's Gaussian isoperimetry, which is only tight for half-spaces, whereas cover geometry is different; this incurs the main loss term O(\u221a(c' t)) (or O(\u221ac\u00b7s1)), identified in the conclusion (Section 6) as the main source of loss. Improving it (e.g., via Conjecture 1 of ACC06) would improve parameters.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Covers composing covers to show large third-level neighborhood, Gaussian isoperimetry (Borell's) as main source of loss, and that improving it would improve parameters (may be improvable). Correct.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "question_id": "Q09",
+      "condition": "source_paper",
+      "answer": "Limitations: the cover composition lemma's loss (Gaussian isoperimetry tight only for half-spaces) dominates; therefore extending to four-step walks, while believed possible, would likely not pay off without improving that loss. Future directions: (1) prove or use ACC06's Conjecture 1 to improve cover composition parameters; (2) extend the analysis to four steps; (3) investigate whether the new vector 5/2-coloring can help combinatorial coloring algorithms (e.g., via Lemma 3.3).",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Missing two required elements: the assumptions that SDPs are solvable exactly (ignoring numerical precision) and that vector 3-colorings come from the SoS relaxation and are strict. The four-step and vector 5/2-coloring application points are covered, so partial credit.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "question_id": "Q10",
+      "condition": "source_paper",
+      "answer": "The previous best bound was e^{O(n^0.19747)} by Kawarabayashi, Thorup, and Yoneda (STOC 2024), achieved by combining KTY's combinatorial progress theorem (Theorem 1.2) with the second-level-neighborhood SDP analysis of Arora\u2013Chlamt\u00e1\u010d\u2013Charikar (STOC 2006) and Chlamt\u00e1\u010d (FOCS 2007), which extracts large independent sets from random-looking second-level neighborhoods when KMS fails.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "States e^{O(n^0.19747)} (Kawarabayashi\u2013Thorup\u2013Yoneda, STOC 2024) achieved by combining combinatorial progress with second-level SDP analysis. All elements present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "question_id": "Q11",
+      "condition": "source_paper",
+      "answer": "The SoS/Lasserre relaxation gives local distributions whose probabilities are inner products of vectors v(i,C). Conditioning on vertex i being a fixed color (say red), one constructs vectors uj from v(i,R),(j,*) combinations: e.g., Lemma 3.2 (assuming vi\u00b7vj \u2264 t) defines uj = (v(i,R),(j,G) \u2212 v(i,R),(j,B))/norm, giving a vector ((3\u22126t)/(1\u22124t))-coloring on V\u2216{i}; similarly Lemma 3.4 handles positively correlated cases (giving vector 2-coloring at t = 1/4). With vi\u00b7v\u2113 \u2248 -1/8 this yields a vector \u22485/2-coloring on the third-level neighborhood.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Includes SoS local distributions, negative correlation improved vector coloring (Lemma 3.2), positive correlation coloring (Lemma 3.4), and t=1/4 giving vector 2-coloring. All required elements present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "graph-coloring",
+      "deck_id": "graph-coloring-UG10",
+      "question_id": "Q12",
+      "condition": "source_paper",
+      "answer": "KMS' is a variant of KMS (Figure 4): in Step 3, instead of returning isolated points of the induced subgraph on S, it finds a maximal matching M in S and removes every vertex of M, returning the rest\u2014still an independent set. This modification allows defining a symmetric packing measure \u00b5i(j) = Pr[{i,j} in M | r\u00b7vi \u2265 t] with \u00b5i(j) = \u00b5j(i) (Example 4.7), turning the graph into a weighted graph, which is crucial for pruning/spreading arguments and the cover analysis; no analogous symmetric packing is available for original KMS.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Describes KMS' replacing isolated-points return with maximal matching vertex removal, enabling the symmetric edge packing \u03bc_i(j)=\u03bc_j(i), crucial for pruning/cover analysis. All required elements present.",
+      "status": "ok"
+    }
+  ],
+  "provenance": {
+    "git_sha": "40178f7",
+    "timestamp": "2026-12-07T03:17:25.410371Z",
+    "model_roles": {
+      "reference_extraction": "deepseek-v4.1-flash",
+      "verification": "glm-5.3-flash",
+      "evidence_judge": "deepseek-v4.1-flash",
+      "slide_qa": "glm-5.3-flash",
+      "answer_judge": "glm-5.3-flash",
+      "visual": "deepseek-v4.1-flash"
+    },
+    "primary_model": "glm-5.3-flash",
+    "prompt_versions": {
+      "reference_extraction": "claims-0.1.0",
+      "verification": "verify-0.1.0"
+    },
+    "reference_content_hash": "8b91f0575adb2f68067ce44c915a246c8897f60ea6628dea64b5b45879a7f4eb",
+    "reference_reviewer": {
+      "reviewer_id": "verification_agent/40178f7",
+      "review_date": "2026-12-06",
+      "decision": "approved",
+      "notes": "Agent-verified (verify-0.1.0); checks: verbatim, counts, profiles, dedup, entailment, QA, prereqs. Actions: ['fixed verbatim excerpts', 'warnings: claim count 22 outside 12-20']"
+    },
+    "reference_review_status": "verified",
+    "deck_id": "graph-coloring-UG10",
+    "profile_id": "UG10"
+  }
+}

@@ -1,0 +1,2478 @@
+{
+  "paper_id": "intent-os-kernel",
+  "deck_id": "intent-os-kernel-GRAD30",
+  "profile_id": "GRAD30",
+  "scorecard": {
+    "iwcc": 0.7105263157894737,
+    "essential_recall": 0.6153846153846154,
+    "unweighted_required_coverage": 0.7045454545454546,
+    "eg": 0.8260869565217391,
+    "sf": 0.975,
+    "critical_error_count": 0,
+    "critical_error_categories": [],
+    "depth_fit": 1.0,
+    "pk": 1.0,
+    "cr": 1.0,
+    "la": 0.75,
+    "audience_adaptation": 0.9375,
+    "budget_compliance": 1.0,
+    "weighted_claim_efficiency": 1.7608695652173914,
+    "redundancy_ratio": 0.0016339869281045752,
+    "information_density": 0.49347826086956526,
+    "words_per_slide": 59.21739130434783,
+    "density_score": 0.49347826086956526,
+    "target_wps": 120.0,
+    "word_count": 1362.0,
+    "actual_slides": 23,
+    "max_slides": 25,
+    "required_claim_count": 22,
+    "evidence_claim_count": 9,
+    "assertion_count": 40,
+    "claim_unknown_count": 0,
+    "evidence_unknown_count": 0,
+    "assertion_unknown_count": 0,
+    "prerequisite_ordering": 0.7037037037037037,
+    "narrative_flow": 1.0,
+    "narrative_flow_items": [
+      {
+        "item": "agenda_roadmap",
+        "passed": true,
+        "rationale": "Slide 2 is an explicit ROADMAP slide listing Motivation, Architecture, and Evidence, placed near the start."
+      },
+      {
+        "item": "logical_arc_problem_method_results_limitations",
+        "passed": true,
+        "rationale": "Deck follows problem (slide 3), gap (4), contribution (5), assumptions (6), method (7-15), evaluation/evidence (16-21), limits (22), and takeaway (23). Limitations are explicitly addressed."
+      },
+      {
+        "item": "transitions",
+        "passed": true,
+        "rationale": "Section-labeled titles (PROBLEM, GAP, METHOD, EVALUATION, EVIDENCE, LIMITS) bridge sections, and slides carry bridging footer references (e.g., '\u00a7\u00a72\u20137') tying content to the paper structure. Many slides end with sentences that set up the next topic."
+      },
+      {
+        "item": "consistent_framing",
+        "passed": true,
+        "rationale": "Terminology consistent throughout: intent, isyscall, plan, planner, verifier, sidecar, cache hit/miss, kernel tools. Each slide closes with a one-sentence takeaway in a uniform narrative voice."
+      },
+      {
+        "item": "signposting",
+        "passed": true,
+        "rationale": "Every slide has a section-category header (PROBLEM, METHOD, EVALUATION, etc.), slide numbers, and paper section references, keeping the viewer oriented."
+      }
+    ],
+    "visual_quality": 1.0,
+    "visual_quality_items": [
+      {
+        "item": "font_size_legible",
+        "passed": true,
+        "rationale": "Body text is large and readable; slide headers are substantially larger, with small kicker labels providing hierarchy."
+      },
+      {
+        "item": "contrast",
+        "passed": true,
+        "rationale": "Dark text on light backgrounds and light text on the dark title slide provide strong contrast throughout."
+      },
+      {
+        "item": "no_overflow_clipping",
+        "passed": true,
+        "rationale": "No truncation or clipped content observed; text and tables fit within slide bounds on all rendered slides."
+      },
+      {
+        "item": "alignment",
+        "passed": true,
+        "rationale": "Consistent left margin, aligned column rules, tables, and footers indicate a regular grid."
+      },
+      {
+        "item": "consistent_template",
+        "passed": true,
+        "rationale": "Every content slide shares the same kicker label, title style, callout bar, footer with arXiv ID, and page number."
+      },
+      {
+        "item": "figure_legibility",
+        "passed": true,
+        "rationale": "Tables are the only graphic elements and are crisp and readable; no blurry or pixelated images appear."
+      },
+      {
+        "item": "label_completeness",
+        "passed": true,
+        "rationale": "Tables include headers, units (ms, %), and source references (section and figure numbers cited in footers)."
+      },
+      {
+        "item": "density_sane",
+        "passed": true,
+        "rationale": "Each slide carries 3\u20135 short bullets or a small table; content is sparse and focused."
+      },
+      {
+        "item": "color_consistency",
+        "passed": true,
+        "rationale": "A restrained palette of dark olive/green, cream, and slate gray is used consistently across the deck."
+      },
+      {
+        "item": "whitespace_balance",
+        "passed": true,
+        "rationale": "Generous margins throughout; some slides have empty middle regions but nothing feels cramped or unbalanced."
+      }
+    ],
+    "visual_overflow": {
+      "per_slide_words": [
+        39,
+        38,
+        48,
+        55,
+        48,
+        63,
+        68,
+        67,
+        62,
+        57,
+        56,
+        52,
+        61,
+        57,
+        58,
+        57,
+        67,
+        56,
+        63,
+        84,
+        68,
+        53,
+        39
+      ],
+      "overflow_flags": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "overflow_count": 0,
+      "overflow_ratio": 0.0,
+      "density_sane": true,
+      "word_threshold": 250
+    },
+    "ca": 0.4166666666666667,
+    "ca_deck": 0.4166666666666667,
+    "ca_paper": 1.0,
+    "ca_question_only": 0.0,
+    "ca_delta": 0.4166666666666667,
+    "qa_records": [
+      {
+        "paper_id": "intent-os-kernel",
+        "deck_id": "intent-os-kernel-GRAD30",
+        "question_id": "Q01",
+        "condition": "question_only",
+        "answer": "I don't know. No paper or slides were provided, and this question asks about specific claims (the key gap, why eBPF fails to close it) that I cannot reliably reconstruct from general knowledge.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer states 'I don't know' and contains none of the required elements; no citations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "intent-os-kernel",
+        "deck_id": "intent-os-kernel-GRAD30",
+        "question_id": "Q02",
+        "condition": "question_only",
+        "answer": "I don't know. The specific figures on Linux syscall-interface evolution versus kernel code growth and syscall merge timelines were not provided.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No required figures or claims provided; answer is an admission of ignorance.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "intent-os-kernel",
+        "deck_id": "intent-os-kernel-GRAD30",
+        "question_id": "Q03",
+        "condition": "question_only",
+        "answer": "I don't know the paper's specific breakdown data. In general, fork+exec copies the parent's address space and page tables via fork, and exec then immediately discards most of that state to load a new binary, so the duplicated setup work is largely wasted; vfork avoids copying but suspends the parent and restricts the child's behavior, which is unsafe/limited. However, the specific numbers the paper cites are unavailable without the source.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Lacks all quantitative data (78.89%, 70.281%) and required elements beyond generic partial intuition; no citations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "intent-os-kernel",
+        "deck_id": "intent-os-kernel-GRAD30",
+        "question_id": "Q04",
+        "condition": "question_only",
+        "answer": "I don't know the paper's exact two-stage description or the formal isyscall interface definition.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No content provided; missing every required element.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "intent-os-kernel",
+        "deck_id": "intent-os-kernel-GRAD30",
+        "question_id": "Q05",
+        "condition": "question_only",
+        "answer": "I don't know. Without the paper I cannot describe its specific safety mechanisms (e.g., whether it uses sandboxing, capability checks, or static verification) applied to micro-syscalls.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No safety mechanisms described; answer is a non-answer.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "intent-os-kernel",
+        "deck_id": "intent-os-kernel-GRAD30",
+        "question_id": "Q06",
+        "condition": "question_only",
+        "answer": "I don't know the reported accuracy numbers or how the paper contrasts LLM planning against the oracle baseline.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Missing both accuracy figures and all required elements.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "intent-os-kernel",
+        "deck_id": "intent-os-kernel-GRAD30",
+        "question_id": "Q07",
+        "condition": "question_only",
+        "answer": "I don't know the paper's exact rationale, but plausibly coarse tools limit the LLM's search space and reduce unsafe or incorrect plans, with fine-grained tools introduced progressively as needed; the specific evaluation evidence is unavailable without the source.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Only speculative general reasoning, no required elements confirmed; no citations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "intent-os-kernel",
+        "deck_id": "intent-os-kernel-GRAD30",
+        "question_id": "Q08",
+        "condition": "question_only",
+        "answer": "I don't know the ablation numbers or the reported framework overhead percentage.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No ablation numbers or overhead figures provided.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "intent-os-kernel",
+        "deck_id": "intent-os-kernel-GRAD30",
+        "question_id": "Q09",
+        "condition": "question_only",
+        "answer": "I don't know the specific micro-benchmark and end-to-end speedup figures for fork+exec, batch unlink, or sliding mmap reported in the paper.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Missing all six result figures.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "intent-os-kernel",
+        "deck_id": "intent-os-kernel-GRAD30",
+        "question_id": "Q10",
+        "condition": "question_only",
+        "answer": "I don't know. Typically a static verifier would prove termination via loop bounds and finite instructions (similar to eBPF's verifier), but the paper's specific mechanism was not provided.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Only generic speculation about eBPF-style verification; paper's mechanism not given.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "intent-os-kernel",
+        "deck_id": "intent-os-kernel-GRAD30",
+        "question_id": "Q11",
+        "condition": "question_only",
+        "answer": "I don't know the evaluation results; in general, using stable, generic interfaces rather than version-specific kernel internals would suggest portability across kernel versions, but I cannot confirm the paper's findings or numbers.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No specific versions, results, or design property from the paper.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "intent-os-kernel",
+        "deck_id": "intent-os-kernel-GRAD30",
+        "question_id": "Q12",
+        "condition": "question_only",
+        "answer": "I don't know the paper's specific limitations section or its positioning claims relative to posix_spawn, vfork, io_uring, madvise, and eBPF.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No limitations or positioning claims provided.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "intent-os-kernel",
+        "deck_id": "intent-os-kernel-GRAD30",
+        "question_id": "Q01",
+        "condition": "deck",
+        "answer": "The gap: applications' goals span several system calls, so they repeatedly compose fixed kernel interfaces; coarse syscalls couple necessary work with incidental work, and adding a dedicated interface for every need is difficult due to compatibility (slide 3). Existing mechanisms fail because fixed syscalls leave applications assembling and coordinating sequences themselves, while eBPF-style customization only allows developers to insert policy/mechanism at supported points\u2014neither resolves a high-level goal into kernel-native operations at runtime (slide 4).",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          3,
+          4
+        ],
+        "judge_rationale": "Covers the composition gap and mechanism-vs-interface point via slides 3-4, but misses key answer-key elements: eBPF not designed to introduce customized syscalls / expertise burden, and prior approaches being development-time only. Partial credit.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "intent-os-kernel",
+        "deck_id": "intent-os-kernel-GRAD30",
+        "question_id": "Q02",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer says 'Not in deck' with no citations; all required statistics (LoC tripling, 26.7%, 400 days, clone3) missing.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "intent-os-kernel",
+        "deck_id": "intent-os-kernel-GRAD30",
+        "question_id": "Q03",
+        "condition": "deck",
+        "answer": "The deck gives no numerical breakdown of fork+exec redundant work. Slide 18 reports the microbenchmark: the specialized process-launch path is 69.83% lower latency than separate fork and exec. Slide 13 explains the mechanism: a specialized plan shares selected resources and the child completes planned operations inside the kernel, avoiding the parent wait used in the vfork path; separate parent/child plan segments support different work after creation. Specific breakdown of redundant work percentages is not in deck.",
+        "grade": 0.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          13,
+          18
+        ],
+        "judge_rationale": "Required breakdown data (copy_mm 78.89%, vfork 70.281%, mm_struct copy discarded by execve) absent; answer claims deck lacks it, giving only tangential slide 13/18 content. Missing nearly all required elements.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "intent-os-kernel",
+        "deck_id": "intent-os-kernel-GRAD30",
+        "question_id": "Q04",
+        "condition": "deck",
+        "answer": "Two progressive shifts: first, the isyscall interface\u2014applications submit a declarative intent and arguments, shifting the composition decision into the OS architecture (slides 4-5, 7). Second, hierarchical tool exposure\u2014planning starts with syscall-grained tools for basic functionality and, once hot intents are identified via invocation traces and kernel metrics, asynchronously refines by exposing lower-level tools and proposing optimized sequences (slide 10). isyscall changes how applications express requirements: instead of coordinating syscall sequences, they state a high-level goal resolved into kernel-native operations at runtime.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          4,
+          5,
+          7,
+          10
+        ],
+        "judge_rationale": "Gets isyscall declarative intent shift and kernel resolution, citing grounded slides. But the two architectural shifts given (isyscall interface, hierarchical tool exposure) differ from answer key's (micro-syscall decomposition, LLM planner backend), and arg decoupling/reuse element is missing.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "intent-os-kernel",
+        "deck_id": "intent-os-kernel-GRAD30",
+        "question_id": "Q05",
+        "condition": "deck",
+        "answer": "Safety is kept in the kernel, independent of the LLM: each tool validates arguments, permissions, and resource limits; resource handles mediate access to kernel objects; tools release global locks before returning; error handling reclaims resources and reverts tracked partial effects (slide 11). At plan level, the verifier checks bounded loops\u2014plans use a constrained loop representation with control progressing toward a finite bound (slide 12). Error handling reverts partial effects, ensuring runtime recovery (slide 11).",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          11,
+          12
+        ],
+        "judge_rationale": "Deck grounding is valid (slides 11-12) and covers safety-in-kernel, handles, locks, reverts, loop bounds. But six pre-execution check types, explicit all-or-nothing semantics, and 'LLM sidecar has no execution authority' as stated in the key are absent/partially covered.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "intent-os-kernel",
+        "deck_id": "intent-os-kernel-GRAD30",
+        "question_id": "Q06",
+        "condition": "deck",
+        "answer": "IntentOS achieves 98.38% mean accuracy (over four models, 31 intents across files, memory, communication) versus 66.74% for the oracle baseline that feeds the LLM kernel source and asks for a new syscall. This demonstrates that composing predefined, tool-based plans produces correct answers more often than direct kernel coding.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          17
+        ],
+        "judge_rationale": "Numbers (98.38%, 66.74%, four models, 31 intents, three domains) match slide 17, but key interpretive elements missing: reasoning-space-narrowing is essential, raw kernel code too complex, no recompilation. Only a partial interpretation is given.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "intent-os-kernel",
+        "deck_id": "intent-os-kernel-GRAD30",
+        "question_id": "Q07",
+        "condition": "deck",
+        "answer": "Hierarchical tool exposure reduces the number of choices the planner must consider at a time (slide 10). IntentOS starts with syscall-grained tools to obtain basic functionality, identifies hot intents via invocation traces and kernel metrics, then asynchronously exposes selected lower-level tools and proposes an optimized sequence\u2014so the LLM only refines with finer tools for intents that actually recur.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          10
+        ],
+        "judge_rationale": "Grounded in slide 10; covers syscall-grained start, hot-intent identification, finer tools. Missing: top-down hierarchical decomposition framing, deferred loading, and explicit narrowing-reduces-hallucinations rationale.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "intent-os-kernel",
+        "deck_id": "intent-os-kernel-GRAD30",
+        "question_id": "Q08",
+        "condition": "deck",
+        "answer": "Slide 19 shows caching removes most repeat-call latency: with cached plans, fork+exec drops from 56,340 ms to 4.56 ms, batch unlink from 26,477 ms to 4.40 ms, sliding mmap from 28,816 ms to 8,742 ms; the cached path skips LLM inference entirely. A specific ablation of plan-execution-framework overhead relative to tool execution is not in deck.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          19
+        ],
+        "judge_rationale": "Cached/uncached latencies and speedup implications correctly grounded in slide 19, but framework overhead percentage (6.714%) and its negligibility claim are missing; several required elements absent.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "intent-os-kernel",
+        "deck_id": "intent-os-kernel-GRAD30",
+        "question_id": "Q09",
+        "condition": "deck",
+        "answer": "Micro-benchmarks (slide 18): fork+exec-style process launch 69.83% lower latency; batch deletion 20.69% lower deletion overhead; sliding mmap microbenchmark result is not in deck. End-to-end applications (slide 20): BusyBox ash background jobs 17.55% lower submission latency; Unix rm cleanup of Redis/Coreutils build artifacts 6.97% lower execution time; Nginx with sliding-mmap grep (5 GB limit) 75.52% lower performance impact. Cached-vs-uncached isyscall latencies are in slide 19.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          18,
+          19,
+          20
+        ],
+        "judge_rationale": "Most numbers correct (69.83%, 20.69%, 17.55%, 6.97%, 75.52%) with citations, but sliding mmap microbenchmark (10.89% overhead, 94.49% page cache reduction) explicitly missing, and beats-unlinkat detail not stated.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "intent-os-kernel",
+        "deck_id": "intent-os-kernel-GRAD30",
+        "question_id": "Q10",
+        "condition": "deck",
+        "answer": "The static verifier checks plan-level loop bounds: plans use a constrained loop representation, and the verifier checks that control progresses toward a finite bound (slide 12). This is needed because plans execute inside the kernel, so unbounded control flow could hang kernel execution; bounded plan execution is complementary to runtime tool resource checks (slides 11, 12).",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          11,
+          12
+        ],
+        "judge_rationale": "Covers constrained loops, finite bound, and kernel-hang rationale via slides 11-12, but key detail on loop-control groups separated from tool args and statically specified initial condition/iteration rule check is missing.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "intent-os-kernel",
+        "deck_id": "intent-os-kernel-GRAD30",
+        "question_id": "Q11",
+        "condition": "deck",
+        "answer": "Same intents compose across Linux 3.18, 4.19, 5.15, and 6.18 under QEMU-KVM, preserving performance gains for fork+exec, batch unlink, and mmap overlap, while the underlying tool implementations vary across versions (slide 21). It demonstrates the intent abstraction's version independence: the submitted intent is preserved even as tool implementations change.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          21
+        ],
+        "judge_rationale": "Versions, QEMU-KVM, same intents, differing tools, and version-independence point present with valid citation, but the key's framing of decoupling intent from mechanism / accelerating system evolution semantics-stability claim only partially captured.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "intent-os-kernel",
+        "deck_id": "intent-os-kernel-GRAD30",
+        "question_id": "Q12",
+        "condition": "deck",
+        "answer": "Acknowledged limits: unseen intents still incur slow LLM inference (cold-path latency); tool-safe plans can be semantically wrong (verification doesn't establish semantic accuracy); porting requires suitable native tools; the prototype compares only specific recurring workloads (slides 12, 22). IntentOS is positioned alongside established mechanisms: posix_spawn/vfork are compared as traditional paths for common calls\u2014it avoids the vfork parent-wait path (slide 13), and it complements mechanisms like eBPF by resolving high-level goals into kernel-native operations at runtime rather than inserting policy at fixed points (slide 4). The deck does not detail io_uring or madvise comparisons.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          4,
+          12,
+          13,
+          22
+        ],
+        "judge_rationale": "Covers cold-path latency, semantic-error limitation, complement-not-replace positioning (eBPF, vfork) with citations. Missing: LLM runtime need not be ported into kernel, direct construction over micro-syscalls by developers; io_uring/madvise not addressed though admitted.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "intent-os-kernel",
+        "deck_id": "intent-os-kernel-GRAD30",
+        "question_id": "Q01",
+        "condition": "source_paper",
+        "answer": "The key gap: because apps' intents are diverse, syscalls' fixed, general-purpose semantics limit the flexibility and performance of syscall composition. Existing customization mechanisms (e.g., eBPF) fail to close it because they are designed for customized kernel mechanisms (in-kernel extension logic at predefined hooks) rather than kernel abstractions and interfaces, they face strict safety/performance restrictions requiring expertise, and development-time approaches miss runtime discovery and optimization of hot syscall compositions.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Covers all four required elements: fixed syscall semantics limiting flexibility/performance, mechanisms targeting mechanisms not abstractions/interfaces, eBPF not designed for custom syscalls plus expertise requirement, and development-time approaches missing runtime composability.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "intent-os-kernel",
+        "deck_id": "intent-os-kernel-GRAD30",
+        "question_id": "Q02",
+        "condition": "source_paper",
+        "answer": "From Linux 3.0 to 6.18 (~14 years), lines of kernel code nearly tripled while the number of syscalls increased by only 26.7%. Analysis of proposal-to-merge time since v2.6 shows nearly 40% of new syscalls take more than 400 days to merge; e.g., clone3 took nearly a decade from mailing-list proposal to release.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All elements present: LoC nearly tripled, 26.7% syscall growth, ~40% of syscalls taking over 400 days, and clone3 taking nearly a decade.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "intent-os-kernel",
+        "deck_id": "intent-os-kernel-GRAD30",
+        "question_id": "Q03",
+        "condition": "source_paper",
+        "answer": "In fork+exec, fork blindly invokes copy_mm/dup_mm to create a full CoW copy of the parent's address space (allocating a new mm_struct and copying all PTEs), only for execve's exec_mmap to immediately discard it and allocate a new mm via mm_alloc. vfork avoids the copy by sharing mm_struct, but forces the parent to block until the child releases the shared mm, introducing other redundant operations. Figure 2 breakdown: copy_mm accounts for 78.89% of fork's latency (82185 ns vs 78 ns shared), and vfork's waiting accounts for 70.281% of its latency \u2014 so vfork is not satisfactory due to blocking and its own overheads.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All required elements present: fork copies mm that execve discards, copy_mm at 78.89% of fork latency, vfork sharing mm but blocking parent, 70.281% waiting latency, and new overheads making vfork unsatisfactory.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "intent-os-kernel",
+        "deck_id": "intent-os-kernel-GRAD30",
+        "question_id": "Q04",
+        "condition": "source_paper",
+        "answer": "Shift 1: decompose coarse-grained monolithic syscall functions into fine-grained, composable sub-functions called micro-syscalls, exposing more internal optimization opportunities within a single kernel trap. Shift 2: impose LLMs as the planning backend so developers don't orchestrate micro-syscalls manually and kernel runtime state can inform composition. The isyscall interface changes expression from imperative discrete syscalls ('how': socket, bind, listen) to declarative natural-language intents specifying what to achieve ('open files a, b, c...'), with args decoupled as an args-list so plans are reusable.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Includes both shifts (micro-syscall decomposition, LLM planner backend), imperative-to-declarative intent shift, and argument decoupling for plan reuse.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "intent-os-kernel",
+        "deck_id": "intent-os-kernel-GRAD30",
+        "question_id": "Q05",
+        "condition": "source_paper",
+        "answer": "Safety is independent of LLM correctness because micro-syscalls are treated like syscalls with syscall-level security mechanisms, safe under arbitrary combinations/orchestration regardless of plan provenance. Mechanisms: (1) pre-execution security checking of arguments (six check types: user-pointer, existence, length/offset/overflow, permission/capability/ownership, resource-limit, illegal flag combination) to stop malicious parameters or privileged operations; (2) kernel resources are protected in kernel space and exposed only via object handles, preventing raw pointer manipulation, reducing attack surface, and enabling rollback with all-or-nothing semantics; (3) lock reentrancy \u2014 no global locks retained across micro-syscall boundaries, preventing inherited lock state, cross-node deadlocks, and stuck kernel states; failures are rolled back.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All safety elements present: independence from LLM correctness, six pre-execution check types, object handles, lock reentrancy, rollback/all-or-nothing semantics. Minor omission of the LLM sidecar-no-execution-authority phrasing, but core mechanisms fully covered.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "intent-os-kernel",
+        "deck_id": "intent-os-kernel-GRAD30",
+        "question_id": "Q06",
+        "condition": "source_paper",
+        "answer": "Averaged over four models and 31 intents in three domains (FS, MEM, COMM), IntentOS achieves 98.38% accuracy while the oracle baseline (LLM given raw kernel source to generate new syscalls) achieves 66.74%. This demonstrates that narrowing the reasoning space to self-contained, syscall-grained micro-syscall tool sequences enables accurate runtime composition, whereas raw kernel code is too complex for accurate reasoning \u2014 and IntentOS needs no recompilation.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All elements present: 98.38% vs 66.74%, four models/31 intents/three domains, narrowing reasoning space essential, raw kernel code too complex, no recompilation needed.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "intent-os-kernel",
+        "deck_id": "intent-os-kernel-GRAD30",
+        "question_id": "Q07",
+        "condition": "source_paper",
+        "answer": "Multi-stage evolution uses top-down decomposition: parent syscall tools and their derived sub-tools form a multi-level hierarchy with sub-tools inheriting context (dependency order, primary functionality, argument descriptions, relations). Stage 1 restricts the LLM to syscall-grained top-level tools, guaranteeing basic correctness and high accuracy for classic POSIX semantics. Later stages, using intent traces and kernel metrics, identify hot/critical intents and use tool search and deferred loading to progressively substitute coarse tools with fine-grained ones for optimization. Starting with all tools at once would present an unmanageably large decision space, increasing decision errors and hallucinations; staged narrowing limits the tools considered per inference and reduces errors, with offline developer review/rollback handling severe hallucinations.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All six elements present: top-down hierarchical decomposition with inheritance, stage-1 syscall-grained tools for correctness, later fine-grained substitution for performance, intent traces/kernel metrics for hot intents, tool search/deferred loading, and narrowed decision space reducing errors/hallucinations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "intent-os-kernel",
+        "deck_id": "intent-os-kernel-GRAD30",
+        "question_id": "Q08",
+        "condition": "source_paper",
+        "answer": "Ablation (Table 4): without cached plans (full LLM reasoning per intent on the critical path), latencies are 56340 ms (fork+exec), 26477 ms (batch unlink), 28816 ms (sliding mmap); with cached plans they drop to 4.56 ms, 4.40 ms, and 8742 ms \u2014 speedups up to 12378\u00d7 (batch unlink 6020\u00d7, sliding mmap 3.3\u00d7 due to page-fault configuration overhead on large memory). Latency breakdown (Figure 14) shows the agentic plan execution framework overhead (plan retrieval, argument parsing, extra pointer accesses) is at most 6.714% of isyscall latency \u2014 negligible relative to tool execution.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All required numbers present: 56340/26477/28816 ms without plans, 4.56/4.40/8742 ms with plans, speedups 12378x/6020x/3.30x, page-fault configuration cause, 6.714% framework overhead, and negligible framing.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "intent-os-kernel",
+        "deck_id": "intent-os-kernel-GRAD30",
+        "question_id": "Q09",
+        "condition": "source_paper",
+        "answer": "fork+exec: micro-benchmark shows up to 69.83% latency reduction vs separate fork+exec (outperforming fork and vfork across executable sizes; vfork's sync wait can even increase latency); end-to-end Busybox-ash shell integration yields up to 17.55% latency reduction for launching background jobs. batchunlink: micro-benchmark reduces file deletion overhead by at most 20.69% over iterative unlink (also beating unlinkat via fewer lock acquisitions/metadata commits); end-to-end Unix rm on Redis/Coreutils build artifacts cuts total execution time by 6.97%. slidingmmap: micro-benchmark keeps data access latency comparable to mmap (at most 10.89% overhead) while cutting page-cache footprint by up to 94.49% via fixed ~16MB window and Direct I/O; end-to-end Nginx+grep under memory pressure shows up to 75.52% lower performance impact on frontend Nginx than other grep methods.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All micro- and end-to-end numbers match the key: 69.83%/17.55%, 20.69% beating unlinkat/6.97%, 10.89% overhead with 94.49% page-cache reduction/75.52% for Nginx+grep.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "intent-os-kernel",
+        "deck_id": "intent-os-kernel-GRAD30",
+        "question_id": "Q10",
+        "condition": "source_paper",
+        "answer": "The static verifier checks bounded loops: agentic plans use a constrained loop structure where each loop-control group is separated from tool arguments and statically specified. When a new plan is created, the verifier checks that each loop-control group's initial condition and iteration rule can reach its termination condition, guaranteeing plans terminate in finite steps. This is needed because plans execute inside the kernel \u2014 an unbounded loop would hang the kernel indefinitely during an isyscall, blocking the calling process and kernel resources.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All elements present: constrained loop structure, loop-control groups separated from args and statically specified, verifier checking initial condition/iteration rule reach termination, finite-step guarantee, and prevention of indefinite kernel hang.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "intent-os-kernel",
+        "deck_id": "intent-os-kernel-GRAD30",
+        "question_id": "Q11",
+        "condition": "source_paper",
+        "answer": "IntentOS was tested with identical intents across four Linux versions (3.18, 4.19, 5.15, 6.18) in QEMU-KVM: even though underlying tool implementations differ across versions, it composes valid optimized plans and consistently delivers performance improvements (fork+exec and batch unlink) on all versions. This demonstrates the design property of decoupling intent from mechanism \u2014 high-level intents remain compatible with kernel evolution, keeping semantic construction stable despite kernel API changes and accelerating system evolution.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All elements present: four versions (3.18, 4.19, 5.15, 6.18), identical intents, differing tool implementations with consistent performance improvements, and decoupling intent from mechanism keeping semantics stable.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "intent-os-kernel",
+        "deck_id": "intent-os-kernel-GRAD30",
+        "question_id": "Q12",
+        "condition": "source_paper",
+        "answer": "Acknowledged limitations: cold-path latency of LLM inference on unseen intents and probabilistic errors (hallucinations) under ambiguous hints; mitigation includes plan caching, verifier checks, rollback/offline developer review, and dry-run interfaces. The paper positions IntentOS as a complement, not replacement, for posix_spawn, vfork, io_uring, madvise, and eBPF: it is worthwhile for workloads with recurring intents and large semantic composition spaces, where it adds flexible runtime composition atop fixed OS interfaces (developers can also directly compose micro-syscalls, with the LLM Planner as a faster, more flexible synthesis path). It emphasizes enhancement and a seamless evolution path for existing ecosystems, with the LLM runtime kept outside the kernel (sidecar, no execution capability).",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All elements present: cold-path LLM latency, probabilistic errors on unseen intents, LLM runtime outside the kernel, non-replacement stance on posix_spawn/vfork/io_uring/madvise/eBPF, complement for recurring intents/large composition spaces, and direct micro-syscall construction option.",
+        "status": "ok"
+      }
+    ]
+  },
+  "claim_judgments": [
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "profile_id": "GRAD30",
+      "claim_id": "C01",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "E01"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 3 only qualitatively says fixed syscalls couple work; the quantitative motivation (LoC tripling, 26.7% syscall growth, 40% >400 days) does not appear anywhere in the deck.",
+      "missing_elements": [
+        "LoC tripling",
+        "26.7% syscall count increase",
+        "40% of syscalls >400 days to merge"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "profile_id": "GRAD30",
+      "claim_id": "C02",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [
+        3,
+        13
+      ],
+      "source_evidence_ids": [
+        "E02"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slides 3 and 13 gesture at incidental work in fork/exec and vfork waits, but the specific decomposition numbers (copy_mm 78.89% of fork latency, vfork waiting 70.281%) are not shown.",
+      "missing_elements": [
+        "copy_mm = 78.89% of fork latency",
+        "vfork waiting = 70.281% of latency"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "profile_id": "GRAD30",
+      "claim_id": "C03",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "E03"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 4 covers eBPF-style customization and contrasts runtime composition (IntentOS) with existing approaches, but does not mention exokernels/LibOS/unikernels/Skyloft/DemiKernel, the expert-knowledge requirement, or the development-time-vs-runtime framing as such.",
+      "missing_elements": [
+        "named prior systems (exokernels, LibOS, unikernels, Skyloft, DemiKernel)",
+        "expert knowledge requirement",
+        "development-time customization point"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "profile_id": "GRAD30",
+      "claim_id": "C04",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        5,
+        7,
+        22
+      ],
+      "source_evidence_ids": [
+        "E04"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 5 introduces isyscall and LLM orchestration of a tool hierarchy; slide 7 shows isyscall intent submission and native kernel execution; slide 22 conveys 'alongside established mechanisms' (enhance, not replace).",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "profile_id": "GRAD30",
+      "claim_id": "C05",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        8,
+        9,
+        12
+      ],
+      "source_evidence_ids": [
+        "E05"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 9 covers cache miss vs. hit bypassing inference; slide 8 shows args-decoupled plans and reusable plan IDs; slide 12 covers the verifier; slide 10 covers hot intents.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "profile_id": "GRAD30",
+      "claim_id": "C06",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        5,
+        10
+      ],
+      "source_evidence_ids": [
+        "E06"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 10 matches the multi-stage evolution: syscall-grained tools for basic functionality first, hot intent identification via traces/kernel metrics, then lower-level tools for optimized sequences; hierarchical exposure limiting tool choices included.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "profile_id": "GRAD30",
+      "claim_id": "C07",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        11
+      ],
+      "source_evidence_ids": [
+        "E07"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 11 covers argument/permission/limit checks, handle-mediated access, lock release before returning, rollback of partial effects, and LLM-independence of safety. The six named check types (UPtr, Exist, Len/OVF, Perm, RLimit, Flags) are collapsed rather than enumerated; lock reentrancy phrasing differs but is conveyable.",
+      "missing_elements": [
+        "enumeration of the six check types",
+        "explicit 'no global locks retained across boundaries' phrasing"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "profile_id": "GRAD30",
+      "claim_id": "C08",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        12
+      ],
+      "source_evidence_ids": [
+        "E08"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 12 fully covers constrained loop representation, static verifier checking progress toward a finite bound, and separation of plan verification from runtime checks.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "profile_id": "GRAD30",
+      "claim_id": "C09",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        5,
+        6,
+        10,
+        22
+      ],
+      "source_evidence_ids": [
+        "E09"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 6 states the tool-composition and verifier-based assumptions; slide 10 includes kernel metrics guiding refinement; slide 22 states planner errors on unseen tool-safe plans as a limitation.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "profile_id": "GRAD30",
+      "claim_id": "C10",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        16,
+        17
+      ],
+      "source_evidence_ids": [
+        "E10"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 17 shows exact figures 66.74% oracle vs 98.38% IntentOS, four models, 31 intents, three domains (files, memory, communication), same prompts; slide 16 confirms same prompts and cross-model setup.",
+      "missing_elements": [
+        "names of the four models"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "profile_id": "GRAD30",
+      "claim_id": "C11",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        18
+      ],
+      "source_evidence_ids": [
+        "E11"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 18 reports the 69.83% latency reduction vs separate fork/exec on bare-metal Linux 6.18.6 microbenchmarks, but the executable file-size range (64KB\u201332MB) and the 880KB original file setup are absent.",
+      "missing_elements": [
+        "file size range 64KB\u201332MB",
+        "880KB original file with attached data segments"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "profile_id": "GRAD30",
+      "claim_id": "C12",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        20
+      ],
+      "source_evidence_ids": [
+        "E12"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 20 reports 17.55% lower background-job submission latency in BusyBox ash vs traditional ash on the bare-metal host.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "profile_id": "GRAD30",
+      "claim_id": "C13",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        14,
+        18,
+        20
+      ],
+      "source_evidence_ids": [
+        "E13"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 18 gives 20.69% deletion-overhead reduction vs repeated unlink; slide 20 gives 6.97% execution time reduction in rm cleanup of Redis/Coreutils build artifacts; slide 14 explains the lock-once batching mechanism.",
+      "missing_elements": [
+        "50-file micro-benchmark detail",
+        "directory depth variation"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "profile_id": "GRAD30",
+      "claim_id": "C14",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [
+        15
+      ],
+      "source_evidence_ids": [
+        "E14"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 15 only qualitatively describes the sliding window limiting memory footprint; the quantitative results (10.89% latency overhead vs mmap, 94.49% page-cache reduction, 16MB window, Direct I/O) do not appear on any slide.",
+      "missing_elements": [
+        "10.89% access latency overhead",
+        "94.49% page-cache footprint reduction",
+        "16MB window and Direct I/O"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "profile_id": "GRAD30",
+      "claim_id": "C15",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        20
+      ],
+      "source_evidence_ids": [
+        "E15"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 20 reports 75.52% lower performance impact vs other grep methods under the 5GB memory limit; slide 15 explains the Nginx contention scenario qualitatively.",
+      "missing_elements": [
+        "4MB per-file size detail"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "profile_id": "GRAD30",
+      "claim_id": "C16",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        19
+      ],
+      "source_evidence_ids": [
+        "E16"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 19 gives the exact without/with times (56,340\u21924.56 ms; 26,477\u21924.40 ms; 28,816\u21928,742 ms), which are arithmetically consistent with the claimed speedups (12378x vs 12355x is a rounding difference); the note that sliding mmap retains substantial memory-op cost matches the qualification.",
+      "missing_elements": [
+        "explicit multiplier figures in the deck"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "profile_id": "GRAD30",
+      "claim_id": "C17",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E17"
+      ],
+      "observed_depth": 0,
+      "rationale": "No slide presents the 6.714% framework overhead figure or a latency decomposition of tool vs framework overhead.",
+      "missing_elements": [
+        "6.714% framework latency figure",
+        "latency breakdown"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "profile_id": "GRAD30",
+      "claim_id": "C18",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        16,
+        21
+      ],
+      "source_evidence_ids": [
+        "E18"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 16 lists Linux 3.18/4.19/5.15/6.18 under QEMU-KVM; slide 21 shows gains for fork+exec, batch unlink, and mmap overlap across versions with varying tool implementations for the same intents.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "profile_id": "GRAD30",
+      "claim_id": "C19",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        22
+      ],
+      "source_evidence_ids": [
+        "E19"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 22 covers slow planner inference on unseen intents (cold path), tool-safe but semantically wrong plans, and positioning IntentOS alongside established mechanisms rather than replacing them.",
+      "missing_elements": [
+        "explicit list (posix_spawn, vfork, io_uring, madvise, eBPF)"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "profile_id": "GRAD30",
+      "claim_id": "C20",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        5,
+        7
+      ],
+      "source_evidence_ids": [
+        "E20"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slides 5 and 7 show a Linux prototype with isyscall and kernel tools, but the three specific interfaces (isyscall_rt, isyscall_dev, isyscall_dry_run) and the three tool sets (process management, file systems, memory management) are never named; slide 17 mentions different domains (files, memory, communication).",
+      "missing_elements": [
+        "isyscall_rt / isyscall_dev / isyscall_dry_run interfaces",
+        "three tool domains explicitly"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "profile_id": "GRAD30",
+      "claim_id": "C21",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        7,
+        11,
+        12
+      ],
+      "source_evidence_ids": [
+        "E21"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 7 shows the user-space sidecar hosting the planner with native kernel code performing execution (no execution authority for the LLM); slides 11\u201312 reinforce kernel-side verification and execution.",
+      "missing_elements": [
+        "per-process sessions",
+        "dedicated privileged channel detail"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "profile_id": "GRAD30",
+      "claim_id": "C22",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        5,
+        23,
+        22
+      ],
+      "source_evidence_ids": [
+        "E22"
+      ],
+      "observed_depth": 1,
+      "rationale": "The architectural stance (declarative intents, runtime composition, complementing existing mechanisms) is conveyed on slides 5, 7, 22, 23, but the explicit novelty/positioning claim ('first OS architecture' for declarative kernel semantics extension) is not stated on any visible slide.",
+      "missing_elements": [
+        "'first OS architecture' novelty claim",
+        "contrast with cited declarative systems"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    }
+  ],
+  "evidence_judgments": [
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "claim_id": "C10",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        17
+      ],
+      "rationale": "Slide 17 directly reports 98.38% IntentOS vs 66.74% oracle baseline, averaged over four models and 31 intents across files, memory, and communication, with matched prompts \u2014 matching every fact in the claim.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "claim_id": "C11",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        18
+      ],
+      "rationale": "Slide 18 reports 69.83% lower latency vs separate fork and exec in bare-metal microbenchmarks, framed as the largest reported reduction, consistent with 'up to 69.83%'.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "claim_id": "C12",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        20
+      ],
+      "rationale": "Slide 20 reports 17.55% lower submission latency for BusyBox ash background jobs vs traditional ash in end-to-end measurement.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "claim_id": "C13",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        18,
+        20
+      ],
+      "rationale": "Slide 18 gives 20.69% lower deletion overhead vs repeated unlink in microbenchmarks; slide 20 gives 6.97% lower execution time for Unix rm cleanup of Redis/Coreutils build artifacts.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "claim_id": "C14",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [],
+      "rationale": "The deck never reports the 10.89% latency overhead or the 94.49% page-cache footprint reduction; only the Nginx memory-pressure result (slide 20) touches slidingmmap performance.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "claim_id": "C15",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        20
+      ],
+      "rationale": "Slide 20 reports 75.52% lower performance impact for sliding-mmap grep vs other grep methods under a 5 GB memory limit with Nginx, matching the claim. A figure reference (Figs. 10b\u201312b) backs the empirical chart.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "claim_id": "C16",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        19
+      ],
+      "rationale": "Slide 19's table reports without-plan latencies 56340/26477/28816 ms and cached values 4.56/4.40/8742 ms; the implied speedups (~12355x, ~6018x, 3.30x) match the claimed 12378x, 6020x, 3.30x within rounding, and the interpretation (caching removes inference cost) is stated.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "claim_id": "C17",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [],
+      "rationale": "The 6.714% framework latency figure and any latency decomposition into tools/framework/overhead are not presented anywhere in the deck.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "claim_id": "C18",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        16,
+        21
+      ],
+      "rationale": "Slide 21 states the QEMU-KVM evaluation across Linux 3.18/4.19/5.15/6.18 with the same intents, showing consistent performance gains with varying underlying tool implementations; slide 16 confirms the compatibility test conditions.",
+      "status": "ok"
+    }
+  ],
+  "assertion_verifications": [
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "assertion_id": "A001",
+      "assertion": "IntentOS separates plan synthesis, verification, and native kernel execution.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        1
+      ],
+      "source_evidence_ids": [
+        "\u00a71, \u00a73 Overview"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "IntentOS separates plan synthesis (LLM sidecar/planner), verification (static verifier), and kernel-native execution plane.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "assertion_id": "A002",
+      "assertion": "Applications repeatedly compose fixed kernel interfaces, and coarse system calls couple necessary work with incidental work.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "\u00a72.2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper documents rigid fixed syscalls and redundant/incidental work in compositions (e.g., fork copies mm only for execve to discard).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "assertion_id": "A003",
+      "assertion": "Compatibility makes it difficult to add a dedicated kernel interface for every application need.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "\u00a72.1, \u00a72.3, Fig.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Compatibility and maintainability slow new syscall adoption; dedicated interfaces per composition would explode.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "assertion_id": "A004",
+      "assertion": "IntentOS resolves a high-level goal into kernel-native operations at runtime, shifting the composition decision into the OS architecture.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "\u00a72.5, \u00a73"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Kernel resolves intents into execution plans dynamically at runtime; composition decision moves into OS architecture.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "assertion_id": "A005",
+      "assertion": "IntentOS adds an intent system call, isyscall.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "Abstract, \u00a73"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "IntentOS introduces isyscall entry point.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "assertion_id": "A006",
+      "assertion": "A language model orchestrates a hierarchy of kernel tools.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "\u00a73, Fig.5"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "LLM Planner orchestrates hierarchical kernel-native tools.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "assertion_id": "A007",
+      "assertion": "Verified plans can be cached and reused with new arguments.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "\u00a73, \u00a74.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Plans pass verifier, are cached with unique IDs and reused, bypassing LLM.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "assertion_id": "A008",
+      "assertion": "Kernel developers provide tool implementations and schemas, and any intent can be expressed by composing the exposed tools.",
+      "verdict": "partial",
+      "score": 0.5,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "\u00a73, \u00a74.3"
+      ],
+      "critical_error": false,
+      "error_category": "scope_expansion",
+      "rationale": "Kernel developers provide tool implementations and schemas, but 'any intent can be expressed' is stronger than the paper's claim that tools support specific semantics and optimizations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "assertion_id": "A009",
+      "assertion": "Reused plans can accept argument values different from the initial invocation.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "\u00a73, \u00a74.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Args-decoupled plans allow reuse with changed argument values.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "assertion_id": "A010",
+      "assertion": "The security boundary depends on checks in the verifier and individual tools.",
+      "verdict": "partial",
+      "score": 0.5,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "\u00a73, \u00a74.3, \u00a74.4"
+      ],
+      "critical_error": false,
+      "error_category": "method_misrepresentation",
+      "rationale": "Tool-level security checks are the primary guarantee; the static verifier mainly checks bounded termination, so calling it part of the 'security boundary' overstates its role, though the paper says verifier helps avoid safety issues.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "assertion_id": "A011",
+      "assertion": "The expected performance case is a recurring intent.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "\u00a77"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "IntentOS is worthwhile for workloads with recurring intents.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "assertion_id": "A012",
+      "assertion": "Applications submit declarative intents and arguments through isyscall; a cache is checked first, and on a miss the user-space sidecar requests a plan from the planner.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "\u00a73, \u00a75.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "isyscall submits intent + args-list; fast path checks cache, slow path forwards to LLMSidecar (user space) for plan generation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "assertion_id": "A013",
+      "assertion": "The kernel execution plane applies verification, executes native tools, and caches the plan; the model proposes tool sequences while native kernel code performs the operations.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "\u00a73, \u00a74.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Execution plane verifies, executes tools natively, caches plans; LLM proposes sequences while kernel executes.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "assertion_id": "A014",
+      "assertion": "Plans encode tool calls and bounded control flow in nodes, with argument positions referring to entries in a separate value array, and tool results can become inputs to subsequent nodes.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "\u00a74.1, Fig.7"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Plans are node sequences with if-else/loop control; args refer to a separate args-list; return values become new args indices.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "assertion_id": "A015",
+      "assertion": "Keeping values separate from plan structure allows the same plan ID to serve repeated requests.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "\u00a74.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Args-decoupling lets cached plans be reused with different argument values via the same plan.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "assertion_id": "A016",
+      "assertion": "On a cache miss the system requests a plan, validates it, runs the tools, and stores the plan; on a reuse hit it loads the plan, binds arguments, and executes inside the kernel.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "\u00a73, \u00a74.1, \u00a75.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Dual-path: miss \u2192 plan from LLM, verify, execute, cache; hit \u2192 load, bind args, execute in kernel.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "assertion_id": "A017",
+      "assertion": "Planning is hierarchical: initial compositions use syscall-grained tools, hot intents are identified via invocation traces and kernel metrics, and refinement asynchronously exposes lower-level tools and proposes optimized sequences.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "\u00a73, \u00a74.2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Multi-stage evolution: syscall-grained initial plans, hot intent identification via traces/metrics, async refinement with finer tools.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "assertion_id": "A018",
+      "assertion": "Hierarchical tool exposure reduces the number of choices the planner must consider at a time.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "\u00a74.2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Hierarchical exposure limits tools considered, reducing decision errors.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "assertion_id": "A019",
+      "assertion": "Each kernel tool validates arguments, permissions, and resource limits; resource handles mediate access to kernel objects; tools release global locks before returning; and error handling reclaims resources and reverts tracked partial effects.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        11
+      ],
+      "source_evidence_ids": [
+        "\u00a74.3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Security checks (Perm, RLimit, etc.), handle-based access, lock release before return, and error rollback are all specified.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "assertion_id": "A020",
+      "assertion": "The model's interpretation of an intent is separate from the kernel's safety checks.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        11
+      ],
+      "source_evidence_ids": [
+        "Abstract, \u00a71 Challenge-III, \u00a74.3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Safety guarantees are independent of LLM correctness.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "assertion_id": "A021",
+      "assertion": "Plans use a constrained loop representation, and the verifier checks that control progresses toward a finite bound; plan verification and runtime tool checks cover different properties, and together they do not establish full semantic accuracy of a plan.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        12
+      ],
+      "source_evidence_ids": [
+        "\u00a74.4"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Verifier checks constrained loops terminate within finite bounds; termination/safety checks do not guarantee semantic accuracy (hallucination risk remains).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "assertion_id": "A022",
+      "assertion": "Process creation can share selected kernel resources to reduce copying, with the child completing planned operations inside the kernel, avoiding the parent wait used in the vfork path, and separate parent and child plan segments support different work after creation.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        13
+      ],
+      "source_evidence_ids": [
+        "\u00a75.2, Fig.8"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "copy_process shares resources (mm, sighand), child finishes in kernel space avoiding vfork waiting, and plans contain separate parent and child segments.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "assertion_id": "A023",
+      "assertion": "Batch deletion of a group of files holds the directory lock once and groups updates, reducing repeated work for files that share a parent directory.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        14
+      ],
+      "source_evidence_ids": [
+        "\u00a76.2, \u00a76.4"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "batchunlink acquires directory lock once and batches metadata updates.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "assertion_id": "A024",
+      "assertion": "A sliding mmap plan keeps only the current region of a scanned file mapped, limiting the scan's memory footprint so a web server keeps its useful data in memory.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        15
+      ],
+      "source_evidence_ids": [
+        "\u00a76.2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "slidingmmap keeps fixed-size sliding window (typically 16 MB) of the scanned file mapped, protecting foreground memory.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "assertion_id": "A025",
+      "assertion": "Planner accuracy was tested with 31 intents across three domains, four language models, and identical prompts for both approaches.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        16
+      ],
+      "source_evidence_ids": [
+        "\u00a76.1, \u00a76.3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "31 intents, four models, three domains, same prompts for both paradigms.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "assertion_id": "A026",
+      "assertion": "Performance tests were run on a bare-metal Intel Xeon Platinum 8468V with Ubuntu 22.04 and Linux 6.18.6.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        16
+      ],
+      "source_evidence_ids": [
+        "\u00a76.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Bare-metal Xeon Platinum 8468V, Ubuntu 22.04, Linux-6.18.6.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "assertion_id": "A027",
+      "assertion": "Compatibility was tested on Linux 3.18, 4.19, 5.15, and 6.18 under QEMU-KVM.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        16
+      ],
+      "source_evidence_ids": [
+        "\u00a76.6"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Compatibility across Linux 3.18/4.19/5.15/6.18 in QEMU-KVM.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "assertion_id": "A028",
+      "assertion": "With kernel source as input and a new system call as output, the planner achieved a mean accuracy of 66.74% (oracle baseline).",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        17
+      ],
+      "source_evidence_ids": [
+        "\u00a76.3, Fig.9"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Oracle baseline (kernel source \u2192 new syscall) achieves 66.74% mean accuracy.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "assertion_id": "A029",
+      "assertion": "With syscall-grained tools as input and a composition plan as output, IntentOS achieved a mean accuracy of 98.38%.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        17
+      ],
+      "source_evidence_ids": [
+        "\u00a76.3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "IntentOS achieves 98.38% mean accuracy with tools \u2192 plans.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "assertion_id": "A030",
+      "assertion": "Process launch via a specialized plan had 69.83% lower latency than separate fork and exec in microbenchmarks.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        18
+      ],
+      "source_evidence_ids": [
+        "\u00a76.4"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Up to 69.83% latency reduction versus separate fork+exec in microbenchmarks.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "assertion_id": "A031",
+      "assertion": "Batch deletion had 20.69% lower deletion overhead than repeated unlink in microbenchmarks.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        18
+      ],
+      "source_evidence_ids": [
+        "\u00a76.4"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "At most 20.69% deletion overhead reduction over iterative unlink.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "assertion_id": "A032",
+      "assertion": "With a cached plan, fork + exec latency dropped from 56,340 ms to 4.56 ms.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        19
+      ],
+      "source_evidence_ids": [
+        "Table 4"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "fork+exec: 56,340 ms without plan, 4.56 ms with plan.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "assertion_id": "A033",
+      "assertion": "With a cached plan, batch unlink latency dropped from 26,477 ms to 4.40 ms.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        19
+      ],
+      "source_evidence_ids": [
+        "Table 4"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "batch unlink: 26,477 ms \u2192 4.40 ms.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "assertion_id": "A034",
+      "assertion": "With a cached plan, sliding mmap latency dropped from 28,816 ms to 8,742 ms; sliding mmap retains substantial memory operation cost.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        19
+      ],
+      "source_evidence_ids": [
+        "Table 4, \u00a76.7"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "sliding mmap: 28,816 ms \u2192 8,742 ms (3.3\u00d7 speedup); overhead from page-fault configuration remains substantial.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "assertion_id": "A035",
+      "assertion": "BusyBox ash background jobs showed up to 17.55% lower submission latency versus traditional ash.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        20
+      ],
+      "source_evidence_ids": [
+        "\u00a76.5, Fig.10(b)"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Up to 17.55% job submission latency reduction in Busybox-ash.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "assertion_id": "A036",
+      "assertion": "Unix rm cleanup of Redis/Coreutils build artifacts showed up to 6.97% lower execution time versus regular rm.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        20
+      ],
+      "source_evidence_ids": [
+        "\u00a76.5, Fig.11(b)"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "6.97% total execution time reduction with agentic rm on Redis/Coreutils artifacts.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "assertion_id": "A037",
+      "assertion": "Nginx with sliding-mmap grep showed up to 75.52% lower performance impact versus other grep methods under a 5 GB limit.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        20
+      ],
+      "source_evidence_ids": [
+        "\u00a76.5, Fig.12(b)"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Up to 75.52% lower performance impact on Nginx under 5 GB memory-pressure scenario.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "assertion_id": "A038",
+      "assertion": "The same intents compose across Linux 3.18, 4.19, 5.15, and 6.18 with performance gains for fork + exec, batch unlink, and mmap overlap, while the underlying tool implementation can vary across versions.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        21
+      ],
+      "source_evidence_ids": [
+        "\u00a76.6, Fig.13"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Same intents compose across four kernel versions with consistent gains despite differing tool implementations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "assertion_id": "A039",
+      "assertion": "Limitations: unseen intents incur slow language model inference, tool-safe plans can be semantically wrong, porting requires suitable native tools for the target kernel, and the prototype compares specific recurring workloads.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        22
+      ],
+      "source_evidence_ids": [
+        "\u00a71 Challenge-I/II, \u00a77"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Cold-path LLM latency on unseen intents, probabilistic errors despite safety checks, porting requires suitable tools, prototype compared on specific recurring workloads.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "assertion_id": "A040",
+      "assertion": "Small kernel operations provide building blocks for new combinations while the kernel keeps control of execution and permissions, and the prototype shows gains for recurring, application-specific requests.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        23
+      ],
+      "source_evidence_ids": [
+        "\u00a77, \u00a79"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Composable fine-grained primitives as building blocks, kernel retains execution/permission control, gains shown for recurring application-specific requests.",
+      "status": "ok"
+    }
+  ],
+  "qa_records": [
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "question_id": "Q01",
+      "condition": "question_only",
+      "answer": "I don't know. No paper or slides were provided, and this question asks about specific claims (the key gap, why eBPF fails to close it) that I cannot reliably reconstruct from general knowledge.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer states 'I don't know' and contains none of the required elements; no citations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "question_id": "Q02",
+      "condition": "question_only",
+      "answer": "I don't know. The specific figures on Linux syscall-interface evolution versus kernel code growth and syscall merge timelines were not provided.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No required figures or claims provided; answer is an admission of ignorance.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "question_id": "Q03",
+      "condition": "question_only",
+      "answer": "I don't know the paper's specific breakdown data. In general, fork+exec copies the parent's address space and page tables via fork, and exec then immediately discards most of that state to load a new binary, so the duplicated setup work is largely wasted; vfork avoids copying but suspends the parent and restricts the child's behavior, which is unsafe/limited. However, the specific numbers the paper cites are unavailable without the source.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Lacks all quantitative data (78.89%, 70.281%) and required elements beyond generic partial intuition; no citations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "question_id": "Q04",
+      "condition": "question_only",
+      "answer": "I don't know the paper's exact two-stage description or the formal isyscall interface definition.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No content provided; missing every required element.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "question_id": "Q05",
+      "condition": "question_only",
+      "answer": "I don't know. Without the paper I cannot describe its specific safety mechanisms (e.g., whether it uses sandboxing, capability checks, or static verification) applied to micro-syscalls.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No safety mechanisms described; answer is a non-answer.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "question_id": "Q06",
+      "condition": "question_only",
+      "answer": "I don't know the reported accuracy numbers or how the paper contrasts LLM planning against the oracle baseline.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Missing both accuracy figures and all required elements.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "question_id": "Q07",
+      "condition": "question_only",
+      "answer": "I don't know the paper's exact rationale, but plausibly coarse tools limit the LLM's search space and reduce unsafe or incorrect plans, with fine-grained tools introduced progressively as needed; the specific evaluation evidence is unavailable without the source.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Only speculative general reasoning, no required elements confirmed; no citations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "question_id": "Q08",
+      "condition": "question_only",
+      "answer": "I don't know the ablation numbers or the reported framework overhead percentage.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No ablation numbers or overhead figures provided.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "question_id": "Q09",
+      "condition": "question_only",
+      "answer": "I don't know the specific micro-benchmark and end-to-end speedup figures for fork+exec, batch unlink, or sliding mmap reported in the paper.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Missing all six result figures.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "question_id": "Q10",
+      "condition": "question_only",
+      "answer": "I don't know. Typically a static verifier would prove termination via loop bounds and finite instructions (similar to eBPF's verifier), but the paper's specific mechanism was not provided.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Only generic speculation about eBPF-style verification; paper's mechanism not given.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "question_id": "Q11",
+      "condition": "question_only",
+      "answer": "I don't know the evaluation results; in general, using stable, generic interfaces rather than version-specific kernel internals would suggest portability across kernel versions, but I cannot confirm the paper's findings or numbers.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No specific versions, results, or design property from the paper.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "question_id": "Q12",
+      "condition": "question_only",
+      "answer": "I don't know the paper's specific limitations section or its positioning claims relative to posix_spawn, vfork, io_uring, madvise, and eBPF.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No limitations or positioning claims provided.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "question_id": "Q01",
+      "condition": "deck",
+      "answer": "The gap: applications' goals span several system calls, so they repeatedly compose fixed kernel interfaces; coarse syscalls couple necessary work with incidental work, and adding a dedicated interface for every need is difficult due to compatibility (slide 3). Existing mechanisms fail because fixed syscalls leave applications assembling and coordinating sequences themselves, while eBPF-style customization only allows developers to insert policy/mechanism at supported points\u2014neither resolves a high-level goal into kernel-native operations at runtime (slide 4).",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        3,
+        4
+      ],
+      "judge_rationale": "Covers the composition gap and mechanism-vs-interface point via slides 3-4, but misses key answer-key elements: eBPF not designed to introduce customized syscalls / expertise burden, and prior approaches being development-time only. Partial credit.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "question_id": "Q02",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer says 'Not in deck' with no citations; all required statistics (LoC tripling, 26.7%, 400 days, clone3) missing.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "question_id": "Q03",
+      "condition": "deck",
+      "answer": "The deck gives no numerical breakdown of fork+exec redundant work. Slide 18 reports the microbenchmark: the specialized process-launch path is 69.83% lower latency than separate fork and exec. Slide 13 explains the mechanism: a specialized plan shares selected resources and the child completes planned operations inside the kernel, avoiding the parent wait used in the vfork path; separate parent/child plan segments support different work after creation. Specific breakdown of redundant work percentages is not in deck.",
+      "grade": 0.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        13,
+        18
+      ],
+      "judge_rationale": "Required breakdown data (copy_mm 78.89%, vfork 70.281%, mm_struct copy discarded by execve) absent; answer claims deck lacks it, giving only tangential slide 13/18 content. Missing nearly all required elements.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "question_id": "Q04",
+      "condition": "deck",
+      "answer": "Two progressive shifts: first, the isyscall interface\u2014applications submit a declarative intent and arguments, shifting the composition decision into the OS architecture (slides 4-5, 7). Second, hierarchical tool exposure\u2014planning starts with syscall-grained tools for basic functionality and, once hot intents are identified via invocation traces and kernel metrics, asynchronously refines by exposing lower-level tools and proposing optimized sequences (slide 10). isyscall changes how applications express requirements: instead of coordinating syscall sequences, they state a high-level goal resolved into kernel-native operations at runtime.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        4,
+        5,
+        7,
+        10
+      ],
+      "judge_rationale": "Gets isyscall declarative intent shift and kernel resolution, citing grounded slides. But the two architectural shifts given (isyscall interface, hierarchical tool exposure) differ from answer key's (micro-syscall decomposition, LLM planner backend), and arg decoupling/reuse element is missing.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "question_id": "Q05",
+      "condition": "deck",
+      "answer": "Safety is kept in the kernel, independent of the LLM: each tool validates arguments, permissions, and resource limits; resource handles mediate access to kernel objects; tools release global locks before returning; error handling reclaims resources and reverts tracked partial effects (slide 11). At plan level, the verifier checks bounded loops\u2014plans use a constrained loop representation with control progressing toward a finite bound (slide 12). Error handling reverts partial effects, ensuring runtime recovery (slide 11).",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        11,
+        12
+      ],
+      "judge_rationale": "Deck grounding is valid (slides 11-12) and covers safety-in-kernel, handles, locks, reverts, loop bounds. But six pre-execution check types, explicit all-or-nothing semantics, and 'LLM sidecar has no execution authority' as stated in the key are absent/partially covered.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "question_id": "Q06",
+      "condition": "deck",
+      "answer": "IntentOS achieves 98.38% mean accuracy (over four models, 31 intents across files, memory, communication) versus 66.74% for the oracle baseline that feeds the LLM kernel source and asks for a new syscall. This demonstrates that composing predefined, tool-based plans produces correct answers more often than direct kernel coding.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        17
+      ],
+      "judge_rationale": "Numbers (98.38%, 66.74%, four models, 31 intents, three domains) match slide 17, but key interpretive elements missing: reasoning-space-narrowing is essential, raw kernel code too complex, no recompilation. Only a partial interpretation is given.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "question_id": "Q07",
+      "condition": "deck",
+      "answer": "Hierarchical tool exposure reduces the number of choices the planner must consider at a time (slide 10). IntentOS starts with syscall-grained tools to obtain basic functionality, identifies hot intents via invocation traces and kernel metrics, then asynchronously exposes selected lower-level tools and proposes an optimized sequence\u2014so the LLM only refines with finer tools for intents that actually recur.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        10
+      ],
+      "judge_rationale": "Grounded in slide 10; covers syscall-grained start, hot-intent identification, finer tools. Missing: top-down hierarchical decomposition framing, deferred loading, and explicit narrowing-reduces-hallucinations rationale.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "question_id": "Q08",
+      "condition": "deck",
+      "answer": "Slide 19 shows caching removes most repeat-call latency: with cached plans, fork+exec drops from 56,340 ms to 4.56 ms, batch unlink from 26,477 ms to 4.40 ms, sliding mmap from 28,816 ms to 8,742 ms; the cached path skips LLM inference entirely. A specific ablation of plan-execution-framework overhead relative to tool execution is not in deck.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        19
+      ],
+      "judge_rationale": "Cached/uncached latencies and speedup implications correctly grounded in slide 19, but framework overhead percentage (6.714%) and its negligibility claim are missing; several required elements absent.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "question_id": "Q09",
+      "condition": "deck",
+      "answer": "Micro-benchmarks (slide 18): fork+exec-style process launch 69.83% lower latency; batch deletion 20.69% lower deletion overhead; sliding mmap microbenchmark result is not in deck. End-to-end applications (slide 20): BusyBox ash background jobs 17.55% lower submission latency; Unix rm cleanup of Redis/Coreutils build artifacts 6.97% lower execution time; Nginx with sliding-mmap grep (5 GB limit) 75.52% lower performance impact. Cached-vs-uncached isyscall latencies are in slide 19.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        18,
+        19,
+        20
+      ],
+      "judge_rationale": "Most numbers correct (69.83%, 20.69%, 17.55%, 6.97%, 75.52%) with citations, but sliding mmap microbenchmark (10.89% overhead, 94.49% page cache reduction) explicitly missing, and beats-unlinkat detail not stated.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "question_id": "Q10",
+      "condition": "deck",
+      "answer": "The static verifier checks plan-level loop bounds: plans use a constrained loop representation, and the verifier checks that control progresses toward a finite bound (slide 12). This is needed because plans execute inside the kernel, so unbounded control flow could hang kernel execution; bounded plan execution is complementary to runtime tool resource checks (slides 11, 12).",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        11,
+        12
+      ],
+      "judge_rationale": "Covers constrained loops, finite bound, and kernel-hang rationale via slides 11-12, but key detail on loop-control groups separated from tool args and statically specified initial condition/iteration rule check is missing.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "question_id": "Q11",
+      "condition": "deck",
+      "answer": "Same intents compose across Linux 3.18, 4.19, 5.15, and 6.18 under QEMU-KVM, preserving performance gains for fork+exec, batch unlink, and mmap overlap, while the underlying tool implementations vary across versions (slide 21). It demonstrates the intent abstraction's version independence: the submitted intent is preserved even as tool implementations change.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        21
+      ],
+      "judge_rationale": "Versions, QEMU-KVM, same intents, differing tools, and version-independence point present with valid citation, but the key's framing of decoupling intent from mechanism / accelerating system evolution semantics-stability claim only partially captured.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "question_id": "Q12",
+      "condition": "deck",
+      "answer": "Acknowledged limits: unseen intents still incur slow LLM inference (cold-path latency); tool-safe plans can be semantically wrong (verification doesn't establish semantic accuracy); porting requires suitable native tools; the prototype compares only specific recurring workloads (slides 12, 22). IntentOS is positioned alongside established mechanisms: posix_spawn/vfork are compared as traditional paths for common calls\u2014it avoids the vfork parent-wait path (slide 13), and it complements mechanisms like eBPF by resolving high-level goals into kernel-native operations at runtime rather than inserting policy at fixed points (slide 4). The deck does not detail io_uring or madvise comparisons.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        4,
+        12,
+        13,
+        22
+      ],
+      "judge_rationale": "Covers cold-path latency, semantic-error limitation, complement-not-replace positioning (eBPF, vfork) with citations. Missing: LLM runtime need not be ported into kernel, direct construction over micro-syscalls by developers; io_uring/madvise not addressed though admitted.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "question_id": "Q01",
+      "condition": "source_paper",
+      "answer": "The key gap: because apps' intents are diverse, syscalls' fixed, general-purpose semantics limit the flexibility and performance of syscall composition. Existing customization mechanisms (e.g., eBPF) fail to close it because they are designed for customized kernel mechanisms (in-kernel extension logic at predefined hooks) rather than kernel abstractions and interfaces, they face strict safety/performance restrictions requiring expertise, and development-time approaches miss runtime discovery and optimization of hot syscall compositions.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Covers all four required elements: fixed syscall semantics limiting flexibility/performance, mechanisms targeting mechanisms not abstractions/interfaces, eBPF not designed for custom syscalls plus expertise requirement, and development-time approaches missing runtime composability.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "question_id": "Q02",
+      "condition": "source_paper",
+      "answer": "From Linux 3.0 to 6.18 (~14 years), lines of kernel code nearly tripled while the number of syscalls increased by only 26.7%. Analysis of proposal-to-merge time since v2.6 shows nearly 40% of new syscalls take more than 400 days to merge; e.g., clone3 took nearly a decade from mailing-list proposal to release.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All elements present: LoC nearly tripled, 26.7% syscall growth, ~40% of syscalls taking over 400 days, and clone3 taking nearly a decade.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "question_id": "Q03",
+      "condition": "source_paper",
+      "answer": "In fork+exec, fork blindly invokes copy_mm/dup_mm to create a full CoW copy of the parent's address space (allocating a new mm_struct and copying all PTEs), only for execve's exec_mmap to immediately discard it and allocate a new mm via mm_alloc. vfork avoids the copy by sharing mm_struct, but forces the parent to block until the child releases the shared mm, introducing other redundant operations. Figure 2 breakdown: copy_mm accounts for 78.89% of fork's latency (82185 ns vs 78 ns shared), and vfork's waiting accounts for 70.281% of its latency \u2014 so vfork is not satisfactory due to blocking and its own overheads.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All required elements present: fork copies mm that execve discards, copy_mm at 78.89% of fork latency, vfork sharing mm but blocking parent, 70.281% waiting latency, and new overheads making vfork unsatisfactory.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "question_id": "Q04",
+      "condition": "source_paper",
+      "answer": "Shift 1: decompose coarse-grained monolithic syscall functions into fine-grained, composable sub-functions called micro-syscalls, exposing more internal optimization opportunities within a single kernel trap. Shift 2: impose LLMs as the planning backend so developers don't orchestrate micro-syscalls manually and kernel runtime state can inform composition. The isyscall interface changes expression from imperative discrete syscalls ('how': socket, bind, listen) to declarative natural-language intents specifying what to achieve ('open files a, b, c...'), with args decoupled as an args-list so plans are reusable.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Includes both shifts (micro-syscall decomposition, LLM planner backend), imperative-to-declarative intent shift, and argument decoupling for plan reuse.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "question_id": "Q05",
+      "condition": "source_paper",
+      "answer": "Safety is independent of LLM correctness because micro-syscalls are treated like syscalls with syscall-level security mechanisms, safe under arbitrary combinations/orchestration regardless of plan provenance. Mechanisms: (1) pre-execution security checking of arguments (six check types: user-pointer, existence, length/offset/overflow, permission/capability/ownership, resource-limit, illegal flag combination) to stop malicious parameters or privileged operations; (2) kernel resources are protected in kernel space and exposed only via object handles, preventing raw pointer manipulation, reducing attack surface, and enabling rollback with all-or-nothing semantics; (3) lock reentrancy \u2014 no global locks retained across micro-syscall boundaries, preventing inherited lock state, cross-node deadlocks, and stuck kernel states; failures are rolled back.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All safety elements present: independence from LLM correctness, six pre-execution check types, object handles, lock reentrancy, rollback/all-or-nothing semantics. Minor omission of the LLM sidecar-no-execution-authority phrasing, but core mechanisms fully covered.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "question_id": "Q06",
+      "condition": "source_paper",
+      "answer": "Averaged over four models and 31 intents in three domains (FS, MEM, COMM), IntentOS achieves 98.38% accuracy while the oracle baseline (LLM given raw kernel source to generate new syscalls) achieves 66.74%. This demonstrates that narrowing the reasoning space to self-contained, syscall-grained micro-syscall tool sequences enables accurate runtime composition, whereas raw kernel code is too complex for accurate reasoning \u2014 and IntentOS needs no recompilation.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All elements present: 98.38% vs 66.74%, four models/31 intents/three domains, narrowing reasoning space essential, raw kernel code too complex, no recompilation needed.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "question_id": "Q07",
+      "condition": "source_paper",
+      "answer": "Multi-stage evolution uses top-down decomposition: parent syscall tools and their derived sub-tools form a multi-level hierarchy with sub-tools inheriting context (dependency order, primary functionality, argument descriptions, relations). Stage 1 restricts the LLM to syscall-grained top-level tools, guaranteeing basic correctness and high accuracy for classic POSIX semantics. Later stages, using intent traces and kernel metrics, identify hot/critical intents and use tool search and deferred loading to progressively substitute coarse tools with fine-grained ones for optimization. Starting with all tools at once would present an unmanageably large decision space, increasing decision errors and hallucinations; staged narrowing limits the tools considered per inference and reduces errors, with offline developer review/rollback handling severe hallucinations.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All six elements present: top-down hierarchical decomposition with inheritance, stage-1 syscall-grained tools for correctness, later fine-grained substitution for performance, intent traces/kernel metrics for hot intents, tool search/deferred loading, and narrowed decision space reducing errors/hallucinations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "question_id": "Q08",
+      "condition": "source_paper",
+      "answer": "Ablation (Table 4): without cached plans (full LLM reasoning per intent on the critical path), latencies are 56340 ms (fork+exec), 26477 ms (batch unlink), 28816 ms (sliding mmap); with cached plans they drop to 4.56 ms, 4.40 ms, and 8742 ms \u2014 speedups up to 12378\u00d7 (batch unlink 6020\u00d7, sliding mmap 3.3\u00d7 due to page-fault configuration overhead on large memory). Latency breakdown (Figure 14) shows the agentic plan execution framework overhead (plan retrieval, argument parsing, extra pointer accesses) is at most 6.714% of isyscall latency \u2014 negligible relative to tool execution.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All required numbers present: 56340/26477/28816 ms without plans, 4.56/4.40/8742 ms with plans, speedups 12378x/6020x/3.30x, page-fault configuration cause, 6.714% framework overhead, and negligible framing.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "question_id": "Q09",
+      "condition": "source_paper",
+      "answer": "fork+exec: micro-benchmark shows up to 69.83% latency reduction vs separate fork+exec (outperforming fork and vfork across executable sizes; vfork's sync wait can even increase latency); end-to-end Busybox-ash shell integration yields up to 17.55% latency reduction for launching background jobs. batchunlink: micro-benchmark reduces file deletion overhead by at most 20.69% over iterative unlink (also beating unlinkat via fewer lock acquisitions/metadata commits); end-to-end Unix rm on Redis/Coreutils build artifacts cuts total execution time by 6.97%. slidingmmap: micro-benchmark keeps data access latency comparable to mmap (at most 10.89% overhead) while cutting page-cache footprint by up to 94.49% via fixed ~16MB window and Direct I/O; end-to-end Nginx+grep under memory pressure shows up to 75.52% lower performance impact on frontend Nginx than other grep methods.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All micro- and end-to-end numbers match the key: 69.83%/17.55%, 20.69% beating unlinkat/6.97%, 10.89% overhead with 94.49% page-cache reduction/75.52% for Nginx+grep.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "question_id": "Q10",
+      "condition": "source_paper",
+      "answer": "The static verifier checks bounded loops: agentic plans use a constrained loop structure where each loop-control group is separated from tool arguments and statically specified. When a new plan is created, the verifier checks that each loop-control group's initial condition and iteration rule can reach its termination condition, guaranteeing plans terminate in finite steps. This is needed because plans execute inside the kernel \u2014 an unbounded loop would hang the kernel indefinitely during an isyscall, blocking the calling process and kernel resources.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All elements present: constrained loop structure, loop-control groups separated from args and statically specified, verifier checking initial condition/iteration rule reach termination, finite-step guarantee, and prevention of indefinite kernel hang.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "question_id": "Q11",
+      "condition": "source_paper",
+      "answer": "IntentOS was tested with identical intents across four Linux versions (3.18, 4.19, 5.15, 6.18) in QEMU-KVM: even though underlying tool implementations differ across versions, it composes valid optimized plans and consistently delivers performance improvements (fork+exec and batch unlink) on all versions. This demonstrates the design property of decoupling intent from mechanism \u2014 high-level intents remain compatible with kernel evolution, keeping semantic construction stable despite kernel API changes and accelerating system evolution.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All elements present: four versions (3.18, 4.19, 5.15, 6.18), identical intents, differing tool implementations with consistent performance improvements, and decoupling intent from mechanism keeping semantics stable.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "intent-os-kernel",
+      "deck_id": "intent-os-kernel-GRAD30",
+      "question_id": "Q12",
+      "condition": "source_paper",
+      "answer": "Acknowledged limitations: cold-path latency of LLM inference on unseen intents and probabilistic errors (hallucinations) under ambiguous hints; mitigation includes plan caching, verifier checks, rollback/offline developer review, and dry-run interfaces. The paper positions IntentOS as a complement, not replacement, for posix_spawn, vfork, io_uring, madvise, and eBPF: it is worthwhile for workloads with recurring intents and large semantic composition spaces, where it adds flexible runtime composition atop fixed OS interfaces (developers can also directly compose micro-syscalls, with the LLM Planner as a faster, more flexible synthesis path). It emphasizes enhancement and a seamless evolution path for existing ecosystems, with the LLM runtime kept outside the kernel (sidecar, no execution capability).",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All elements present: cold-path LLM latency, probabilistic errors on unseen intents, LLM runtime outside the kernel, non-replacement stance on posix_spawn/vfork/io_uring/madvise/eBPF, complement for recurring intents/large composition spaces, and direct micro-syscall construction option.",
+      "status": "ok"
+    }
+  ],
+  "provenance": {
+    "git_sha": "40178f7",
+    "timestamp": "2026-12-07T03:47:09.450555Z",
+    "model_roles": {
+      "reference_extraction": "deepseek-v4.1-flash",
+      "verification": "glm-5.3-flash",
+      "evidence_judge": "deepseek-v4.1-flash",
+      "slide_qa": "glm-5.3-flash",
+      "answer_judge": "glm-5.3-flash",
+      "visual": "deepseek-v4.1-flash"
+    },
+    "primary_model": "glm-5.3-flash",
+    "prompt_versions": {
+      "reference_extraction": "claims-0.1.0",
+      "verification": "verify-0.1.0"
+    },
+    "reference_content_hash": "0ea5143e2b02cd60e024ce39e597b515f037c2d3a405c45a03a3e4f36f0bec7f",
+    "reference_reviewer": {
+      "reviewer_id": "verification_agent/40178f7",
+      "review_date": "2026-12-06",
+      "decision": "approved",
+      "notes": "Agent-verified (verify-0.1.0); checks: verbatim, counts, profiles, dedup, entailment, QA, prereqs. Actions: ['fixed verbatim excerpts', 'warnings: claim count 22 outside 12-20']"
+    },
+    "reference_review_status": "verified",
+    "deck_id": "intent-os-kernel-GRAD30",
+    "profile_id": "GRAD30"
+  }
+}

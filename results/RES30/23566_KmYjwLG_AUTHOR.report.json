@@ -1,0 +1,1895 @@
+{
+  "paper_id": "23566_KmYjwLG",
+  "deck_id": "23566_KmYjwLG_AUTHOR",
+  "profile_id": "RES30",
+  "scorecard": {
+    "iwcc": 0.29591836734693877,
+    "essential_recall": 0.09090909090909091,
+    "unweighted_required_coverage": 0.2631578947368421,
+    "eg": 0.48,
+    "sf": 0.90625,
+    "critical_error_count": 0,
+    "critical_error_categories": [],
+    "depth_fit": 0.8269230769230769,
+    "pk": 1.0,
+    "cr": 0.7,
+    "la": 1.0,
+    "audience_adaptation": 0.8817307692307692,
+    "budget_compliance": 1.0,
+    "weighted_claim_efficiency": 1.45,
+    "redundancy_ratio": 0.0423841059602649,
+    "information_density": 0.7016666666666667,
+    "words_per_slide": 84.2,
+    "density_score": 0.7016666666666667,
+    "target_wps": 120.0,
+    "word_count": 842.0,
+    "actual_slides": 10,
+    "max_slides": 25,
+    "required_claim_count": 19,
+    "evidence_claim_count": 9,
+    "assertion_count": 16,
+    "claim_unknown_count": 0,
+    "evidence_unknown_count": 0,
+    "assertion_unknown_count": 0,
+    "prerequisite_ordering": NaN,
+    "narrative_flow": 0.4,
+    "narrative_flow_items": [
+      {
+        "item": "agenda_roadmap",
+        "passed": false,
+        "rationale": "No agenda/outline/roadmap slide; deck moves straight from title to background."
+      },
+      {
+        "item": "logical_arc_problem_method_results_limitations",
+        "passed": true,
+        "rationale": "Follows problem (L2O divergence, Slide 3), theory/method (Slide 4-5), results (Slides 6-7). Limitations/future work not explicitly addressed, but the arc is largely intact for a short 8-slide talk."
+      },
+      {
+        "item": "transitions",
+        "passed": false,
+        "rationale": "Slides move abruptly; some bridging questions exist ('Can we explicitly remove...'), but no explicit connective titles like 'Method' or 'Results' linking sections."
+      },
+      {
+        "item": "consistent_framing",
+        "passed": true,
+        "rationale": "Consistent terminology (update rule, P_k, b_k, L2O-PA) and uniform slide formatting throughout."
+      },
+      {
+        "item": "signposting",
+        "passed": false,
+        "rationale": "Only page numbers 1/8-8/8; no section headers or progress indicators beyond generic slide titles."
+      }
+    ],
+    "visual_quality": 0.8,
+    "visual_quality_items": [
+      {
+        "item": "font_size_legible",
+        "passed": true,
+        "rationale": "Body text and math are legible across slides; titles are clearly larger and bold."
+      },
+      {
+        "item": "contrast",
+        "passed": true,
+        "rationale": "Dark text on white background throughout; title slide blue title has adequate contrast."
+      },
+      {
+        "item": "no_overflow_clipping",
+        "passed": true,
+        "rationale": "No visible truncation; slide 3 footnote wraps but remains within the slide."
+      },
+      {
+        "item": "alignment",
+        "passed": true,
+        "rationale": "Content follows a consistent left-aligned layout with centered headings and equations on a grid."
+      },
+      {
+        "item": "consistent_template",
+        "passed": false,
+        "rationale": "Footer page numbering is inconsistent: slides show '1/8' through '8/8' but references slides show '9 / 8' and '10 / 8', exceeding the stated total. Title slide also differs in style from content slides, which is acceptable, but the 9/8, 10/8 numbering is a clear inconsistency/error."
+      },
+      {
+        "item": "figure_legibility",
+        "passed": true,
+        "rationale": "Convergence plots on slides 6-7 are crisp with readable axis ticks, labels, and legends."
+      },
+      {
+        "item": "label_completeness",
+        "passed": true,
+        "rationale": "All plots have x/y axis labels, legends, and figure captions; equations are well annotated."
+      },
+      {
+        "item": "density_sane",
+        "passed": true,
+        "rationale": "Content per slide is reasonable; slide 3 is denser but still organized with lists and a footnote."
+      },
+      {
+        "item": "color_consistency",
+        "passed": true,
+        "rationale": "Coherent palette: black text, blue accents for links/figure labels, consistent plot color series."
+      },
+      {
+        "item": "whitespace_balance",
+        "passed": false,
+        "rationale": "Slides 5 and 8 are very sparse with large empty regions (content occupies only the middle band), noticeably unbalanced relative to denser slides like 2-4; margins elsewhere are fine."
+      }
+    ],
+    "visual_overflow": {
+      "per_slide_words": [
+        29,
+        112,
+        139,
+        119,
+        42,
+        69,
+        75,
+        12,
+        170,
+        55
+      ],
+      "overflow_flags": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "overflow_count": 0,
+      "overflow_ratio": 0.0,
+      "density_sane": true,
+      "word_threshold": 250
+    },
+    "ca": 0.25,
+    "ca_deck": 0.25,
+    "ca_paper": 1.0,
+    "ca_question_only": 0.5,
+    "ca_delta": -0.25,
+    "qa_records": [
+      {
+        "paper_id": "23566_KmYjwLG",
+        "deck_id": "23566_KmYjwLG_AUTHOR",
+        "question_id": "Q01",
+        "condition": "question_only",
+        "answer": "Generic L2O update rules are unstructured black boxes that lack convergence guarantees, generalize poorly beyond their training distribution/longer horizons, and can diverge; adding mathematical structure (mirrors of classical optimization algorithms) improves convergence, stability, and generalization. (cited_slide_ids: [])",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Covers black-box free update rule and poor OOD generalization, but does not explicitly mention overfitting to training problems. No slide citations (cap 0.5).",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23566_KmYjwLG",
+        "deck_id": "23566_KmYjwLG_AUTHOR",
+        "question_id": "Q02",
+        "condition": "question_only",
+        "answer": "(1) Asymptotic fixed point condition: for a minimizer x*, the update should satisfy x* - x* - \u0394(x*, f) = 0, i.e., x* is a fixed point of the update; (2) global convergence / sufficient decrease condition: the update direction yields monotone descent toward the optimum (no divergence) for all iterates.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "States fixed point condition and global convergence, but describes convergence as 'monotone descent toward the optimum' rather than sequence converging to a minimizer; also no citations (cap 0.5).",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23566_KmYjwLG",
+        "deck_id": "23566_KmYjwLG_AUTHOR",
+        "question_id": "Q03",
+        "condition": "question_only",
+        "answer": "The update direction must take the form of a (preconditioned) gradient step: \u0394(x, f) = -A(x) \u2207f(x), i.e., a negatively-scaled gradient with some matrix A related to the Jacobian of the update.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Captures preconditioned gradient form A(x)\u2207f but omits the additive bias term b_k that tends to zero, a required element. No citations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23566_KmYjwLG",
+        "deck_id": "23566_KmYjwLG_AUTHOR",
+        "question_id": "Q04",
+        "condition": "question_only",
+        "answer": "It reduces to a proximal-gradient form: x_{k+1} = x_k - A \u2207g(x_k) - A \u2207h(x_{k+1}), equivalently x_{k+1} = prox_{A h}(x_k - A \u2207g(x_k)) with A symmetric positive definite, i.e., a preconditioned gradient step followed by a proximal (implicit) step for the nonsmooth term.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Correctly gives preconditioned proximal gradient form prox_{Ah}(x_k - A\u2207g(x_k)) but omits the bias term b_k tending to zero. No citations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23566_KmYjwLG",
+        "deck_id": "23566_KmYjwLG_AUTHOR",
+        "question_id": "Q05",
+        "condition": "question_only",
+        "answer": "It includes a learned diagonal preconditioner A_k (scales the gradient of the smooth term), a learned diagonal balancing/bias term (shifts the fixed point to handle different problem scaling), a learned proximal/accelerator for the nonsmooth term (an implicit step prox_{A h}), and a learned diagonal accelerator/monitoring term governing momentum/step sizes; the preconditioner sets step sizes per coordinate, the balancing term adapts to feature scales, and the accelerator adds longer-horizon momentum-like corrections.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Identifies preconditioner, balancing, and accelerator components with roles, but does not explicitly name the two bias terms b_{1,k}, b_{2,k} as required. No citations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23566_KmYjwLG",
+        "deck_id": "23566_KmYjwLG_AUTHOR",
+        "question_id": "Q06",
+        "condition": "question_only",
+        "answer": "Diagonal matrices preserve symmetry/positive definiteness cheaply, guarantee invertibility with simple parameterizations, avoid the cost and instability of learning full matrices, and still give per-coordinate adaptive scaling (like AdaGrad/Adam). In the practical model each diagonal entry is parameterized via a small neural network that outputs positive diagonal entries (e.g., through a parameterization ensuring positive definiteness) conditioned on current iterates/gradients.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Gives reasons for diagonal matrices (cheap, adaptive per-coordinate scaling) but misses the efficient proximal-operator justification and the coordinate-wise LSTM shared-across-coordinates parameterization. No citations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23566_KmYjwLG",
+        "deck_id": "23566_KmYjwLG_AUTHOR",
+        "question_id": "Q07",
+        "condition": "question_only",
+        "answer": "They concluded the bias terms b_{1,k} and b_{2,k} did not help (learning them gave negligible improvement and could hurt), so they fixed them (typically to zero) in practice, justified by ablation results showing performance was essentially unchanged without them.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Correctly concludes biases were fixed to zero as they did not help, but omits the evidence that norms decreased toward (but not exactly) zero and the theoretical requirement that biases converge to zero. No citations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23566_KmYjwLG",
+        "deck_id": "23566_KmYjwLG_AUTHOR",
+        "question_id": "Q08",
+        "condition": "question_only",
+        "answer": "L2O-PA achieves roughly 2x to 3x speedup over FISTA in-distribution, and retains a smaller but still substantial speedup (roughly 1.5x-2x) out-of-distribution, while generic L2O baselines degrade or diverge OOD. (Exact figures depend on the target tolerance; approximate values.)",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Quantitative claims are incorrect vs. the key (2-3x vs ~100x in-distribution; 1.5-2x vs >10x OOD) \u2014 textually wrong, graded 0.0 but capped noted; no citations. Incorrect content warrants 0.0, capped at 0.5 per rules though content itself is wrong.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23566_KmYjwLG",
+        "deck_id": "23566_KmYjwLG_AUTHOR",
+        "question_id": "Q09",
+        "condition": "question_only",
+        "answer": "L2O-PA transfers well to the real BSDS500 data, outperforming FISTA on the OOD data, whereas generic L2O baselines fail to generalize \u2014 they converge slowly or diverge when tested on the real data despite training on synthetic LASSO problems.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Content is textually correct (L2O-PA transfers to BSDS500 OOD data, generic L2O fails to generalize), meeting all required elements, but no slide citations so capped at 0.5 per deck-condition rule.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23566_KmYjwLG",
+        "deck_id": "23566_KmYjwLG_AUTHOR",
+        "question_id": "Q10",
+        "condition": "question_only",
+        "answer": "L2O-PA generalized to much longer horizons than it was trained on, maintaining/steadily improving convergence where generic L2O baselines, which extrapolated poorly and often diverged or stopped improving on longer horizons, and it also outperformed FISTA in speed.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Covers stable long-horizon behavior vs. diverging baselines and speed advantage over FISTA, but omits the late-iteration convergence difficulty and the specific early acceleration figures. No citations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23566_KmYjwLG",
+        "deck_id": "23566_KmYjwLG_AUTHOR",
+        "question_id": "Q11",
+        "condition": "question_only",
+        "answer": "The structural skeleton of the update (which steps are taken and their order \u2014 gradient step, proximal step, momentum) should be mathematically grounded to guarantee convergence, while the continuous parameters within that structure (preconditioners, balancing, accelerators) can be learned by neural networks.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Captures the skeleton-vs-learned-parameters split and learning preconditioner/accelerator within proximal gradient structure, but does not explicitly state that mathematical structure provides generalization. No citations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23566_KmYjwLG",
+        "deck_id": "23566_KmYjwLG_AUTHOR",
+        "question_id": "Q12",
+        "condition": "question_only",
+        "answer": "The theory requires the objective to be convex (smooth plus nonsmooth convex composite), limiting applicability to nonconvex problems like deep learning training. Future directions mentioned include extending the analysis to nonconvex settings, e.g., via conditions on saddle points/PL-type conditions or other structure beyond convexity.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Identifies the convex composite assumption and nonconvex extension as future work, but omits the longer-horizon extension mentioned in the key. No citations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23566_KmYjwLG",
+        "deck_id": "23566_KmYjwLG_AUTHOR",
+        "question_id": "Q01",
+        "condition": "deck",
+        "answer": "Generic L2O searches over the space of all continuous operators d: R^n\u2192R^n, which is too large; learned rules may diverge on unseen instances and some operators are invalid (no fixed point like d(x)=x+1, or non-convergent like d(x)=2x). Adding mathematical structure explicitly removes these invalid operators from the searching space.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          3
+        ],
+        "judge_rationale": "Cited Slide 3 supports the answer (operator space too large, divergence on unseen instances, invalid operators). However the key's required elements 'overfitting' and 'poor out-of-distribution generalization' are only partially/implicitly covered (divergence on unseen instances), not stated as overfitting/generalization failure.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23566_KmYjwLG",
+        "deck_id": "23566_KmYjwLG_AUTHOR",
+        "question_id": "Q02",
+        "condition": "deck",
+        "answer": "(1) If xk is an optimal solution, then xk+1 = xk (asymptotic fixed point condition), and (2) the sequence {xk} must converge to one of the optimal solutions (global convergence condition).",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          4
+        ],
+        "judge_rationale": "Answer matches the key exactly: asymptotic fixed point condition (xk optimal implies xk+1=xk) and global convergence (sequence converges to an optimal solution); Slide 4 directly supports it.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23566_KmYjwLG",
+        "deck_id": "23566_KmYjwLG_AUTHOR",
+        "question_id": "Q03",
+        "condition": "deck",
+        "answer": "The update must take the form xk+1 = xk \u2212 Pk \u2207f(xk) \u2212 bk, where Pk \u2208 R^{n\u00d7n} is bounded and bk \u2192 0 as k \u2192 \u221e \u2014 i.e., a preconditioned gradient step plus a vanishing bias term. Instead of learning dk freely, one learns a preconditioner Pk and bias bk.",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          4
+        ],
+        "judge_rationale": "Answer matches Theorem 1's structure (xk+1 = xk - Pk grad f(xk) - bk, Pk bounded, bk -> 0); Slide 4 directly supports it.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23566_KmYjwLG",
+        "deck_id": "23566_KmYjwLG_AUTHOR",
+        "question_id": "Q04",
+        "condition": "deck",
+        "answer": "Not in deck. The deck only states (Slide 5) that results were extended to convex non-smooth functions and longer-horizon update rules, without giving Theorem 3's structured form (e.g., proximal/preconditioned proximal updates).",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No answer given; explicitly says content is not in the deck. None of the required elements provided, no citation.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23566_KmYjwLG",
+        "deck_id": "23566_KmYjwLG_AUTHOR",
+        "question_id": "Q05",
+        "condition": "deck",
+        "answer": "Not in deck. Slide 5 only mentions extending results to longer-horizon update rules; the update rule (17) and its learned components are not described in the slides.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No answer given; admits the deck does not contain update rule (17) components. None of the required elements provided.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23566_KmYjwLG",
+        "deck_id": "23566_KmYjwLG_AUTHOR",
+        "question_id": "Q06",
+        "condition": "deck",
+        "answer": "Not in deck.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No answer given. None of the required elements provided, no citation.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23566_KmYjwLG",
+        "deck_id": "23566_KmYjwLG_AUTHOR",
+        "question_id": "Q07",
+        "condition": "deck",
+        "answer": "Not in deck. The deck reports LASSO experiments (Slide 6) but contains no details about learning or ablating bias terms b_{1,k}, b_{2,k}.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No answer given. None of the required elements provided, no citation.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23566_KmYjwLG",
+        "deck_id": "23566_KmYjwLG_AUTHOR",
+        "question_id": "Q08",
+        "condition": "deck",
+        "answer": "Not in deck. Slide 6 shows the in-distribution logistic regression comparison curves (L2O-PA vs FISTA etc.), but no quantitative speedup numbers are given in the slide content.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No quantitative speedups provided; key requires specific numbers (10 iters ~100x, ~100 iters >10x), none present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23566_KmYjwLG",
+        "deck_id": "23566_KmYjwLG_AUTHOR",
+        "question_id": "Q09",
+        "condition": "deck",
+        "answer": "Not in deck. Slide 7 shows the OOD LASSO (train synthetic, test BSDS500) comparison plot, but the slide images/figures provide no quantitative comparative statement beyond showing L2O-PA among the baselines; specific conclusions about generic L2O baselines are not stated in text.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No comparative conclusion given; required elements (L2O-PA converges, baselines fail, OOD setting) not stated.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23566_KmYjwLG",
+        "deck_id": "23566_KmYjwLG_AUTHOR",
+        "question_id": "Q10",
+        "condition": "deck",
+        "answer": "Not in deck. The slides contain no CIFAR-10 logistic regression longer-horizon experiment or its generalization behavior.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No answer given; required behavioral elements (stability, early acceleration, late-iteration difficulty) entirely missing.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23566_KmYjwLG",
+        "deck_id": "23566_KmYjwLG_AUTHOR",
+        "question_id": "Q11",
+        "condition": "deck",
+        "answer": "The deck suggests the answer only implicitly: a 'good' update rule is not totally free \u2014 the mathematically grounded part is the structure of the update (a bounded preconditioner Pk and a vanishing bias bk multiplying/adding the gradient), while the learnable part is the parameters such as Pk and bk. Beyond this (Slide 4), the deck does not detail which parts are learned.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          4
+        ],
+        "judge_rationale": "Slide 4 supports the grounded structure (bounded preconditioner Pk, vanishing bias bk, 'good update rule is not totally free', learn Pk and bk). But key elements about learning an accelerator and constructing the update as preconditioned proximal gradient descent are missing, so partial credit.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23566_KmYjwLG",
+        "deck_id": "23566_KmYjwLG_AUTHOR",
+        "question_id": "Q12",
+        "condition": "deck",
+        "answer": "Not in deck. The slides do not state the convexity assumption limiting the method's scope or future directions to relax it (beyond mentioning extension to convex non-smooth functions in Slide 5).",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No answer; convexity assumption and future directions (nonconvex extension, longer horizons per the key) not provided.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23566_KmYjwLG",
+        "deck_id": "23566_KmYjwLG_AUTHOR",
+        "question_id": "Q01",
+        "condition": "source_paper",
+        "answer": "Generic L2O parameterizes the update direction as a totally free black-box network, which can overfit training problems and fails to generalize to out-of-distribution test problems; e.g., a free d_k need not fix a minimizer (x_{k+1}=x_k at a solution). Adding math-derived conditions (fixed point, global convergence) regularizes the update rule and improves stability/generalization.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Covers black-box/free update rule, overfitting, and poor OOD generalization, matching answer key.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23566_KmYjwLG",
+        "deck_id": "23566_KmYjwLG_AUTHOR",
+        "question_id": "Q02",
+        "condition": "source_paper",
+        "answer": "The Asymptotic Fixed Point Condition \u2014 if x_k is a minimizer x*, then the next iterate stays fixed, i.e., d_k(x*,0) \u2192 0 as k\u2192\u221e (FP1) \u2014 and the Global Convergence condition \u2014 any sequence {x_k} generated by the rule converges to a minimizer of the objective (GC1).",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Both conditions (asymptotic fixed point: iterates fixed at minimizer; global convergence: sequence converges to minimizer) present and correct.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23566_KmYjwLG",
+        "deck_id": "23566_KmYjwLG_AUTHOR",
+        "question_id": "Q03",
+        "condition": "source_paper",
+        "answer": "By Theorem 1, d_k(x_k,\u2207f(x_k)) = P_k\u2207f(x_k) + b_k, so the update must take the form x_{k+1} = x_k \u2212 P_k\u2207f(x_k) \u2212 b_k, with P_k (a preconditioner) bounded and b_k (a bias) \u2192 0 as k\u2192\u221e.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Correct Theorem 1 form d_k = P_k\u2207f(x_k) + b_k with bounded P_k and b_k\u21920.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23566_KmYjwLG",
+        "deck_id": "23566_KmYjwLG_AUTHOR",
+        "question_id": "Q04",
+        "condition": "source_paper",
+        "answer": "Theorem 3 implies the structured rule x_{k+1} = prox_{r,P_k}(x_k \u2212 P_k\u2207f(x_k) \u2212 b_k), i.e., a preconditioned proximal gradient step: an explicit gradient step on smooth f with preconditioner P_k and bias b_k, followed by the preconditioned proximal operator on r; it reduces to standard PGD when b_k=0 and P_k=\u03b1I.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Correct preconditioned proximal gradient formula prox_{r,P_k}(x_k \u2212 P_k\u2207f(x_k) \u2212 b_k) with bias tending to zero.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23566_KmYjwLG",
+        "deck_id": "23566_KmYjwLG_AUTHOR",
+        "question_id": "Q05",
+        "condition": "source_paper",
+        "answer": "The learned components are: P_{1,k}, the preconditioner scaling the gradient steps (x_k \u2212 P_{1,k}\u2207f(x_k) and similarly for y_k) and setting the proximal metric; B_k, a balancing term blending the pre-updated x\u0302_k and \u0177_k ((I\u2212B_k)x\u0302_k + B_k \u0177_k) before the proximal step; A_k, an accelerator (extension of Nesterov momentum) in y_{k+1} = x_{k+1} + A_k(x_{k+1} \u2212 x_k); and biases b_{1,k}, b_{2,k} added to the x and y updates, analogous to b_k in (12).",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All four learned components (P_{1,k}, B_k, A_k, b_{1,k}, b_{2,k}) identified with correct roles.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23566_KmYjwLG",
+        "deck_id": "23566_KmYjwLG_AUTHOR",
+        "question_id": "Q06",
+        "condition": "source_paper",
+        "answer": "Diagonal matrices reduce the degrees of freedom, making the learned components easier to train, and permit efficient explicit formulas for the proximal operator prox_{r,p_k} for broad classes of r. In the practical model, P_{1,k}=diag(p_k), B_k=diag(b_k), A_k=diag(a_k) with p_k, b_k, a_k \u2208 R^n produced by a coordinate-wise LSTM (taking x_k and \u2207f(x_k)) followed by an MLP, with p_k, a_k passed through sigmoid/softplus activations to keep them positive.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Diagonal reduces degrees of freedom/training difficulty, enables efficient proximal operators, coordinate-wise LSTM parameterization; shared-across-coordinates point not explicit but all core elements present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23566_KmYjwLG",
+        "deck_id": "23566_KmYjwLG_AUTHOR",
+        "question_id": "Q07",
+        "condition": "source_paper",
+        "answer": "They concluded it is better to fix b_{1,k}=b_{2,k}=0 than to learn them (PBA beat PBA1, PBA2, PBA12). Justification: Theorem 4 requires both biases to converge to zero, otherwise convergence is violated; indeed, in the learned model ||b_{1,k}|| and ||b_{2,k}|| shrink to small values within a few iterations, and the parameterization (19) gives no guarantee they converge exactly to zero.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Fixing biases to zero is better, norms shrink but not exactly zero, and theory requires biases to converge to zero \u2014 all covered.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23566_KmYjwLG",
+        "deck_id": "23566_KmYjwLG_AUTHOR",
+        "question_id": "Q08",
+        "condition": "source_paper",
+        "answer": "In-distribution, L2O-PA converges to optimal solutions within 10 iterations, almost 100\u00d7 faster than FISTA (Figure 5). Out-of-distribution, L2O-PA still converges within 100 iterations, more than 10\u00d7 faster than FISTA (Figure 6).",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "In-distribution: 10 iterations, almost 100\u00d7 faster than FISTA; OOD: within 100 iterations, >10\u00d7 faster \u2014 matches key.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23566_KmYjwLG",
+        "deck_id": "23566_KmYjwLG_AUTHOR",
+        "question_id": "Q09",
+        "condition": "source_paper",
+        "answer": "On the OOD LASSO benchmark (synthetic training, BSDS500 real test), L2O-PA still converges to machine precision, whereas the generic L2O baselines L2O-DM and L2O-RNNprop struggle to converge even at optimality tolerance 10^{-2}.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "L2O-PA converges OOD to machine precision; L2O-DM and L2O-RNNprop struggle at 10^-2 tolerance.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23566_KmYjwLG",
+        "deck_id": "23566_KmYjwLG_AUTHOR",
+        "question_id": "Q10",
+        "condition": "source_paper",
+        "answer": "Trained on short horizons (100 iterations), L2O-PA converged stably over both near and long horizons (10^4 iterations) on CIFAR-10 logistic regression, while L2O-DM and L2O-RNNprop fluctuated wildly in later iterations. It also achieved strong early acceleration over FISTA (25 iterations comparable to FISTA at 1000+; 300 steps vs 2500+ to reach 10^{-2} relative error), though it struggles to converge fast in later iterations.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Stability vs generic L2O fluctuation, early acceleration over FISTA with correct numbers, and late-iteration convergence difficulty all present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23566_KmYjwLG",
+        "deck_id": "23566_KmYjwLG_AUTHOR",
+        "question_id": "Q11",
+        "condition": "source_paper",
+        "answer": "The mathematical structure (update-rule form from fixed-point and convergence conditions) should be grounded, while the components within that structure should be learned: specifically, learn a preconditioner and an accelerator and construct the update rule in the style of proximal gradient descent, rather than learning the entire update rule as a black box.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Learn preconditioner and accelerator, construct update in proximal gradient style, not black-box \u2014 matches key (generalization benefit implicit in grounded structure).",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23566_KmYjwLG",
+        "deck_id": "23566_KmYjwLG_AUTHOR",
+        "question_id": "Q12",
+        "condition": "source_paper",
+        "answer": "The theory assumes convexity: the objective is F(x)=f(x)+r(x) with f smooth convex (Lipschitz gradient) and r proper closed convex. Future directions: relaxing convexity and studying nonconvex settings, and extending the horizon (13) to update rules that adopt more input information and longer horizons.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Convex composite assumption (smooth convex f, proper closed convex r) and future directions: nonconvex extension and longer horizons.",
+        "status": "ok"
+      }
+    ]
+  },
+  "claim_judgments": [
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "profile_id": "RES30",
+      "claim_id": "C01",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        2,
+        3
+      ],
+      "source_evidence_ids": [
+        "E01"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slides state learned rules generalize to similar problems (S2) and may diverge on unseen instances (S3), matching weak generalization on OOD. However, the specific overfitting/OOD-test-set framing and the 'widely applicable' fact are not conveyed.",
+      "missing_elements": [
+        "overfitting mechanism",
+        "OOD test-set framing",
+        "black-box network terminology as a distinct category"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "profile_id": "RES30",
+      "claim_id": "C02",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        3,
+        4
+      ],
+      "source_evidence_ids": [
+        "E02"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 3 (with Metz 2019/2022 cited) shows divergence on unseen instances and a too-large search space; slide 4 says a good update rule is 'not totally free'. The explicit 'totally free dk usually leads to overfitting' statement is not made.",
+      "missing_elements": [
+        "explicit overfitting claim",
+        "difficulty of OOD generalization as a stated challenge"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "profile_id": "RES30",
+      "claim_id": "C03",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        4,
+        5
+      ],
+      "source_evidence_ids": [
+        "E03"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slides support the broad proposition: assumptions on update rules yield structure (S4), extension to non-smooth and longer horizons, a novel math-inspired model with strong generalization (S5). Required depth-3 specifics (basic mathematical conditions, breadth of applicability conditions) are not detailed.",
+      "missing_elements": [
+        "derivation of specific conditions",
+        "scope of applicability conditions"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "profile_id": "RES30",
+      "claim_id": "C04",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E04"
+      ],
+      "observed_depth": 0,
+      "rationale": "The composite objective min F = f + r with f smooth convex (Lipschitz gradient) and r convex possibly non-smooth is never stated; only 'convex non-smooth functions' appears generically on slide 5.",
+      "missing_elements": [
+        "composite structure f(x)+r(x)",
+        "Lipschitz gradient assumption",
+        "function classes FL, F"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "profile_id": "RES30",
+      "claim_id": "C05",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E05"
+      ],
+      "observed_depth": 0,
+      "rationale": "No visible slide mentions differentiability of dk, the space DC(Z), or a bounded Jacobian/Frobenius norm condition.",
+      "missing_elements": [
+        "DC(Z) space",
+        "Jacobian Frobenius bound C"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "profile_id": "RES30",
+      "claim_id": "C06",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "E06"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 4 states the two core assumptions (fixed-point at optimal solution; sequence converges to an optimal solution) for smooth convex f, but does not name FP1/GC1, the relaxation dk(x*,0)\u21920, or asymptotic phrasing.",
+      "missing_elements": [
+        "FP1/GC1 labels",
+        "asymptotic fixed point formulation dk(x*,0)\u21920"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "profile_id": "RES30",
+      "claim_id": "C07",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "E07"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 4's theorem (informal) states exactly: for convex smooth f, any satisfying update rule has the form x_{k+1} = x_k \u2212 P_k\u2207f(x_k) \u2212 b_k with P_k \u2208 R^{n\u00d7n} bounded and b_k \u2192 0. All headline facts visible; the informal framing is a truthful simplification.",
+      "missing_elements": [
+        "(FP1)/(GC1) labels (subsumed by stated assumptions on same slide)"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "profile_id": "RES30",
+      "claim_id": "C08",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E08"
+      ],
+      "observed_depth": 0,
+      "rationale": "Theorem 3 and the proximal formulation prox_{r,Pk}(x_k \u2212 P_k\u2207f \u2212 b_k) are not visible; slides only note extension to convex non-smooth functions.",
+      "missing_elements": [
+        "Theorem 3",
+        "prox operator form",
+        "FPS symmetric positive definite conditions"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "profile_id": "RES30",
+      "claim_id": "C09",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E09"
+      ],
+      "observed_depth": 0,
+      "rationale": "Longer-horizon extension is mentioned only as a bullet point (slide 5) with no scheme (17), auxiliary variables, or balancing/accelerator terms.",
+      "missing_elements": [
+        "scheme (17)",
+        "P1,k, Bk, Ak structure",
+        "T=1 conditions"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "profile_id": "RES30",
+      "claim_id": "C10",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E10"
+      ],
+      "observed_depth": 0,
+      "rationale": "No visible content on diagonal matrices P1,k, Bk, Ak, element-wise scheme (18), or efficiency rationale.",
+      "missing_elements": [
+        "diagonal parameterization",
+        "scheme (18)",
+        "efficiency justification"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "profile_id": "RES30",
+      "claim_id": "C11",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E11"
+      ],
+      "observed_depth": 0,
+      "rationale": "No slide describes the coordinate-wise LSTM/MLP parameterization, sigmoid/softplus activations, or h0 sampling.",
+      "missing_elements": [
+        "coordinate-wise LSTM",
+        "MLP",
+        "activation functions for positivity"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "profile_id": "RES30",
+      "claim_id": "C13",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E13"
+      ],
+      "observed_depth": 0,
+      "rationale": "No ablation on LASSO, no PBA/PBA1/PBA2/PBA12 comparison, no discussion of learned bias values.",
+      "missing_elements": [
+        "ablation results",
+        "PBA variants",
+        "bias convergence evidence"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "profile_id": "RES30",
+      "claim_id": "C14",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E14"
+      ],
+      "observed_depth": 0,
+      "rationale": "While 'L2O-PA' appears in figures, no slide explains its adoption, the PA vs PBA comparison, or the simplification b_k=1, b1,b2=0.",
+      "missing_elements": [
+        "PA vs PBA comparison",
+        "simplification rationale"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "profile_id": "RES30",
+      "claim_id": "C15",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "E15"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 7 shows the OOD LASSO test on BSDS500 with L2O-PA, L2O-DM, L2O-RNNprop curves; visually L2O-PA tracks FISTA while generic L2O curves plateau, qualitatively supporting the proposition. Specific facts (machine precision convergence, 10^-2 tolerance) are not verifiable from visible content.",
+      "missing_elements": [
+        "machine-precision convergence claim",
+        "10^-2 tolerance",
+        "explicit convergence statements"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "profile_id": "RES30",
+      "claim_id": "C16",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "E16"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 6's logistic figure shows L2O-PA reaching low relative optimality gap around k\u224810 while FISTA needs far more, and generic L2O curves plateauing; qualitatively supports the proposition. Exact 100\u00d7 speedup and convergence-to-optimal are not explicitly stated or verifiable.",
+      "missing_elements": [
+        "explicit 100\u00d7 speedup claim",
+        "convergence to optimal solution statement"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "profile_id": "RES30",
+      "claim_id": "C17",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "E17"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 7's OOD logistic (Ionosphere) figure shows L2O-PA performing well versus FISTA and generic L2O; the specific numbers (within 100 iterations, >10\u00d7 speedup) are not verifiable from the visible figure.",
+      "missing_elements": [
+        "100-iteration claim",
+        ">10\u00d7 speedup claim"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "profile_id": "RES30",
+      "claim_id": "C18",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E18"
+      ],
+      "observed_depth": 0,
+      "rationale": "No slide discusses future work, relaxation of convexity, or extension to more inputs/longer horizons as future direction (longer horizons appear only as a completed extension in slide 5, not future work).",
+      "missing_elements": [
+        "nonconvex extension as future work",
+        "future directions discussion"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "profile_id": "RES30",
+      "claim_id": "C19",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        4,
+        5
+      ],
+      "source_evidence_ids": [
+        "E19"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 4 conveys part of the insight ('A good update rule is not totally free! Instead of learning dk, one may learn a preconditioner and a bias') and slide 5 mentions a math-inspired structure; but the framing as answering 'which part should be mathematically grounded vs learned' is not stated.",
+      "missing_elements": [
+        "explicit framing of the grounded-vs-learned question"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "profile_id": "RES30",
+      "claim_id": "C20",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E20"
+      ],
+      "observed_depth": 0,
+      "rationale": "No CIFAR-10 longer-horizon experiments, no stability comparison in longer horizons, no discussion of late-iteration convergence difficulty.",
+      "missing_elements": [
+        "CIFAR-10 logistic regression experiment",
+        "10^4-step horizon results",
+        "stability/late-iteration discussion"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    }
+  ],
+  "evidence_judgments": [
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "claim_id": "C07",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        4
+      ],
+      "rationale": "Slide 4 states the informal theorem: for convex smooth f, an update rule can be written with Pk in R^{n x n} and bk in R^n, with Pk bounded and bk -> 0. This directly matches the claim's core proposition and facts.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "claim_id": "C08",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        5
+      ],
+      "rationale": "Slide 5 only mentions in a bullet that results extend to convex non-smooth functions; no composite-case update rule, proximal form, or (FP3)/(GC3) conditions are given.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "claim_id": "C09",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        5
+      ],
+      "rationale": "Slide 5 only mentions longer-horizon update rules as an extension; the specific scheme (17) with balancing/accelerator terms is never presented.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "claim_id": "C13",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [],
+      "rationale": "The deck contains no ablation study on biases; nothing about fixing vs. learning b1,k, b2,k is shown.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "claim_id": "C14",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [],
+      "rationale": "No comparison of PA vs PBA or discussion of parameterizing bk appears in the deck.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "claim_id": "C15",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "rationale": "Slide 7's OOD LASSO plot (train synthetic, test BSDS500) shows L2O-PA converging to very low relative gap while L2O-DM and L2O-RNNprop plateau around 1e-2, qualitatively supporting the claim.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "claim_id": "C16",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "rationale": "Slide 6's in-distribution logistic plot shows L2O-PA reaching ~1e-6 within about 10 iterations while FISTA remains far higher, consistent with a ~100x iteration speedup and generic L2O baselines failing.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "claim_id": "C17",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "rationale": "Slide 7's OOD logistic plot (tested on Ionosphere, a real dataset) shows L2O-PA converging within roughly 100 iterations, well ahead of FISTA, qualitatively consistent with >10x speedup.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "claim_id": "C20",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [],
+      "rationale": "No CIFAR-10 longer-horizon experiment or stability comparison with L2O-DM/L2O-RNNprop appears in the deck.",
+      "status": "ok"
+    }
+  ],
+  "assertion_verifications": [
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "assertion_id": "A001",
+      "assertion": "L2O learns an update rule from data: x_{k+1} = TF(x_k; \u03b8), in contrast to classic optimization where the update rule is designed.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "intro Eq(1)"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper describes classic hand-designed update rules vs learned L2O update rule (Eq 1).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "assertion_id": "A002",
+      "assertion": "Learned update rules can be parameterized by neural networks, e.g. x_{k+1} = x_k \u2212 NeuralNetwork(x_k; \u03d5).",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "Eq(1)",
+        "Eq(3)"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Update direction dk(zk;\u03d5) is parameterized by a learnable (neural) model, e.g., xk+1 = xk \u2212 dk(xk,\u2207F(xk);\u03d5).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "assertion_id": "A003",
+      "assertion": "The neural network parameters \u03d5 are trained by minimizing the sum over K steps of F(x_k) over the training set of problem instances.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "Eq(2)"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Loss L(\u03d5)=E_F[\u03a3_{k=1}^K wk F(xk)] minimized over problem set/train samples (weights wk exist, but assertion is essentially correct).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "assertion_id": "A004",
+      "assertion": "Such learned rules can generalize to problems similar to the training samples.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "intro: generalize to unseen instances"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper states learned rules generalize to unseen instances from F, i.e., problems similar to training samples.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "assertion_id": "A005",
+      "assertion": "Observation: the learned update rule may diverge on unseen instances.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "abstract/\u00a74.2: OOD L2O-DM, L2O-RNNprop struggle to converge"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper notes learned model overfits and may not generalize OOD; in experiments L2O-DM/L2O-RNNprop fail to converge OOD.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "assertion_id": "A006",
+      "assertion": "Efforts to alleviate divergence include regularizing the output of neural networks and improving training techniques.",
+      "verdict": "partial",
+      "score": 0.5,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "intro: explicitly regularize dk; Metz et al. refs"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper proposes explicitly regularizing the update rule dk (via math structure), and cites works on improving training of learned optimizers; 'regularizing output of NN' is a looser characterization.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "assertion_id": "A007",
+      "assertion": "The search space {d: R^n\u2192R^n, d continuous} of continuous operators is too large, and contains invalid operators such as ones with no fixed point (d(x)=x+1) or unable to converge (d(x)=2x).",
+      "verdict": "unsupported",
+      "score": 0.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "The paper does not discuss a too-large search space of continuous operators or the invalid-operator examples d(x)=x+1, d(x)=2x anywhere.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "assertion_id": "A008",
+      "assertion": "Core assumptions: for any sequence generated by the update rule, if x_k is an optimal solution then x_{k+1} = x_k, and the sequence must converge to an optimal solution.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "(FP1)",
+        "(GC1)"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "These are exactly the Asymptotic Fixed Point Condition and Global Convergence assumptions.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "assertion_id": "A009",
+      "assertion": "Theorem (informal): for any convex and smooth f and any update rule satisfying the assumptions, there exist P_k \u2208 R^{n\u00d7n} and b_k \u2208 R^n with x_{k+1} = x_k \u2212 P_k\u2207f(x_k) \u2212 b_k, where P_k is bounded and b_k \u2192 0 as k\u2192\u221e.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "Theorem 1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Theorem 1 matches: given f\u2208FL and update rules satisfying (FP1),(GC1), exist Pk\u2208R^{n\u00d7n}, bk\u2208R^n with Pk bounded and bk\u21920.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "assertion_id": "A010",
+      "assertion": "Instead of learning d_k, one may learn a preconditioner P_k and a bias b_k.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "Eq(6), Theorem 1 discussion"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper suggests parameterizing Pk (preconditioner) and bk (bias) instead of full dk.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "assertion_id": "A011",
+      "assertion": "The result is extended to convex non-smooth functions and to update rules that take in a longer horizon.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "\u00a72.2, \u00a72.4, Theorems 2,4"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Non-smooth case (Theorem 2) and longer-horizon extension (Theorem 4, Section 2.4) are both given.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "assertion_id": "A012",
+      "assertion": "A novel L2O model inspired by these theoretical results is proposed, and it has strong generalization ability.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "abstract, \u00a73, \u00a74"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Proposes a novel math-inspired L2O model (L2O-PA) with superior generalization, validated numerically.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "assertion_id": "A013",
+      "assertion": "In-distribution LASSO experiments (train and test on synthetic data) compare ISTA, FISTA, Ada-LISTA, L2O-DM, L2O-RNNprop, L2O-PA, Adam, AdamHD in relative objective gap over up to 1000 iterations.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "Figure 3, \u00a74.2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "In-distribution LASSO (Fig 3) compares exactly ISTA, FISTA, Ada-LISTA, L2O-DM, L2O-RNNprop, L2O-PA, Adam, AdamHD in relative optimality gap (F(xk)\u2212F*)/F* up to 10^3 iterations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "assertion_id": "A014",
+      "assertion": "In-distribution Logistic experiments (train and test on synthetic data) compare ISTA, FISTA, L2O-DM, L2O-RNNprop, L2O-PA, Adam, AdamHD in relative objective gap over up to 1000 iterations.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "Figure 5, \u00a74.2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "In-distribution Logistic (Fig 5) compares ISTA, FISTA, L2O-DM, L2O-RNNprop, L2O-PA, Adam, AdamHD over 10^3 iterations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "assertion_id": "A015",
+      "assertion": "Out-of-distribution LASSO experiments train on synthetic data and test on real data (BSDS500), comparing ISTA, FISTA, L2O-DM, L2O-RNNprop, L2O-PA, Adam, AdamHD.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "Figure 4, \u00a74.2, Appendix E"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "OOD LASSO trains on synthetic (250\u00d7500) and tests on BSDS500-based instances with the same baselines.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "assertion_id": "A016",
+      "assertion": "Out-of-distribution Logistic experiments train on synthetic data and test on real data (Ionosphere), comparing ISTA, FISTA, L2O-DM, L2O-RNNprop, L2O-PA, Adam, AdamHD.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "Figure 6, Appendix E"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "OOD Logistic tests on UCI Ionosphere with the same baselines as Figure 4/5.",
+      "status": "ok"
+    }
+  ],
+  "qa_records": [
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "question_id": "Q01",
+      "condition": "question_only",
+      "answer": "Generic L2O update rules are unstructured black boxes that lack convergence guarantees, generalize poorly beyond their training distribution/longer horizons, and can diverge; adding mathematical structure (mirrors of classical optimization algorithms) improves convergence, stability, and generalization. (cited_slide_ids: [])",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Covers black-box free update rule and poor OOD generalization, but does not explicitly mention overfitting to training problems. No slide citations (cap 0.5).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "question_id": "Q02",
+      "condition": "question_only",
+      "answer": "(1) Asymptotic fixed point condition: for a minimizer x*, the update should satisfy x* - x* - \u0394(x*, f) = 0, i.e., x* is a fixed point of the update; (2) global convergence / sufficient decrease condition: the update direction yields monotone descent toward the optimum (no divergence) for all iterates.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "States fixed point condition and global convergence, but describes convergence as 'monotone descent toward the optimum' rather than sequence converging to a minimizer; also no citations (cap 0.5).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "question_id": "Q03",
+      "condition": "question_only",
+      "answer": "The update direction must take the form of a (preconditioned) gradient step: \u0394(x, f) = -A(x) \u2207f(x), i.e., a negatively-scaled gradient with some matrix A related to the Jacobian of the update.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Captures preconditioned gradient form A(x)\u2207f but omits the additive bias term b_k that tends to zero, a required element. No citations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "question_id": "Q04",
+      "condition": "question_only",
+      "answer": "It reduces to a proximal-gradient form: x_{k+1} = x_k - A \u2207g(x_k) - A \u2207h(x_{k+1}), equivalently x_{k+1} = prox_{A h}(x_k - A \u2207g(x_k)) with A symmetric positive definite, i.e., a preconditioned gradient step followed by a proximal (implicit) step for the nonsmooth term.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Correctly gives preconditioned proximal gradient form prox_{Ah}(x_k - A\u2207g(x_k)) but omits the bias term b_k tending to zero. No citations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "question_id": "Q05",
+      "condition": "question_only",
+      "answer": "It includes a learned diagonal preconditioner A_k (scales the gradient of the smooth term), a learned diagonal balancing/bias term (shifts the fixed point to handle different problem scaling), a learned proximal/accelerator for the nonsmooth term (an implicit step prox_{A h}), and a learned diagonal accelerator/monitoring term governing momentum/step sizes; the preconditioner sets step sizes per coordinate, the balancing term adapts to feature scales, and the accelerator adds longer-horizon momentum-like corrections.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Identifies preconditioner, balancing, and accelerator components with roles, but does not explicitly name the two bias terms b_{1,k}, b_{2,k} as required. No citations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "question_id": "Q06",
+      "condition": "question_only",
+      "answer": "Diagonal matrices preserve symmetry/positive definiteness cheaply, guarantee invertibility with simple parameterizations, avoid the cost and instability of learning full matrices, and still give per-coordinate adaptive scaling (like AdaGrad/Adam). In the practical model each diagonal entry is parameterized via a small neural network that outputs positive diagonal entries (e.g., through a parameterization ensuring positive definiteness) conditioned on current iterates/gradients.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Gives reasons for diagonal matrices (cheap, adaptive per-coordinate scaling) but misses the efficient proximal-operator justification and the coordinate-wise LSTM shared-across-coordinates parameterization. No citations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "question_id": "Q07",
+      "condition": "question_only",
+      "answer": "They concluded the bias terms b_{1,k} and b_{2,k} did not help (learning them gave negligible improvement and could hurt), so they fixed them (typically to zero) in practice, justified by ablation results showing performance was essentially unchanged without them.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Correctly concludes biases were fixed to zero as they did not help, but omits the evidence that norms decreased toward (but not exactly) zero and the theoretical requirement that biases converge to zero. No citations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "question_id": "Q08",
+      "condition": "question_only",
+      "answer": "L2O-PA achieves roughly 2x to 3x speedup over FISTA in-distribution, and retains a smaller but still substantial speedup (roughly 1.5x-2x) out-of-distribution, while generic L2O baselines degrade or diverge OOD. (Exact figures depend on the target tolerance; approximate values.)",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Quantitative claims are incorrect vs. the key (2-3x vs ~100x in-distribution; 1.5-2x vs >10x OOD) \u2014 textually wrong, graded 0.0 but capped noted; no citations. Incorrect content warrants 0.0, capped at 0.5 per rules though content itself is wrong.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "question_id": "Q09",
+      "condition": "question_only",
+      "answer": "L2O-PA transfers well to the real BSDS500 data, outperforming FISTA on the OOD data, whereas generic L2O baselines fail to generalize \u2014 they converge slowly or diverge when tested on the real data despite training on synthetic LASSO problems.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Content is textually correct (L2O-PA transfers to BSDS500 OOD data, generic L2O fails to generalize), meeting all required elements, but no slide citations so capped at 0.5 per deck-condition rule.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "question_id": "Q10",
+      "condition": "question_only",
+      "answer": "L2O-PA generalized to much longer horizons than it was trained on, maintaining/steadily improving convergence where generic L2O baselines, which extrapolated poorly and often diverged or stopped improving on longer horizons, and it also outperformed FISTA in speed.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Covers stable long-horizon behavior vs. diverging baselines and speed advantage over FISTA, but omits the late-iteration convergence difficulty and the specific early acceleration figures. No citations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "question_id": "Q11",
+      "condition": "question_only",
+      "answer": "The structural skeleton of the update (which steps are taken and their order \u2014 gradient step, proximal step, momentum) should be mathematically grounded to guarantee convergence, while the continuous parameters within that structure (preconditioners, balancing, accelerators) can be learned by neural networks.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Captures the skeleton-vs-learned-parameters split and learning preconditioner/accelerator within proximal gradient structure, but does not explicitly state that mathematical structure provides generalization. No citations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "question_id": "Q12",
+      "condition": "question_only",
+      "answer": "The theory requires the objective to be convex (smooth plus nonsmooth convex composite), limiting applicability to nonconvex problems like deep learning training. Future directions mentioned include extending the analysis to nonconvex settings, e.g., via conditions on saddle points/PL-type conditions or other structure beyond convexity.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Identifies the convex composite assumption and nonconvex extension as future work, but omits the longer-horizon extension mentioned in the key. No citations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "question_id": "Q01",
+      "condition": "deck",
+      "answer": "Generic L2O searches over the space of all continuous operators d: R^n\u2192R^n, which is too large; learned rules may diverge on unseen instances and some operators are invalid (no fixed point like d(x)=x+1, or non-convergent like d(x)=2x). Adding mathematical structure explicitly removes these invalid operators from the searching space.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        3
+      ],
+      "judge_rationale": "Cited Slide 3 supports the answer (operator space too large, divergence on unseen instances, invalid operators). However the key's required elements 'overfitting' and 'poor out-of-distribution generalization' are only partially/implicitly covered (divergence on unseen instances), not stated as overfitting/generalization failure.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "question_id": "Q02",
+      "condition": "deck",
+      "answer": "(1) If xk is an optimal solution, then xk+1 = xk (asymptotic fixed point condition), and (2) the sequence {xk} must converge to one of the optimal solutions (global convergence condition).",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        4
+      ],
+      "judge_rationale": "Answer matches the key exactly: asymptotic fixed point condition (xk optimal implies xk+1=xk) and global convergence (sequence converges to an optimal solution); Slide 4 directly supports it.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "question_id": "Q03",
+      "condition": "deck",
+      "answer": "The update must take the form xk+1 = xk \u2212 Pk \u2207f(xk) \u2212 bk, where Pk \u2208 R^{n\u00d7n} is bounded and bk \u2192 0 as k \u2192 \u221e \u2014 i.e., a preconditioned gradient step plus a vanishing bias term. Instead of learning dk freely, one learns a preconditioner Pk and bias bk.",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        4
+      ],
+      "judge_rationale": "Answer matches Theorem 1's structure (xk+1 = xk - Pk grad f(xk) - bk, Pk bounded, bk -> 0); Slide 4 directly supports it.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "question_id": "Q04",
+      "condition": "deck",
+      "answer": "Not in deck. The deck only states (Slide 5) that results were extended to convex non-smooth functions and longer-horizon update rules, without giving Theorem 3's structured form (e.g., proximal/preconditioned proximal updates).",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No answer given; explicitly says content is not in the deck. None of the required elements provided, no citation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "question_id": "Q05",
+      "condition": "deck",
+      "answer": "Not in deck. Slide 5 only mentions extending results to longer-horizon update rules; the update rule (17) and its learned components are not described in the slides.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No answer given; admits the deck does not contain update rule (17) components. None of the required elements provided.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "question_id": "Q06",
+      "condition": "deck",
+      "answer": "Not in deck.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No answer given. None of the required elements provided, no citation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "question_id": "Q07",
+      "condition": "deck",
+      "answer": "Not in deck. The deck reports LASSO experiments (Slide 6) but contains no details about learning or ablating bias terms b_{1,k}, b_{2,k}.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No answer given. None of the required elements provided, no citation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "question_id": "Q08",
+      "condition": "deck",
+      "answer": "Not in deck. Slide 6 shows the in-distribution logistic regression comparison curves (L2O-PA vs FISTA etc.), but no quantitative speedup numbers are given in the slide content.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No quantitative speedups provided; key requires specific numbers (10 iters ~100x, ~100 iters >10x), none present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "question_id": "Q09",
+      "condition": "deck",
+      "answer": "Not in deck. Slide 7 shows the OOD LASSO (train synthetic, test BSDS500) comparison plot, but the slide images/figures provide no quantitative comparative statement beyond showing L2O-PA among the baselines; specific conclusions about generic L2O baselines are not stated in text.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No comparative conclusion given; required elements (L2O-PA converges, baselines fail, OOD setting) not stated.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "question_id": "Q10",
+      "condition": "deck",
+      "answer": "Not in deck. The slides contain no CIFAR-10 logistic regression longer-horizon experiment or its generalization behavior.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No answer given; required behavioral elements (stability, early acceleration, late-iteration difficulty) entirely missing.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "question_id": "Q11",
+      "condition": "deck",
+      "answer": "The deck suggests the answer only implicitly: a 'good' update rule is not totally free \u2014 the mathematically grounded part is the structure of the update (a bounded preconditioner Pk and a vanishing bias bk multiplying/adding the gradient), while the learnable part is the parameters such as Pk and bk. Beyond this (Slide 4), the deck does not detail which parts are learned.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        4
+      ],
+      "judge_rationale": "Slide 4 supports the grounded structure (bounded preconditioner Pk, vanishing bias bk, 'good update rule is not totally free', learn Pk and bk). But key elements about learning an accelerator and constructing the update as preconditioned proximal gradient descent are missing, so partial credit.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "question_id": "Q12",
+      "condition": "deck",
+      "answer": "Not in deck. The slides do not state the convexity assumption limiting the method's scope or future directions to relax it (beyond mentioning extension to convex non-smooth functions in Slide 5).",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No answer; convexity assumption and future directions (nonconvex extension, longer horizons per the key) not provided.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "question_id": "Q01",
+      "condition": "source_paper",
+      "answer": "Generic L2O parameterizes the update direction as a totally free black-box network, which can overfit training problems and fails to generalize to out-of-distribution test problems; e.g., a free d_k need not fix a minimizer (x_{k+1}=x_k at a solution). Adding math-derived conditions (fixed point, global convergence) regularizes the update rule and improves stability/generalization.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Covers black-box/free update rule, overfitting, and poor OOD generalization, matching answer key.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "question_id": "Q02",
+      "condition": "source_paper",
+      "answer": "The Asymptotic Fixed Point Condition \u2014 if x_k is a minimizer x*, then the next iterate stays fixed, i.e., d_k(x*,0) \u2192 0 as k\u2192\u221e (FP1) \u2014 and the Global Convergence condition \u2014 any sequence {x_k} generated by the rule converges to a minimizer of the objective (GC1).",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Both conditions (asymptotic fixed point: iterates fixed at minimizer; global convergence: sequence converges to minimizer) present and correct.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "question_id": "Q03",
+      "condition": "source_paper",
+      "answer": "By Theorem 1, d_k(x_k,\u2207f(x_k)) = P_k\u2207f(x_k) + b_k, so the update must take the form x_{k+1} = x_k \u2212 P_k\u2207f(x_k) \u2212 b_k, with P_k (a preconditioner) bounded and b_k (a bias) \u2192 0 as k\u2192\u221e.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Correct Theorem 1 form d_k = P_k\u2207f(x_k) + b_k with bounded P_k and b_k\u21920.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "question_id": "Q04",
+      "condition": "source_paper",
+      "answer": "Theorem 3 implies the structured rule x_{k+1} = prox_{r,P_k}(x_k \u2212 P_k\u2207f(x_k) \u2212 b_k), i.e., a preconditioned proximal gradient step: an explicit gradient step on smooth f with preconditioner P_k and bias b_k, followed by the preconditioned proximal operator on r; it reduces to standard PGD when b_k=0 and P_k=\u03b1I.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Correct preconditioned proximal gradient formula prox_{r,P_k}(x_k \u2212 P_k\u2207f(x_k) \u2212 b_k) with bias tending to zero.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "question_id": "Q05",
+      "condition": "source_paper",
+      "answer": "The learned components are: P_{1,k}, the preconditioner scaling the gradient steps (x_k \u2212 P_{1,k}\u2207f(x_k) and similarly for y_k) and setting the proximal metric; B_k, a balancing term blending the pre-updated x\u0302_k and \u0177_k ((I\u2212B_k)x\u0302_k + B_k \u0177_k) before the proximal step; A_k, an accelerator (extension of Nesterov momentum) in y_{k+1} = x_{k+1} + A_k(x_{k+1} \u2212 x_k); and biases b_{1,k}, b_{2,k} added to the x and y updates, analogous to b_k in (12).",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All four learned components (P_{1,k}, B_k, A_k, b_{1,k}, b_{2,k}) identified with correct roles.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "question_id": "Q06",
+      "condition": "source_paper",
+      "answer": "Diagonal matrices reduce the degrees of freedom, making the learned components easier to train, and permit efficient explicit formulas for the proximal operator prox_{r,p_k} for broad classes of r. In the practical model, P_{1,k}=diag(p_k), B_k=diag(b_k), A_k=diag(a_k) with p_k, b_k, a_k \u2208 R^n produced by a coordinate-wise LSTM (taking x_k and \u2207f(x_k)) followed by an MLP, with p_k, a_k passed through sigmoid/softplus activations to keep them positive.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Diagonal reduces degrees of freedom/training difficulty, enables efficient proximal operators, coordinate-wise LSTM parameterization; shared-across-coordinates point not explicit but all core elements present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "question_id": "Q07",
+      "condition": "source_paper",
+      "answer": "They concluded it is better to fix b_{1,k}=b_{2,k}=0 than to learn them (PBA beat PBA1, PBA2, PBA12). Justification: Theorem 4 requires both biases to converge to zero, otherwise convergence is violated; indeed, in the learned model ||b_{1,k}|| and ||b_{2,k}|| shrink to small values within a few iterations, and the parameterization (19) gives no guarantee they converge exactly to zero.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Fixing biases to zero is better, norms shrink but not exactly zero, and theory requires biases to converge to zero \u2014 all covered.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "question_id": "Q08",
+      "condition": "source_paper",
+      "answer": "In-distribution, L2O-PA converges to optimal solutions within 10 iterations, almost 100\u00d7 faster than FISTA (Figure 5). Out-of-distribution, L2O-PA still converges within 100 iterations, more than 10\u00d7 faster than FISTA (Figure 6).",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "In-distribution: 10 iterations, almost 100\u00d7 faster than FISTA; OOD: within 100 iterations, >10\u00d7 faster \u2014 matches key.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "question_id": "Q09",
+      "condition": "source_paper",
+      "answer": "On the OOD LASSO benchmark (synthetic training, BSDS500 real test), L2O-PA still converges to machine precision, whereas the generic L2O baselines L2O-DM and L2O-RNNprop struggle to converge even at optimality tolerance 10^{-2}.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "L2O-PA converges OOD to machine precision; L2O-DM and L2O-RNNprop struggle at 10^-2 tolerance.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "question_id": "Q10",
+      "condition": "source_paper",
+      "answer": "Trained on short horizons (100 iterations), L2O-PA converged stably over both near and long horizons (10^4 iterations) on CIFAR-10 logistic regression, while L2O-DM and L2O-RNNprop fluctuated wildly in later iterations. It also achieved strong early acceleration over FISTA (25 iterations comparable to FISTA at 1000+; 300 steps vs 2500+ to reach 10^{-2} relative error), though it struggles to converge fast in later iterations.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Stability vs generic L2O fluctuation, early acceleration over FISTA with correct numbers, and late-iteration convergence difficulty all present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "question_id": "Q11",
+      "condition": "source_paper",
+      "answer": "The mathematical structure (update-rule form from fixed-point and convergence conditions) should be grounded, while the components within that structure should be learned: specifically, learn a preconditioner and an accelerator and construct the update rule in the style of proximal gradient descent, rather than learning the entire update rule as a black box.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Learn preconditioner and accelerator, construct update in proximal gradient style, not black-box \u2014 matches key (generalization benefit implicit in grounded structure).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23566_KmYjwLG",
+      "deck_id": "23566_KmYjwLG_AUTHOR",
+      "question_id": "Q12",
+      "condition": "source_paper",
+      "answer": "The theory assumes convexity: the objective is F(x)=f(x)+r(x) with f smooth convex (Lipschitz gradient) and r proper closed convex. Future directions: relaxing convexity and studying nonconvex settings, and extending the horizon (13) to update rules that adopt more input information and longer horizons.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Convex composite assumption (smooth convex f, proper closed convex r) and future directions: nonconvex extension and longer horizons.",
+      "status": "ok"
+    }
+  ],
+  "provenance": {
+    "git_sha": "a4f2c81",
+    "timestamp": "2026-12-06T16:36:38.986496Z",
+    "model_roles": {
+      "reference_extraction": "deepseek-v4.1-flash",
+      "verification": "glm-5.3-flash",
+      "evidence_judge": "deepseek-v4.1-flash",
+      "slide_qa": "glm-5.3-flash",
+      "answer_judge": "glm-5.3-flash",
+      "visual": "deepseek-v4.1-flash"
+    },
+    "primary_model": "glm-5.3-flash",
+    "prompt_versions": {
+      "reference_extraction": "claims-0.1.0",
+      "verification": "verify-0.1.0"
+    },
+    "reference_content_hash": "4d85616a73bcc95eb52671481e7cce5d7dd039f5099176687871c8570c805567",
+    "reference_reviewer": {
+      "reviewer_id": "verification_agent/a4f2c81",
+      "review_date": "2026-12-05",
+      "decision": "approved",
+      "notes": "Agent-verified (verify-0.1.0); checks: verbatim, counts, profiles, dedup, entailment, QA, prereqs. Actions: ['none']"
+    },
+    "reference_review_status": "verified",
+    "deck_id": "23566_KmYjwLG_AUTHOR",
+    "profile_id": "RES30"
+  }
+}

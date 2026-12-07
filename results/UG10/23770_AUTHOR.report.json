@@ -1,0 +1,1891 @@
+{
+  "paper_id": "23770",
+  "deck_id": "23770_AUTHOR",
+  "profile_id": "UG10",
+  "scorecard": {
+    "iwcc": 0.6621621621621622,
+    "essential_recall": 0.8,
+    "unweighted_required_coverage": 0.625,
+    "eg": 0.47058823529411764,
+    "sf": 0.9411764705882353,
+    "critical_error_count": 1,
+    "critical_error_categories": [
+      "wrong_comparator"
+    ],
+    "depth_fit": 1.0,
+    "pk": 1.0,
+    "cr": 1.0,
+    "la": 0.0,
+    "audience_adaptation": 0.75,
+    "budget_compliance": 0.5263157894736842,
+    "weighted_claim_efficiency": 1.2894736842105263,
+    "redundancy_ratio": 0.12249134948096886,
+    "information_density": 0.5491228070175438,
+    "words_per_slide": 82.36842105263158,
+    "density_score": 0.5491228070175438,
+    "target_wps": 150.0,
+    "word_count": 1565.0,
+    "actual_slides": 19,
+    "max_slides": 10,
+    "required_claim_count": 16,
+    "evidence_claim_count": 7,
+    "assertion_count": 17,
+    "claim_unknown_count": 0,
+    "evidence_unknown_count": 0,
+    "assertion_unknown_count": 0,
+    "prerequisite_ordering": NaN,
+    "narrative_flow": 0.2,
+    "narrative_flow_items": [
+      {
+        "item": "agenda_roadmap",
+        "passed": false,
+        "rationale": "The deck jumps from the title slide directly into background on NLP benchmarks. There is no agenda/outline/roadmap slide anywhere near the start or elsewhere."
+      },
+      {
+        "item": "logical_arc_problem_method_results_limitations",
+        "passed": false,
+        "rationale": "A partial arc exists: problem/motivation (benchmark annotation cost, slides 2-6), method (P2C framework, slides 7-15), and results (slides 16-18) plus a summary. However, there is no acknowledgment of limitations, caveats, or future work anywhere in the deck\u2014the summary slide reads purely as a success story, and the strict standard requires limitations where appropriate (e.g., reliance on GPT-3 quality, annotation record accessibility, evaluation scope)."
+      },
+      {
+        "item": "transitions",
+        "passed": false,
+        "rationale": "Slides move largely via repeated identical titles ('Different Types of Preference Labels', 'Experiments', 'P2C: Multi-task Learning') with no bridging sentences or explicit connectives linking sections (e.g., moving from preference types to the learning objective, or from method to experiments). Visual continuity is only incidental (framework diagram repeats once)."
+      },
+      {
+        "item": "consistent_framing",
+        "passed": true,
+        "rationale": "Terminology and framing are consistent throughout: 'auxiliary preference learning', 'prefer to classify (P2C)', the generative/extractive/subjective triad, and pair-wise vs. instance-wise comparisons are used uniformly from introduction to summary. Titles and bullet style are also uniform."
+      },
+      {
+        "item": "signposting",
+        "passed": false,
+        "rationale": "The only orientation aids are bare page numbers and repeated slide titles. There are no numbered section headers (e.g., '3. Method'), no progress indicators, and repeated titles like 'Experiments' with no sub-labelling do not meaningfully orient the viewer as to position within the talk."
+      }
+    ],
+    "visual_quality": 0.7,
+    "visual_quality_items": [
+      {
+        "item": "font_size_legible",
+        "passed": true,
+        "rationale": "Body text and headings are large and clearly distinct throughout; the small-font items are dense tables (slides 5, 16-18) that remain legible in the rendered deck."
+      },
+      {
+        "item": "contrast",
+        "passed": false,
+        "rationale": "Slides 4 and 15 (progressive-reveal style) show large bullet text in very light gray on white (e.g., 'These benchmarks are usually constructed...', 'Diverse multi-preference heads...'), which is washed out and hard to read on projection."
+      },
+      {
+        "item": "no_overflow_clipping",
+        "passed": false,
+        "rationale": "On slide 15 the superscript of 'L_cons' visibly collides/overlaps with the preceding text ('high consistency loss L_cons'), producing overlapped characters; no other clipping detected."
+      },
+      {
+        "item": "alignment",
+        "passed": true,
+        "rationale": "Bullets, tables, figures, and captions are consistently aligned to a grid across slides; figures on slides 2 and 7 are neatly aligned in rows/columns."
+      },
+      {
+        "item": "consistent_template",
+        "passed": true,
+        "rationale": "All content slides share the same header band (title + green rule), footer, page number placement, and consistent bullet/iconography style; title slide matches the theme."
+      },
+      {
+        "item": "figure_legibility",
+        "passed": true,
+        "rationale": "Diagrams, tables, and charts render sharply; even dense tables (slides 5, 16-18) are crisp and readable at presentation scale."
+      },
+      {
+        "item": "label_completeness",
+        "passed": true,
+        "rationale": "Charts include axes and legends (e.g., slide 7 Accuracy/ECE plot), every figure/table has a caption and citation, and Venn diagram segments are annotated with percentages."
+      },
+      {
+        "item": "density_sane",
+        "passed": false,
+        "rationale": "Several slides are overloaded: slide 2 packs three figures plus references, slide 12 combines text hierarchy plus a full table and Venn diagram, slide 8 fills nearly the entire canvas with text and two large diagrams."
+      },
+      {
+        "item": "color_consistency",
+        "passed": true,
+        "rationale": "A coherent palette persists: green header accent, red/blue/green keyword highlights used consistently across all slides (e.g., generative=red, extractive=blue, subjective=green)."
+      },
+      {
+        "item": "whitespace_balance",
+        "passed": true,
+        "rationale": "Aside from the overcrowded slides already flagged under density, margins and vertical spacing are reasonable; titles and footers have breathing room on the majority of slides."
+      }
+    ],
+    "visual_overflow": {
+      "per_slide_words": [
+        28,
+        111,
+        94,
+        129,
+        99,
+        70,
+        70,
+        147,
+        73,
+        77,
+        65,
+        94,
+        59,
+        64,
+        88,
+        60,
+        40,
+        63,
+        96
+      ],
+      "overflow_flags": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "overflow_count": 0,
+      "overflow_ratio": 0.0,
+      "density_sane": true,
+      "word_threshold": 250
+    },
+    "ca": 0.7083333333333334,
+    "ca_deck": 0.7083333333333334,
+    "ca_paper": 1.0,
+    "ca_question_only": 0.041666666666666664,
+    "ca_delta": 0.6666666666666667,
+    "qa_records": [
+      {
+        "paper_id": "23770",
+        "deck_id": "23770_AUTHOR",
+        "question_id": "Q01",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer is 'I don't know'; none of the four required elements provided.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23770",
+        "deck_id": "23770_AUTHOR",
+        "question_id": "Q02",
+        "condition": "question_only",
+        "answer": "I don't know the specific slide description; based on the general idea, P2C is a multi-task framework combining a classification objective with an auxiliary preference-prediction objective, where preference labels (which of two texts/samples an annotator prefers) are used to learn sample-level difficulty/subjectivity signals that regularize and calibrate the classifier. I cannot confirm details without the paper.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No required elements correctly identified (missing Bradley-Terry, diversity heads, consistency regularization, pair sampling); only a vague partial restatement of multi-task learning.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23770",
+        "deck_id": "23770_AUTHOR",
+        "question_id": "Q03",
+        "condition": "question_only",
+        "answer": "I don't know the specific numbers in Table 3.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No quantitative evidence given.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23770",
+        "deck_id": "23770_AUTHOR",
+        "question_id": "Q04",
+        "condition": "question_only",
+        "answer": "I don't know the specific numbers in Table 4.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Missing both required percentages (7.59%, 4.27%).",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23770",
+        "deck_id": "23770_AUTHOR",
+        "question_id": "Q05",
+        "condition": "question_only",
+        "answer": "I don't know the specifics of Figure 3.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "None of the three required evidence points provided.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23770",
+        "deck_id": "23770_AUTHOR",
+        "question_id": "Q06",
+        "condition": "question_only",
+        "answer": "I don't know the specifics of Table 6.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No comparison or hard/easy sample findings given.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23770",
+        "deck_id": "23770_AUTHOR",
+        "question_id": "Q07",
+        "condition": "question_only",
+        "answer": "I don't know the exact rationale given in the paper. A plausible reason is that extractive preferences compare two concrete texts of the same class-agnostic content, so a margin separates their representations, while generative/subjective preferences are softer signals without a well-defined distance scale.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Explicitly lacks the correct rationale (annotation-vote difference as degree of preference); the hypothesized margin explanation contradicts the key.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23770",
+        "deck_id": "23770_AUTHOR",
+        "question_id": "Q08",
+        "condition": "question_only",
+        "answer": "I don't know the names of the two sampling schemes; presumably they select pairs based on classifier uncertainty/disagreement or similarity to the target sample.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Missing both sampling schemes (disagreement-based and inconsistency-based).",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23770",
+        "deck_id": "23770_AUTHOR",
+        "question_id": "Q09",
+        "condition": "question_only",
+        "answer": "I don't know the specific evidence in Table 3.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No evidence from Table 3 provided.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23770",
+        "deck_id": "23770_AUTHOR",
+        "question_id": "Q10",
+        "condition": "question_only",
+        "answer": "General trade-offs: generative preferences (e.g., via GPT-3) are cheap/accessible but may be noisy and biased; extractive preferences from human annotators are accurate but costly; subjective preferences are low-cost but noisier. Specific accuracy figures from the paper I don't know.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Trade-off characterization contradicts the key: key says generative medium cost/accuracy, high accessibility; extractive low cost, medium accessibility; subjective highest cost/accuracy, lowest accessibility. Model's claims (extractive accurate but costly; subjective low-cost) are incorrect.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23770",
+        "deck_id": "23770_AUTHOR",
+        "question_id": "Q11",
+        "condition": "question_only",
+        "answer": "I don't know the specifics of Table 5.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No ablation numbers or component contributions provided.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23770",
+        "deck_id": "23770_AUTHOR",
+        "question_id": "Q12",
+        "condition": "question_only",
+        "answer": "I don't know the paper's exact mechanism; plausibly, preference learning on disagreeing (hard) samples supplies extra supervision about relative label reliability, acting as a regularization/calibration signal that shapes better decision boundaries where instance-wise labels are ambiguous.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Missing consistency regularization with higher confidence for preferred instances; only speculative partial content.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23770",
+        "deck_id": "23770_AUTHOR",
+        "question_id": "Q01",
+        "condition": "deck",
+        "answer": "The two motivating gaps are (1) constructing NLP benchmarks is costly \u2014 especially collecting/writing relevant input texts, which requires high cost to maintain quality against distribution shift and spurious patterns \u2014 and (2) the question of whether a new alternative auxiliary annotation can better exploit existing benchmarks (texts and task labels), especially for text classification. To address the cost issue, the authors propose task-specific preference labels between pairs of texts (instead of instance-wise annotation) as auxiliary annotation, since pair-wise comparisons are cheaper while providing an additional training signal and better calibration (Slides 4, 7).",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          4,
+          7
+        ],
+        "judge_rationale": "Covers cost gap and the pairwise preference proposal, but does not explicitly state that new input-output collection has only marginal impact on accuracy; the second gap is phrased differently from 'preference learning under-explored for classification'. Slides 4 and 7 support the content.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23770",
+        "deck_id": "23770_AUTHOR",
+        "question_id": "Q02",
+        "condition": "deck",
+        "answer": "P2C has four key components (Slide 8, Slides 13-15): (1) multi-task learning of the classifier with task labels and preference labels jointly; (2) preference learning with multiple (multi-)preference heads added on the pretrained classifier, maximizing KL divergence between their predictions for better preference modeling; (3) consistency regularization between task and preference learning that explicitly imposes that the preferred instance should have a higher classification confidence (applied via a consistency loss); and (4) selecting informative pairs, e.g., by disagreement- or inconsistency-based sampling. It exploits preference labels (generative from LLMs, extractive from annotation records, or subjective from crowd workers) to relatively order pairs of texts, giving extra pair-wise training signal (Slides 8, 13, 14, 15).",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          8,
+          13,
+          14,
+          15
+        ],
+        "judge_rationale": "Covers multi-task learning, multi-heads with diversity via KL maximization, consistency regularization, and pair sampling, but omits the Bradley-Terry preference predictor element.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23770",
+        "deck_id": "23770_AUTHOR",
+        "question_id": "Q03",
+        "condition": "deck",
+        "answer": "Table 3 (shown on Slide 16) shows that P2C with generative preference consistently improves test accuracy and calibration over vanilla RoBERTa classifiers across datasets, achieving an 11.55% relative test error reduction compared to Vanilla, and also outperforms GPT-3 baselines (thus not just distilling GPT-3's instance-wise knowledge).",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          16
+        ],
+        "judge_rationale": "States the 11.55% relative test error reduction and improved calibration, but provides no concrete dataset example (e.g., CoLA Mcc 63.7\u219265.4 or SMS bAcc 96.9\u219297.4).",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23770",
+        "deck_id": "23770_AUTHOR",
+        "question_id": "Q04",
+        "condition": "deck",
+        "answer": "With extractive preference (which is free), P2C outperforms both the vanilla classifier and previous best disagreement-learning baselines on all six datasets, achieving 7.59% relative test error reduction compared to Vanilla and 4.27% relative test error reduction compared to the best baseline (Slide 17, Table 4).",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          17
+        ],
+        "judge_rationale": "Both required numbers (7.59% vs vanilla, 4.27% vs previous best) present with slide citation.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23770",
+        "deck_id": "23770_AUTHOR",
+        "question_id": "Q05",
+        "condition": "deck",
+        "answer": "Per Slide 18 (Figure 3 on DynaSent-R2): (1) preference labels are most effective for hard samples, i.e., samples with high annotator disagreement, showing improved alignment with annotators; (2) P2C shows strong calibration effects (better confidence calibration); and (3) subjective preference labels are the most effective for improving both accuracy and calibration.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          18
+        ],
+        "judge_rationale": "Mentions calibration and hard-sample improvements but does not give the three required evidence pieces: lowest L1 distance to soft labels, reliability diagram closest to diagonal, lowest ECE.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23770",
+        "deck_id": "23770_AUTHOR",
+        "question_id": "Q06",
+        "condition": "deck",
+        "answer": "Comparing the three preference types with the same number of added annotations, subjective preference labels are the most effective for improving accuracy and calibration, and the improvements concentrate on hard samples (high annotator disagreement) along with strong calibration effects (Slide 18).",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          18
+        ],
+        "judge_rationale": "Correctly states subjective preference is most effective and improvements concentrate on hard samples, but omits that task labels mainly improve easy samples; also cites a figure slide rather than Table 6.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23770",
+        "deck_id": "23770_AUTHOR",
+        "question_id": "Q07",
+        "condition": "deck",
+        "answer": "Not in deck.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer honestly states the explanation is not in the deck; no required content is provided and no citation given, so capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23770",
+        "deck_id": "23770_AUTHOR",
+        "question_id": "Q08",
+        "condition": "deck",
+        "answer": "The two advanced pair sampling schemes are: (1) disagreement-based sampling, which selects pairs with high variance across multiple preference predictors, and (2) inconsistency-based sampling, which selects pairs with high consistency loss (Slide 15).",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          15
+        ],
+        "judge_rationale": "Both schemes and their criteria (variance across predictors; high consistency loss) present with Slide 15 citation.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23770",
+        "deck_id": "23770_AUTHOR",
+        "question_id": "Q09",
+        "condition": "deck",
+        "answer": "Table 3 (Slide 16) shows P2C also outperforms the GPT-3 baselines \u2014 meaning the gains cannot be explained by simply distilling GPT-3's instance-wise predictions into the classifier; the pair-wise preference signal adds value beyond imitation of GPT-3's per-instance outputs.",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          16
+        ],
+        "judge_rationale": "States P2C outperforms GPT-3 baselines and explains the pairwise signal adds value beyond instance-wise distillation, matching all required elements.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23770",
+        "deck_id": "23770_AUTHOR",
+        "question_id": "Q10",
+        "condition": "deck",
+        "answer": "Accuracy: subjective > extractive \u2248 generative; Cost: extractive > generative >> subjective (e.g., $1.6 for 10 subjective labels vs $8.0 for 5,000 generative labels, with extractive essentially free); Accessibility: generative > extractive > subjective (Slide 12).",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          12
+        ],
+        "judge_rationale": "Accuracy, cost, and accessibility orderings all match the key, with cost examples and Slide 12 citation.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23770",
+        "deck_id": "23770_AUTHOR",
+        "question_id": "Q11",
+        "condition": "deck",
+        "answer": "Not in deck (Table 5 details are not included; the deck only lists P2C's components on Slides 8, 13-15).",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer states Table 5 details are not in the deck; no required numbers or component contributions provided, no citation, capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23770",
+        "deck_id": "23770_AUTHOR",
+        "question_id": "Q12",
+        "condition": "deck",
+        "answer": "Preference labels provide additional informative training signal through pair-wise comparison, relatively ordering two texts and better calibrating them with respect to the task (Slide 7). The consistency regularization explicitly imposes that the preferred instance should have higher classification confidence (Slide 14), and combined with pair selection focused on informative/disagreeing samples (Slide 15), this helps the classifier particularly on hard samples with high annotator disagreement (Slide 18).",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          7,
+          14,
+          15,
+          18
+        ],
+        "judge_rationale": "All required mechanism elements present: pairwise relative ordering, consistency regularization imposing higher confidence for preferred instance, and improved alignment on hard/disagreeing samples, with supporting citations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23770",
+        "deck_id": "23770_AUTHOR",
+        "question_id": "Q01",
+        "condition": "source_paper",
+        "answer": "Two gaps: (1) collecting new input-output pairs for benchmarks is costly and has marginal impact, so it's preferable to annotate existing inputs in a complementary way; (2) 'instance-wise' task labels cannot capture fine-grained comparative information between samples. To address cost, the authors propose pairwise task-specific preference annotations between pairs of existing input texts \u2014 in particular extractive preference, obtained for free from existing annotation records (also generative preference from GPT-3 at low cost, and subjective preference from crowd workers).",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Non-deck condition; covers all four required elements (cost, marginal impact, preference underexplored implicitly, pairwise preference on existing texts).",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23770",
+        "deck_id": "23770_AUTHOR",
+        "question_id": "Q02",
+        "condition": "source_paper",
+        "answer": "P2C components: (1) Multi-task learning of the classification task and an auxiliary preference predictor (Bradley-Terry style preference head Wpref on the Transformer backbone, conditioned on the task label, trained with binary cross-entropy loss Lpref). (2) Diverse multi-preference heads (T=3) with a diversity regularization Ldiv (maximizing KL divergence between heads' predictions) to extract multiple learning signals from each preference label. (3) Consistency regularization Lcons between classification and preference heads, enforcing that a more preferred instance gets higher classifier confidence (with a margin when the degree of preference is available). (4) Informative pair sampling \u2014 disagreement-based (high variance across preference heads) or inconsistency-based (high consistency loss) \u2014 to select the most useful pairs. Together these exploit preference labels cooperatively with task labels via Ltrain = Lmulti + \u03bbcons\u00b7Lcons.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All five components present and described correctly.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23770",
+        "deck_id": "23770_AUTHOR",
+        "question_id": "Q03",
+        "condition": "source_paper",
+        "answer": "On four datasets (CoLA, SMS Spam, Hate Speech, Emotion), P2C with generative preference consistently beats Vanilla (e.g., CoLA Mcc 65.4 vs 63.7; SMS Spam bAcc 97.4 vs 96.9; Hate Speech bAcc 82.4 vs 81.1; Emotion bAcc 90.7 vs 88.6), yielding an 11.55% average relative test-error reduction, improves ECE (e.g., CoLA 2.8 vs 3.6), and outperforms smoothing baselines (Label Smoothing, Max Entropy, CS-KD) and GPT-3 0/5/20-shot prompting baselines by large margins.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Contains 11.55% error reduction, improved ECE, and example dataset improvements.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23770",
+        "deck_id": "23770_AUTHOR",
+        "question_id": "Q04",
+        "condition": "source_paper",
+        "answer": "P2C with extractive preference achieves the best accuracy on all six datasets (Offensive 77.81, Polite-Wiki 91.06, Polite-SE 71.21, MNLI 83.15, DynaSent-R1 81.50, DynaSent-R2 73.06). It gives 7.59% relative test-error reduction over the vanilla classifier on average and 4.27% relative test-error reduction over the previous best disagreement-learning baseline on each dataset on average.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Both required numbers (7.59%, 4.27%) present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23770",
+        "deck_id": "23770_AUTHOR",
+        "question_id": "Q05",
+        "condition": "source_paper",
+        "answer": "(a) P2C achieves the lowest L1 distance between model predictions and the annotators' soft labels (best alignment with annotators, Fig 3a); (b) its reliability diagram is closest to the perfect-calibration diagonal (Fig 3b); (c) it has the lowest Expected Calibration Error (Fig 3c).",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All three evidence points present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23770",
+        "deck_id": "23770_AUTHOR",
+        "question_id": "Q06",
+        "condition": "source_paper",
+        "answer": "With the same 7.5k task labels plus 5k preference labels, subjective preference is best (Accavg 71.74, ECE 6.09, dhard 0.828), extractive next (71.36, ECE 6.75), and generative slightly behind (71.46, ECE 6.64) \u2014 all roughly comparable but subjective is most accurate/calibrated. All preference types notably improve accuracy on hard samples (Acchard ~61-62 vs 59.33 vanilla), while additional task labels mainly help easy samples (Acceasy 84.21 vs 80.00) and even hurt hard-sample accuracy.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Subjective highest (71.74), preference improves hard samples, task labels improve easy samples \u2014 all present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23770",
+        "deck_id": "23770_AUTHOR",
+        "question_id": "Q07",
+        "condition": "source_paper",
+        "answer": "Extractive preference comes from annotation records, providing an explicit degree of preference (vote differences), so a margin m reflecting that degree can be used in the consistency regularization (Eq. 6). For generative and subjective preferences only a binary/equal preference label is given (ypref \u2208 {0,1,0.5}) with no explicit degree, so the marginless version (Eq. 5) is the appropriate special case.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Extractive degree from vote differences, margin reflects degree, generative/subjective lack degree and use marginless version.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23770",
+        "deck_id": "23770_AUTHOR",
+        "question_id": "Q08",
+        "condition": "source_paper",
+        "answer": "(1) Disagreement-based sampling: selects pairs with high variance across the multiple preference predictors' predictions. (2) Inconsistency-based sampling: selects pairs with high consistency loss Lcons (i.e., mismatched pairs violating the preferred-instance-has-higher-confidence intuition) to reduce them. Inconsistency-based sampling performed slightly better in ablations.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Both schemes and their criteria correctly described.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23770",
+        "deck_id": "23770_AUTHOR",
+        "question_id": "Q09",
+        "condition": "source_paper",
+        "answer": "Because P2C significantly outperforms GPT-3 few-shot instance-wise prediction baselines (e.g., CoLA Mcc 65.4 vs 58.3 at 20-shot; Emotion bAcc 90.7 vs 47.5), the pair-wise preference signal must provide complementary information beyond GPT-3's instance-wise predictions \u2014 i.e., it is not simply distilling GPT-3's per-example outputs.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Outperforms GPT-3 few-shot baselines with examples, complementary pairwise information stated.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23770",
+        "deck_id": "23770_AUTHOR",
+        "question_id": "Q10",
+        "condition": "source_paper",
+        "answer": "Per Table 2: Generative preference \u2014 medium cost (e.g., $8 for 5,000 via GPT-3), medium accuracy, high accessibility (API anytime). Extractive \u2014 lowest cost (free from existing annotation records), medium accuracy, medium accessibility (only if records available). Subjective \u2014 highest cost (~$1.6 per 10 samples via MTurk), highest accuracy (human-aligned), low accessibility. Subjective yields the largest accuracy/calibration gains.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All three cost/accuracy/accessibility trade-offs correctly captured.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23770",
+        "deck_id": "23770_AUTHOR",
+        "question_id": "Q11",
+        "condition": "source_paper",
+        "answer": "On DynaSent-R2: Vanilla 71.23 \u2192 single preference head 71.84 \u2192 3 heads 71.92 \u2192 +diversity regularization 72.05 \u2192 +consistency regularization 72.67 \u2192 +informative (inconsistency-based) sampling, full P2C 73.06. Each component adds gains; multi-preference heads with diversity regularization and especially consistency regularization contribute substantially, and pair sampling adds the final boost (similar pattern on Offensive).",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Full ablation path with 71.23 and 73.06, per-component gains, consistency/sampling gains noted.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "23770",
+        "deck_id": "23770_AUTHOR",
+        "question_id": "Q12",
+        "condition": "source_paper",
+        "answer": "Hard samples (high annotator disagreement) have noisy or ambiguous instance-wise labels; preference learning adds a relative-ordering signal between samples that is more robust than absolute labels, effectively leveraging the annotation-record information (e.g., agreement differences). The consistency regularization ties preference to classifier confidence, calibrating the model on these ambiguous cases and aligning its predictions with annotators' fine-grained judgments \u2014 hence improving hard-sample accuracy (Acchard), which additional task labels alone fail to do.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Relative ordering, consistency regularization, and alignment on ambiguous hard samples all present.",
+        "status": "ok"
+      }
+    ]
+  },
+  "claim_judgments": [
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "profile_id": "UG10",
+      "claim_id": "C01",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "E01"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 4 states that collecting input texts is more costly and cumbersome, but the 'marginal impact on improving current model accuracy' aspect of the claim is not explicitly stated.",
+      "missing_elements": [
+        "Statement about marginal impact on model accuracy"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "profile_id": "UG10",
+      "claim_id": "C02",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        7,
+        8
+      ],
+      "source_evidence_ids": [
+        "E02"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 8 introduces preference labels as an alternative auxiliary annotation, and Slide 7 says preference learning is under-explored as auxiliary information. However, no explicit statement that preference learning has been 'extensively explored in RL and generation tasks' is present, nor is the under-explore for classification explicitly stated.",
+      "missing_elements": [
+        "Extensively explored in RL and generation tasks",
+        "Under-explored for classification explicitly stated"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "profile_id": "UG10",
+      "claim_id": "C03",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        7,
+        8
+      ],
+      "source_evidence_ids": [
+        "E03"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 7 introduces task-specific preferences between pairs of input texts as auxiliary annotation to improve text classification systems; Slide 7 also mentions pairwise comparison.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "profile_id": "UG10",
+      "claim_id": "C04",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        8,
+        13,
+        14,
+        15
+      ],
+      "source_evidence_ids": [
+        "E04"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slides 8, 13, 14, and 15 describe P2C as a novel multi-task learning framework with task and preference labels, jointly trained with classification head and preference heads.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "profile_id": "UG10",
+      "claim_id": "C05",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        13,
+        14
+      ],
+      "source_evidence_ids": [
+        "E05"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slides 13 and 14 show preference prediction heads and mention preference modeling, but the actual Bradley-Terry formulation/equation and the binary cross-entropy loss are not visible in the shown content.",
+      "missing_elements": [
+        "Bradley-Terry model formula",
+        "Binary cross-entropy loss",
+        "Underlying exponential preference assumption"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "profile_id": "UG10",
+      "claim_id": "C06",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        13
+      ],
+      "source_evidence_ids": [
+        "E06"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 13 mentions multiple preference heads and maximizing KL divergence between their predictions (diversity regularization). However, the specific number T=3 preference heads used in experiments is not visible in the shown slide content.",
+      "missing_elements": [
+        "Number of preference heads T=3 in experiments",
+        "Ldiv hyperparameter \u03bbdiv"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "profile_id": "UG10",
+      "claim_id": "C07",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        14
+      ],
+      "source_evidence_ids": [
+        "E07"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 14 shows consistency regularization between task and preference learning, with intuition that 'preferred instance should have a higher confidence', and a consistency loss. However, the margin version (Eq. 6) for degree-of-preference is not visible.",
+      "missing_elements": [
+        "Margin version (Eq. 6) when preference degree is available",
+        "Use of margin m only when ypref\u2208[0,1] provided"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "profile_id": "UG10",
+      "claim_id": "C09",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        9,
+        10,
+        11,
+        12
+      ],
+      "source_evidence_ids": [
+        "E09"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slides 9, 10, 11, 12 describe three types of preference labels (generative via GPT-3, extractive from annotation records, subjective via crowd workers), with cost, accuracy, and accessibility comparisons. Slide 12 states accuracy, cost, and accessibility rankings.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "profile_id": "UG10",
+      "claim_id": "C10",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        16
+      ],
+      "source_evidence_ids": [
+        "E10"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 16 shows 11.55% relative test error reduction compared to Vanilla, on text classification with generative preference from GPT-3 (RoBERTa-based classifiers), with bAcc, wAcc metrics for imbalanced data.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "profile_id": "UG10",
+      "claim_id": "C11",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        17
+      ],
+      "source_evidence_ids": [
+        "E11"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 17 shows 7.59% / 4.27% relative test error reduction compared to Vanilla / Best respectively, with extractive preference, outperforming strong baselines for learning with annotation records.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "profile_id": "UG10",
+      "claim_id": "C12",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        18
+      ],
+      "source_evidence_ids": [
+        "E12"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 18 states subjective preference labels are the most effective for improving accuracy and calibration, and mentions strong calibration effects. However, the specific ECE numbers 6.09% vs 9.19% are not visible in the shown content.",
+      "missing_elements": [
+        "ECE values 6.09% and 9.19%",
+        "DynaSent-R2 with 7.5k task labels and 5k preference labels setup"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "profile_id": "UG10",
+      "claim_id": "C13",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        18
+      ],
+      "source_evidence_ids": [
+        "E13"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 18 mentions strong calibration effects on DynaSent-R2 with different annotation methods, but no explicit L1 distance to soft labels or the specific baselines (Vanilla, Soft-labeling, CS-KD, Multi-annotator) or lowest ECE values visible.",
+      "missing_elements": [
+        "L1 distance to soft labels",
+        "Comparisons to Vanilla, Soft-labeling, CS-KD, Multi-annotator baselines",
+        "Lowest ECE values"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "profile_id": "UG10",
+      "claim_id": "C14",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E14"
+      ],
+      "observed_depth": 0,
+      "rationale": "Ablation results on DynaSent-R2 and Offensive, and the specific accuracy numbers 73.06 vs 71.23 and 77.81 vs 75.88, are not visible in the shown slide content.",
+      "missing_elements": [
+        "Ablation study on multi-heads, diversity regularization, consistency regularization, informative sampling",
+        "Specific accuracy values 73.06, 71.23, 77.81, 75.88"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "profile_id": "UG10",
+      "claim_id": "C15",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        18
+      ],
+      "source_evidence_ids": [
+        "E15"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 18 states preference labels are effective for hard samples (high disagreement), but the comparison against additional task labels and the 'additional task labels improve easy samples' aspect is not visible in the shown content.",
+      "missing_elements": [
+        "Additional task labels improve easy samples",
+        "Comparison vs additional task labels baseline",
+        "Generative/extractive/subjective all improving hard samples"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "profile_id": "UG10",
+      "claim_id": "C16",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E16"
+      ],
+      "observed_depth": 0,
+      "rationale": "SUN Attribute image classification experiments and the 6.66% relative test error reduction with ResNet-18 are not visible in the shown slide content.",
+      "missing_elements": [
+        "SUN Attribute experiments",
+        "6.66% relative test error reduction",
+        "ResNet-18 baseline"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "profile_id": "UG10",
+      "claim_id": "C19",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        14
+      ],
+      "source_evidence_ids": [
+        "E07"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 14 explicitly states the intuition 'preferred instance should have a higher confidence', imposed via consistency regularization.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    }
+  ],
+  "evidence_judgments": [
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "claim_id": "C10",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        16
+      ],
+      "rationale": "Slide 16 explicitly states 11.55% relative test error reduction vs Vanilla for P2C with generative preference in text classification with results table covering the datasets.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "claim_id": "C11",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        17
+      ],
+      "rationale": "Slide 17 states 7.59% / 4.27% relative test error reduction vs Vanilla / Best baseline with extractive preference and a results table.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "claim_id": "C12",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 0.0,
+      "interpretation": 1.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        18
+      ],
+      "rationale": "Slide 18 claims subjective preference is most effective for accuracy and calibration, but the specific ECE values (6.09% vs 9.19%) and the same-number-of-labels setup for ECE are not communicated in the deck.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "claim_id": "C13",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        18
+      ],
+      "rationale": "Slide 18 mentions calibration effects on DynaSent-R2 but does not communicate that P2C achieves the lowest L1 distance and lowest ECE among the listed baselines; the L1/calibration comparison is not shown numerically.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "claim_id": "C14",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [],
+      "rationale": "The deck describes P2C components (Slides 13-15) but contains no ablation study or the specific accuracy numbers (73.06/71.23, 77.81/75.88); component-wise contribution is not evidenced.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "claim_id": "C15",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        18
+      ],
+      "rationale": "Slide 18 explicitly states preference labels are effective for hard samples (high disagreement) with strong calibration, and subjective preference being most effective, supporting the claim qualitatively.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "claim_id": "C16",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [],
+      "rationale": "The deck covers only text classification; no mention of SUN Attribute, image classification, or the 6.66% relative error reduction.",
+      "status": "ok"
+    }
+  ],
+  "assertion_verifications": [
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "assertion_id": "A001",
+      "assertion": "The success of NLP systems has been driven by large human-annotated benchmarks such as SQuAD, GLUE, and BIG-bench",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "1.introduction.p1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper explicitly cites GLUE, SQuAD, and BIG-bench as human-annotated benchmarks driving NLP success.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "assertion_id": "A002",
+      "assertion": "NLP benchmarks are usually constructed by collecting/writing input texts and then labeling or verifying them by human annotators",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "1.introduction.p1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "'constructed by (a) collecting (or writing) the relevant input texts and (b) assigning output labels by human annotators.'",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "assertion_id": "A003",
+      "assertion": "Collecting (or writing) input texts is more costly and cumbersome than labeling, since distribution shift or spurious patterns of input hurt generalization, so higher cost is paid to collection to keep quality",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "1.introduction.p1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper states (a) is more costly/cumbersome, cites distribution mismatch/spurious patterns hurting generalization, and higher cost paid to collection.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "assertion_id": "A004",
+      "assertion": "It is preferable to pay additional human cost to auxiliary annotation, e.g., improving label quality with more annotators or obtaining finer task information with new label space",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "1.introduction.p1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "'preferable to pay the additional human cost to annotate... e.g., improve label quality by multiple annotators or obtain finer task information with new label space.'",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "assertion_id": "A005",
+      "assertion": "The paper proposes using task-specific preference between input texts as auxiliary annotation to improve text classification, via relative pair-wise ordering and calibration of pairs of texts",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "abstract",
+        "1.introduction"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Task-specific preferences between pairs of inputs, with relative pair-wise ordering and calibration, as auxiliary annotation for text classification.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "assertion_id": "A006",
+      "assertion": "The paper proposes Prefer to Classify (P2C), a multi-task learning framework with task and preference labels, using three types of preference labels from LLMs (generative), data annotation records (extractive), or crowd workers (subjective)",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "abstract",
+        "2.2",
+        "3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "P2C is a multi-task learning framework using preference labels from LLMs (generative), annotation records (extractive), or crowd workers (subjective). Note paper calls LLM generative, which matches.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "assertion_id": "A007",
+      "assertion": "Generative preference labels from large language models (e.g., GPT-3) offer good quality from zero/few-shot generalization, low cost, and easy access",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Generative preference relies on zero/few-shot generalization, low cost, easy access (Table 2: low/medium cost, high accessibility).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "assertion_id": "A008",
+      "assertion": "Extractive preference from annotation records: a sample with higher voting for a label is assumed to be more preferred; it is zero cost with good quality but often hard to access",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "1.introduction",
+        "3",
+        "abstract"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Higher-voted sample is more preferred; obtained for free ('for free, but often unavailable').",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "assertion_id": "A009",
+      "assertion": "Subjective preference from crowd workers (e.g., asking which sentence is more positive) is the most accurate but requires high cost and is hard to access",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        11
+      ],
+      "source_evidence_ids": [
+        "3",
+        "Table 2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Subjective preference from paid crowd workers (e.g., 'which sentence is more positive') is the most accurate, high cost, low accessibility.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "assertion_id": "A010",
+      "assertion": "Accuracy ordering of preference types: subjective > extractive ~= generative; cost: extractive > generative >> subjective (e.g., $1.6 for 10 subjective labels vs $8.0 for 5,000 generative labels); accessibility: generative > extractive > subjective",
+      "verdict": "partial",
+      "score": 0.5,
+      "slide_ids": [
+        12
+      ],
+      "source_evidence_ids": [
+        "3",
+        "Table 2"
+      ],
+      "critical_error": true,
+      "error_category": "wrong_comparator",
+      "rationale": "Table 2 supports accuracy (subjective High; extractive=generative Medium) and accessibility (generative>extractive>subjective), and the $1.6/10 vs $8.0/5000 figures match. But the cost ordering 'extractive > generative >> subjective' as written (higher cost) is reversed: extractive is lowest cost, subjective highest. Intended as increasing order, but the comparator is wrong.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "assertion_id": "A011",
+      "assertion": "P2C trains the classifier jointly on task and preference labels using multiple preference heads, maximizing KL divergence between their predictions",
+      "verdict": "partial",
+      "score": 0.5,
+      "slide_ids": [
+        13
+      ],
+      "source_evidence_ids": [
+        "2.2",
+        "Eq.3-4"
+      ],
+      "critical_error": false,
+      "error_category": "method_misrepresentation",
+      "rationale": "P2C does train jointly on task and preference labels with multiple preference heads, but KL divergence is maximized between preference heads (diversity regularization Ldiv), not between multi-task training targets.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "assertion_id": "A012",
+      "assertion": "P2C applies consistency regularization between task and preference learning to impose that a preferred instance should have a higher confidence",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        14
+      ],
+      "source_evidence_ids": [
+        "2.2",
+        "Eq.5"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Consistency regularization imposes py(x1) > py(x0) if x1 \u227b x0 (preferred instance has higher confidence).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "assertion_id": "A013",
+      "assertion": "P2C selects informative pairs via disagreement-based sampling (high variance across preference predictors) and inconsistency-based sampling (high consistency loss)",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        15
+      ],
+      "source_evidence_ids": [
+        "2.2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Disagreement-based sampling (high variance across preference predictors) and inconsistency-based sampling (high consistency loss) are exactly as stated.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "assertion_id": "A014",
+      "assertion": "For text classification with generative preference, P2C consistently improves accuracy and calibration and outperforms GPT-3 baselines, achieving 11.55% relative test error reduction over Vanilla with RoBERTa-base",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        16
+      ],
+      "source_evidence_ids": [
+        "4.2",
+        "Table 3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "11.55% mean relative test error reduction vs Vanilla; P2C outperforms GPT-3 baselines and improves calibration (Table 3).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "assertion_id": "A015",
+      "assertion": "With extractive preference, P2C outperforms strong baselines for learning with annotation records, achieving 7.59% / 4.27% relative test error reduction over Vanilla / Best with RoBERTa-base",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        17
+      ],
+      "source_evidence_ids": [
+        "4.3",
+        "Table 4"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "7.59% relative test error reduction vs Vanilla, 4.27% vs previous best disagreement method on average across six datasets with RoBERTa-base.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "assertion_id": "A016",
+      "assertion": "On DynaSent-R2 with the same number of added annotations, preference labels are effective for hard samples (high disagreement) with strong calibration effects, and subjective preference labels are most effective for improving accuracy and calibration",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        18
+      ],
+      "source_evidence_ids": [
+        "4.4",
+        "Table 6"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Table 6: preference labels (all types) improve hard-sample accuracy; subjective preference gives highest Accavg (71.74) and lowest ECE (6.09).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "assertion_id": "A017",
+      "assertion": "P2C shows consistent improvements on various NLP benchmarks with improved test accuracy and better calibration",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        19
+      ],
+      "source_evidence_ids": [
+        "abstract",
+        "4.2",
+        "4.3",
+        "4.4"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Consistent improvements in accuracy and calibration across ten text classification datasets as stated in the paper.",
+      "status": "ok"
+    }
+  ],
+  "qa_records": [
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "question_id": "Q01",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer is 'I don't know'; none of the four required elements provided.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "question_id": "Q02",
+      "condition": "question_only",
+      "answer": "I don't know the specific slide description; based on the general idea, P2C is a multi-task framework combining a classification objective with an auxiliary preference-prediction objective, where preference labels (which of two texts/samples an annotator prefers) are used to learn sample-level difficulty/subjectivity signals that regularize and calibrate the classifier. I cannot confirm details without the paper.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No required elements correctly identified (missing Bradley-Terry, diversity heads, consistency regularization, pair sampling); only a vague partial restatement of multi-task learning.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "question_id": "Q03",
+      "condition": "question_only",
+      "answer": "I don't know the specific numbers in Table 3.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No quantitative evidence given.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "question_id": "Q04",
+      "condition": "question_only",
+      "answer": "I don't know the specific numbers in Table 4.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Missing both required percentages (7.59%, 4.27%).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "question_id": "Q05",
+      "condition": "question_only",
+      "answer": "I don't know the specifics of Figure 3.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "None of the three required evidence points provided.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "question_id": "Q06",
+      "condition": "question_only",
+      "answer": "I don't know the specifics of Table 6.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No comparison or hard/easy sample findings given.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "question_id": "Q07",
+      "condition": "question_only",
+      "answer": "I don't know the exact rationale given in the paper. A plausible reason is that extractive preferences compare two concrete texts of the same class-agnostic content, so a margin separates their representations, while generative/subjective preferences are softer signals without a well-defined distance scale.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Explicitly lacks the correct rationale (annotation-vote difference as degree of preference); the hypothesized margin explanation contradicts the key.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "question_id": "Q08",
+      "condition": "question_only",
+      "answer": "I don't know the names of the two sampling schemes; presumably they select pairs based on classifier uncertainty/disagreement or similarity to the target sample.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Missing both sampling schemes (disagreement-based and inconsistency-based).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "question_id": "Q09",
+      "condition": "question_only",
+      "answer": "I don't know the specific evidence in Table 3.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No evidence from Table 3 provided.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "question_id": "Q10",
+      "condition": "question_only",
+      "answer": "General trade-offs: generative preferences (e.g., via GPT-3) are cheap/accessible but may be noisy and biased; extractive preferences from human annotators are accurate but costly; subjective preferences are low-cost but noisier. Specific accuracy figures from the paper I don't know.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Trade-off characterization contradicts the key: key says generative medium cost/accuracy, high accessibility; extractive low cost, medium accessibility; subjective highest cost/accuracy, lowest accessibility. Model's claims (extractive accurate but costly; subjective low-cost) are incorrect.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "question_id": "Q11",
+      "condition": "question_only",
+      "answer": "I don't know the specifics of Table 5.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No ablation numbers or component contributions provided.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "question_id": "Q12",
+      "condition": "question_only",
+      "answer": "I don't know the paper's exact mechanism; plausibly, preference learning on disagreeing (hard) samples supplies extra supervision about relative label reliability, acting as a regularization/calibration signal that shapes better decision boundaries where instance-wise labels are ambiguous.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Missing consistency regularization with higher confidence for preferred instances; only speculative partial content.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "question_id": "Q01",
+      "condition": "deck",
+      "answer": "The two motivating gaps are (1) constructing NLP benchmarks is costly \u2014 especially collecting/writing relevant input texts, which requires high cost to maintain quality against distribution shift and spurious patterns \u2014 and (2) the question of whether a new alternative auxiliary annotation can better exploit existing benchmarks (texts and task labels), especially for text classification. To address the cost issue, the authors propose task-specific preference labels between pairs of texts (instead of instance-wise annotation) as auxiliary annotation, since pair-wise comparisons are cheaper while providing an additional training signal and better calibration (Slides 4, 7).",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        4,
+        7
+      ],
+      "judge_rationale": "Covers cost gap and the pairwise preference proposal, but does not explicitly state that new input-output collection has only marginal impact on accuracy; the second gap is phrased differently from 'preference learning under-explored for classification'. Slides 4 and 7 support the content.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "question_id": "Q02",
+      "condition": "deck",
+      "answer": "P2C has four key components (Slide 8, Slides 13-15): (1) multi-task learning of the classifier with task labels and preference labels jointly; (2) preference learning with multiple (multi-)preference heads added on the pretrained classifier, maximizing KL divergence between their predictions for better preference modeling; (3) consistency regularization between task and preference learning that explicitly imposes that the preferred instance should have a higher classification confidence (applied via a consistency loss); and (4) selecting informative pairs, e.g., by disagreement- or inconsistency-based sampling. It exploits preference labels (generative from LLMs, extractive from annotation records, or subjective from crowd workers) to relatively order pairs of texts, giving extra pair-wise training signal (Slides 8, 13, 14, 15).",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        8,
+        13,
+        14,
+        15
+      ],
+      "judge_rationale": "Covers multi-task learning, multi-heads with diversity via KL maximization, consistency regularization, and pair sampling, but omits the Bradley-Terry preference predictor element.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "question_id": "Q03",
+      "condition": "deck",
+      "answer": "Table 3 (shown on Slide 16) shows that P2C with generative preference consistently improves test accuracy and calibration over vanilla RoBERTa classifiers across datasets, achieving an 11.55% relative test error reduction compared to Vanilla, and also outperforms GPT-3 baselines (thus not just distilling GPT-3's instance-wise knowledge).",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        16
+      ],
+      "judge_rationale": "States the 11.55% relative test error reduction and improved calibration, but provides no concrete dataset example (e.g., CoLA Mcc 63.7\u219265.4 or SMS bAcc 96.9\u219297.4).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "question_id": "Q04",
+      "condition": "deck",
+      "answer": "With extractive preference (which is free), P2C outperforms both the vanilla classifier and previous best disagreement-learning baselines on all six datasets, achieving 7.59% relative test error reduction compared to Vanilla and 4.27% relative test error reduction compared to the best baseline (Slide 17, Table 4).",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        17
+      ],
+      "judge_rationale": "Both required numbers (7.59% vs vanilla, 4.27% vs previous best) present with slide citation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "question_id": "Q05",
+      "condition": "deck",
+      "answer": "Per Slide 18 (Figure 3 on DynaSent-R2): (1) preference labels are most effective for hard samples, i.e., samples with high annotator disagreement, showing improved alignment with annotators; (2) P2C shows strong calibration effects (better confidence calibration); and (3) subjective preference labels are the most effective for improving both accuracy and calibration.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        18
+      ],
+      "judge_rationale": "Mentions calibration and hard-sample improvements but does not give the three required evidence pieces: lowest L1 distance to soft labels, reliability diagram closest to diagonal, lowest ECE.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "question_id": "Q06",
+      "condition": "deck",
+      "answer": "Comparing the three preference types with the same number of added annotations, subjective preference labels are the most effective for improving accuracy and calibration, and the improvements concentrate on hard samples (high annotator disagreement) along with strong calibration effects (Slide 18).",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        18
+      ],
+      "judge_rationale": "Correctly states subjective preference is most effective and improvements concentrate on hard samples, but omits that task labels mainly improve easy samples; also cites a figure slide rather than Table 6.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "question_id": "Q07",
+      "condition": "deck",
+      "answer": "Not in deck.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer honestly states the explanation is not in the deck; no required content is provided and no citation given, so capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "question_id": "Q08",
+      "condition": "deck",
+      "answer": "The two advanced pair sampling schemes are: (1) disagreement-based sampling, which selects pairs with high variance across multiple preference predictors, and (2) inconsistency-based sampling, which selects pairs with high consistency loss (Slide 15).",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        15
+      ],
+      "judge_rationale": "Both schemes and their criteria (variance across predictors; high consistency loss) present with Slide 15 citation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "question_id": "Q09",
+      "condition": "deck",
+      "answer": "Table 3 (Slide 16) shows P2C also outperforms the GPT-3 baselines \u2014 meaning the gains cannot be explained by simply distilling GPT-3's instance-wise predictions into the classifier; the pair-wise preference signal adds value beyond imitation of GPT-3's per-instance outputs.",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        16
+      ],
+      "judge_rationale": "States P2C outperforms GPT-3 baselines and explains the pairwise signal adds value beyond instance-wise distillation, matching all required elements.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "question_id": "Q10",
+      "condition": "deck",
+      "answer": "Accuracy: subjective > extractive \u2248 generative; Cost: extractive > generative >> subjective (e.g., $1.6 for 10 subjective labels vs $8.0 for 5,000 generative labels, with extractive essentially free); Accessibility: generative > extractive > subjective (Slide 12).",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        12
+      ],
+      "judge_rationale": "Accuracy, cost, and accessibility orderings all match the key, with cost examples and Slide 12 citation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "question_id": "Q11",
+      "condition": "deck",
+      "answer": "Not in deck (Table 5 details are not included; the deck only lists P2C's components on Slides 8, 13-15).",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer states Table 5 details are not in the deck; no required numbers or component contributions provided, no citation, capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "question_id": "Q12",
+      "condition": "deck",
+      "answer": "Preference labels provide additional informative training signal through pair-wise comparison, relatively ordering two texts and better calibrating them with respect to the task (Slide 7). The consistency regularization explicitly imposes that the preferred instance should have higher classification confidence (Slide 14), and combined with pair selection focused on informative/disagreeing samples (Slide 15), this helps the classifier particularly on hard samples with high annotator disagreement (Slide 18).",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        7,
+        14,
+        15,
+        18
+      ],
+      "judge_rationale": "All required mechanism elements present: pairwise relative ordering, consistency regularization imposing higher confidence for preferred instance, and improved alignment on hard/disagreeing samples, with supporting citations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "question_id": "Q01",
+      "condition": "source_paper",
+      "answer": "Two gaps: (1) collecting new input-output pairs for benchmarks is costly and has marginal impact, so it's preferable to annotate existing inputs in a complementary way; (2) 'instance-wise' task labels cannot capture fine-grained comparative information between samples. To address cost, the authors propose pairwise task-specific preference annotations between pairs of existing input texts \u2014 in particular extractive preference, obtained for free from existing annotation records (also generative preference from GPT-3 at low cost, and subjective preference from crowd workers).",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Non-deck condition; covers all four required elements (cost, marginal impact, preference underexplored implicitly, pairwise preference on existing texts).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "question_id": "Q02",
+      "condition": "source_paper",
+      "answer": "P2C components: (1) Multi-task learning of the classification task and an auxiliary preference predictor (Bradley-Terry style preference head Wpref on the Transformer backbone, conditioned on the task label, trained with binary cross-entropy loss Lpref). (2) Diverse multi-preference heads (T=3) with a diversity regularization Ldiv (maximizing KL divergence between heads' predictions) to extract multiple learning signals from each preference label. (3) Consistency regularization Lcons between classification and preference heads, enforcing that a more preferred instance gets higher classifier confidence (with a margin when the degree of preference is available). (4) Informative pair sampling \u2014 disagreement-based (high variance across preference heads) or inconsistency-based (high consistency loss) \u2014 to select the most useful pairs. Together these exploit preference labels cooperatively with task labels via Ltrain = Lmulti + \u03bbcons\u00b7Lcons.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All five components present and described correctly.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "question_id": "Q03",
+      "condition": "source_paper",
+      "answer": "On four datasets (CoLA, SMS Spam, Hate Speech, Emotion), P2C with generative preference consistently beats Vanilla (e.g., CoLA Mcc 65.4 vs 63.7; SMS Spam bAcc 97.4 vs 96.9; Hate Speech bAcc 82.4 vs 81.1; Emotion bAcc 90.7 vs 88.6), yielding an 11.55% average relative test-error reduction, improves ECE (e.g., CoLA 2.8 vs 3.6), and outperforms smoothing baselines (Label Smoothing, Max Entropy, CS-KD) and GPT-3 0/5/20-shot prompting baselines by large margins.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Contains 11.55% error reduction, improved ECE, and example dataset improvements.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "question_id": "Q04",
+      "condition": "source_paper",
+      "answer": "P2C with extractive preference achieves the best accuracy on all six datasets (Offensive 77.81, Polite-Wiki 91.06, Polite-SE 71.21, MNLI 83.15, DynaSent-R1 81.50, DynaSent-R2 73.06). It gives 7.59% relative test-error reduction over the vanilla classifier on average and 4.27% relative test-error reduction over the previous best disagreement-learning baseline on each dataset on average.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Both required numbers (7.59%, 4.27%) present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "question_id": "Q05",
+      "condition": "source_paper",
+      "answer": "(a) P2C achieves the lowest L1 distance between model predictions and the annotators' soft labels (best alignment with annotators, Fig 3a); (b) its reliability diagram is closest to the perfect-calibration diagonal (Fig 3b); (c) it has the lowest Expected Calibration Error (Fig 3c).",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All three evidence points present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "question_id": "Q06",
+      "condition": "source_paper",
+      "answer": "With the same 7.5k task labels plus 5k preference labels, subjective preference is best (Accavg 71.74, ECE 6.09, dhard 0.828), extractive next (71.36, ECE 6.75), and generative slightly behind (71.46, ECE 6.64) \u2014 all roughly comparable but subjective is most accurate/calibrated. All preference types notably improve accuracy on hard samples (Acchard ~61-62 vs 59.33 vanilla), while additional task labels mainly help easy samples (Acceasy 84.21 vs 80.00) and even hurt hard-sample accuracy.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Subjective highest (71.74), preference improves hard samples, task labels improve easy samples \u2014 all present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "question_id": "Q07",
+      "condition": "source_paper",
+      "answer": "Extractive preference comes from annotation records, providing an explicit degree of preference (vote differences), so a margin m reflecting that degree can be used in the consistency regularization (Eq. 6). For generative and subjective preferences only a binary/equal preference label is given (ypref \u2208 {0,1,0.5}) with no explicit degree, so the marginless version (Eq. 5) is the appropriate special case.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Extractive degree from vote differences, margin reflects degree, generative/subjective lack degree and use marginless version.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "question_id": "Q08",
+      "condition": "source_paper",
+      "answer": "(1) Disagreement-based sampling: selects pairs with high variance across the multiple preference predictors' predictions. (2) Inconsistency-based sampling: selects pairs with high consistency loss Lcons (i.e., mismatched pairs violating the preferred-instance-has-higher-confidence intuition) to reduce them. Inconsistency-based sampling performed slightly better in ablations.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Both schemes and their criteria correctly described.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "question_id": "Q09",
+      "condition": "source_paper",
+      "answer": "Because P2C significantly outperforms GPT-3 few-shot instance-wise prediction baselines (e.g., CoLA Mcc 65.4 vs 58.3 at 20-shot; Emotion bAcc 90.7 vs 47.5), the pair-wise preference signal must provide complementary information beyond GPT-3's instance-wise predictions \u2014 i.e., it is not simply distilling GPT-3's per-example outputs.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Outperforms GPT-3 few-shot baselines with examples, complementary pairwise information stated.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "question_id": "Q10",
+      "condition": "source_paper",
+      "answer": "Per Table 2: Generative preference \u2014 medium cost (e.g., $8 for 5,000 via GPT-3), medium accuracy, high accessibility (API anytime). Extractive \u2014 lowest cost (free from existing annotation records), medium accuracy, medium accessibility (only if records available). Subjective \u2014 highest cost (~$1.6 per 10 samples via MTurk), highest accuracy (human-aligned), low accessibility. Subjective yields the largest accuracy/calibration gains.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All three cost/accuracy/accessibility trade-offs correctly captured.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "question_id": "Q11",
+      "condition": "source_paper",
+      "answer": "On DynaSent-R2: Vanilla 71.23 \u2192 single preference head 71.84 \u2192 3 heads 71.92 \u2192 +diversity regularization 72.05 \u2192 +consistency regularization 72.67 \u2192 +informative (inconsistency-based) sampling, full P2C 73.06. Each component adds gains; multi-preference heads with diversity regularization and especially consistency regularization contribute substantially, and pair sampling adds the final boost (similar pattern on Offensive).",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Full ablation path with 71.23 and 73.06, per-component gains, consistency/sampling gains noted.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "23770",
+      "deck_id": "23770_AUTHOR",
+      "question_id": "Q12",
+      "condition": "source_paper",
+      "answer": "Hard samples (high annotator disagreement) have noisy or ambiguous instance-wise labels; preference learning adds a relative-ordering signal between samples that is more robust than absolute labels, effectively leveraging the annotation-record information (e.g., agreement differences). The consistency regularization ties preference to classifier confidence, calibrating the model on these ambiguous cases and aligning its predictions with annotators' fine-grained judgments \u2014 hence improving hard-sample accuracy (Acchard), which additional task labels alone fail to do.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Relative ordering, consistency regularization, and alignment on ambiguous hard samples all present.",
+      "status": "ok"
+    }
+  ],
+  "provenance": {
+    "git_sha": "a4f2c81",
+    "timestamp": "2026-12-05T22:28:39.157588Z",
+    "model_roles": {
+      "reference_extraction": "deepseek-v4.1-flash",
+      "verification": "glm-5.3-flash",
+      "evidence_judge": "deepseek-v4.1-flash",
+      "slide_qa": "glm-5.3-flash",
+      "answer_judge": "glm-5.3-flash",
+      "visual": "deepseek-v4.1-flash"
+    },
+    "primary_model": "glm-5.3-flash",
+    "prompt_versions": {
+      "reference_extraction": "claims-0.1.0",
+      "verification": "verify-0.1.0"
+    },
+    "reference_content_hash": "cfb12a80076e6edaee557aa63f7b1b45aecb30b845d0e2fc662edc4a2147c014",
+    "reference_reviewer": {
+      "reviewer_id": "verification_agent/a4f2c81",
+      "review_date": "2026-12-05",
+      "decision": "approved",
+      "notes": "Agent-verified (verify-0.1.0); checks: verbatim, counts, profiles, dedup, entailment, QA, prereqs. Actions: ['none']"
+    },
+    "reference_review_status": "verified",
+    "deck_id": "23770_AUTHOR",
+    "profile_id": "UG10"
+  }
+}

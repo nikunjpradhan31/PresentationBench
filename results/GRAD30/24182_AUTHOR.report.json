@@ -1,0 +1,1594 @@
+{
+  "paper_id": "24182",
+  "deck_id": "24182_AUTHOR",
+  "profile_id": "GRAD30",
+  "scorecard": {
+    "iwcc": 0.06666666666666667,
+    "essential_recall": 0.0,
+    "unweighted_required_coverage": 0.05263157894736842,
+    "eg": 0.0,
+    "sf": 0.3333333333333333,
+    "critical_error_count": 2,
+    "critical_error_categories": [
+      "fabrication",
+      "method_misrepresentation"
+    ],
+    "depth_fit": 0.75,
+    "pk": 0.0,
+    "cr": 0.36363636363636365,
+    "la": 0.75,
+    "audience_adaptation": 0.46590909090909094,
+    "budget_compliance": 1.0,
+    "weighted_claim_efficiency": 0.2727272727272727,
+    "redundancy_ratio": 0.34146341463414637,
+    "information_density": 0.11212121212121207,
+    "words_per_slide": 13.454545454545455,
+    "density_score": 0.11212121212121207,
+    "target_wps": 120.0,
+    "word_count": 148.0,
+    "actual_slides": 11,
+    "max_slides": 25,
+    "required_claim_count": 19,
+    "evidence_claim_count": 7,
+    "assertion_count": 3,
+    "claim_unknown_count": 0,
+    "evidence_unknown_count": 0,
+    "assertion_unknown_count": 0,
+    "prerequisite_ordering": NaN,
+    "narrative_flow": 0.4,
+    "narrative_flow_items": [
+      {
+        "item": "agenda_roadmap",
+        "passed": false,
+        "rationale": "No agenda/outline/roadmap slide exists; slides 1-2 are title slides and no overview follows."
+      },
+      {
+        "item": "logical_arc_problem_method_results_limitations",
+        "passed": true,
+        "rationale": "A loose arc is discernible: motivation with example figures (slides 3-5), method with loss equations (slides 6-8), experiments/datasets (slides 9-10). However, results data is thin and no limitations or future work are acknowledged, so only partial credit is defensible."
+      },
+      {
+        "item": "transitions",
+        "passed": false,
+        "rationale": "Every slide repeats the identical title with no section-specific titles or bridging cues; no visual or verbal continuity between sections beyond source attributions."
+      },
+      {
+        "item": "consistent_framing",
+        "passed": true,
+        "rationale": "The title and framing around perturbation-based explanation of time series stays uniform across slides; terminology (perturbations, explanation) is consistent."
+      },
+      {
+        "item": "signposting",
+        "passed": false,
+        "rationale": "No section headers, numbered sections, or progress indicators; identical titles on all slides leave the viewer unable to orient within the talk."
+      }
+    ],
+    "visual_quality": 0.8,
+    "visual_quality_items": [
+      {
+        "item": "font_size_legible",
+        "passed": true,
+        "rationale": "Titles and body text are large and legible; headings clearly distinct. Only caveat: table text on slide 9 and axis labels on slide 10 are small but still readable in projection."
+      },
+      {
+        "item": "contrast",
+        "passed": true,
+        "rationale": "Dark gray text on light backgrounds provides strong contrast throughout; no washed-out text."
+      },
+      {
+        "item": "no_overflow_clipping",
+        "passed": true,
+        "rationale": "No visible truncation or clipped content; text boxes, figures, and tables fit within slide bounds."
+      },
+      {
+        "item": "alignment",
+        "passed": true,
+        "rationale": "Content is consistently placed under a shared title position; figures and tables are roughly aligned. Only minor looseness: slide 9's tables are not vertically centered within available space."
+      },
+      {
+        "item": "consistent_template",
+        "passed": true,
+        "rationale": "Same title style/position and green geometric corner decoration on every slide; fonts and layouts are consistent."
+      },
+      {
+        "item": "figure_legibility",
+        "passed": false,
+        "rationale": "The results tables on slide 9 are dense with small serif text (numbers with error margins crammed together), and the rotated x-axis labels on slide 10's left chart (ANION GAP, HEMOGLOBIN PLATELET, INR, etc.) are very small and hard to read; the equations render cleanly but slide 9's tables push legibility limits."
+      },
+      {
+        "item": "label_completeness",
+        "passed": true,
+        "rationale": "Charts have legends, axis labels, and units where needed; tables have column headers with direction arrows; source attributions are present on borrowed figures."
+      },
+      {
+        "item": "density_sane",
+        "passed": false,
+        "rationale": "Slide 9 is overcrowded: two full comparison tables with 10 methods x 5 metrics each on one slide; slide 10 also packs two detailed charts. Slides are title repeats with dense figures, straining per-slide content limits."
+      },
+      {
+        "item": "color_consistency",
+        "passed": true,
+        "rationale": "Green palette is coherent across template, diagrams, and highlights. A few brand/figure colors (pink logos, red/green masks, blue charts) are introduced but serve distinction and don't feel jarring."
+      },
+      {
+        "item": "whitespace_balance",
+        "passed": true,
+        "rationale": "Adequate margins on most slides; large title+subtitle space is well used. Slide 9 is fuller, but content still respects margins without feeling cramped."
+      }
+    ],
+    "visual_overflow": {
+      "per_slide_words": [
+        9,
+        7,
+        20,
+        9,
+        11,
+        7,
+        7,
+        29,
+        13,
+        7,
+        7
+      ],
+      "overflow_flags": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "overflow_count": 0,
+      "overflow_ratio": 0.0,
+      "density_sane": true,
+      "word_threshold": 250
+    },
+    "ca": 0.041666666666666664,
+    "ca_deck": 0.041666666666666664,
+    "ca_paper": 0.5,
+    "ca_question_only": 0.3333333333333333,
+    "ca_delta": -0.29166666666666663,
+    "qa_records": [
+      {
+        "paper_id": "24182",
+        "deck_id": "24182_AUTHOR",
+        "question_id": "Q01",
+        "condition": "question_only",
+        "answer": "Multivariate time series have two coupled dimensions: which features matter (feature saliency) and when they matter (temporal saliency); an explanation must therefore capture both, since importance can vary across time steps, not just across features. Fixed image-inspired perturbations (Gaussian blur, moving average) are inappropriate because they assume temporal/feature homogeneity of images \u2014 blurring or averaging imposes arbitrary, non-learned changes that may be out-of-distribution for time series and mask the true signal rather than mimicking clinically meaningful missingness or noise.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Covers both feature/temporal dimensions and inappropriateness of fixed perturbations, but misses the locality assumption, long-term dependencies/repetitive patterns, and the exact misattribution mechanism.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24182",
+        "deck_id": "24182_AUTHOR",
+        "question_id": "Q02",
+        "condition": "question_only",
+        "answer": "The central contribution is learning the perturbation distribution itself: instead of using fixed, hand-crafted perturbations (as in DynaMask, FitBITS, etc.), the method jointly optimizes a parameterized perturbation generator together with the saliency mask, yielding adaptive, instance-specific perturbations that respect the data distribution and handle both feature and temporal dimensions.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Correctly states joint learning of parameterized perturbations with the mask replacing fixed perturbations, but does not explicitly state demonstrated improvement of explanation quality on time series data.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24182",
+        "deck_id": "24182_AUTHOR",
+        "question_id": "Q03",
+        "condition": "question_only",
+        "answer": "A perturbed input is built by applying a learned mask to the original series and passing the result through a parameterized generator (with learned noise, e.g., a Bernoulli/Gaussian mixture per feature/time step) that outputs realistic alternative values where features are removed or altered. The mask values, and the parameters of the perturbation distribution, are learned jointly by optimizing an objective (extremal perturbation / preservation objective) over both.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Partial: describes a masked input plus learned perturbation generator optimized jointly, but missing the exact formula m*x+(1-m)*NN(x), the [0,1] mask constraint, and the bidirectional GRU instantiation.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24182",
+        "deck_id": "24182_AUTHOR",
+        "question_id": "Q04",
+        "condition": "question_only",
+        "answer": "The \u21131 penalty on NN(x) (the learned perturbation parameters) is a regularization that keeps the learned perturbations small/simple, preventing the generator from collapsing to trivially outputting the original input everywhere (a degenerate solution where nothing is truly perturbed) \u2014 i.e., it prevents the trivial solution of zero/no perturbation that would make the saliency mask meaningless.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Captures preventing NN from outputting the original input and encouraging small/uninformative perturbations, but does not explain the m=0 near-zero objective failure mode explicitly.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24182",
+        "deck_id": "24182_AUTHOR",
+        "question_id": "Q05",
+        "condition": "question_only",
+        "answer": "On the synthetic HMM benchmark the learned-perturbation method achieved higher AUR and Information and lower Entropy than DynaMask, indicating more faithful, concentrated and better-ranked saliency. (Exact numbers not available without the slide.)",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Directionally correct (higher AUR/Information, lower Entropy than DynaMask) but all required numeric values are missing.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24182",
+        "deck_id": "24182_AUTHOR",
+        "question_id": "Q06",
+        "condition": "question_only",
+        "answer": "The ablation implies small (near-zero) \u03bb1 and \u03bb2 work best: strong regularization on the mask/perturbation over-penalizes the objective and degrades mask quality, while some minimal regularization is needed to avoid degenerate solutions; hence small nonzero values balance mask conciseness against faithfulness.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Contradicts the key: claims small near-zero \u03bb1 and \u03bb2 are best, whereas the key requires \u03bb1 near 1 and \u03bb2 at least 1 with specific reasons.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24182",
+        "deck_id": "24182_AUTHOR",
+        "question_id": "Q07",
+        "condition": "question_only",
+        "answer": "Because in both HMM and MIMIC-III experiments, evaluating masks via preservation (keeping salient parts and measuring retained predictive performance) gave better, more stable, and more interpretable results than deletion (removing salient parts), deletion-game evaluations rely on out-of-distribution replacements causing confounding; the preservation game avoids this and yielded higher AUR/Information and better downstream behavior.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "States preservation is more direct/straightforward and deletion performed worse, but omits the L(f(0), f(Phi(x,m))) formulation and the specific HMM (AUP 0.346, entropy 68.0) and MIMIC-III evidence.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24182",
+        "deck_id": "24182_AUTHOR",
+        "question_id": "Q08",
+        "condition": "question_only",
+        "answer": "I don't know the exact reported values without the slide; qualitatively, the proposed method attained higher accuracy and lower cross-entropy than DynaMask when 20% of salient features were masked with zeros.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Qualitative direction is reversed relative to the key (key: lower accuracy 0.943 and higher CE 0.318 indicate better saliency; model claims higher accuracy and lower CE), and numbers are missing.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24182",
+        "deck_id": "24182_AUTHOR",
+        "question_id": "Q09",
+        "condition": "question_only",
+        "answer": "Surprisingly, learning the perturbation generator did not consistently outperform simpler fixed perturbation schemes on MIMIC-III; even simple learned or basic perturbations performed comparably, questioning how much the learned generator contributes on real clinical data (with performance varying across configurations in Tables 6 and 7).",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Captures a surprise that learned generators did not consistently outperform simpler schemes, but misses the Zeros-perturbation beating DynaMask, the dataset-average rationale, and the unidirectional-vs-bidirectional GRU finding.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24182",
+        "deck_id": "24182_AUTHOR",
+        "question_id": "Q10",
+        "condition": "question_only",
+        "answer": "MIMIC-III analyses found physiological/lab variables reflecting severity of illness (e.g., respiratory/oxygenation measures such as O2/PaO2-related and FiO2, plus other vital signs) most salient for in-hospital mortality. Instance-wise (time-specific) interpretability is emphasized because population-average saliency hides heterogeneity: individual patients can differ greatly and clinically relevant events are localized in time, so average masks may be misleading.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Feature list is incorrect (O2/PaO2, FiO2 instead of anion gap, bicarbonate, platelet count, systolic BP, respiratory rate); only the instance-wise rationale portion matches.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24182",
+        "deck_id": "24182_AUTHOR",
+        "question_id": "Q11",
+        "condition": "question_only",
+        "answer": "Temporal saliency heatmaps across patients showed consistently higher mask values near the end of each time series \u2014 i.e., the most recent measurements carry most predictive information for mortality; quantitative/qualitative aggregation of masks confirmed concentration of importance at the most recent time steps.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Qualitatively reports recency concentration of saliency, but misses the masking-early-vs-late contrast and the specific finding that masking the last 12 measures flips all positive predictions to negative.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24182",
+        "deck_id": "24182_AUTHOR",
+        "question_id": "Q12",
+        "condition": "question_only",
+        "answer": "Perturbation-based saliency is inherently confounded by out-of-distribution samples: any replaced/masked input lies outside the training distribution, so the model's response may reflect distribution shift as well as feature importance. The learned generator mitigates but does not eliminate this, and saliency remains model-dependent rather than a causal claim.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Describes OOD confounding as the limitation, while the acknowledged limitation in the key is that the method gives only importance magnitude and cannot indicate sign/direction.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24182",
+        "deck_id": "24182_AUTHOR",
+        "question_id": "Q01",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer states the content is not in the deck and provides no required elements; no citation.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24182",
+        "deck_id": "24182_AUTHOR",
+        "question_id": "Q02",
+        "condition": "deck",
+        "answer": "Not in deck (the deck's slides do not state the central contribution; only the title indicates learned perturbations for time series explanations).",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Only notes the title indicates learned perturbations; no contribution vs DynaMask or quality-improvement claim; no citation.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24182",
+        "deck_id": "24182_AUTHOR",
+        "question_id": "Q03",
+        "condition": "deck",
+        "answer": "The perturbed input is \u03a6(x, m) = m \u00d7 x + (1 \u2212 m) \u00d7 NN(x), a masked combination of the original input and a neural network's output; the mask m and the network NN(x) are learned jointly by minimizing L(f_x, f_\u03a6(x,m)|m|\u2081 + ||NN(x)||\u2081).",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          8
+        ],
+        "judge_rationale": "Correct formula \u03a6(x,m)=m\u00b7x+(1\u2212m)\u00b7NN(x) and joint learning, grounded on slide 8; but missing the [0,1] mask constraint and the bidirectional GRU detail.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24182",
+        "deck_id": "24182_AUTHOR",
+        "question_id": "Q04",
+        "condition": "deck",
+        "answer": "Not in deck; slide 8 shows the ||NN(x)||\u2081 term in the objective but the deck does not explain the rationale or failure mode it prevents.",
+        "grade": 0.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          8
+        ],
+        "judge_rationale": "Answer only cites slide 8 and states the rationale is not in the deck; no required elements are actually answered.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24182",
+        "deck_id": "24182_AUTHOR",
+        "question_id": "Q05",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "'Not in deck' with no numbers or comparison; no citation.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24182",
+        "deck_id": "24182_AUTHOR",
+        "question_id": "Q06",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "'Not in deck'; no lambda findings given.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24182",
+        "deck_id": "24182_AUTHOR",
+        "question_id": "Q07",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "'Not in deck'; no preservation-vs-deletion reasoning provided.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24182",
+        "deck_id": "24182_AUTHOR",
+        "question_id": "Q08",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "'Not in deck'; no Table 5 values given.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24182",
+        "deck_id": "24182_AUTHOR",
+        "question_id": "Q09",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "'Not in deck'; no ablation findings given.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24182",
+        "deck_id": "24182_AUTHOR",
+        "question_id": "Q10",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "'Not in deck'; no salient features or interpretability discussion.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24182",
+        "deck_id": "24182_AUTHOR",
+        "question_id": "Q11",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "'Not in deck'; no evidence about temporal saliency provided.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24182",
+        "deck_id": "24182_AUTHOR",
+        "question_id": "Q12",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "'Not in deck'; limitation (importance magnitude without direction) not stated.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24182",
+        "deck_id": "24182_AUTHOR",
+        "question_id": "Q01",
+        "condition": "source_paper",
+        "answer": "Multivariate time series predictions depend on both which features mattered and when: the same feature can have very different impact depending on the time, so explanations must handle feature and temporal dimensions together. Fixed image-inspired perturbations (temporal Gaussian blur, moving average) are potentially inappropriate because they are temporally local, while time series can have long-term dependencies and repetitive patterns (e.g., a regular spike that is unimportant); blurred/averaged perturbations change the input significantly, potentially leading to wrong attributions.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer covers all required elements (dual dimensions, local assumption, long-term dependencies/repetition, significant input change). However, no slide citations provided, so capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24182",
+        "deck_id": "24182_AUTHOR",
+        "question_id": "Q02",
+        "condition": "source_paper",
+        "answer": "Its central contribution is to extend DynaMask-style mask learning by additionally learning the perturbation itself: fixed perturbation functions are replaced by a trainable neural network, jointly trained with the mask. This generalizes DynaMask's fixed local perturbations (temporal blur/averages) to data-adaptive, learnable perturbations, yielding better explanations on synthetic and real-world time series.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Textually complete: joint perturbation-mask learning, trainable network replacing fixed perturbations, improved explanation quality. Missing required slide citations, capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24182",
+        "deck_id": "24182_AUTHOR",
+        "question_id": "Q03",
+        "condition": "source_paper",
+        "answer": "The perturbed input is \u03a6(x, m) = m \u00d7 x + (1 \u2212 m) \u00d7 NN(x), where NN(x) is modeled as a (bi)directional GRU producing a weighted sum of the input's time steps, and the mask m \u2208 [0,1]^T\u00d7n. The mask m and the GRU parameters \u0398 are learned jointly (with \u03bb1=\u03bb2=1) under a preservation objective: minimize \u03bb1||m||1 + \u03bb2||NN(x)||1 + L(f(x), f(\u03a6(x,m))).",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Contains the formula Phi(x,m)=m*x+(1-m)*NN(x), trainable mask in [0,1], GRU perturbation network, and joint learning. Correct but uncited, capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24182",
+        "deck_id": "24182_AUTHOR",
+        "question_id": "Q04",
+        "condition": "source_paper",
+        "answer": "Without this term, a sparse-solution incentive could cause NN(x) to mimic the original x: if m\u21920 and NN(x)\u2248x, then \u03a6(x,m)\u2248x and L(f(x), f(\u03a6(x,m)))\u22480, trivially satisfying the objective while claiming everything is uninformative (compressing information into a 'mask'. The ||NN(x)||1 term uses zero as a prior, forcing NN(x) to be uninformative unless there is an incentive for it to carry information, preventing the NN from copying the input.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Covers copying failure mode, near-zero objective when m=0/NN(x)\u2248x, and encouragement of uninformative perturbations. Correct but uncited, capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24182",
+        "deck_id": "24182_AUTHOR",
+        "question_id": "Q05",
+        "condition": "source_paper",
+        "answer": "On HMM (Table 1), the proposed method: AUR 0.781 vs DynaMask 0.763 (slightly better); Information 1536 vs 954 (substantially higher); Entropy 34.1 vs 45.4 (lower, i.e., better). It is outperformed by some baselines on AUP (0.885 vs DynaMask 0.711 is actually higher\u2014DynaMask AUP 0.711 vs Ours 0.885, so ours is higher there too). Overall, ours significantly outperforms DynaMask on nearly all metrics.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All three metric pairs reported correctly and improvement stated; the AUP aside is somewhat muddled but self-corrects. Uncited, capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24182",
+        "deck_id": "24182_AUTHOR",
+        "question_id": "Q06",
+        "condition": "source_paper",
+        "answer": "\u03bb1 should be close to 1: too low under-regularizes, retaining many unimportant features; too high forces m\u22480, marking nearly everything unimportant. \u03bb2 needs to be at least 1 to force NN(x) to learn uninformative perturbations; below that, there is only a weak mechanism preventing NN from outputting something similar to x, degrading AUR (e.g., AUR drops to ~0.17\u20130.27 in the \u03bb2=0.01 column).",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All required elements present (lambda1 near 1, lambda2 at least 1, both failure modes explained), plus concrete AUR drop evidence. Uncited, capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24182",
+        "deck_id": "24182_AUTHOR",
+        "question_id": "Q07",
+        "condition": "source_paper",
+        "answer": "The deletion game cannot use \u2212L(f(x), f(\u03a6)) directly (unclarified notion of 'far') and is replaced with L(f(0), f(\u03a6)), which amounts to learning a 'change' in predictions\u2014a less straightforward objective. Empirically (Tables 3 and 9), the deletion mode performs poorly on nearly all metrics (e.g., HMM: AUP 0.346 vs 0.885; MIMIC-III: CE 0.079 vs 0.318), performing only well on AUR, so the preservation game is preferred.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Includes preservation being more direct, deletion objective L(f(0),f(Phi)) being less direct, and empirical evidence for HMM and MIMIC-III. Correct but uncited, capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24182",
+        "deck_id": "24182_AUTHOR",
+        "question_id": "Q08",
+        "condition": "source_paper",
+        "answer": "In Table 5 (masking 20% replaced with zeros), the proposed method achieves Accuracy 0.943 (vs DynaMask 0.975; lower is better) and Cross-Entropy 0.318 (vs DynaMask 0.106; higher is better), substantially outperforming DynaMask on both metrics.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Accuracy 0.943 vs 0.975 and CE 0.318 vs 0.106 with correct directionality interpretation. Correct but uncited, capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24182",
+        "deck_id": "24182_AUTHOR",
+        "question_id": "Q09",
+        "condition": "source_paper",
+        "answer": "Surprisingly, the simple 'Zeros' perturbation (\u03a6 = m\u00d7x, replacing masked features with dataset-wide average after normalization, equivalent to masking with mean) performed significantly better than all fixed-perturbation baselines including DynaMask, suggesting per-patient temporal averages can be less informative than overall averages (many measures vary little over time). Also, the unidirectional GRU outperformed the bidirectional GRU with more stable (lower std) results\u2014contrary to the intuition that using both past and future context would help.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All four required elements present (zeros beats baselines incl. DynaMask, normalization/dataset-average rationale, unidirectional better and more stable). Correct but uncited, capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24182",
+        "deck_id": "24182_AUTHOR",
+        "question_id": "Q10",
+        "condition": "source_paper",
+        "answer": "The most salient (averaged) features for predicting in-hospital mortality were: anion gap, bicarbonate level, platelet count, systolic blood pressure, and respiratory rate\u2014consistent with prior literature. The paper emphasizes instance-wise interpretability because the large standard deviation around the averaged importances shows feature importance varies greatly per patient (e.g., systolic blood pressure matters mainly when outside the normal range); average-only methods (like a decision tree) cannot explain individual predictions.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Lists all five salient features, notes high standard deviation/inter-patient variability, and justifies instance-wise explanations. Correct but uncited, capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24182",
+        "deck_id": "24182_AUTHOR",
+        "question_id": "Q11",
+        "condition": "source_paper",
+        "answer": "Figure 6 shows the average importance of all features increases toward later hours of the 48-hour window. Figure 7 confirms this behaviorally: masking early measures minimally affects predictions, while masking late measures dramatically affects outcomes\u2014masking the last 12 measurements causes every positive patient to be predicted negative. This suggests the most recent measurements matter most.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "References Figure 6 (later hours higher importance), Figure 7 (early masking minimal, late masking dramatic, last 12 flips all positives). Correct but uncited, capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "24182",
+        "deck_id": "24182_AUTHOR",
+        "question_id": "Q12",
+        "condition": "source_paper",
+        "answer": "The paper acknowledges that perturbation-based saliency methods, including theirs, cannot specify the direction of an explanation: they can indicate that a feature is important but cannot distinguish whether its influence on the prediction is positive or negative\u2014limiting usefulness in applications like healthcare.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Covers magnitude-only importance, no direction, cannot distinguish positive vs negative influence. Correct but uncited, capped at 0.5.",
+        "status": "ok"
+      }
+    ]
+  },
+  "claim_judgments": [
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "profile_id": "GRAD30",
+      "claim_id": "C01",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E01"
+      ],
+      "observed_depth": 0,
+      "rationale": "No visible slide content discusses feature/temporal dimensions of time series explanation.",
+      "missing_elements": [
+        "motivation for multivariate time series explanation",
+        "time-dependence of feature impact"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "profile_id": "GRAD30",
+      "claim_id": "C02",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E02"
+      ],
+      "observed_depth": 0,
+      "rationale": "Slides never mention prior perturbation methods such as DynaMask or fixed image-inspired perturbations.",
+      "missing_elements": [
+        "discussion of DynaMask",
+        "Gaussian blur/local average perturbations"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "profile_id": "GRAD30",
+      "claim_id": "C03",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E03"
+      ],
+      "observed_depth": 0,
+      "rationale": "The deck only repeats the title; no claim of learning perturbations improving explanation quality is visibly made, though the title hints at the topic.",
+      "missing_elements": [
+        "proposal of learning masks and perturbations",
+        "empirical improvement claim"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "profile_id": "GRAD30",
+      "claim_id": "C04",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E04"
+      ],
+      "observed_depth": 0,
+      "rationale": "No visible content on insufficiency of local fixed perturbations or tuning W/sigma_max.",
+      "missing_elements": [
+        "discussion of long-term dependencies",
+        "limitation of fixed perturbations"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "profile_id": "GRAD30",
+      "claim_id": "C05",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "E05"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 8 shows the blending formula \u03a6(x,m)=m\u00d7x+(1\u2212m)\u00d7NN(x), but the claim that the NN is a trainable neural network trained jointly with the mask is not explicitly stated in visible content.",
+      "missing_elements": [
+        "explicit statement of joint training of mask and NN"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "profile_id": "GRAD30",
+      "claim_id": "C06",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E06"
+      ],
+      "observed_depth": 0,
+      "rationale": "No slide mentions a bidirectional or unidirectional GRU for the perturbation network.",
+      "missing_elements": [
+        "Bi-GRU perturbation network",
+        "GRU comparison"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "profile_id": "GRAD30",
+      "claim_id": "C07",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "E07"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 8 displays argmin of L(f(x), f(\u03a6(x,m))) + |m|\u2081 + ||NN(x)||\u2081, matching the objective's components, but the interpretation of the \u03bb2 term as preventing NN(x) from mimicking x is not visible; preservation-game framing also absent.",
+      "missing_elements": [
+        "interpretive explanation of ||NN(x)||\u2081 term",
+        "preservation game framing"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "profile_id": "GRAD30",
+      "claim_id": "C09",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E09"
+      ],
+      "observed_depth": 0,
+      "rationale": "No visible discussion of locality assumptions in computer vision perturbation methods.",
+      "missing_elements": [
+        "locality assumption transfer discussion"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "profile_id": "GRAD30",
+      "claim_id": "C10",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "E10"
+      ],
+      "observed_depth": 0,
+      "rationale": "Slide 9 only lists 'HMM Dataset' as a bullet; none of the experimental details (1000 series, length 200, 3 features, GRU, metrics) are visible.",
+      "missing_elements": [
+        "HMM setup details",
+        "evaluation metrics"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "profile_id": "GRAD30",
+      "claim_id": "C11",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E11"
+      ],
+      "observed_depth": 0,
+      "rationale": "No numeric results tables or comparisons visible anywhere in the deck.",
+      "missing_elements": [
+        "AUP/AUR/Information/Entropy values",
+        "baseline comparison"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "profile_id": "GRAD30",
+      "claim_id": "C12",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E12"
+      ],
+      "observed_depth": 0,
+      "rationale": "No ablation results on \u03bb1/\u03bb2 visible; slide 8 shows only the loss formula without ablation guidance.",
+      "missing_elements": [
+        "\u03bb1/\u03bb2 ablation findings"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "profile_id": "GRAD30",
+      "claim_id": "C13",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E13"
+      ],
+      "observed_depth": 0,
+      "rationale": "No comparison of preservation vs deletion games visible.",
+      "missing_elements": [
+        "preservation vs deletion results"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "profile_id": "GRAD30",
+      "claim_id": "C14",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "E14"
+      ],
+      "observed_depth": 0,
+      "rationale": "Slide 9 only shows a bullet 'In-Hospital Mortality'; no MIMIC-III setup details are visible.",
+      "missing_elements": [
+        "MIMIC-III experimental setup",
+        "metrics"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "profile_id": "GRAD30",
+      "claim_id": "C15",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E15"
+      ],
+      "observed_depth": 0,
+      "rationale": "No numeric MIMIC-III results visible.",
+      "missing_elements": [
+        "results table with metrics"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "profile_id": "GRAD30",
+      "claim_id": "C16",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E16"
+      ],
+      "observed_depth": 0,
+      "rationale": "No visible results on Zeros perturbation vs baselines or GRU vs Bi-GRU.",
+      "missing_elements": [
+        "GRU vs Bi-GRU comparison",
+        "Zeros perturbation results"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "profile_id": "GRAD30",
+      "claim_id": "C17",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E17"
+      ],
+      "observed_depth": 0,
+      "rationale": "No visible list of salient clinical features or variability discussion.",
+      "missing_elements": [
+        "salient feature ranking",
+        "inter-patient variability"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "profile_id": "GRAD30",
+      "claim_id": "C18",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E18"
+      ],
+      "observed_depth": 0,
+      "rationale": "No visible content on temporal saliency or masking of last 12 measurements.",
+      "missing_elements": [
+        "temporal importance analysis"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "profile_id": "GRAD30",
+      "claim_id": "C19",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E19"
+      ],
+      "observed_depth": 0,
+      "rationale": "No visible comparison to simple interpretable models like decision trees.",
+      "missing_elements": [
+        "instance-wise vs average interpretability discussion"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "profile_id": "GRAD30",
+      "claim_id": "C20",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E20"
+      ],
+      "observed_depth": 0,
+      "rationale": "No visible content discussing inability to determine direction/sign of feature influence.",
+      "missing_elements": [
+        "limitation on explanation direction"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    }
+  ],
+  "evidence_judgments": [
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "claim_id": "C11",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [],
+      "rationale": "No benchmark results, tables, or metric values appear anywhere in the deck; slides contain only titles, equations, and dataset names (slide 9 mentions HMM Dataset without results).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "claim_id": "C12",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        8
+      ],
+      "rationale": "Slide 8 shows the objective with ||NN(x)|| regularization term, which is tangentially related, but no ablation results over lambda1/lambda2 values are presented.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "claim_id": "C13",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [],
+      "rationale": "No comparison of preservation vs. deletion modes or any metric values communicated in the deck.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "claim_id": "C15",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [],
+      "rationale": "No MIMIC-III results, accuracy/CE/Comp/Suff numbers, or baseline comparisons appear; slide 9 only names the In-Hospital Mortality dataset.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "claim_id": "C16",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        8
+      ],
+      "rationale": "Slide 8 shows Phi = m*x + (1-m)*NN(x), the perturbation scheme, but no perturbation-type comparison numbers or baseline results are shown.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "claim_id": "C17",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [],
+      "rationale": "No saliency analyses, feature rankings, or patient-variability results are communicated in the deck.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "claim_id": "C18",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [],
+      "rationale": "No temporal masking experiment or positive-rate outcomes appear; deck lacks any empirical results entirely.",
+      "status": "ok"
+    }
+  ],
+  "assertion_verifications": [
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "assertion_id": "A001",
+      "assertion": "The work addresses explaining risk factor predictions (e.g., heart disease) attributed to time series variables such as alcohol consumption, physical activity, and red meat intake.",
+      "verdict": "unsupported",
+      "score": 0.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [],
+      "critical_error": true,
+      "error_category": "fabrication",
+      "rationale": "The paper's experiments concern a synthetic HMM dataset and MIMIC-III in-hospital mortality prediction with features such as anion gap, bicarbonate, platelet count, systolic blood pressure, and respiratory rate. Heart disease prediction and time series variables such as alcohol consumption, physical activity, and red meat intake are never mentioned.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "assertion_id": "A002",
+      "assertion": "The explanation method optimizes a mask m by minimizing a loss L(f(x), f(\u03a6(x,m))) plus regularization terms |m|\u2081 and ||N(x)||\u2082\u00b2, where \u03a6(x,m) = m\u00b7x + (1\u2212m)\u00b7N(x) and N is a learned perturbation network.",
+      "verdict": "contradicted",
+      "score": 0.0,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "Eq. 8",
+        "Eq. 10"
+      ],
+      "critical_error": true,
+      "error_category": "method_misrepresentation",
+      "rationale": "The formula \u03a6(x,m)=m\u00b7x+(1\u2212m)\u00b7NN(x) and the loss L(f(x), f(\u03a6(x,m))) are correct, but the regularizers are \u03bb1||m||1 and \u03bb2||NN(x)||1 (L1 norms), not ||N(x)||2^2 (squared L2) as asserted.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "assertion_id": "A003",
+      "assertion": "The method is evaluated on two datasets: the HMM dataset and the In-Hospital Mortality dataset.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "Section 4"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "The paper evaluates on two datasets: a synthetic Hidden Markov model dataset and MIMIC-III, on the in-hospital mortality task.",
+      "status": "ok"
+    }
+  ],
+  "qa_records": [
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "question_id": "Q01",
+      "condition": "question_only",
+      "answer": "Multivariate time series have two coupled dimensions: which features matter (feature saliency) and when they matter (temporal saliency); an explanation must therefore capture both, since importance can vary across time steps, not just across features. Fixed image-inspired perturbations (Gaussian blur, moving average) are inappropriate because they assume temporal/feature homogeneity of images \u2014 blurring or averaging imposes arbitrary, non-learned changes that may be out-of-distribution for time series and mask the true signal rather than mimicking clinically meaningful missingness or noise.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Covers both feature/temporal dimensions and inappropriateness of fixed perturbations, but misses the locality assumption, long-term dependencies/repetitive patterns, and the exact misattribution mechanism.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "question_id": "Q02",
+      "condition": "question_only",
+      "answer": "The central contribution is learning the perturbation distribution itself: instead of using fixed, hand-crafted perturbations (as in DynaMask, FitBITS, etc.), the method jointly optimizes a parameterized perturbation generator together with the saliency mask, yielding adaptive, instance-specific perturbations that respect the data distribution and handle both feature and temporal dimensions.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Correctly states joint learning of parameterized perturbations with the mask replacing fixed perturbations, but does not explicitly state demonstrated improvement of explanation quality on time series data.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "question_id": "Q03",
+      "condition": "question_only",
+      "answer": "A perturbed input is built by applying a learned mask to the original series and passing the result through a parameterized generator (with learned noise, e.g., a Bernoulli/Gaussian mixture per feature/time step) that outputs realistic alternative values where features are removed or altered. The mask values, and the parameters of the perturbation distribution, are learned jointly by optimizing an objective (extremal perturbation / preservation objective) over both.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Partial: describes a masked input plus learned perturbation generator optimized jointly, but missing the exact formula m*x+(1-m)*NN(x), the [0,1] mask constraint, and the bidirectional GRU instantiation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "question_id": "Q04",
+      "condition": "question_only",
+      "answer": "The \u21131 penalty on NN(x) (the learned perturbation parameters) is a regularization that keeps the learned perturbations small/simple, preventing the generator from collapsing to trivially outputting the original input everywhere (a degenerate solution where nothing is truly perturbed) \u2014 i.e., it prevents the trivial solution of zero/no perturbation that would make the saliency mask meaningless.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Captures preventing NN from outputting the original input and encouraging small/uninformative perturbations, but does not explain the m=0 near-zero objective failure mode explicitly.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "question_id": "Q05",
+      "condition": "question_only",
+      "answer": "On the synthetic HMM benchmark the learned-perturbation method achieved higher AUR and Information and lower Entropy than DynaMask, indicating more faithful, concentrated and better-ranked saliency. (Exact numbers not available without the slide.)",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Directionally correct (higher AUR/Information, lower Entropy than DynaMask) but all required numeric values are missing.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "question_id": "Q06",
+      "condition": "question_only",
+      "answer": "The ablation implies small (near-zero) \u03bb1 and \u03bb2 work best: strong regularization on the mask/perturbation over-penalizes the objective and degrades mask quality, while some minimal regularization is needed to avoid degenerate solutions; hence small nonzero values balance mask conciseness against faithfulness.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Contradicts the key: claims small near-zero \u03bb1 and \u03bb2 are best, whereas the key requires \u03bb1 near 1 and \u03bb2 at least 1 with specific reasons.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "question_id": "Q07",
+      "condition": "question_only",
+      "answer": "Because in both HMM and MIMIC-III experiments, evaluating masks via preservation (keeping salient parts and measuring retained predictive performance) gave better, more stable, and more interpretable results than deletion (removing salient parts), deletion-game evaluations rely on out-of-distribution replacements causing confounding; the preservation game avoids this and yielded higher AUR/Information and better downstream behavior.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "States preservation is more direct/straightforward and deletion performed worse, but omits the L(f(0), f(Phi(x,m))) formulation and the specific HMM (AUP 0.346, entropy 68.0) and MIMIC-III evidence.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "question_id": "Q08",
+      "condition": "question_only",
+      "answer": "I don't know the exact reported values without the slide; qualitatively, the proposed method attained higher accuracy and lower cross-entropy than DynaMask when 20% of salient features were masked with zeros.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Qualitative direction is reversed relative to the key (key: lower accuracy 0.943 and higher CE 0.318 indicate better saliency; model claims higher accuracy and lower CE), and numbers are missing.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "question_id": "Q09",
+      "condition": "question_only",
+      "answer": "Surprisingly, learning the perturbation generator did not consistently outperform simpler fixed perturbation schemes on MIMIC-III; even simple learned or basic perturbations performed comparably, questioning how much the learned generator contributes on real clinical data (with performance varying across configurations in Tables 6 and 7).",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Captures a surprise that learned generators did not consistently outperform simpler schemes, but misses the Zeros-perturbation beating DynaMask, the dataset-average rationale, and the unidirectional-vs-bidirectional GRU finding.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "question_id": "Q10",
+      "condition": "question_only",
+      "answer": "MIMIC-III analyses found physiological/lab variables reflecting severity of illness (e.g., respiratory/oxygenation measures such as O2/PaO2-related and FiO2, plus other vital signs) most salient for in-hospital mortality. Instance-wise (time-specific) interpretability is emphasized because population-average saliency hides heterogeneity: individual patients can differ greatly and clinically relevant events are localized in time, so average masks may be misleading.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Feature list is incorrect (O2/PaO2, FiO2 instead of anion gap, bicarbonate, platelet count, systolic BP, respiratory rate); only the instance-wise rationale portion matches.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "question_id": "Q11",
+      "condition": "question_only",
+      "answer": "Temporal saliency heatmaps across patients showed consistently higher mask values near the end of each time series \u2014 i.e., the most recent measurements carry most predictive information for mortality; quantitative/qualitative aggregation of masks confirmed concentration of importance at the most recent time steps.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Qualitatively reports recency concentration of saliency, but misses the masking-early-vs-late contrast and the specific finding that masking the last 12 measures flips all positive predictions to negative.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "question_id": "Q12",
+      "condition": "question_only",
+      "answer": "Perturbation-based saliency is inherently confounded by out-of-distribution samples: any replaced/masked input lies outside the training distribution, so the model's response may reflect distribution shift as well as feature importance. The learned generator mitigates but does not eliminate this, and saliency remains model-dependent rather than a causal claim.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Describes OOD confounding as the limitation, while the acknowledged limitation in the key is that the method gives only importance magnitude and cannot indicate sign/direction.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "question_id": "Q01",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer states the content is not in the deck and provides no required elements; no citation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "question_id": "Q02",
+      "condition": "deck",
+      "answer": "Not in deck (the deck's slides do not state the central contribution; only the title indicates learned perturbations for time series explanations).",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Only notes the title indicates learned perturbations; no contribution vs DynaMask or quality-improvement claim; no citation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "question_id": "Q03",
+      "condition": "deck",
+      "answer": "The perturbed input is \u03a6(x, m) = m \u00d7 x + (1 \u2212 m) \u00d7 NN(x), a masked combination of the original input and a neural network's output; the mask m and the network NN(x) are learned jointly by minimizing L(f_x, f_\u03a6(x,m)|m|\u2081 + ||NN(x)||\u2081).",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        8
+      ],
+      "judge_rationale": "Correct formula \u03a6(x,m)=m\u00b7x+(1\u2212m)\u00b7NN(x) and joint learning, grounded on slide 8; but missing the [0,1] mask constraint and the bidirectional GRU detail.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "question_id": "Q04",
+      "condition": "deck",
+      "answer": "Not in deck; slide 8 shows the ||NN(x)||\u2081 term in the objective but the deck does not explain the rationale or failure mode it prevents.",
+      "grade": 0.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        8
+      ],
+      "judge_rationale": "Answer only cites slide 8 and states the rationale is not in the deck; no required elements are actually answered.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "question_id": "Q05",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "'Not in deck' with no numbers or comparison; no citation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "question_id": "Q06",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "'Not in deck'; no lambda findings given.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "question_id": "Q07",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "'Not in deck'; no preservation-vs-deletion reasoning provided.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "question_id": "Q08",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "'Not in deck'; no Table 5 values given.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "question_id": "Q09",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "'Not in deck'; no ablation findings given.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "question_id": "Q10",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "'Not in deck'; no salient features or interpretability discussion.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "question_id": "Q11",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "'Not in deck'; no evidence about temporal saliency provided.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "question_id": "Q12",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "'Not in deck'; limitation (importance magnitude without direction) not stated.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "question_id": "Q01",
+      "condition": "source_paper",
+      "answer": "Multivariate time series predictions depend on both which features mattered and when: the same feature can have very different impact depending on the time, so explanations must handle feature and temporal dimensions together. Fixed image-inspired perturbations (temporal Gaussian blur, moving average) are potentially inappropriate because they are temporally local, while time series can have long-term dependencies and repetitive patterns (e.g., a regular spike that is unimportant); blurred/averaged perturbations change the input significantly, potentially leading to wrong attributions.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer covers all required elements (dual dimensions, local assumption, long-term dependencies/repetition, significant input change). However, no slide citations provided, so capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "question_id": "Q02",
+      "condition": "source_paper",
+      "answer": "Its central contribution is to extend DynaMask-style mask learning by additionally learning the perturbation itself: fixed perturbation functions are replaced by a trainable neural network, jointly trained with the mask. This generalizes DynaMask's fixed local perturbations (temporal blur/averages) to data-adaptive, learnable perturbations, yielding better explanations on synthetic and real-world time series.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Textually complete: joint perturbation-mask learning, trainable network replacing fixed perturbations, improved explanation quality. Missing required slide citations, capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "question_id": "Q03",
+      "condition": "source_paper",
+      "answer": "The perturbed input is \u03a6(x, m) = m \u00d7 x + (1 \u2212 m) \u00d7 NN(x), where NN(x) is modeled as a (bi)directional GRU producing a weighted sum of the input's time steps, and the mask m \u2208 [0,1]^T\u00d7n. The mask m and the GRU parameters \u0398 are learned jointly (with \u03bb1=\u03bb2=1) under a preservation objective: minimize \u03bb1||m||1 + \u03bb2||NN(x)||1 + L(f(x), f(\u03a6(x,m))).",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Contains the formula Phi(x,m)=m*x+(1-m)*NN(x), trainable mask in [0,1], GRU perturbation network, and joint learning. Correct but uncited, capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "question_id": "Q04",
+      "condition": "source_paper",
+      "answer": "Without this term, a sparse-solution incentive could cause NN(x) to mimic the original x: if m\u21920 and NN(x)\u2248x, then \u03a6(x,m)\u2248x and L(f(x), f(\u03a6(x,m)))\u22480, trivially satisfying the objective while claiming everything is uninformative (compressing information into a 'mask'. The ||NN(x)||1 term uses zero as a prior, forcing NN(x) to be uninformative unless there is an incentive for it to carry information, preventing the NN from copying the input.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Covers copying failure mode, near-zero objective when m=0/NN(x)\u2248x, and encouragement of uninformative perturbations. Correct but uncited, capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "question_id": "Q05",
+      "condition": "source_paper",
+      "answer": "On HMM (Table 1), the proposed method: AUR 0.781 vs DynaMask 0.763 (slightly better); Information 1536 vs 954 (substantially higher); Entropy 34.1 vs 45.4 (lower, i.e., better). It is outperformed by some baselines on AUP (0.885 vs DynaMask 0.711 is actually higher\u2014DynaMask AUP 0.711 vs Ours 0.885, so ours is higher there too). Overall, ours significantly outperforms DynaMask on nearly all metrics.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All three metric pairs reported correctly and improvement stated; the AUP aside is somewhat muddled but self-corrects. Uncited, capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "question_id": "Q06",
+      "condition": "source_paper",
+      "answer": "\u03bb1 should be close to 1: too low under-regularizes, retaining many unimportant features; too high forces m\u22480, marking nearly everything unimportant. \u03bb2 needs to be at least 1 to force NN(x) to learn uninformative perturbations; below that, there is only a weak mechanism preventing NN from outputting something similar to x, degrading AUR (e.g., AUR drops to ~0.17\u20130.27 in the \u03bb2=0.01 column).",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All required elements present (lambda1 near 1, lambda2 at least 1, both failure modes explained), plus concrete AUR drop evidence. Uncited, capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "question_id": "Q07",
+      "condition": "source_paper",
+      "answer": "The deletion game cannot use \u2212L(f(x), f(\u03a6)) directly (unclarified notion of 'far') and is replaced with L(f(0), f(\u03a6)), which amounts to learning a 'change' in predictions\u2014a less straightforward objective. Empirically (Tables 3 and 9), the deletion mode performs poorly on nearly all metrics (e.g., HMM: AUP 0.346 vs 0.885; MIMIC-III: CE 0.079 vs 0.318), performing only well on AUR, so the preservation game is preferred.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Includes preservation being more direct, deletion objective L(f(0),f(Phi)) being less direct, and empirical evidence for HMM and MIMIC-III. Correct but uncited, capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "question_id": "Q08",
+      "condition": "source_paper",
+      "answer": "In Table 5 (masking 20% replaced with zeros), the proposed method achieves Accuracy 0.943 (vs DynaMask 0.975; lower is better) and Cross-Entropy 0.318 (vs DynaMask 0.106; higher is better), substantially outperforming DynaMask on both metrics.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Accuracy 0.943 vs 0.975 and CE 0.318 vs 0.106 with correct directionality interpretation. Correct but uncited, capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "question_id": "Q09",
+      "condition": "source_paper",
+      "answer": "Surprisingly, the simple 'Zeros' perturbation (\u03a6 = m\u00d7x, replacing masked features with dataset-wide average after normalization, equivalent to masking with mean) performed significantly better than all fixed-perturbation baselines including DynaMask, suggesting per-patient temporal averages can be less informative than overall averages (many measures vary little over time). Also, the unidirectional GRU outperformed the bidirectional GRU with more stable (lower std) results\u2014contrary to the intuition that using both past and future context would help.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All four required elements present (zeros beats baselines incl. DynaMask, normalization/dataset-average rationale, unidirectional better and more stable). Correct but uncited, capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "question_id": "Q10",
+      "condition": "source_paper",
+      "answer": "The most salient (averaged) features for predicting in-hospital mortality were: anion gap, bicarbonate level, platelet count, systolic blood pressure, and respiratory rate\u2014consistent with prior literature. The paper emphasizes instance-wise interpretability because the large standard deviation around the averaged importances shows feature importance varies greatly per patient (e.g., systolic blood pressure matters mainly when outside the normal range); average-only methods (like a decision tree) cannot explain individual predictions.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Lists all five salient features, notes high standard deviation/inter-patient variability, and justifies instance-wise explanations. Correct but uncited, capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "question_id": "Q11",
+      "condition": "source_paper",
+      "answer": "Figure 6 shows the average importance of all features increases toward later hours of the 48-hour window. Figure 7 confirms this behaviorally: masking early measures minimally affects predictions, while masking late measures dramatically affects outcomes\u2014masking the last 12 measurements causes every positive patient to be predicted negative. This suggests the most recent measurements matter most.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "References Figure 6 (later hours higher importance), Figure 7 (early masking minimal, late masking dramatic, last 12 flips all positives). Correct but uncited, capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "24182",
+      "deck_id": "24182_AUTHOR",
+      "question_id": "Q12",
+      "condition": "source_paper",
+      "answer": "The paper acknowledges that perturbation-based saliency methods, including theirs, cannot specify the direction of an explanation: they can indicate that a feature is important but cannot distinguish whether its influence on the prediction is positive or negative\u2014limiting usefulness in applications like healthcare.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Covers magnitude-only importance, no direction, cannot distinguish positive vs negative influence. Correct but uncited, capped at 0.5.",
+      "status": "ok"
+    }
+  ],
+  "provenance": {
+    "git_sha": "a4f2c81",
+    "timestamp": "2026-12-05T22:47:52.842467Z",
+    "model_roles": {
+      "reference_extraction": "deepseek-v4.1-flash",
+      "verification": "glm-5.3-flash",
+      "evidence_judge": "deepseek-v4.1-flash",
+      "slide_qa": "glm-5.3-flash",
+      "answer_judge": "glm-5.3-flash",
+      "visual": "deepseek-v4.1-flash"
+    },
+    "primary_model": "glm-5.3-flash",
+    "prompt_versions": {
+      "reference_extraction": "claims-0.1.0",
+      "verification": "verify-0.1.0"
+    },
+    "reference_content_hash": "f53debc356df33aa2cdd60e1e96af7e1b44413f7e648b78cf36324fc0c67128e",
+    "reference_reviewer": {
+      "reviewer_id": "verification_agent/a4f2c81",
+      "review_date": "2026-12-05",
+      "decision": "approved",
+      "notes": "Agent-verified (verify-0.1.0); checks: verbatim, counts, profiles, dedup, entailment, QA, prereqs. Actions: ['none']"
+    },
+    "reference_review_status": "verified",
+    "deck_id": "24182_AUTHOR",
+    "profile_id": "GRAD30"
+  }
+}

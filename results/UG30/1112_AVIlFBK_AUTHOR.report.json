@@ -1,0 +1,1213 @@
+{
+  "paper_id": "1112_AVIlFBK",
+  "deck_id": "1112_AVIlFBK_AUTHOR",
+  "profile_id": "UG30",
+  "scorecard": {
+    "iwcc": 0.4090909090909091,
+    "essential_recall": 0.375,
+    "unweighted_required_coverage": 0.3611111111111111,
+    "eg": 0.6111111111111112,
+    "sf": 0.9411764705882353,
+    "critical_error_count": 1,
+    "critical_error_categories": [
+      "fabrication"
+    ],
+    "depth_fit": 0.94,
+    "pk": 1.0,
+    "cr": 0.9,
+    "la": 0.25,
+    "audience_adaptation": 0.7725,
+    "budget_compliance": 1.0,
+    "weighted_claim_efficiency": 1.8,
+    "redundancy_ratio": 0.009708737864077669,
+    "information_density": 0.395,
+    "words_per_slide": 47.4,
+    "density_score": 0.395,
+    "target_wps": 120.0,
+    "word_count": 474.0,
+    "actual_slides": 10,
+    "max_slides": 25,
+    "required_claim_count": 18,
+    "evidence_claim_count": 7,
+    "assertion_count": 17,
+    "claim_unknown_count": 0,
+    "evidence_unknown_count": 0,
+    "assertion_unknown_count": 0,
+    "prerequisite_ordering": NaN,
+    "narrative_flow": 0.6,
+    "narrative_flow_items": [
+      {
+        "item": "agenda_roadmap",
+        "passed": false,
+        "rationale": "No agenda/outline/roadmap slide near the start; Slide 2 only states motivation, not an outline of the talk's structure."
+      },
+      {
+        "item": "logical_arc_problem_method_results_limitations",
+        "passed": true,
+        "rationale": "Reasonable arc: motivation (Slide 2), method/prompting strategies (Slides 3-5), results/analysis (Slides 6-8), and take-home messages acknowledging limitations and future directions (Slide 9)."
+      },
+      {
+        "item": "transitions",
+        "passed": false,
+        "rationale": "Slides are mostly bullet lists with no bridging sentences or cues connecting sections; titles jump abruptly between topics (e.g., Slides 3-4, Slides 7-8) without explanatory connections."
+      },
+      {
+        "item": "consistent_framing",
+        "passed": true,
+        "rationale": "Terminology is consistent: 'prompting strategies,' 'MLLMs,' 'IQA,' FR/NR scenarios recur throughout; narrative voice stays uniform as a study evaluation."
+      },
+      {
+        "item": "signposting",
+        "passed": true,
+        "rationale": "Slide titles act as section headers (Motivation, Findings, Take-home Messages, etc.), helping orient the viewer, though no progress indicators."
+      }
+    ],
+    "visual_quality": 0.5,
+    "visual_quality_items": [
+      {
+        "item": "font_size_legible",
+        "passed": false,
+        "rationale": "Slide 4 contains very small dense prompt paragraphs (highlighted prompt text) that are hard to read; slide 6's full-page table uses tiny table font. Main body bullets are fine, but these embedded figures/text fall below legibility."
+      },
+      {
+        "item": "contrast",
+        "passed": true,
+        "rationale": "Black/dark text on white background throughout; magenta/blue highlights are sufficiently distinct. No washed-out text observed."
+      },
+      {
+        "item": "no_overflow_clipping",
+        "passed": false,
+        "rationale": "On slide 9, the Q-Instruct output visibly starts mid-sentence ('y area, and there is a tree in the background...'), indicating clipped/truncated content. Slide 4's prompt paragraphs also appear truncated with '[...]' and run close to the bottom edge."
+      },
+      {
+        "item": "alignment",
+        "passed": true,
+        "rationale": "Content follows a consistent left-aligned bullet structure; figures and tables are placed on a stable grid across slides."
+      },
+      {
+        "item": "consistent_template",
+        "passed": true,
+        "rationale": "All slides share the same header style, ECCV logo in top-right, and page number in bottom-right; fonts and layout are consistent deck-wide."
+      },
+      {
+        "item": "figure_legibility",
+        "passed": false,
+        "rationale": "The table on slide 6 is dense with very small numeric text; diagrams on slides 3 and 4 contain small labels and long prompt excerpts that are borderline readable at presentation distance."
+      },
+      {
+        "item": "label_completeness",
+        "passed": true,
+        "rationale": "Figures include captions (Fig. 5, Fig. 6, Tables 2 and 3), image labels, MOS values, and scenario/axis annotations; tables have column headers and bold best-value indicators."
+      },
+      {
+        "item": "density_sane",
+        "passed": false,
+        "rationale": "Slide 4 packs nine prompt-example panels with full paragraph text into one slide; slide 6 combines a large 30+ row results table with three bullet groups. Both are overcrowded."
+      },
+      {
+        "item": "color_consistency",
+        "passed": true,
+        "rationale": "Palette is coherent: black body text, blue/magenta emphasis, pink/green prompt boxes, ECCV branding colors reused consistently; no jarring random colors."
+      },
+      {
+        "item": "whitespace_balance",
+        "passed": false,
+        "rationale": "Slides 4, 6, and 8 are cramped with minimal margins between panels/tables and text; on slide 5 the lower third is empty while content crowds the top, showing poor vertical balance."
+      }
+    ],
+    "visual_overflow": {
+      "per_slide_words": [
+        46,
+        30,
+        19,
+        19,
+        76,
+        110,
+        20,
+        26,
+        99,
+        9
+      ],
+      "overflow_flags": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "overflow_count": 0,
+      "overflow_ratio": 0.0,
+      "density_sane": true,
+      "word_threshold": 250
+    },
+    "ca": 0.3333333333333333,
+    "ca_deck": 0.3333333333333333,
+    "ca_paper": 1.0,
+    "ca_question_only": 0.0,
+    "ca_delta": 0.3333333333333333,
+    "qa_records": [
+      {
+        "paper_id": "1112_AVIlFBK",
+        "deck_id": "1112_AVIlFBK_AUTHOR",
+        "question_id": "Q01",
+        "condition": "question_only",
+        "answer": "I don't know \u2014 no paper/deck context is provided, and I cannot reliably reconstruct the specific motivation or arguments of this particular study from general knowledge.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer is 'I don't know'; no required elements present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1112_AVIlFBK",
+        "deck_id": "1112_AVIlFBK_AUTHOR",
+        "question_id": "Q02",
+        "condition": "question_only",
+        "answer": "I don't know \u2014 I do not have access to Table 1 or the specific findings of this study.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer is 'I don't know'; no required elements present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1112_AVIlFBK",
+        "deck_id": "1112_AVIlFBK_AUTHOR",
+        "question_id": "Q03",
+        "condition": "question_only",
+        "answer": "I don't know \u2014 I cannot recall the specific SRCC values GPT-4V obtained on FR-KADID and SPCD in this experiment without the source document.",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer is 'I don't know'; no required elements present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1112_AVIlFBK",
+        "deck_id": "1112_AVIlFBK_AUTHOR",
+        "question_id": "Q01",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer states 'Not in deck'; no required elements about the motivation/limitations of description-based benchmarks were provided. The deck indeed lacks this content, so the answer is missing/incorrect.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1112_AVIlFBK",
+        "deck_id": "1112_AVIlFBK_AUTHOR",
+        "question_id": "Q02",
+        "condition": "deck",
+        "answer": "The single-stimulus method is the optimal choice for the three open-source MLLMs (slide 6, referencing Table 1). The limitation: these open-source MLLMs lack satisfactory multi-image/comparison capability \u2014 their training instructions do not include multi-image VQA, and no open-source MLLM achieves satisfactory IQA results in the FR scenario regardless of prompting system (slides 6-7).",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          6,
+          7
+        ],
+        "judge_rationale": "Correctly identifies the single-stimulus method as optimal (slide 6) and explains the limitation: lack of multi-image analysis capability (slides 6-7, 'training instructions without multi-image VQA'), effectively matching 'trained/aligned on single-image tasks'. All required elements present with valid slide citations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1112_AVIlFBK",
+        "deck_id": "1112_AVIlFBK_AUTHOR",
+        "question_id": "Q03",
+        "condition": "deck",
+        "answer": "Not in deck \u2014 the deck does not list GPT-4V's specific SRCC values for FR-KADID and SPCD from Table 2; it only notes GPT-4V performs best under double-stimulus chain-of-thought prompting and struggles with fine-grained quality discrimination (slide 6).",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [
+          6
+        ],
+        "judge_rationale": "Answer states the SRCC values are not in the deck; no values (0.669, 0.122) or interpretation were given, so the answer is incorrect/missing relative to the answer key.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1112_AVIlFBK",
+        "deck_id": "1112_AVIlFBK_AUTHOR",
+        "question_id": "Q01",
+        "condition": "source_paper",
+        "answer": "The gap: MLLMs' potential as powerful, flexible, interpretable, text-driven IQA models remained largely unexplored; prior work (DepictQA, Q-Bench, Q-Instruct) only benchmarked/tuned MLLMs via description-based quality datasets. The authors argue these descriptions-based benchmarks have limitations: (1) properly instructing subjects to give detailed, balanced quality descriptions is highly nontrivial; (2) quality is a perceptual quantity with subjective bias\u2014screening outliers and aggregating inconsistent descriptions is overlooked; (3) comparing MLLM outputs to reference descriptions is complex and challenging in language modeling. Instead, they argue the field's well-established human-rated IQA datasets should be used to evaluate MLLMs via systematic prompting.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer covers all required elements: unexplored MLLM potential, nontrivial instruction, overlooked screening/aggregation, complex comparison, and availability of human-rated datasets. No deck provided/citations empty, but all elements are textually correct.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1112_AVIlFBK",
+        "deck_id": "1112_AVIlFBK_AUTHOR",
+        "question_id": "Q02",
+        "condition": "source_paper",
+        "answer": "The single-stimulus method is optimal for the three open-source MLLMs across the FR IQA datasets (Table 1). The reason is their limited ability to analyze multiple images: they are predominantly trained or aligned on single-image vision tasks (e.g., LLaVA-v1.6 and mPLUG-Owl2 ignore the second multi-image input entirely, per Fig. 5), making detailed multi-image prompts fail or produce irrelevant output.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Identifies single-stimulus method and the two explanation points (limited multi-image analysis; training aligned on single-image tasks). All required elements present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "1112_AVIlFBK",
+        "deck_id": "1112_AVIlFBK_AUTHOR",
+        "question_id": "Q03",
+        "condition": "source_paper",
+        "answer": "GPT-4V's SRCC on FR-KADID is 0.669 and on SPCD is 0.122 (Table 2). This shows GPT-4V remains strong on synthetic structural/textural distortions (FR-KADID), nearing expert models like FSIM (0.704), but is weak on fine-grained color differences (SPCD)\u2014all MLLMs, including GPT-4V, struggle to emulate human color perception and fail to differentiate images with clearly noticeable color variations.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Contains SRCC 0.669 (FR-KADID) and 0.122 (SPCD), correctly interpreting strengths on structural/textural distortions and weakness on fine-grained color differences.",
+        "status": "ok"
+      }
+    ]
+  },
+  "claim_judgments": [
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "profile_id": "UG30",
+      "claim_id": "C01",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "E01"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slides state the aim to evaluate MLLM capability on IQA and a comprehensive study, but the 'largely unexplored potential' framing does not appear in visible content.",
+      "missing_elements": [
+        "MLLM potential for IQA remains largely unexplored"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "profile_id": "UG30",
+      "claim_id": "C02",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E02"
+      ],
+      "observed_depth": 0,
+      "rationale": "No visible slide discusses prior description-based MLLM IQA benchmarks or their annotation/evaluation limitations.",
+      "missing_elements": [
+        "prior MLLM IQA work and its dataset/evaluation limitations"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "profile_id": "UG30",
+      "claim_id": "C03",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        2,
+        3,
+        4,
+        6
+      ],
+      "source_evidence_ids": [
+        "E03"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slides 2-4 present a comprehensive systematic study combining three psychophysical methods and three NLP prompting strategies; Slide 6 explicitly references the 'Comparison of Nine Prompting Systems'.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "profile_id": "UG30",
+      "claim_id": "C04",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "E04"
+      ],
+      "observed_depth": 1,
+      "rationale": "Difficult sample selection procedure is visible with criteria of difficulty, diversity, and consistency, but the 'top-performing IQA expert models as proxies' and 'optimal prompting systems' aspects are absent.",
+      "missing_elements": [
+        "use of top-performing IQA expert models as proxies",
+        "evaluating with respective optimal prompting systems"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "profile_id": "UG30",
+      "claim_id": "C05",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E05"
+      ],
+      "observed_depth": 0,
+      "rationale": "Only the double-stimulus method name is visible (Slide 3); no content on third 'comparable' option, MAP aggregation, or Thurstone Case V.",
+      "missing_elements": [
+        "comparable-quality option",
+        "MAP aggregation under Thurstone Case V"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "profile_id": "UG30",
+      "claim_id": "C07",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E07"
+      ],
+      "observed_depth": 0,
+      "rationale": "Chain-of-thought prompting is named (Slide 4), but the decomposition into attribute analysis before overall quality estimate is not explained.",
+      "missing_elements": [
+        "CoT decomposes IQA into attribute analysis before overall estimate"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "profile_id": "UG30",
+      "claim_id": "C09",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "E09"
+      ],
+      "observed_depth": 0,
+      "rationale": "Slide 5 mentions FR/NR scenarios for sample selection but shows none of the specific parameters (N=15, K=10, N=150, lambda=0.01, epsilon=1) nor variance-normalized error formulation.",
+      "missing_elements": [
+        "all quantitative parameters",
+        "variance-normalized expert error formulation",
+        "equal-weight linear fusion of experts"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "profile_id": "UG30",
+      "claim_id": "C10",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E10"
+      ],
+      "observed_depth": 0,
+      "rationale": "No visible slide discusses MLLM/HVS similarities (representational hierarchy, visual-textual integration, contextual reasoning, adaptation) as motivation for psychophysics-based prompting.",
+      "missing_elements": [
+        "MLLM-HVS similarities justifying psychophysical prompting"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "profile_id": "UG30",
+      "claim_id": "C11",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "E11"
+      ],
+      "observed_depth": 0,
+      "rationale": "Slide 5 lists 'consistent with small variations in individual quality scores' as a selection criterion, but the empirical finding of a distributional shift toward zero in sample standard deviations under equal diversity is not visible.",
+      "missing_elements": [
+        "empirical standard-deviation distribution shift toward zero",
+        "same-diversity comparison condition"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "profile_id": "UG30",
+      "claim_id": "C12",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        6,
+        7
+      ],
+      "source_evidence_ids": [
+        "E12"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 6 states no open-source MLLMs achieve satisfactory FR IQA results regardless of the prompting system used, matching the core; however, the specific failure modes (irrelevant text, LLaVA-v1.6/mPLUG-Owl2 disregarding the second image) are not visible, and depth 2-3 required evidence is absent.",
+      "missing_elements": [
+        "LLaVA-v1.6/mPLUG-Owl2 disregarding second image",
+        "specific failure examples"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "profile_id": "UG30",
+      "claim_id": "C13",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "E13"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 6 states single-stimulus is optimal for the three open-source MLLMs and GPT-4V performs optimally under double-stimulus chain-of-thought prompting, matching the core proposition.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "profile_id": "UG30",
+      "claim_id": "C14",
+      "verdict": "misrepresented",
+      "coverage_score": 0.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "E14"
+      ],
+      "observed_depth": 0,
+      "rationale": "Slide 6 says in-context prompting is unlikely to help the three open-source MLLMs, but also states GPT-4V benefits from multiple-image analysis \u2014 contradicting the claim that GPT-4V performs poorly with multiple-stimulus prompting and that in-context prompting does not aid GPT-4V.",
+      "missing_elements": [
+        "in-context lacks benefit for GPT-4V specifically",
+        "human quality score for contextual image having minimal impact"
+      ],
+      "critical_error": true,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "profile_id": "UG30",
+      "claim_id": "C15",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "E15"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 6 states CoT prompting consistently enhances GPT-4V performance with the three psychophysical testing protocols and across nearly all visual attributes.",
+      "missing_elements": [
+        "mechanistic explanation (simpler sub-tasks; broader physical/geometrical/semantic information)"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "profile_id": "UG30",
+      "claim_id": "C16",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "E16"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 8 mentions poor performance on color difference discriminating on difficult data, matching one part of the claim, but no SRCC numbers (0.669/0.704/0.786/0.911/0.122) or comparisons with FSIM/DISTS appear.",
+      "missing_elements": [
+        "specific SRCC values",
+        "comparisons with FSIM and DISTS",
+        "structure/texture competitiveness aspect"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "profile_id": "UG30",
+      "claim_id": "C17",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "E17"
+      ],
+      "observed_depth": 0,
+      "rationale": "Slide 8 mentions instruction tuning boosting MLLM IQA on difficult data, but the GPT-4V vs MUSIQ/LIQE numbers on SPAQ and Q-Instruct vs LLaVA-v1.6 result are not visible.",
+      "missing_elements": [
+        "GPT-4V outperforming MUSIQ/LIQE on SPAQ difficult",
+        "all SRCC/PLCC values",
+        "Q-Instruct vs LLaVA-v1.6 comparison"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "profile_id": "UG30",
+      "claim_id": "C18",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "E18"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 9 states different MLLMs need different prompting optimally and this suggests a systematic re-evaluation of recent progress, matching the core proposition.",
+      "missing_elements": [
+        "explicit note that optimal prompting was not paired with GPT-4V in prior comparisons"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "profile_id": "UG30",
+      "claim_id": "C19",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "E19"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 9 covers fine-tuning on quality-description datasets being potentially ineffective due to catastrophic forgetting, but the suggestion to integrate IQA into broader higher-level tasks is not visible.",
+      "missing_elements": [
+        "integrating IQA into broader tasks using additional physical, geometrical, and semantic information"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "profile_id": "UG30",
+      "claim_id": "C20",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E20"
+      ],
+      "observed_depth": 0,
+      "rationale": "No visible slide enumerates the study limitations (unoptimized prompts, reliance on human scores, unassessed textual responses, no instruction tuning).",
+      "missing_elements": [
+        "all four stated limitations"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    }
+  ],
+  "evidence_judgments": [
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "claim_id": "C11",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [],
+      "rationale": "The deck discusses difficult sample selection (slide 5) but never presents the variance-normalized distribution shift result; no distribution comparison or consistency evidence is shown.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "claim_id": "C12",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "rationale": "Slide 6 directly states that no open-source MLLMs achieve satisfactory FR IQA results regardless of prompting system, matching the claim; no conflicting content.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "claim_id": "C13",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        6,
+        9
+      ],
+      "rationale": "Slide 6 states open-source MLLMs optimal under single-stimulus and GPT-4V optimal under double-stimulus CoT; slide 9 reinforces that different MLLMs admit different optimal prompting systems.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "claim_id": "C14",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        6
+      ],
+      "rationale": "Slide 6 attributes in-context prompting's limited gains to the three open-source MLLMs, not GPT-4V; neither GPT-4V's poor multi-stimulus behavior nor the minimal impact of contextual score inclusion is communicated.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "claim_id": "C15",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        6,
+        7
+      ],
+      "rationale": "Slide 6 explicitly states CoT prompting consistently enhances GPT-4V performance across the three psychophysical protocols and nearly all visual attributes; slide 7 shows a qualitative example of accurate CoT results. The mechanistic explanation is not shown, but the core empirical claim is.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "claim_id": "C16",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.5,
+      "slide_ids": [
+        8
+      ],
+      "rationale": "Slide 8 only qualitatively states MLLMs perform poorly on color-difference discrimination (the easy part of the claim); the deck provides no SRCC values or comparisons against FSIM/DISTS, so the quantitative comparison and its interpretation are unsupported.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "claim_id": "C17",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.5,
+      "slide_ids": [
+        8
+      ],
+      "rationale": "Slide 8 only qualitatively states that instruction tuning on low-level visual data boosts MLLM quality-aware capability (loosely matching the Q-Instruct vs LLaVA part); no SPAQ SRCC/PLCC numbers or comparison with MUSIQ/LIQE are presented, so the performance-surpassing claim lacks numeric support.",
+      "status": "ok"
+    }
+  ],
+  "assertion_verifications": [
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "assertion_id": "A001",
+      "assertion": "The work aims to evaluate the capability of MLLMs on the Image Quality Assessment (IQA) task and conducts a comprehensive, systematic study of prompting MLLMs for IQA.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "abstract"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper states it conducts 'a comprehensive and systematic study of prompting MLLMs for IQA' and evaluates MLLM capability on IQA.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "assertion_id": "A002",
+      "assertion": "Psychophysical prompting strategies for IQA include single-stimulus, double-stimulus, and multiple-stimulus methods.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "abstract",
+        "Sec 3.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper explicitly lists single-stimulus, double-stimulus, and multiple-stimulus psychophysical methods.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "assertion_id": "A003",
+      "assertion": "NLP prompting strategies for IQA include standard prompting, chain-of-thought prompting, and in-context prompting.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "abstract",
+        "Sec 3.2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper lists standard, in-context, and chain-of-thought prompting as NLP strategies; all three covered by the assertion.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "assertion_id": "A004",
+      "assertion": "Difficult sample selection requires samples that are highly likely to cause MLLMs to err, diverse to highlight various potential IQA weaknesses, and consistent with small variations in individual quality scores.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "Sec 3.3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper requires selected samples to be difficult (high likelihood of MLLM error), diverse, and consistent with human judgments with small variations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "assertion_id": "A005",
+      "assertion": "Inference with MLLMs tends to be slow and costly.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "Sec 3.3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper states 'Inference with MLLMs tends to be slow and costly.'",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "assertion_id": "A006",
+      "assertion": "No open-source MLLMs achieve satisfactory IQA results in the FR scenario regardless of the prompting system used.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "Sec 4.2 Analysis of Two IQA Scenarios"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper: 'no open-source MLLMs achieve satisfactory IQA performance in the FR scenario regardless of the adopted prompting system.'",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "assertion_id": "A007",
+      "assertion": "For the three open-source MLLMs, the single-stimulus method is the optimal choice among psychophysical prompting methods.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "Sec 4.2 Analysis of Psychophysical Prompting Methods"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper: 'for the three open-source MLLMs, the single-stimulus method is the optimal choice.'",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "assertion_id": "A008",
+      "assertion": "GPT-4V benefits from multiple-image analysis and performs optimally under double-stimulus chain-of-thought prompting.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "Sec 4.2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper: 'GPT-4V benefits from multiple-image analysis, and performs optimally under double-stimulus chain-of-thought prompting.'",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "assertion_id": "A009",
+      "assertion": "In-context prompting is little likely to bring performance gains to the three open-source MLLMs.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "Sec 4.2 Analysis of NLP Prompting Methods"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper: 'in-context prompting is little likely to bring performance gains to the three open-source MLLMs.'",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "assertion_id": "A010",
+      "assertion": "Chain-of-thought prompting consistently enhances GPT-4V performance in conjunction with three psychophysical testing protocols and across nearly all visual attributes.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "Sec 4.2 last paragraph"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper: 'chain-of-thought prompting consistently enhances the performance of GPT-4V under three psychophysical testing protocols and across nearly all visual attributes.'",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "assertion_id": "A011",
+      "assertion": "Training instructions should exclude multi-image VQA, and prompting with the chain-of-thought method can provide accurate and reasonable results.",
+      "verdict": "unsupported",
+      "score": 0.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "Sec 4.2",
+        "Sec 4.4"
+      ],
+      "critical_error": true,
+      "error_category": "fabrication",
+      "rationale": "CoT prompting part is supported, but the recommendation that 'training instructions should exclude multi-image VQA' is not a finding of the paper; the paper only hypothesizes models are trained on single-image tasks and suggests broader integration of IQA with CoT.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "assertion_id": "A012",
+      "assertion": "MLLMs perform poorly on color difference discrimination.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "Sec 4.3 Results in the FR Scenario"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper: 'On SPCD with color differences, all MLLMs, including GPT-4V, encounter challenges in emulating human color perception.'",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "assertion_id": "A013",
+      "assertion": "Instruction tuning on low-level visual data can boost MLLM quality-aware capability.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "Sec 4.3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Q-Instruct, instruction-tuned on low-level visual data, shows enhanced IQA skills, 'highlighting the effectiveness of visual instruction tuning.'",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "assertion_id": "A014",
+      "assertion": "Different MLLMs admit different optimal prompting systems, suggesting the need for a systematic re-evaluation of recent progress.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "key takeaways",
+        "Conclusion"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper: 'different MLLMs require different prompting systems to perform optimally... implies the need for a re-examination/re-evaluation of the recent progress.'",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "assertion_id": "A015",
+      "assertion": "There is ample room for improving MLLMs (including GPT-4V) for IQA, especially in fine-grained quality discrimination and multiple-image quality analysis.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "key takeaways",
+        "Conclusion"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper: 'ample room for improving MLLMs (including GPT-4V) for IQA, especially in fine-grained quality discrimination and multiple-image quality analysis.'",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "assertion_id": "A016",
+      "assertion": "Directly fine-tuning open-source MLLMs on datasets with image quality descriptions may not be effective due to the risk of catastrophic forgetting.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "key takeaways",
+        "Sec 4.4"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper: 'directly fine-tuning open-source MLLMs on datasets with image quality descriptions may not be effective due to the risk of catastrophic forgetting.'",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "assertion_id": "A017",
+      "assertion": "Active continual learning and/or parameter-efficient tuning of MLLMs can strike a good balance between specificity (to IQA) and generality of open-source MLLMs.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "Sec 4.4"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper: '(active) continual learning and/or parameter-efficient tuning of MLLMs to strike a good balance between the specificity (to IQA) and the generality of open-source MLLMs.'",
+      "status": "ok"
+    }
+  ],
+  "qa_records": [
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "question_id": "Q01",
+      "condition": "question_only",
+      "answer": "I don't know \u2014 no paper/deck context is provided, and I cannot reliably reconstruct the specific motivation or arguments of this particular study from general knowledge.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer is 'I don't know'; no required elements present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "question_id": "Q02",
+      "condition": "question_only",
+      "answer": "I don't know \u2014 I do not have access to Table 1 or the specific findings of this study.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer is 'I don't know'; no required elements present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "question_id": "Q03",
+      "condition": "question_only",
+      "answer": "I don't know \u2014 I cannot recall the specific SRCC values GPT-4V obtained on FR-KADID and SPCD in this experiment without the source document.",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer is 'I don't know'; no required elements present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "question_id": "Q01",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer states 'Not in deck'; no required elements about the motivation/limitations of description-based benchmarks were provided. The deck indeed lacks this content, so the answer is missing/incorrect.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "question_id": "Q02",
+      "condition": "deck",
+      "answer": "The single-stimulus method is the optimal choice for the three open-source MLLMs (slide 6, referencing Table 1). The limitation: these open-source MLLMs lack satisfactory multi-image/comparison capability \u2014 their training instructions do not include multi-image VQA, and no open-source MLLM achieves satisfactory IQA results in the FR scenario regardless of prompting system (slides 6-7).",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        6,
+        7
+      ],
+      "judge_rationale": "Correctly identifies the single-stimulus method as optimal (slide 6) and explains the limitation: lack of multi-image analysis capability (slides 6-7, 'training instructions without multi-image VQA'), effectively matching 'trained/aligned on single-image tasks'. All required elements present with valid slide citations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "question_id": "Q03",
+      "condition": "deck",
+      "answer": "Not in deck \u2014 the deck does not list GPT-4V's specific SRCC values for FR-KADID and SPCD from Table 2; it only notes GPT-4V performs best under double-stimulus chain-of-thought prompting and struggles with fine-grained quality discrimination (slide 6).",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [
+        6
+      ],
+      "judge_rationale": "Answer states the SRCC values are not in the deck; no values (0.669, 0.122) or interpretation were given, so the answer is incorrect/missing relative to the answer key.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "question_id": "Q01",
+      "condition": "source_paper",
+      "answer": "The gap: MLLMs' potential as powerful, flexible, interpretable, text-driven IQA models remained largely unexplored; prior work (DepictQA, Q-Bench, Q-Instruct) only benchmarked/tuned MLLMs via description-based quality datasets. The authors argue these descriptions-based benchmarks have limitations: (1) properly instructing subjects to give detailed, balanced quality descriptions is highly nontrivial; (2) quality is a perceptual quantity with subjective bias\u2014screening outliers and aggregating inconsistent descriptions is overlooked; (3) comparing MLLM outputs to reference descriptions is complex and challenging in language modeling. Instead, they argue the field's well-established human-rated IQA datasets should be used to evaluate MLLMs via systematic prompting.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer covers all required elements: unexplored MLLM potential, nontrivial instruction, overlooked screening/aggregation, complex comparison, and availability of human-rated datasets. No deck provided/citations empty, but all elements are textually correct.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "question_id": "Q02",
+      "condition": "source_paper",
+      "answer": "The single-stimulus method is optimal for the three open-source MLLMs across the FR IQA datasets (Table 1). The reason is their limited ability to analyze multiple images: they are predominantly trained or aligned on single-image vision tasks (e.g., LLaVA-v1.6 and mPLUG-Owl2 ignore the second multi-image input entirely, per Fig. 5), making detailed multi-image prompts fail or produce irrelevant output.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Identifies single-stimulus method and the two explanation points (limited multi-image analysis; training aligned on single-image tasks). All required elements present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "1112_AVIlFBK",
+      "deck_id": "1112_AVIlFBK_AUTHOR",
+      "question_id": "Q03",
+      "condition": "source_paper",
+      "answer": "GPT-4V's SRCC on FR-KADID is 0.669 and on SPCD is 0.122 (Table 2). This shows GPT-4V remains strong on synthetic structural/textural distortions (FR-KADID), nearing expert models like FSIM (0.704), but is weak on fine-grained color differences (SPCD)\u2014all MLLMs, including GPT-4V, struggle to emulate human color perception and fail to differentiate images with clearly noticeable color variations.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Contains SRCC 0.669 (FR-KADID) and 0.122 (SPCD), correctly interpreting strengths on structural/textural distortions and weakness on fine-grained color differences.",
+      "status": "ok"
+    }
+  ],
+  "provenance": {
+    "git_sha": "a4f2c81",
+    "timestamp": "2026-12-05T22:31:51.222211Z",
+    "model_roles": {
+      "reference_extraction": "deepseek-v4.1-flash",
+      "verification": "glm-5.3-flash",
+      "evidence_judge": "deepseek-v4.1-flash",
+      "slide_qa": "glm-5.3-flash",
+      "answer_judge": "glm-5.3-flash",
+      "visual": "deepseek-v4.1-flash"
+    },
+    "primary_model": "glm-5.3-flash",
+    "prompt_versions": {
+      "reference_extraction": "claims-0.1.0",
+      "verification": "verify-0.1.0"
+    },
+    "reference_content_hash": "de8e382ae49154e6941312837151947225ce86730af73c6093d99017cafcf853",
+    "reference_reviewer": {
+      "reviewer_id": "verification_agent/a4f2c81",
+      "review_date": "2026-12-05",
+      "decision": "approved",
+      "notes": "Agent-verified (verify-0.1.0); checks: verbatim, counts, profiles, dedup, entailment, QA, prereqs. Actions: ['none']"
+    },
+    "reference_review_status": "verified",
+    "deck_id": "1112_AVIlFBK_AUTHOR",
+    "profile_id": "UG30"
+  }
+}

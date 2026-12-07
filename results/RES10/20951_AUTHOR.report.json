@@ -1,0 +1,1779 @@
+{
+  "paper_id": "20951",
+  "deck_id": "20951_AUTHOR",
+  "profile_id": "RES10",
+  "scorecard": {
+    "iwcc": 0.671875,
+    "essential_recall": 0.75,
+    "unweighted_required_coverage": 0.6428571428571429,
+    "eg": 0.8888888888888888,
+    "sf": 0.9444444444444444,
+    "critical_error_count": 1,
+    "critical_error_categories": [
+      "reversed_result"
+    ],
+    "depth_fit": 0.9464285714285714,
+    "pk": 1.0,
+    "cr": 1.0,
+    "la": 1.0,
+    "audience_adaptation": 0.9866071428571428,
+    "budget_compliance": 0.8333333333333334,
+    "weighted_claim_efficiency": 1.7916666666666667,
+    "redundancy_ratio": 0.0,
+    "information_density": 0.7766666666666666,
+    "words_per_slide": 116.5,
+    "density_score": 0.7766666666666666,
+    "target_wps": 150.0,
+    "word_count": 1398.0,
+    "actual_slides": 12,
+    "max_slides": 10,
+    "required_claim_count": 14,
+    "evidence_claim_count": 4,
+    "assertion_count": 18,
+    "claim_unknown_count": 0,
+    "evidence_unknown_count": 0,
+    "assertion_unknown_count": 0,
+    "prerequisite_ordering": NaN,
+    "narrative_flow": 0.4,
+    "narrative_flow_items": [
+      {
+        "item": "agenda_roadmap",
+        "passed": false,
+        "rationale": "There is no agenda/outline/roadmap slide. Slide 2 is a 'Quick Preview' of the contribution and its properties, not an outline of the talk's sections or an ordered roadmap of what follows."
+      },
+      {
+        "item": "logical_arc_problem_method_results_limitations",
+        "passed": true,
+        "rationale": "The deck does follow the arc: Slide 3 gives motivation/introduction (naive CD metrics correlate poorly on photographic images), Slides 4-9 define the problem and present the method progressively (feature transform, distance, loss functions), and Slides 10-11 present results (main comparisons, robustness, generalizability). However, limitations and future work are not explicitly acknowledged anywhere; on a strict reading the arc is incomplete, but the core problem-method-results structure is adequately present, so this passes narrowly. Note: results slides are dense tables without takeaways."
+      },
+      {
+        "item": "transitions",
+        "passed": false,
+        "rationale": "Slides are largely standalone blocks with terse headings like 'Feature Transform', 'Loss Function', 'Main Results' repeated verbatim across consecutive slides (slides 5-6, 7-9, 10-11) with no bridging sentences, no narrative links, and no indication of how each slide advances the previous one."
+      },
+      {
+        "item": "consistent_framing",
+        "passed": true,
+        "rationale": "Terminology (CD-Flow, CD metric, feature transform, latent representation, STRESS/PLCC/SRCC) and framing ('we proposed CD-Flow' preview followed by its development and evaluation) remain consistent throughout; no contradictory framing or naming shifts observed."
+      },
+      {
+        "item": "signposting",
+        "passed": false,
+        "rationale": "While section headers exist ('Introduction', 'Problem Definition', 'Feature Transform', 'Main Results'), they are generic and repeated with no numbering, progress indicators, or enumeration of sections. Slides 5-6, 7-9, and 10-11 share identical headings, so viewers cannot tell where they are in the narrative; explicit signposting is inadequate."
+      }
+    ],
+    "visual_quality": 0.9,
+    "visual_quality_items": [
+      {
+        "item": "font_size_legible",
+        "passed": true,
+        "rationale": "Body text and headings are consistently sized across slides; headings are clearly distinct. Table text on slides 10-11 and references are smaller but still readable at presentation scale."
+      },
+      {
+        "item": "contrast",
+        "passed": true,
+        "rationale": "Dark blue headings and dark body text on white background provide strong contrast throughout; title slide uses white on dark navy, also high contrast."
+      },
+      {
+        "item": "no_overflow_clipping",
+        "passed": true,
+        "rationale": "No visible truncation or clipped content; text blocks, equations, and tables fit within slide margins on all slides."
+      },
+      {
+        "item": "alignment",
+        "passed": true,
+        "rationale": "Beamer template gives consistent left-aligned bullets, centered equations, and centered tables; no haphazard placement."
+      },
+      {
+        "item": "consistent_template",
+        "passed": true,
+        "rationale": "Same Beamer theme across all slides: identical heading style, bullet markers, footer navigation bar, and color scheme."
+      },
+      {
+        "item": "figure_legibility",
+        "passed": false,
+        "rationale": "The architecture diagram on slide 5 is quite small; its internal annotations (channel numbers like 3/6, 6/2, 12/4, subscripts under each block) are tiny and likely illegible from a distance, and the low resolution makes fine details hard to read."
+      },
+      {
+        "item": "label_completeness",
+        "passed": true,
+        "rationale": "The figure has a caption and labels flow stages (z0, z1, ..., z11); equations are numbered (1)-(8); tables include headers with metric names and arrows indicating direction. References are cited in text."
+      },
+      {
+        "item": "density_sane",
+        "passed": true,
+        "rationale": "Content per slide is reasonable; the two-table results slides (10-11) are the densest but still structured and scannable; references slide is long but conventional for an academic deck."
+      },
+      {
+        "item": "color_consistency",
+        "passed": true,
+        "rationale": "Coherent restrained palette of dark blue/navy accents on white with a single bullet-marker color; the figure's orange/blue block colors are consistent with the deck's accent tones."
+      },
+      {
+        "item": "whitespace_balance",
+        "passed": true,
+        "rationale": "Adequate margins and spacing around text, equations, and tables; slides 8 and 9 use whitespace generously, and even the dense table slides retain clear separation."
+      }
+    ],
+    "visual_overflow": {
+      "per_slide_words": [
+        40,
+        70,
+        84,
+        92,
+        76,
+        75,
+        73,
+        39,
+        78,
+        182,
+        129,
+        436
+      ],
+      "overflow_flags": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ],
+      "overflow_count": 1,
+      "overflow_ratio": 0.08333333333333333,
+      "density_sane": false,
+      "word_threshold": 250
+    },
+    "ca": 0.5833333333333334,
+    "ca_deck": 0.5833333333333334,
+    "ca_paper": 0.5,
+    "ca_question_only": 0.0,
+    "ca_delta": 0.5833333333333334,
+    "qa_records": [
+      {
+        "paper_id": "20951",
+        "deck_id": "20951_AUTHOR",
+        "question_id": "Q01",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer 'I don't know' missing all required elements.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20951",
+        "deck_id": "20951_AUTHOR",
+        "question_id": "Q02",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer 'I don't know' missing all required elements.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20951",
+        "deck_id": "20951_AUTHOR",
+        "question_id": "Q03",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer 'I don't know' missing all required elements.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20951",
+        "deck_id": "20951_AUTHOR",
+        "question_id": "Q04",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer 'I don't know' missing all required elements.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20951",
+        "deck_id": "20951_AUTHOR",
+        "question_id": "Q05",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer 'I don't know' missing all required elements.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20951",
+        "deck_id": "20951_AUTHOR",
+        "question_id": "Q06",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer 'I don't know' missing all required elements.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20951",
+        "deck_id": "20951_AUTHOR",
+        "question_id": "Q07",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer 'I don't know' missing all required elements.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20951",
+        "deck_id": "20951_AUTHOR",
+        "question_id": "Q08",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer 'I don't know' missing all required elements.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20951",
+        "deck_id": "20951_AUTHOR",
+        "question_id": "Q09",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer 'I don't know' missing all required elements.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20951",
+        "deck_id": "20951_AUTHOR",
+        "question_id": "Q10",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer 'I don't know' missing all required elements.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20951",
+        "deck_id": "20951_AUTHOR",
+        "question_id": "Q11",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer 'I don't know' missing all required elements.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20951",
+        "deck_id": "20951_AUTHOR",
+        "question_id": "Q12",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer 'I don't know' missing all required elements.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20951",
+        "deck_id": "20951_AUTHOR",
+        "question_id": "Q01",
+        "condition": "deck",
+        "answer": "Table 1 (slide 10) shows these handcrafted/patch-calibrated metrics (e.g., Hong06 and Ouni08, calibrated on patches) perform poorly on photographic images: Hong06 has STRESS 60.557/57.070/61.227 with PLCC only 0.794/0.543/0.645, and Ouni08 (essentially matching CIEDE2000) drops sharply on non-perfectly aligned pairs (PLCC 0.668, SRCC 0.563). Overall they are far worse than CD-Flow (STRESS 18.473, PLCC 0.871, SRCC 0.865 on all pairs), showing poor generalization to photographic image CDs.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          10
+        ],
+        "judge_rationale": "Cites Table 1 (slide 10) correctly, but uses Hong06/Ouni08 and comparison to CD-Flow as evidence rather than the key's CIE94/CIEDE2000 vs CIELAB comparison, which is the intended evidence of 'no improvement over CIELAB.' Partially correct.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20951",
+        "deck_id": "20951_AUTHOR",
+        "question_id": "Q02",
+        "condition": "deck",
+        "answer": "The learned feature transform should be: (1) consistent with the working mechanism of human color perception, (2) proper as a mathematical metric, (3) accurate to explain human data of perceptual CDs, and (4) robust to slight geometric distortions.",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          2
+        ],
+        "judge_rationale": "All four properties present and correct (slides 2\u20133).",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20951",
+        "deck_id": "20951_AUTHOR",
+        "question_id": "Q03",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer says 'Not in deck'; no content provided.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20951",
+        "deck_id": "20951_AUTHOR",
+        "question_id": "Q04",
+        "condition": "deck",
+        "answer": "CD-Flow processes f = f1\u2218...\u2218fK across K scales with progressively coarser latent representations (e.g., channels 3\u2192384; slide 5), and the multi-scale CD loss (slide 8) emphasizes coarser-scale latents. Coarse-scale representations capture global, form-level structure rather than exact pixel alignment, so small translations, rotations, or dilations barely change the latent distance. Empirically, under mild geometric distortions CD-Flow degrades least (e.g., rotation STRESS 20.139 vs. 31.255 for CIEDE2000; dilation 21.352 vs. 29.928).",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          5,
+          8,
+          10,
+          2
+        ],
+        "judge_rationale": "Covers conditioning of finer on coarser scales, multi-scale loss emphasis on coarser latents, and geometric tolerance, all supported by slides 5, 8, 10.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20951",
+        "deck_id": "20951_AUTHOR",
+        "question_id": "Q05",
+        "condition": "deck",
+        "answer": "On the SPCD dataset (all pairs): STRESS = 18.473, PLCC = 0.871, SRCC = 0.865 (slide 10). STRESS improves over CD-Net (21.431) by 21.431 \u2212 18.473 = 2.958 (lower is better).",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          10
+        ],
+        "judge_rationale": "All values (18.473/0.871/0.865), CD-Net 21.431, and improvement 2.958 match, cited to slide 10.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20951",
+        "deck_id": "20951_AUTHOR",
+        "question_id": "Q06",
+        "condition": "deck",
+        "answer": "Under rotation, CD-Flow achieves STRESS 20.139 and PLCC 0.837 versus CIEDE2000's 31.255 and 0.566 \u2014 a large improvement of 11.116 in STRESS and +0.271 in PLCC (slide 10, Table 2).",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          10
+        ],
+        "judge_rationale": "STRESS 20.139/PLCC 0.837 vs CIEDE2000 31.255/0.566 all match slide 10.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20951",
+        "deck_id": "20951_AUTHOR",
+        "question_id": "Q07",
+        "condition": "deck",
+        "answer": "On the COM dataset (slide 11), CD-Flow obtains STRESS 35.061 and PLCC 0.801, outperforming CIELAB (45.202/0.693) and CD-Net (38.872/0.786), but is behind CIEDE2000 (28.979/0.862). Thus CD-Flow generalizes reasonably to uniformly colored patches (better than CIELAB and CD-Net), though it does not surpass the patch-optimized CIEDE2000 formula.",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          11
+        ],
+        "judge_rationale": "All COM values correct and the conclusion (beats CIELAB/CD-Net, below CIEDE2000) matches slide 11.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20951",
+        "deck_id": "20951_AUTHOR",
+        "question_id": "Q08",
+        "condition": "deck",
+        "answer": "Table 4 (slide 11) shows CD-Flow achieves the best results on the TID2013 color-distortion subset: STRESS 14.110, PLCC 0.837, SRCC 0.832 \u2014 better than CIEDE2000 (18.203/0.730/0.751) and also better than the deep image quality models LPIPS (15.420/0.816/0.804) and DISTS (15.235/0.821/0.805), and CD-Net (15.962/0.801/0.826).",
+        "grade": 1.0,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          11
+        ],
+        "judge_rationale": "All Table 4 values correct and conclusion matches slide 11.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20951",
+        "deck_id": "20951_AUTHOR",
+        "question_id": "Q09",
+        "condition": "deck",
+        "answer": "The maximum likelihood term (slide 9, \u2113nl = \u2212log pX(x) = \u2212log pZ(f(x)) \u2212 log|det \u2202f(x)/\u2202x|) regularizes the flow so the learned transform produces valid Gaussian-conditioned latent densities (proper normalizing flow behavior), keeping the feature transform well-formed while the multi-scale CD loss fits perceptual CD data; it is added with trade-off weight \u03bb to the combined training objective.",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          9,
+          4
+        ],
+        "judge_rationale": "Correctly describes the NLL regularization and its role (slide 9), but misses the required specific rationale: CD loss alone can degrade bijectivity (near-zero scaling, degenerate 1x1 conv) and invertibility.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20951",
+        "deck_id": "20951_AUTHOR",
+        "question_id": "Q10",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer says 'Not in deck'; ablation details missing.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20951",
+        "deck_id": "20951_AUTHOR",
+        "question_id": "Q11",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer says 'Not in deck'; squeezing/color-form interdependence reasoning missing.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20951",
+        "deck_id": "20951_AUTHOR",
+        "question_id": "Q12",
+        "condition": "deck",
+        "answer": "Not in deck",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Answer says 'Not in deck'; K=8 rationale missing.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20951",
+        "deck_id": "20951_AUTHOR",
+        "question_id": "Q01",
+        "condition": "source_paper",
+        "answer": "Table 1 shows CIELAB-based metrics perform poorly on photographic images: CIELAB, CIE94, CIEDE2000, S-CIELAB, etc. achieve high STRESS (~30-69) and low PLCC/SRCC on natural image pairs (especially non-perfectly aligned pairs, e.g., CIEDE2000 STRESS 30.347, PLCC 0.667), showing no improvement over CIELAB despite patch-calibrated corrections, unlike their strong performance on patches.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Deck condition with no slide citation, so capped at 0.5. The answer addresses all required elements, though the specific values cited (30.347/0.667) differ from the key's values (31.439/0.726), making correctness partial.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20951",
+        "deck_id": "20951_AUTHOR",
+        "question_id": "Q02",
+        "condition": "source_paper",
+        "answer": "1) Conceptual consistency with color perception in the visual cortex (color and form interact inextricably); 2) a proper mathematical metric (non-negativity, symmetry, identity of indiscernibles, triangle inequality); 3) accuracy in predicting human perceptual CDs of photographic images with good generalization; 4) robustness to mild geometric distortions (translation, dilation, rotation).",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All four required properties are correctly stated, but no citation is provided in the deck condition, so grade is capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20951",
+        "deck_id": "20951_AUTHOR",
+        "question_id": "Q03",
+        "condition": "source_paper",
+        "answer": "CD-Net relies on a possibly surjective (not bijective) mapping for feature transform, so the resulting distance may not satisfy metric axioms. CD-Flow uses a normalizing flow with bijective (invertible) transforms (actnorm, invertible 1x1 convolution, affine coupling), so Euclidean distance in the transformed space is a proper metric.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All required elements (surjective CD-Net mapping, lost metric axioms, bijective flow, Euclidean distance producing proper metric) are correct, but no slide citation, capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20951",
+        "deck_id": "20951_AUTHOR",
+        "question_id": "Q04",
+        "condition": "source_paper",
+        "answer": "Features at each scale are conditioned on coarser-scale representations (autoregressive coupling), and the multi-scale loss emphasizes coarser-scale latent representations; coarse features have more built-in tolerance to geometric distortions, so the metric learns to rely preferentially on them for CD assessment.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All three required elements are present and correct (coarser conditioning, multi-scale loss emphasis, coarse-feature tolerance), but missing citation caps grade at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20951",
+        "deck_id": "20951_AUTHOR",
+        "question_id": "Q05",
+        "condition": "source_paper",
+        "answer": "On all SPCD pairs, CD-Flow achieves STRESS 18.473, PLCC 0.871, SRCC 0.865; STRESS improves over CD-Net (21.431) by about 2.96.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All values correct (18.473, 0.871, 0.865, CD-Net 21.431, improvement ~2.958), but no slide citation in deck condition, capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20951",
+        "deck_id": "20951_AUTHOR",
+        "question_id": "Q06",
+        "condition": "source_paper",
+        "answer": "Under rotation, CD-Flow achieves STRESS 20.139 and PLCC 0.837, versus CIEDE2000's STRESS 31.255 and PLCC 0.566 \u2014 CD-Flow substantially outperforms CIEDE2000 on both.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All required values and the robustness conclusion are correct, but no slide citation, capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20951",
+        "deck_id": "20951_AUTHOR",
+        "question_id": "Q07",
+        "condition": "source_paper",
+        "answer": "CD-Flow generalizes reasonably but underperforms CIELAB-based patch-calibrated formulae on COM: it gets STRESS 35.061/PLCC 0.801 overall, better than CD-Net (38.872/0.786) but worse than CIELAB (45.202/0.693? no\u2014CIELAB 45.202 STRESS) \u2014 more precisely CIEDE2000 achieves 28.979/0.862 and CIE94 33.235/0.814, so CD-Flow beats CIELAB and CD-Net but lags CIE94 and CIEDE2000, despite never training on patch data.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "The answer is somewhat muddled/self-correcting mid-stream but ultimately contains the key values (35.061/0.801, beats CD-Net, lags CIEDE2000). Missing citation caps at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20951",
+        "deck_id": "20951_AUTHOR",
+        "question_id": "Q08",
+        "condition": "source_paper",
+        "answer": "CD-Flow obtains the best results (STRESS 14.110, PLCC 0.837, SRCC 0.832), clearly better than CIEDE2000 (18.203/0.730/0.751), and on par with or slightly better than LPIPS (15.420/0.816/0.804) and DISTS (15.235/0.821/0.805).",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All required values and comparisons (vs CIEDE2000, LPIPS, DISTS) are correct, but no slide citation in deck condition, capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20951",
+        "deck_id": "20951_AUTHOR",
+        "question_id": "Q09",
+        "condition": "source_paper",
+        "answer": "The CD loss alone does not guarantee bijectivity of the flow (e.g., the 1x1 convolution weight becomes degenerate, and the affine-coupling scaling factor approaches zero, causing exploding inverse problems). The maximum likelihood (negative log-likelihood) term regularizes the flow to remain invertible and well-behaved.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All required elements present (degenerate 1x1 conv, near-zero scaling, NLL regularization maintaining invertibility), but missing citation caps at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20951",
+        "deck_id": "20951_AUTHOR",
+        "question_id": "Q10",
+        "condition": "source_paper",
+        "answer": "Increasing flow steps from 8 to 16 improves performance slightly (STRESS 18.473\u219217.792, PLCC 0.871\u21920.879, SRCC 0.865\u21920.870). Increasing scales from 6 to 8 gains no improvement (STRESS slightly worsens 18.473\u219218.524, SRCC drops 0.865\u21920.861).",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Correct conclusions and key values (18.473 vs 17.792; 18.473 vs 18.524; PLCC/SRCC changes), but no slide citation, capped at 0.5.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20951",
+        "deck_id": "20951_AUTHOR",
+        "question_id": "Q11",
+        "condition": "source_paper",
+        "answer": "The squeezing (invertible downsampling) operation trades spatial size for channel dimension, mixing color and spatial (form) information so that representations abstract color features jointly with spatial context; the resulting CD maps show single-opponent-like responses at coarse scales (large areas) and double-opponent-like responses at fine scales (textures/boundaries), matching V1 processing.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Covers spatial-to-channel trade and joint processing, but does not explicitly state that later operations (1x1 conv/affine coupling) mix the channels; plus no citation, so partial grade capped appropriately.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20951",
+        "deck_id": "20951_AUTHOR",
+        "question_id": "Q12",
+        "condition": "source_paper",
+        "answer": "At the 768\u00d7768\u00d73 training resolution, with K=8 the coarsest scale essentially compares two 'globally averaged' color values over entire images, which is less biologically plausible and less practically meaningful, so extra scales do not help.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All three required elements are stated (global average at coarsest scale, less biologically plausible, less practically meaningful), but missing slide citation caps grade at 0.5.",
+        "status": "ok"
+      }
+    ]
+  },
+  "claim_judgments": [
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C01",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "E01"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 3 lists representative handcrafted metrics (JPC79, CMC, BFD, CIELAB, CIE94, CIEDE2000), notes they are evaluated under uniformly colored patches, and states naively applying them to photographic images correlates poorly with human perception.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C02",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "E02"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 2 describes CD-Flow as a multi-scale autoregressive normalizing flow with Euclidean distance and lists the four properties, but it frames the vision-science alignment as consistency with human color perception, not explicitly that color and form are linked.",
+      "missing_elements": [
+        "explicit color-form linkage framing"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C03",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        3,
+        5
+      ],
+      "source_evidence_ids": [
+        "E03"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 3 describes the modular/segregated view and Slide 5 mentions multi-scale color and form interaction, but the explicit claim of interdependence as a unitary process of perceptual organization is not stated on the slides.",
+      "missing_elements": [
+        "unitary process of perceptual organization / inextricable interdependence"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C04",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E04"
+      ],
+      "observed_depth": 0,
+      "rationale": "CD-Net appears only as a baseline in results tables; no slide discusses Wang et al.'s training on SPCD or a possibly surjective mapping undermining metric properties.",
+      "missing_elements": [
+        "surjectivity discussion",
+        "metric-property limitation of prior DNN"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C05",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        2,
+        5,
+        7
+      ],
+      "source_evidence_ids": [
+        "E05"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slides 2, 5, and 7 show K scales of flow processing with splitting, and slide 7 gives the Euclidean distance in transformed space. At depth 3 this is sufficient.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C06",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        2,
+        6,
+        7
+      ],
+      "source_evidence_ids": [
+        "E06"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slides state 'Proper as a mathematical metric' (Slide 2), 'Due to the bijectivity of the normalizing flow' (Slide 6), and Euclidean distance (Slide 7), but the explicit derivation linking bijectivity + Euclidean distance to the four listed metric properties is not spelled out.",
+      "missing_elements": [
+        "explicit enumeration of non-negativity, symmetry, identity of indiscernibles, triangle inequality"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C07",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        2,
+        10
+      ],
+      "source_evidence_ids": [
+        "E07"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 2 claims robustness to slight geometric distortions and lists multi-scale autoregressive flow, and Slide 10 gives distortion results, but the mechanistic explanation (coarse-scale conditioning causing reliance on coarse representations) is not on the slides.",
+      "missing_elements": [
+        "causal mechanism of conditioning on coarser scales"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C08",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        8,
+        9
+      ],
+      "source_evidence_ids": [
+        "E08"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slides 8-9 show multi-scale CD loss and NLL loss weighted by \u03bb, but the stated rationale ('to ensure bijectivity and avoid exploding inverses') is not given; slide 9 only says \u03bb balances magnitudes of loss terms.",
+      "missing_elements": [
+        "stated purpose of NLL term: ensure bijectivity / avoid exploding inverses"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C09",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E09"
+      ],
+      "observed_depth": 0,
+      "rationale": "No slide discusses degenerate 1x1 convolutions, empirically shrinking scaling factors, or the exploding inverse problem.",
+      "missing_elements": [
+        "empirical failure mode motivating the NLL loss"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C10",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "E10"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 5 shows the multi-scale structure with processing and splitting (no split at final scale), but the visible numbers appear to be channel dimensions, not the stated K=6 scales; L=8 flow steps, RealNVP variant, and the actnorm/1x1-conv/affine-coupling composition are not shown.",
+      "missing_elements": [
+        "K=6 and L=8 explicitly",
+        "RealNVP variant",
+        "flow step composition"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C12",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "E12"
+      ],
+      "observed_depth": 3,
+      "rationale": "All-pairs table on Slide 10 shows CD-Flow STRESS 18.473, PLCC 0.871, SRCC 0.865 vs CD-Net 21.431, 0.846, 0.842; CD-Flow has the best values among all listed methods.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C13",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "E13"
+      ],
+      "observed_depth": 2,
+      "rationale": "All-pairs column shows CIE94 (34.326) worse than CIELAB (31.872) and CIEDE2000 (31.439) only marginally better than CIELAB in STRESS/PLCC/SRCC, supporting 'no noticeable improvement'; interpretation is a reasonable inference the deck implies.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C14",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "E14"
+      ],
+      "observed_depth": 3,
+      "rationale": "Slide 10 robustness table shows translation: CD-Flow 19.311/0.852/0.856 vs CD-Net 19.825/0.845/0.842, matching claimed numbers; CD-Flow also better in rotation/dilation and clearly better than CIELAB-based metrics.",
+      "missing_elements": [
+        "exact distortion parameters (5% translation, 3\u00b0 rotation, 1.05 dilation)"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "profile_id": "RES10",
+      "claim_id": "C15",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        11
+      ],
+      "source_evidence_ids": [
+        "E15"
+      ],
+      "observed_depth": 3,
+      "rationale": "COM column on Slide 11 matches all numbers exactly: CD-Flow 35.061/0.801, CIELAB 45.202/0.693, CD-Net 38.872/0.786, CIEDE2000 28.979/0.862.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    }
+  ],
+  "evidence_judgments": [
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "claim_id": "C12",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "rationale": "Slide 10's main results table reports the exact claimed numbers for perfectly aligned pairs: CD-Flow STRESS 18.473, PLCC 0.871, SRCC 0.865 vs. CD-Net 21.431/0.846/0.842, and CD-Flow outperforms all 7 listed CD measures in the table, supporting the state-of-the-art claim. The deck does not explicitly state '15 measures,' but the comparative evidence is present, accurate, and sufficient for the core proposition among the methods shown.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "claim_id": "C13",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.5,
+      "slide_ids": [
+        10
+      ],
+      "rationale": "Slide 10 presents the relevant comparison: on photographic (non-patch) data CIE94 performs worse than CIELAB (e.g., 34.326 STRESS vs. 31.872 overall) and CIEDE2000 only marginally better (31.439 vs. 31.872), consistent with the claim's factual basis. However, the deck never states the interpretive conclusion that CIELAB-based variants fail on natural images because humans perceive CDs of patches and natural images differently.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "claim_id": "C14",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "rationale": "Slide 10's robustness table reports exactly the claimed translation figures (CD-Flow 19.311/0.852/0.856 vs. CD-Net 19.825/0.845/0.842), and CD-Flow also beats all CIELAB-based metrics and CD-Net under translation; the table also covers rotation and dilation, supporting the robustness claim under mild geometric distortions.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "claim_id": "C15",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 1.0,
+      "interpretation": 1.0,
+      "evidence_score": 1.0,
+      "slide_ids": [
+        11
+      ],
+      "rationale": "Slide 11's generalizability tables report exactly the claimed COM-dataset numbers: CD-Flow 35.061 STRESS / 0.801 PLCC vs. CIELAB 45.202/0.693, CD-Net 38.872/0.786, and CIEDE2000 28.979/0.862, matching the nuanced claim that CD-Flow generalizes better than CIELAB/CD-Net but below CIEDE2000.",
+      "status": "ok"
+    }
+  ],
+  "assertion_verifications": [
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "assertion_id": "A001",
+      "assertion": "CD-Flow is a normalizing flow-based color difference metric for photographic images, consisting of a multi-scale autoregressive normalizing flow for a coordinate transform and Euclidean distance in the transformed feature space.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "Abstract",
+        "Conclusion"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Matches abstract/conclusion description of CD-Flow.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "assertion_id": "A002",
+      "assertion": "The learned feature transform is consistent with the working mechanism of human color perception.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "Conclusion"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Conclusion states property 1 as such.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "assertion_id": "A003",
+      "assertion": "The learned feature transform is proper as a mathematical metric.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "Conclusion"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Property 2 stated in conclusion.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "assertion_id": "A004",
+      "assertion": "The learned feature transform accurately explains human data of perceptual color differences.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "Conclusion"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Property 3 stated in conclusion.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "assertion_id": "A005",
+      "assertion": "The learned feature transform is robust to slight geometric distortions.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "Conclusion"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Property 4 stated in conclusion.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "assertion_id": "A006",
+      "assertion": "Visual perception of color-related quantities is separate from perception of form, motion direction, and depth order in natural scenes (modular and segregated cortical color processing).",
+      "verdict": "contradicted",
+      "score": 0.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "Intro"
+      ],
+      "critical_error": true,
+      "error_category": "reversed_result",
+      "rationale": "The paper attributes this modular/segregated view to earlier work but explicitly endorses the alternative view that color and form are inextricably interdependent; presenting segregation as current understanding reverses the paper's position.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "assertion_id": "A007",
+      "assertion": "Naively applying existing CD metrics to photographic images by averaging CDs of co-located pixels correlates poorly with human perception of CDs.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "Intro"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper states naive averaging of pixel CDs correlatres poorly with human perception [38].",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "assertion_id": "A008",
+      "assertion": "CD-Flow learns an invertible flow transform f mapping RGB images to latent representations with Gaussian conditionals for CD assessment.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [
+        "3.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Matches problem definition wording.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "assertion_id": "A009",
+      "assertion": "CD-Flow uses K scales of flow processing f = f1 \u25e6 f2 \u25e6 \u00b7 \u00b7 \u00b7 \u25e6 fK for multi-scale color and form interaction and abstraction, with feature channels split progressively (3-6-6-12-12-24-24-48-48-96-96-384).",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [
+        "3.2",
+        "Figure 1",
+        "4.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "K-scale flow f=f1\u2218...\u2218fK and channel sequence 3-6-6-12-...-384 match Figure 1.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "assertion_id": "A010",
+      "assertion": "The latent distribution p(z) is conditionally factorized, with p(z2k\u22121|z2k) modeled as conditionally independent Gaussians and p(z2K\u22121) as unconditionally independent Gaussians.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "3.2",
+        "Eq. 1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Matches factorization of p(z) with conditionally independent Gaussians and unconditionally independent Gaussians for z2K\u22121.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "assertion_id": "A011",
+      "assertion": "The CD distance between images x and y is the Euclidean distance between latent representations f(x) and f(y) divided by the dimensionality.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "3.2",
+        "Eq. 6"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Eq. (6) is Euclidean distance scaled by dimensionality D.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "assertion_id": "A012",
+      "assertion": "Training uses an \u2113p-norm loss between predicted CD and perceptual CD, extended to a multi-scale version emphasizing coarser-scale latent representations.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "3.3",
+        "Eqs. 7-8"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "\u2113p-norm loss extended to multi-scale version emphasizing coarser scales.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "assertion_id": "A013",
+      "assertion": "Training incorporates the maximum likelihood objective of normalizing flows (negative log-likelihood with log-determinant Jacobian term) combined with the multi-scale CD loss via a trade-off parameter \u03bb.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "Eq. 10-11"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "NLL with log-det Jacobian combined with \u2113ms via trade-off \u03bb.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "assertion_id": "A014",
+      "assertion": "On perfectly aligned pairs, CD-Flow achieves STRESS 16.613, PLCC 0.896, and SRCC 0.904, outperforming CIELAB, CIE94, CIEDE2000, S-CIELAB, Hong06, Ouni08, and CD-Net.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "Table 1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Numbers match; all listed baselines underperform (STRESS higher, PLCC/SRCC lower).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "assertion_id": "A015",
+      "assertion": "On non-perfectly aligned pairs, CD-Flow achieves STRESS 21.374, PLCC 0.856, SRCC 0.794; and on all pairs STRESS 18.473, PLCC 0.871, SRCC 0.865.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "Table 1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "All six values match Table 1.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "assertion_id": "A016",
+      "assertion": "Under geometric distortions, CD-Flow achieves STRESS 19.311 (translation), 20.139 (rotation), and 21.352 (dilation), outperforming CIELAB, CIE94, CIEDE2000, and CD-Net.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "Table 2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "STRESS values match and CD-Flow outperforms all listed methods.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "assertion_id": "A017",
+      "assertion": "On the COM dataset, CD-Flow achieves STRESS 35.061 and PLCC 0.801, showing generalizability.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        11
+      ],
+      "source_evidence_ids": [
+        "Table 3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Values match; paper discusses generalization (better than CD-Net, underperforms CIE94/CIEDE2000).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "assertion_id": "A018",
+      "assertion": "On a TID2013 subset, CD-Flow achieves STRESS 14.110, PLCC 0.837, SRCC 0.832, outperforming CIEDE2000, PieAPP, LPIPS, DISTS, and CD-Net.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        11
+      ],
+      "source_evidence_ids": [
+        "Table 4"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Values match Table 4; CD-Flow exceeds all listed baselines.",
+      "status": "ok"
+    }
+  ],
+  "qa_records": [
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "question_id": "Q01",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer 'I don't know' missing all required elements.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "question_id": "Q02",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer 'I don't know' missing all required elements.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "question_id": "Q03",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer 'I don't know' missing all required elements.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "question_id": "Q04",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer 'I don't know' missing all required elements.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "question_id": "Q05",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer 'I don't know' missing all required elements.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "question_id": "Q06",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer 'I don't know' missing all required elements.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "question_id": "Q07",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer 'I don't know' missing all required elements.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "question_id": "Q08",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer 'I don't know' missing all required elements.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "question_id": "Q09",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer 'I don't know' missing all required elements.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "question_id": "Q10",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer 'I don't know' missing all required elements.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "question_id": "Q11",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer 'I don't know' missing all required elements.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "question_id": "Q12",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer 'I don't know' missing all required elements.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "question_id": "Q01",
+      "condition": "deck",
+      "answer": "Table 1 (slide 10) shows these handcrafted/patch-calibrated metrics (e.g., Hong06 and Ouni08, calibrated on patches) perform poorly on photographic images: Hong06 has STRESS 60.557/57.070/61.227 with PLCC only 0.794/0.543/0.645, and Ouni08 (essentially matching CIEDE2000) drops sharply on non-perfectly aligned pairs (PLCC 0.668, SRCC 0.563). Overall they are far worse than CD-Flow (STRESS 18.473, PLCC 0.871, SRCC 0.865 on all pairs), showing poor generalization to photographic image CDs.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        10
+      ],
+      "judge_rationale": "Cites Table 1 (slide 10) correctly, but uses Hong06/Ouni08 and comparison to CD-Flow as evidence rather than the key's CIE94/CIEDE2000 vs CIELAB comparison, which is the intended evidence of 'no improvement over CIELAB.' Partially correct.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "question_id": "Q02",
+      "condition": "deck",
+      "answer": "The learned feature transform should be: (1) consistent with the working mechanism of human color perception, (2) proper as a mathematical metric, (3) accurate to explain human data of perceptual CDs, and (4) robust to slight geometric distortions.",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        2
+      ],
+      "judge_rationale": "All four properties present and correct (slides 2\u20133).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "question_id": "Q03",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer says 'Not in deck'; no content provided.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "question_id": "Q04",
+      "condition": "deck",
+      "answer": "CD-Flow processes f = f1\u2218...\u2218fK across K scales with progressively coarser latent representations (e.g., channels 3\u2192384; slide 5), and the multi-scale CD loss (slide 8) emphasizes coarser-scale latents. Coarse-scale representations capture global, form-level structure rather than exact pixel alignment, so small translations, rotations, or dilations barely change the latent distance. Empirically, under mild geometric distortions CD-Flow degrades least (e.g., rotation STRESS 20.139 vs. 31.255 for CIEDE2000; dilation 21.352 vs. 29.928).",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        5,
+        8,
+        10,
+        2
+      ],
+      "judge_rationale": "Covers conditioning of finer on coarser scales, multi-scale loss emphasis on coarser latents, and geometric tolerance, all supported by slides 5, 8, 10.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "question_id": "Q05",
+      "condition": "deck",
+      "answer": "On the SPCD dataset (all pairs): STRESS = 18.473, PLCC = 0.871, SRCC = 0.865 (slide 10). STRESS improves over CD-Net (21.431) by 21.431 \u2212 18.473 = 2.958 (lower is better).",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        10
+      ],
+      "judge_rationale": "All values (18.473/0.871/0.865), CD-Net 21.431, and improvement 2.958 match, cited to slide 10.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "question_id": "Q06",
+      "condition": "deck",
+      "answer": "Under rotation, CD-Flow achieves STRESS 20.139 and PLCC 0.837 versus CIEDE2000's 31.255 and 0.566 \u2014 a large improvement of 11.116 in STRESS and +0.271 in PLCC (slide 10, Table 2).",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        10
+      ],
+      "judge_rationale": "STRESS 20.139/PLCC 0.837 vs CIEDE2000 31.255/0.566 all match slide 10.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "question_id": "Q07",
+      "condition": "deck",
+      "answer": "On the COM dataset (slide 11), CD-Flow obtains STRESS 35.061 and PLCC 0.801, outperforming CIELAB (45.202/0.693) and CD-Net (38.872/0.786), but is behind CIEDE2000 (28.979/0.862). Thus CD-Flow generalizes reasonably to uniformly colored patches (better than CIELAB and CD-Net), though it does not surpass the patch-optimized CIEDE2000 formula.",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        11
+      ],
+      "judge_rationale": "All COM values correct and the conclusion (beats CIELAB/CD-Net, below CIEDE2000) matches slide 11.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "question_id": "Q08",
+      "condition": "deck",
+      "answer": "Table 4 (slide 11) shows CD-Flow achieves the best results on the TID2013 color-distortion subset: STRESS 14.110, PLCC 0.837, SRCC 0.832 \u2014 better than CIEDE2000 (18.203/0.730/0.751) and also better than the deep image quality models LPIPS (15.420/0.816/0.804) and DISTS (15.235/0.821/0.805), and CD-Net (15.962/0.801/0.826).",
+      "grade": 1.0,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        11
+      ],
+      "judge_rationale": "All Table 4 values correct and conclusion matches slide 11.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "question_id": "Q09",
+      "condition": "deck",
+      "answer": "The maximum likelihood term (slide 9, \u2113nl = \u2212log pX(x) = \u2212log pZ(f(x)) \u2212 log|det \u2202f(x)/\u2202x|) regularizes the flow so the learned transform produces valid Gaussian-conditioned latent densities (proper normalizing flow behavior), keeping the feature transform well-formed while the multi-scale CD loss fits perceptual CD data; it is added with trade-off weight \u03bb to the combined training objective.",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        9,
+        4
+      ],
+      "judge_rationale": "Correctly describes the NLL regularization and its role (slide 9), but misses the required specific rationale: CD loss alone can degrade bijectivity (near-zero scaling, degenerate 1x1 conv) and invertibility.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "question_id": "Q10",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer says 'Not in deck'; ablation details missing.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "question_id": "Q11",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer says 'Not in deck'; squeezing/color-form interdependence reasoning missing.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "question_id": "Q12",
+      "condition": "deck",
+      "answer": "Not in deck",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Answer says 'Not in deck'; K=8 rationale missing.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "question_id": "Q01",
+      "condition": "source_paper",
+      "answer": "Table 1 shows CIELAB-based metrics perform poorly on photographic images: CIELAB, CIE94, CIEDE2000, S-CIELAB, etc. achieve high STRESS (~30-69) and low PLCC/SRCC on natural image pairs (especially non-perfectly aligned pairs, e.g., CIEDE2000 STRESS 30.347, PLCC 0.667), showing no improvement over CIELAB despite patch-calibrated corrections, unlike their strong performance on patches.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Deck condition with no slide citation, so capped at 0.5. The answer addresses all required elements, though the specific values cited (30.347/0.667) differ from the key's values (31.439/0.726), making correctness partial.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "question_id": "Q02",
+      "condition": "source_paper",
+      "answer": "1) Conceptual consistency with color perception in the visual cortex (color and form interact inextricably); 2) a proper mathematical metric (non-negativity, symmetry, identity of indiscernibles, triangle inequality); 3) accuracy in predicting human perceptual CDs of photographic images with good generalization; 4) robustness to mild geometric distortions (translation, dilation, rotation).",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All four required properties are correctly stated, but no citation is provided in the deck condition, so grade is capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "question_id": "Q03",
+      "condition": "source_paper",
+      "answer": "CD-Net relies on a possibly surjective (not bijective) mapping for feature transform, so the resulting distance may not satisfy metric axioms. CD-Flow uses a normalizing flow with bijective (invertible) transforms (actnorm, invertible 1x1 convolution, affine coupling), so Euclidean distance in the transformed space is a proper metric.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All required elements (surjective CD-Net mapping, lost metric axioms, bijective flow, Euclidean distance producing proper metric) are correct, but no slide citation, capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "question_id": "Q04",
+      "condition": "source_paper",
+      "answer": "Features at each scale are conditioned on coarser-scale representations (autoregressive coupling), and the multi-scale loss emphasizes coarser-scale latent representations; coarse features have more built-in tolerance to geometric distortions, so the metric learns to rely preferentially on them for CD assessment.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All three required elements are present and correct (coarser conditioning, multi-scale loss emphasis, coarse-feature tolerance), but missing citation caps grade at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "question_id": "Q05",
+      "condition": "source_paper",
+      "answer": "On all SPCD pairs, CD-Flow achieves STRESS 18.473, PLCC 0.871, SRCC 0.865; STRESS improves over CD-Net (21.431) by about 2.96.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All values correct (18.473, 0.871, 0.865, CD-Net 21.431, improvement ~2.958), but no slide citation in deck condition, capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "question_id": "Q06",
+      "condition": "source_paper",
+      "answer": "Under rotation, CD-Flow achieves STRESS 20.139 and PLCC 0.837, versus CIEDE2000's STRESS 31.255 and PLCC 0.566 \u2014 CD-Flow substantially outperforms CIEDE2000 on both.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All required values and the robustness conclusion are correct, but no slide citation, capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "question_id": "Q07",
+      "condition": "source_paper",
+      "answer": "CD-Flow generalizes reasonably but underperforms CIELAB-based patch-calibrated formulae on COM: it gets STRESS 35.061/PLCC 0.801 overall, better than CD-Net (38.872/0.786) but worse than CIELAB (45.202/0.693? no\u2014CIELAB 45.202 STRESS) \u2014 more precisely CIEDE2000 achieves 28.979/0.862 and CIE94 33.235/0.814, so CD-Flow beats CIELAB and CD-Net but lags CIE94 and CIEDE2000, despite never training on patch data.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "The answer is somewhat muddled/self-correcting mid-stream but ultimately contains the key values (35.061/0.801, beats CD-Net, lags CIEDE2000). Missing citation caps at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "question_id": "Q08",
+      "condition": "source_paper",
+      "answer": "CD-Flow obtains the best results (STRESS 14.110, PLCC 0.837, SRCC 0.832), clearly better than CIEDE2000 (18.203/0.730/0.751), and on par with or slightly better than LPIPS (15.420/0.816/0.804) and DISTS (15.235/0.821/0.805).",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All required values and comparisons (vs CIEDE2000, LPIPS, DISTS) are correct, but no slide citation in deck condition, capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "question_id": "Q09",
+      "condition": "source_paper",
+      "answer": "The CD loss alone does not guarantee bijectivity of the flow (e.g., the 1x1 convolution weight becomes degenerate, and the affine-coupling scaling factor approaches zero, causing exploding inverse problems). The maximum likelihood (negative log-likelihood) term regularizes the flow to remain invertible and well-behaved.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All required elements present (degenerate 1x1 conv, near-zero scaling, NLL regularization maintaining invertibility), but missing citation caps at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "question_id": "Q10",
+      "condition": "source_paper",
+      "answer": "Increasing flow steps from 8 to 16 improves performance slightly (STRESS 18.473\u219217.792, PLCC 0.871\u21920.879, SRCC 0.865\u21920.870). Increasing scales from 6 to 8 gains no improvement (STRESS slightly worsens 18.473\u219218.524, SRCC drops 0.865\u21920.861).",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Correct conclusions and key values (18.473 vs 17.792; 18.473 vs 18.524; PLCC/SRCC changes), but no slide citation, capped at 0.5.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "question_id": "Q11",
+      "condition": "source_paper",
+      "answer": "The squeezing (invertible downsampling) operation trades spatial size for channel dimension, mixing color and spatial (form) information so that representations abstract color features jointly with spatial context; the resulting CD maps show single-opponent-like responses at coarse scales (large areas) and double-opponent-like responses at fine scales (textures/boundaries), matching V1 processing.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Covers spatial-to-channel trade and joint processing, but does not explicitly state that later operations (1x1 conv/affine coupling) mix the channels; plus no citation, so partial grade capped appropriately.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20951",
+      "deck_id": "20951_AUTHOR",
+      "question_id": "Q12",
+      "condition": "source_paper",
+      "answer": "At the 768\u00d7768\u00d73 training resolution, with K=8 the coarsest scale essentially compares two 'globally averaged' color values over entire images, which is less biologically plausible and less practically meaningful, so extra scales do not help.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All three required elements are stated (global average at coarsest scale, less biologically plausible, less practically meaningful), but missing slide citation caps grade at 0.5.",
+      "status": "ok"
+    }
+  ],
+  "provenance": {
+    "git_sha": "a4f2c81",
+    "timestamp": "2026-12-05T22:51:04.182435Z",
+    "model_roles": {
+      "reference_extraction": "deepseek-v4.1-flash",
+      "verification": "glm-5.3-flash",
+      "evidence_judge": "deepseek-v4.1-flash",
+      "slide_qa": "glm-5.3-flash",
+      "answer_judge": "glm-5.3-flash",
+      "visual": "deepseek-v4.1-flash"
+    },
+    "primary_model": "glm-5.3-flash",
+    "prompt_versions": {
+      "reference_extraction": "claims-0.1.0",
+      "verification": "verify-0.1.0"
+    },
+    "reference_content_hash": "b5d65bfdcf3e88a6bfb46a6063bd99805aa37f9605d73281faf28b5416788339",
+    "reference_reviewer": {
+      "reviewer_id": "verification_agent/a4f2c81",
+      "review_date": "2026-12-05",
+      "decision": "approved",
+      "notes": "Agent-verified (verify-0.1.0); checks: verbatim, counts, profiles, dedup, entailment, QA, prereqs. Actions: ['none']"
+    },
+    "reference_review_status": "verified",
+    "deck_id": "20951_AUTHOR",
+    "profile_id": "RES10"
+  }
+}

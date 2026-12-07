@@ -1,0 +1,1838 @@
+{
+  "paper_id": "20978",
+  "deck_id": "20978_AUTHOR",
+  "profile_id": "UG30",
+  "scorecard": {
+    "iwcc": 0.6176470588235294,
+    "essential_recall": 0.6666666666666666,
+    "unweighted_required_coverage": 0.5714285714285714,
+    "eg": 0.0,
+    "sf": 0.8333333333333334,
+    "critical_error_count": 3,
+    "critical_error_categories": [],
+    "depth_fit": 0.9166666666666666,
+    "pk": 1.0,
+    "cr": 1.0,
+    "la": 0.25,
+    "audience_adaptation": 0.7916666666666666,
+    "budget_compliance": 1.0,
+    "weighted_claim_efficiency": 1.05,
+    "redundancy_ratio": 0.07142857142857142,
+    "information_density": 0.20166666666666666,
+    "words_per_slide": 24.2,
+    "density_score": 0.20166666666666666,
+    "target_wps": 120.0,
+    "word_count": 484.0,
+    "actual_slides": 20,
+    "max_slides": 25,
+    "required_claim_count": 14,
+    "evidence_claim_count": 5,
+    "assertion_count": 18,
+    "claim_unknown_count": 0,
+    "evidence_unknown_count": 0,
+    "assertion_unknown_count": 0,
+    "prerequisite_ordering": NaN,
+    "narrative_flow": 0.4,
+    "narrative_flow_items": [
+      {
+        "item": "agenda_roadmap",
+        "passed": false,
+        "rationale": "No agenda/outline/roadmap slide exists near the start; deck jumps from title directly into target task definition."
+      },
+      {
+        "item": "logical_arc_problem_method_results_limitations",
+        "passed": true,
+        "rationale": "Arc is present: task/motivation (slides 2-7), method with progressive loss components (8-13), evaluation protocol and quantitative/qualitative/ablation results (14-19). Limitations/future work are not explicitly acknowledged, though for a methods paper the arc is otherwise adequate; borderline pass."
+      },
+      {
+        "item": "transitions",
+        "passed": false,
+        "rationale": "Bridges exist within the method (cumulative loss components, 'Sum up'), but the leap to evaluation (slide 14) and results is abrupt; no bridging sentences or visual continuity connecting sections."
+      },
+      {
+        "item": "consistent_framing",
+        "passed": true,
+        "rationale": "Terminology (region-text vs image-text alignment, TCL, text-grounded mask) is used consistently throughout, and the core framing 'learn region-text alignment instead of image-text alignment' recurs in slides 7, 8, 13, and 18."
+      },
+      {
+        "item": "signposting",
+        "passed": false,
+        "rationale": "Slides have descriptive titles but no section headers, progress indicators, or numbered structure to orient the viewer across motivation/method/results sections."
+      }
+    ],
+    "visual_quality": 1.0,
+    "visual_quality_items": [
+      {
+        "item": "font_size_legible",
+        "passed": true,
+        "rationale": "Body text and headings are consistently large and legible across slides; the smallest text (table in slide 15, radar chart tick labels) is still readable at presentation scale, though tight."
+      },
+      {
+        "item": "contrast",
+        "passed": true,
+        "rationale": "Dark text on white/light backgrounds throughout; red 'image-text alignment' and blue 'region-text alignment' emphasis on slide 7 are vivid and readable. No washed-out text observed."
+      },
+      {
+        "item": "no_overflow_clipping",
+        "passed": true,
+        "rationale": "No text truncation or clipped figures; slide 4's 'w banana' label is partially covered by the segmentation overlay, but that is within the source image itself, not slide clipping."
+      },
+      {
+        "item": "alignment",
+        "passed": true,
+        "rationale": "Title placement, underline rule, and content blocks follow a consistent grid; images and diagrams are centered/aligned. Slide 8's 'x^T' superscript slightly overlaps the diagram edge, a minor blemish."
+      },
+      {
+        "item": "consistent_template",
+        "passed": true,
+        "rationale": "All slides share the same typography, small-caps title style with underline accent, and light background; slides 1 and 20 share the CVPR logo footer."
+      },
+      {
+        "item": "figure_legibility",
+        "passed": true,
+        "rationale": "Figures are sharp and readable; the framework diagrams (slides 9-11) and radar/table on slide 15 are clear. The radar chart's many numeric tick labels are somewhat cluttered but legible."
+      },
+      {
+        "item": "label_completeness",
+        "passed": true,
+        "rationale": "Diagrams include legends (Grounding/TCLv/TCLf arrows, method legend on radar chart, table captions a/b on slide 19). Slide 16 grid rows are labeled (Input/GroupViT/MaskCLIP/ReCo/Ours/GT); per-image class names are implied by input row, acceptable."
+      },
+      {
+        "item": "density_sane",
+        "passed": true,
+        "rationale": "Slides generally carry one idea with supporting figure; slide 15 (table + radar) is the densest but still structured and readable. Slides 3-5 are minimal but intentionally progressive reveals."
+      },
+      {
+        "item": "color_consistency",
+        "passed": true,
+        "rationale": "Coherent palette: muted grays/near-black text, soft diagram fills (mint/blue boxes), accents used systematically (red/blue highlights, green checkmarks). Semantic overlay colors vary but come from the model outputs, not design choices."
+      },
+      {
+        "item": "whitespace_balance",
+        "passed": true,
+        "rationale": "Generous margins and whitespace on most slides; figures are centered with breathing room. Slide 15 uses nearly full width but retains adequate padding; no cramped slides."
+      }
+    ],
+    "visual_overflow": {
+      "per_slide_words": [
+        21,
+        28,
+        12,
+        15,
+        25,
+        27,
+        24,
+        28,
+        20,
+        35,
+        46,
+        20,
+        25,
+        50,
+        10,
+        5,
+        5,
+        10,
+        28,
+        10
+      ],
+      "overflow_flags": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ],
+      "overflow_count": 0,
+      "overflow_ratio": 0.0,
+      "density_sane": true,
+      "word_threshold": 250
+    },
+    "ca": 0.5,
+    "ca_deck": 0.5,
+    "ca_paper": 1.0,
+    "ca_question_only": 0.0,
+    "ca_delta": 0.5,
+    "qa_records": [
+      {
+        "paper_id": "20978",
+        "deck_id": "20978_AUTHOR",
+        "question_id": "Q01",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Model answered 'I don't know'; no content and no citations.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20978",
+        "deck_id": "20978_AUTHOR",
+        "question_id": "Q02",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No content or citations provided.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20978",
+        "deck_id": "20978_AUTHOR",
+        "question_id": "Q03",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No content or citations provided.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20978",
+        "deck_id": "20978_AUTHOR",
+        "question_id": "Q04",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No content or citations provided.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20978",
+        "deck_id": "20978_AUTHOR",
+        "question_id": "Q05",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No content or citations provided.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20978",
+        "deck_id": "20978_AUTHOR",
+        "question_id": "Q06",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No content or citations provided.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20978",
+        "deck_id": "20978_AUTHOR",
+        "question_id": "Q07",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No content or citations provided.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20978",
+        "deck_id": "20978_AUTHOR",
+        "question_id": "Q08",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No content or citations provided.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20978",
+        "deck_id": "20978_AUTHOR",
+        "question_id": "Q09",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No content or citations provided.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20978",
+        "deck_id": "20978_AUTHOR",
+        "question_id": "Q10",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No content or citations provided.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20978",
+        "deck_id": "20978_AUTHOR",
+        "question_id": "Q11",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No content or citations provided.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20978",
+        "deck_id": "20978_AUTHOR",
+        "question_id": "Q12",
+        "condition": "question_only",
+        "answer": "I don't know",
+        "grade": 0.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No content or citations provided.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20978",
+        "deck_id": "20978_AUTHOR",
+        "question_id": "Q01",
+        "condition": "deck",
+        "answer": "All existing methods train the model via image-text alignment, even though the target task requires region-text alignment (slide 7).",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          7
+        ],
+        "judge_rationale": "Covers two of three required elements (image-text training alignment, region-text testing requirement) but omits that the discrepancy can cause sub-optimal solutions.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20978",
+        "deck_id": "20978_AUTHOR",
+        "question_id": "Q02",
+        "condition": "deck",
+        "answer": "TCL lets the model learn region-text alignment instead of image-text alignment during training by generating a text-grounded mask and computing the contrastive loss by incorporating the text-grounded image into contrastive learning (slides 8\u20139).",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          8,
+          9
+        ],
+        "judge_rationale": "Correctly states text-grounded mask generation and contrastive loss with text-grounded image, but omits extraction of grounded region embedding and enabling end-to-end grounder training.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20978",
+        "deck_id": "20978_AUTHOR",
+        "question_id": "Q03",
+        "condition": "deck",
+        "answer": "The grounder generates a text-grounded mask M for the given text query (slide 9).",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          9
+        ],
+        "judge_rationale": "Cites correct slide but only restates that the grounder generates a mask; gives no mechanism details (frozen encoders, decoder, dot product, sigmoid).",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20978",
+        "deck_id": "20978_AUTHOR",
+        "question_id": "Q04",
+        "condition": "deck",
+        "answer": "The TCL training objective consists of: image-level TCL loss (uses positive text-grounded masks), feature-level TCL loss (incorporates negative masks), area TCL loss (prevents the trivial full-mask solution), and total-variation (TV) smooth regularization (slides 10\u201313).",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          10,
+          11,
+          12,
+          13
+        ],
+        "judge_rationale": "Lists all four objective components with rough roles, but misses specifics: masked image + InfoNCE, L1 area priors (0.4/0.0), and TV applied to dense embeddings.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20978",
+        "deck_id": "20978_AUTHOR",
+        "question_id": "Q05",
+        "condition": "deck",
+        "answer": "The image-level TCL loss can only consider 'positive' text-grounded masks; the feature-level TCL loss is introduced to incorporate 'negative' masks into the objective (slide 10).",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          10
+        ],
+        "judge_rationale": "Correctly explains image-level TCL handles only positive masks and feature-level adds negative masks, but omits the computational cost motivation and suppression of unrelated/salient regions.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20978",
+        "deck_id": "20978_AUTHOR",
+        "question_id": "Q06",
+        "condition": "deck",
+        "answer": "There is a trivial solution of generating a full mask independent of text; the area TCL loss prevents this by comparing the expectation of the positive text-grounded mask area against the expectation of the negative text-grounded mask area (slide 11).",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          11
+        ],
+        "judge_rationale": "Identifies the full-mask trivial solution and area TCL's role, but omits L1 distance, the specific priors (0.4 positive, 0.0 negative), and precise mechanism of comparing expectations against priors.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20978",
+        "deck_id": "20978_AUTHOR",
+        "question_id": "Q07",
+        "condition": "deck",
+        "answer": "A smooth regularization loss via total variation (TV) is introduced, applied on the text-grounded mask using the dense image embedding, to smooth the mask (slide 12).",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          12
+        ],
+        "judge_rationale": "Mentions TV regularization on the mask via dense embedding, but omits that text-described regions are naturally smooth, explicit application to dense embeddings, and the performance-improvement motivation.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20978",
+        "deck_id": "20978_AUTHOR",
+        "question_id": "Q08",
+        "condition": "deck",
+        "answer": "Not in deck \u2014 the deck only states TCL 'remarkably outperforms previous methods in every dataset' without specific mIoU numbers or the name of the best existing method (slide 15).",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          15
+        ],
+        "judge_rationale": "The deck (slide 15) truly lacks the numerical results; the answer honestly reports this but provides none of the required elements (GroupViT RedCaps 29.4, TCL 37.2, +7.8).",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20978",
+        "deck_id": "20978_AUTHOR",
+        "question_id": "Q09",
+        "condition": "deck",
+        "answer": "Ablation [B] shows that training the grounding decoder without TCL loss does not improve performance (slide 19).",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          19
+        ],
+        "judge_rationale": "Correctly identifies ablation [B] and the conclusion that the decoder alone does not help, but omits all required numbers (53.2, 52.3, 77.4).",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20978",
+        "deck_id": "20978_AUTHOR",
+        "question_id": "Q10",
+        "condition": "deck",
+        "answer": "Table (a) indicates that TCL loss significantly improves segmentation performance by learning region-text alignment; the deck does not give the exact numeric amount (slide 19).",
+        "grade": 0.5,
+        "slide_grounded": true,
+        "cited_slide_ids": [
+          19
+        ],
+        "judge_rationale": "Partially answers (TCL significantly improves via region-text alignment) but provides none of the required numeric values (61.1, 77.4, +16.3), noting the deck omits them.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20978",
+        "deck_id": "20978_AUTHOR",
+        "question_id": "Q11",
+        "condition": "deck",
+        "answer": "Not in deck \u2014 the deck does not explain how TCL handles the background class without heuristic post-processing.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No citations; answer statesthe information is not in the deck, which is consistent with the deck contents, but none of the required explanatory elements are provided.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20978",
+        "deck_id": "20978_AUTHOR",
+        "question_id": "Q12",
+        "condition": "deck",
+        "answer": "Not in deck \u2014 the paper only states that evaluation protocols vary across studies and presents a unified protocol with class integration, rephrasing, dataset-specific hyperparameters, etc. (slide 14); no acknowledged limitation/subjectivity is stated in the deck.",
+        "grade": 0.5,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "No citations; answer correctly notes the deck does not acknowledge subjectivity, but none of the required elements (subjective fairness, Appendix C discussion) are available.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20978",
+        "deck_id": "20978_AUTHOR",
+        "question_id": "Q01",
+        "condition": "source_paper",
+        "answer": "Existing CL-based methods learn image-text alignment during training but require region-text alignment at test time for segmentation. This alignment-level train-test discrepancy can lead to sub-optimal solutions because the training objective differs from the segmentation requirement.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All three required elements present: image-text alignment training, region-text alignment testing, and sub-optimality from the discrepancy. No citations, but not a deck-visual condition.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20978",
+        "deck_id": "20978_AUTHOR",
+        "question_id": "Q02",
+        "condition": "source_paper",
+        "answer": "TCL incorporates a text grounding process within contrastive learning: a grounder generates a segmentation mask for the given text, extracts a text-grounded image embedding from the masked region, and applies contrastive learning between the text embedding and the grounded region embedding, maximizing mutual information between text-grounded regions and texts (m\u00b7x^V; x^T). This reformulated CL loss is directly affected by segmentation quality, enabling end-to-end training of the grounder and direct region-text alignment learning.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Contains all elements: mask generation by grounder, region embedding extraction, contrastive learning between region and text embeddings, and end-to-end grounder training.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20978",
+        "deck_id": "20978_AUTHOR",
+        "question_id": "Q03",
+        "condition": "source_paper",
+        "answer": "A frozen CLIP image encoder provides dense patch-level features, and a trainable grounding decoder converts them into pixel-level embeddings Vs. The mask is computed as the position-wise dot product between the (L2-normalized) text embedding and pixel-level embeddings, passed through a sigmoid with learnable scalars w, b: M_ij = \u03c3(w\u00b7t_j^T V^s_i + b), producing masks for all image-text pairs in the batch.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Includes frozen CLIP encoders, trainable decoder converting to pixel-level embeddings, position-wise dot product with text embedding, and sigmoid formula with learnable scalars.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20978",
+        "deck_id": "20978_AUTHOR",
+        "question_id": "Q04",
+        "condition": "source_paper",
+        "answer": "Three TCL losses using the generated masks plus a regularization term: (1) image-level TCL loss (LTCLv) - InfoNCE on similarities between text embeddings and text-grounded image embeddings from masked images; (2) feature-level TCL loss (LTCLf) - InfoNCE on masked-average pixel-level embeddings, which suppresses negative masks; (3) area TCL loss (Larea) - L1 loss between area priors and expected mask areas to prevent trivial full-image mask collapse; (4) total variation (TV) smooth regularization on masks and dense embeddings. Final loss L = \u03bbTCL(LTCLv+LTCLf) + \u03bbarea\u00b7Larea + \u03bbtv\u00b7Ltv.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "All four components covered: image-level TCL with masked images and InfoNCE, feature-level TCL with negative mask suppression and InfoNCE, area TCL L1 loss with priors, and total variation regularization.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20978",
+        "deck_id": "20978_AUTHOR",
+        "question_id": "Q05",
+        "condition": "source_paper",
+        "answer": "The image-level TCL loss alone is insufficient to prevent the model from generating masks for regions not described in the text (e.g., salient regions). Suppressing such negative masks via the image-level loss is infeasible because encoding text-grounded images for every negative pair is too costly. The feature-level TCL loss computes features of negative masks efficiently by mask-averaging pixel-level embeddings, enabling suppression of negative masks.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Covers image-level handling positives only implicitly, explicitly states cost of encoding negative masked images, efficient negative mask handling at feature level, and suppression of unrelated/salient regions.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20978",
+        "deck_id": "20978_AUTHOR",
+        "question_id": "Q06",
+        "condition": "source_paper",
+        "answer": "With only the image/feature-level TCL losses, the model could collapse into generating a mask for the entire image instead of the target region. The area TCL loss adds priors on mask areas: it penalizes (via L1 distance) the difference between the expected area of positive masks and a positive prior p+ = 0.4 (average text-described area from MaskCLIP on CC3M), and negative masks and prior p\u2212 = 0.0, ensuring masks capture only the text-described region.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "States full-image mask collapse risk, p+=0.4 and p-=0.0 priors, L1 distance, and prevention of trivial collapse.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20978",
+        "deck_id": "20978_AUTHOR",
+        "question_id": "Q07",
+        "condition": "source_paper",
+        "answer": "Because texts in image-text datasets usually describe salient objects, and the described regions are generally smooth rather than noisy. TV (total variation) regularization on both the mask and pixel-level dense embeddings incorporates this smoothness assumption, improving mask quality and final performance (ablation: \u03bbtv=0 drops VOC20 mIoU from 77.4 to 73.8).",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Covers smoothness assumption for text-described regions, TV on both masks and dense embeddings, and improved mask quality/performance.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20978",
+        "deck_id": "20978_AUTHOR",
+        "question_id": "Q08",
+        "condition": "source_paper",
+        "answer": "TCL achieves 37.2 average mIoU vs 29.4 for the best existing method, GroupViT (RedCaps checkpoint) \u2014 an improvement of +7.8 mIoU on average, with gains across all 8 datasets.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Correctly identifies GroupViT RedCaps as best existing (29.4), TCL 37.2, and +7.8 improvement.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20978",
+        "deck_id": "20978_AUTHOR",
+        "question_id": "Q09",
+        "condition": "source_paper",
+        "answer": "In Table 2a, adding only the grounding decoder to the baseline without TCL loss (setting B) slightly decreases VOC20 mIoU from 53.2 (baseline A) to 52.3, showing no improvement; training the decoder with the same CL loss as CLIP pre-training does not enhance localization.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Baseline 53.2, decoder-only 52.3 (slight drop, no improvement), correctly cited table setting.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20978",
+        "deck_id": "20978_AUTHOR",
+        "question_id": "Q10",
+        "condition": "source_paper",
+        "answer": "In Table 2b, replacing conventional CL loss (D, 61.1 mIoU) with the full TCL loss (C) improves VOC20 mIoU from 61.1 to 77.4, a gain of +16.3 mIoU.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Conventional CL 61.1, TCL 77.4, improvement +16.3 mIoU all present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20978",
+        "deck_id": "20978_AUTHOR",
+        "question_id": "Q11",
+        "condition": "source_paper",
+        "answer": "TCL's region-level alignment learning allows the model to learn, in a data-driven manner from image-text pairs, the ability to distinguish background regions, so the background class can be handled without heuristic post-processing (e.g., thresholding) that previous methods like MaskCLIP and ReCo rely on.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Learns region-level alignment, data-driven background distinction, and no heuristic thresholding needed \u2014 all elements present.",
+        "status": "ok"
+      },
+      {
+        "paper_id": "20978",
+        "deck_id": "20978_AUTHOR",
+        "question_id": "Q12",
+        "condition": "source_paper",
+        "answer": "The paper acknowledges that while it aims for a fair comparison, defining fair conditions can be subjective \u2014 e.g., choices about dataset scale and refinement methods \u2014 so it provides further results and discussion in Appendix C.",
+        "grade": 1.0,
+        "slide_grounded": false,
+        "cited_slide_ids": [],
+        "judge_rationale": "Subjectivity of fair conditions, Appendix C discussion, and mention of dataset scale and refinement methods are all included.",
+        "status": "ok"
+      }
+    ]
+  },
+  "claim_judgments": [
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "profile_id": "UG30",
+      "claim_id": "C01",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        1,
+        2
+      ],
+      "source_evidence_ids": [
+        "E01"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slides 1-2 present the task title and goal: segmenting arbitrary concepts beyond pre-defined categories using only image-text pairs without segmentation annotation.",
+      "missing_elements": [
+        "open-vocabulary synonym note (minor)"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "profile_id": "UG30",
+      "claim_id": "C02",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "E02"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 7 states existing methods train via image-text alignment although the task requires region-text alignment \u2014 the train-test discrepancy.",
+      "missing_elements": [
+        "named CL-based examples (MaskCLIP, GroupViT, ViL-Seg)"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "profile_id": "UG30",
+      "claim_id": "C03",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        8,
+        9
+      ],
+      "source_evidence_ids": [
+        "E03"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slides 8-9 present TCL, grounder generating text-grounded mask, and contrastive learning incorporating the text-grounded image to learn region-text alignment from image-text pairs.",
+      "missing_elements": [],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "profile_id": "UG30",
+      "claim_id": "C04",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        14
+      ],
+      "source_evidence_ids": [
+        "E04"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 14 shows unified protocol for fair comparison with prohibited dataset-specific HPs (class integration, rephrasing, thresholds), but the fact of 8 datasets is not visible on any slide.",
+      "missing_elements": [
+        "number of datasets = 8",
+        "prohibition of Dense CRF"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "profile_id": "UG30",
+      "claim_id": "C05",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        9,
+        18
+      ],
+      "source_evidence_ids": [
+        "E05"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slides mention a grounder and grounding decoder producing text-grounded masks, but architecture details (frozen CLIP encoders, trainable decoder, dot-product with sigmoid/projection) are not visible.",
+      "missing_elements": [
+        "frozen CLIP image/text encoders",
+        "dot-product mask computation with sigmoid and scalar projection"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "profile_id": "UG30",
+      "claim_id": "C06",
+      "verdict": "complete",
+      "coverage_score": 1.0,
+      "slide_ids": [
+        11,
+        12,
+        13
+      ],
+      "source_evidence_ids": [
+        "E06"
+      ],
+      "observed_depth": 2,
+      "rationale": "Slide 13 explicitly sums up image-level TCL, feature-level TCL, area TCL, and smooth regularization; slide 12 shows the TV loss with weighted form (lambda notation).",
+      "missing_elements": [
+        "loss components shown conceptually rather than explicit formulas/hyperparameter role (minor)"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "profile_id": "UG30",
+      "claim_id": "C07",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        9,
+        10
+      ],
+      "source_evidence_ids": [
+        "E07"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 9 states the TCL loss is computed by incorporating text-grounded image into contrastive learning, and slide 10 shows positive/negative text-image pairs, but the Gumbel-Max binarization and symmetric InfoNCE details are not visible.",
+      "missing_elements": [
+        "Gumbel-Max binarized mask",
+        "symmetric InfoNCE between images and texts"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "profile_id": "UG30",
+      "claim_id": "C08",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        10,
+        11
+      ],
+      "source_evidence_ids": [
+        "E08"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 10 introduces feature-level TCL with negative masks; slide 11 introduces area TCL loss with expectations of positive/negative mask areas to prevent trivial full-mask solution. But numeric area priors (0.4/0.0) and 'no expensive re-encoding' rationale are not visible.",
+      "missing_elements": [
+        "positive area prior 0.4",
+        "negative prior 0.0",
+        "L1-distance formulation",
+        "efficiency claim"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "profile_id": "UG30",
+      "claim_id": "C10",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        15
+      ],
+      "source_evidence_ids": [
+        "E10"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 15 claims TCL remarkably outperforms previous methods on every dataset, conveying the core proposition, but evidence is required and no numbers (37.2, 29.4, +7.8, margins) are visible on any slide.",
+      "missing_elements": [
+        "average mIoU 37.2",
+        "GroupViT baseline 29.4",
+        "margins +7.8, +2.4 to +7.5",
+        "per-dataset results table (evidence)"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "profile_id": "UG30",
+      "claim_id": "C11",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E11"
+      ],
+      "observed_depth": 0,
+      "rationale": "No slide discusses background-class handling or heuristic post-processing.",
+      "missing_elements": [
+        "background class handling without heuristic post-processing"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "profile_id": "UG30",
+      "claim_id": "C13",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        19
+      ],
+      "source_evidence_ids": [
+        "E13"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 19 conveys that TCL loss significantly improves segmentation and training the grounding decoder without TCL loss does not improve performance, but the required numeric evidence (53.2, 52.3, 77.4) is not visible.",
+      "missing_elements": [
+        "mIoU values 53.2, 52.3, 77.4",
+        "ablation table numbers (evidence)"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "profile_id": "UG30",
+      "claim_id": "C14",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        19
+      ],
+      "source_evidence_ids": [
+        "E14"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 19 qualitatively states the TCL loss significantly improves segmentation (implying superiority over conventional CL), but the specific numbers 61.1/77.4/74.6/76.0 and the image-level vs feature-level decomposition are not visible.",
+      "missing_elements": [
+        "numeric evidence 61.1, 77.4, 74.6, 76.0",
+        "image- vs feature-level-only results"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "profile_id": "UG30",
+      "claim_id": "C15",
+      "verdict": "partial",
+      "coverage_score": 0.5,
+      "slide_ids": [
+        11
+      ],
+      "source_evidence_ids": [
+        "E15"
+      ],
+      "observed_depth": 1,
+      "rationale": "Slide 11 conveys that the area TCL loss exists to prevent the trivial full-mask solution, but the required ablation evidence (77.4 vs 67.1 drop) is not visible.",
+      "missing_elements": [
+        "numeric evidence 77.4 vs 67.1",
+        "\u03bb_area=0 ablation"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "profile_id": "UG30",
+      "claim_id": "C17",
+      "verdict": "missing",
+      "coverage_score": 0.0,
+      "slide_ids": [],
+      "source_evidence_ids": [
+        "E17"
+      ],
+      "observed_depth": 0,
+      "rationale": "No visible slide contains backbone, input resolution, decoder architecture, datasets, or training hyperparameters (batch size, LR, iterations, weight decay, loss weights).",
+      "missing_elements": [
+        "CLIP ViT-B/16 details",
+        "training datasets and all hyperparameters"
+      ],
+      "critical_error": false,
+      "status": "ok"
+    }
+  ],
+  "evidence_judgments": [
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "claim_id": "C10",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        14,
+        15
+      ],
+      "rationale": "Slide 15 presents a quantitative results table and states TCL 'remarkably outperforms previous methods in every dataset', with slide 14 defining the unified protocol. This is relevant to the SOTA claim. However, the deck text contains no numbers (37.2, 29.4, +7.8, per-dataset margins), so the specific figures cannot be verified; the communicated evidence is only a qualitative outperformance assertion.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "claim_id": "C11",
+      "presence": 0.0,
+      "relevance": 0.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [],
+      "rationale": "The deck describes the TCL framework and mask generation (slides 8-9) but never discusses distinguishing the background class in a data-driven manner or the absence of heuristic post-processing, nor shows results on datasets with background class. No evidence communicated for this claim.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "claim_id": "C13",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 0.0,
+      "interpretation": 1.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        19
+      ],
+      "rationale": "Slide 19 directly communicates the ablation: 'Table (a) indicates that TCL loss significantly improves segmentation performance' and '[B] Training the grounding decoder without TCL loss does not improve performance', matching the claim's interpretive conclusion. However, the actual numbers (53.2, 52.3, 77.4) are not visible in the deck text, so accuracy of the specific figures cannot be verified.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "claim_id": "C14",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        8,
+        19
+      ],
+      "rationale": "Slides 8 and 13 introduce TCL loss as replacing image-text (CL) alignment with region-text alignment, and slide 19 states TCL loss significantly improves performance, which is topically relevant to the CL vs TCL comparison. But no numbers (61.1, 77.4, 74.6, 76.0) appear and the direct conventional-CL-loss comparison is not explicitly discussed, so accuracy and interpretation of the specific comparison are not supported.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "claim_id": "C15",
+      "presence": 1.0,
+      "relevance": 1.0,
+      "accuracy": 0.0,
+      "interpretation": 0.0,
+      "evidence_score": 0.0,
+      "slide_ids": [
+        11,
+        13
+      ],
+      "rationale": "Slide 11 motivates the area TCL loss as preventing a trivial (full-mask) solution and slide 13 lists it as a component, which is relevant to the claim about preventing model collapse. However, no ablation numbers (77.4 vs 67.1) or explicit statement that omitting area loss causes a performance drop are communicated, so the empirical claim is not evidenced.",
+      "status": "ok"
+    }
+  ],
+  "assertion_verifications": [
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "assertion_id": "A001",
+      "assertion": "The work targets open-world semantic segmentation using only image-text pairs, learning a universal model to segment arbitrary concepts beyond pre-defined categories without segmentation annotations.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        2
+      ],
+      "source_evidence_ids": [
+        "Abstract",
+        "Intro"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Matches the paper's stated goal: open-world semantic segmentation from only image-text pairs without dense annotations, segmenting arbitrary concepts beyond pre-defined categories.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "assertion_id": "A002",
+      "assertion": "An open-world segmentation model can segment different dog species.",
+      "verdict": "unsupported",
+      "score": 0.0,
+      "slide_ids": [
+        3
+      ],
+      "source_evidence_ids": [
+        "Fig. 4"
+      ],
+      "critical_error": true,
+      "error_category": null,
+      "rationale": "A dog is visualized in Fig. 4, but the claim about different dog species is not made or demonstrated in the paper.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "assertion_id": "A003",
+      "assertion": "An open-world segmentation model can segment bananas by color.",
+      "verdict": "unsupported",
+      "score": 0.0,
+      "slide_ids": [
+        4
+      ],
+      "source_evidence_ids": [],
+      "critical_error": true,
+      "error_category": null,
+      "rationale": "Not mentioned or shown anywhere in the paper.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "assertion_id": "A004",
+      "assertion": "An open-world segmentation model can segment proper nouns such as Frodo, Gollum, and Samwise.",
+      "verdict": "unsupported",
+      "score": 0.0,
+      "slide_ids": [
+        5
+      ],
+      "source_evidence_ids": [],
+      "critical_error": true,
+      "error_category": null,
+      "rationale": "The paper's in-the-wild examples are moon, sunset, snowman, etc.; no proper-noun character names are shown.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "assertion_id": "A005",
+      "assertion": "Open-world segmentation is conducted by region-text alignment.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "Fig. 2"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper: 'Open-world segmentation is typically achieved through region-text alignment, which involves matching region features and text embeddings.'",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "assertion_id": "A006",
+      "assertion": "At inference time, the model identifies regions in the image that align with the given text queries.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        6
+      ],
+      "source_evidence_ids": [
+        "Fig. 2",
+        "Sec 3.4"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "At inference, text-grounded masks are computed by aligning text embeddings with pixel-level dense embeddings for given text queries.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "assertion_id": "A007",
+      "assertion": "All existing methods train the model via image-text alignment, even though the target task requires region-text alignment.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        7
+      ],
+      "source_evidence_ids": [
+        "Sec 1",
+        "Sec 2.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper states existing methods (MaskCLIP, GroupViT, ViL-Seg, ReCo) train with image-text alignment while segmentation requires region-text alignment, causing a train-test discrepancy.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "assertion_id": "A008",
+      "assertion": "The paper proposes Text-grounded Contrastive Learning (TCL) to train the model with region-text alignment instead of image-text alignment.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        8
+      ],
+      "source_evidence_ids": [
+        "Abstract",
+        "Sec 3.1"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "TCL is proposed exactly to enable direct learning of region-text alignment instead of image-text alignment.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "assertion_id": "A009",
+      "assertion": "In the TCL framework, a Grounder generates a text-grounded mask M, and the TCL loss is computed by incorporating the text-grounded image into contrastive learning.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        9
+      ],
+      "source_evidence_ids": [
+        "Fig. 3",
+        "Sec 3.3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Fig. 3 shows the grounder generating mask M, and the text-grounded (masked) image fed to the frozen image encoder for image-level TCL loss.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "assertion_id": "A010",
+      "assertion": "Image-level TCL loss can only consider positive text-grounded masks, so a feature-level TCL loss is introduced to incorporate negative masks into the objective.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        10
+      ],
+      "source_evidence_ids": [
+        "Sec 3.3 Feature-level TCL loss"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Image-level TCL considers only positive pairs; feature-level TCL is introduced because computing image-level loss for negative masks is infeasible, enabling negative masks in the objective.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "assertion_id": "A011",
+      "assertion": "The framework has a trivial solution of generating a full mask independent of the text, and an area TCL loss over expected areas of positive and negative text-grounded masks is introduced to prevent it.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        11
+      ],
+      "source_evidence_ids": [
+        "Sec 3.3 Area TCL loss",
+        "Table 2b (H)"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper explicitly describes the trivial full-image-mask collapse and the area TCL loss over expected areas of positive/negative masks to prevent it.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "assertion_id": "A012",
+      "assertion": "A smooth regularization loss is introduced via total variation (TV) loss on the text-grounded mask and dense image embedding.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        12
+      ],
+      "source_evidence_ids": [
+        "Sec 3.3 Smooth regularization",
+        "Eq. 11"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "TV regularization is applied to both the mask M and pixel-level dense embedding Vs.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "assertion_id": "A013",
+      "assertion": "The TCL objective comprises image-level TCL, feature-level TCL, area TCL, and smooth regularization.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        13
+      ],
+      "source_evidence_ids": [
+        "Eq. 12",
+        "Sec 3.3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Final loss = (image-level + feature-level TCL) + area TCL + TV smooth regularization.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "assertion_id": "A014",
+      "assertion": "The paper presents a unified zero-shot evaluation protocol (including class integration, rephrasing, crop, removing dataset-specific hyperparameters, and prohibited examples) for fair comparison, since evaluation protocols vary across studies.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        14
+      ],
+      "source_evidence_ids": [
+        "Sec 4.1 Unified evaluation protocol"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Paper presents a unified protocol (unified class names, prohibiting class name expansion/rephrasing and dataset-specific hyperparameters/tricks) because protocols vary across studies; dataset processing details (e.g., resizing/crop) are unified.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "assertion_id": "A015",
+      "assertion": "TCL remarkably outperforms previous methods on every dataset.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        15
+      ],
+      "source_evidence_ids": [
+        "Fig. 1",
+        "Table 1",
+        "Conclusion"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "TCL remarkably outperforms all methods by large margins on all 8 datasets.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "assertion_id": "A016",
+      "assertion": "The grounding decoder lets the model learn region-text alignment, as shown by grounding visualization.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        18
+      ],
+      "source_evidence_ids": [
+        "Fig. 4",
+        "Sec 4.3"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Fig. 4 visualizations show the grounding decoder learns region-level alignment via TCL, producing precise, less noisy masks.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "assertion_id": "A017",
+      "assertion": "Table (a) of the ablation studies indicates that TCL loss significantly improves segmentation performance by learning region-text alignment.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        19
+      ],
+      "source_evidence_ids": [
+        "Table 2a",
+        "Sec 4.4"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Table 2a: adding TCL loss raises VOC20 mIoU from 53.2 (baseline) to 77.4, and comparing (D) and (C) shows TCL improves over conventional CL (61.1\u219277.4).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "assertion_id": "A018",
+      "assertion": "Training the grounding decoder without TCL loss does not improve performance.",
+      "verdict": "supported",
+      "score": 1.0,
+      "slide_ids": [
+        19
+      ],
+      "source_evidence_ids": [
+        "Table 2a (B)",
+        "Sec 4.4"
+      ],
+      "critical_error": false,
+      "error_category": null,
+      "rationale": "Adding only the grounding decoder without TCL loss (B: 52.3) does not improve over baseline (A: 53.2); paper explicitly states no improvement.",
+      "status": "ok"
+    }
+  ],
+  "qa_records": [
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "question_id": "Q01",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Model answered 'I don't know'; no content and no citations.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "question_id": "Q02",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No content or citations provided.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "question_id": "Q03",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No content or citations provided.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "question_id": "Q04",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No content or citations provided.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "question_id": "Q05",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No content or citations provided.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "question_id": "Q06",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No content or citations provided.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "question_id": "Q07",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No content or citations provided.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "question_id": "Q08",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No content or citations provided.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "question_id": "Q09",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No content or citations provided.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "question_id": "Q10",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No content or citations provided.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "question_id": "Q11",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No content or citations provided.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "question_id": "Q12",
+      "condition": "question_only",
+      "answer": "I don't know",
+      "grade": 0.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No content or citations provided.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "question_id": "Q01",
+      "condition": "deck",
+      "answer": "All existing methods train the model via image-text alignment, even though the target task requires region-text alignment (slide 7).",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        7
+      ],
+      "judge_rationale": "Covers two of three required elements (image-text training alignment, region-text testing requirement) but omits that the discrepancy can cause sub-optimal solutions.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "question_id": "Q02",
+      "condition": "deck",
+      "answer": "TCL lets the model learn region-text alignment instead of image-text alignment during training by generating a text-grounded mask and computing the contrastive loss by incorporating the text-grounded image into contrastive learning (slides 8\u20139).",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        8,
+        9
+      ],
+      "judge_rationale": "Correctly states text-grounded mask generation and contrastive loss with text-grounded image, but omits extraction of grounded region embedding and enabling end-to-end grounder training.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "question_id": "Q03",
+      "condition": "deck",
+      "answer": "The grounder generates a text-grounded mask M for the given text query (slide 9).",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        9
+      ],
+      "judge_rationale": "Cites correct slide but only restates that the grounder generates a mask; gives no mechanism details (frozen encoders, decoder, dot product, sigmoid).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "question_id": "Q04",
+      "condition": "deck",
+      "answer": "The TCL training objective consists of: image-level TCL loss (uses positive text-grounded masks), feature-level TCL loss (incorporates negative masks), area TCL loss (prevents the trivial full-mask solution), and total-variation (TV) smooth regularization (slides 10\u201313).",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        10,
+        11,
+        12,
+        13
+      ],
+      "judge_rationale": "Lists all four objective components with rough roles, but misses specifics: masked image + InfoNCE, L1 area priors (0.4/0.0), and TV applied to dense embeddings.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "question_id": "Q05",
+      "condition": "deck",
+      "answer": "The image-level TCL loss can only consider 'positive' text-grounded masks; the feature-level TCL loss is introduced to incorporate 'negative' masks into the objective (slide 10).",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        10
+      ],
+      "judge_rationale": "Correctly explains image-level TCL handles only positive masks and feature-level adds negative masks, but omits the computational cost motivation and suppression of unrelated/salient regions.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "question_id": "Q06",
+      "condition": "deck",
+      "answer": "There is a trivial solution of generating a full mask independent of text; the area TCL loss prevents this by comparing the expectation of the positive text-grounded mask area against the expectation of the negative text-grounded mask area (slide 11).",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        11
+      ],
+      "judge_rationale": "Identifies the full-mask trivial solution and area TCL's role, but omits L1 distance, the specific priors (0.4 positive, 0.0 negative), and precise mechanism of comparing expectations against priors.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "question_id": "Q07",
+      "condition": "deck",
+      "answer": "A smooth regularization loss via total variation (TV) is introduced, applied on the text-grounded mask using the dense image embedding, to smooth the mask (slide 12).",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        12
+      ],
+      "judge_rationale": "Mentions TV regularization on the mask via dense embedding, but omits that text-described regions are naturally smooth, explicit application to dense embeddings, and the performance-improvement motivation.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "question_id": "Q08",
+      "condition": "deck",
+      "answer": "Not in deck \u2014 the deck only states TCL 'remarkably outperforms previous methods in every dataset' without specific mIoU numbers or the name of the best existing method (slide 15).",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        15
+      ],
+      "judge_rationale": "The deck (slide 15) truly lacks the numerical results; the answer honestly reports this but provides none of the required elements (GroupViT RedCaps 29.4, TCL 37.2, +7.8).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "question_id": "Q09",
+      "condition": "deck",
+      "answer": "Ablation [B] shows that training the grounding decoder without TCL loss does not improve performance (slide 19).",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        19
+      ],
+      "judge_rationale": "Correctly identifies ablation [B] and the conclusion that the decoder alone does not help, but omits all required numbers (53.2, 52.3, 77.4).",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "question_id": "Q10",
+      "condition": "deck",
+      "answer": "Table (a) indicates that TCL loss significantly improves segmentation performance by learning region-text alignment; the deck does not give the exact numeric amount (slide 19).",
+      "grade": 0.5,
+      "slide_grounded": true,
+      "cited_slide_ids": [
+        19
+      ],
+      "judge_rationale": "Partially answers (TCL significantly improves via region-text alignment) but provides none of the required numeric values (61.1, 77.4, +16.3), noting the deck omits them.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "question_id": "Q11",
+      "condition": "deck",
+      "answer": "Not in deck \u2014 the deck does not explain how TCL handles the background class without heuristic post-processing.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No citations; answer statesthe information is not in the deck, which is consistent with the deck contents, but none of the required explanatory elements are provided.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "question_id": "Q12",
+      "condition": "deck",
+      "answer": "Not in deck \u2014 the paper only states that evaluation protocols vary across studies and presents a unified protocol with class integration, rephrasing, dataset-specific hyperparameters, etc. (slide 14); no acknowledged limitation/subjectivity is stated in the deck.",
+      "grade": 0.5,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "No citations; answer correctly notes the deck does not acknowledge subjectivity, but none of the required elements (subjective fairness, Appendix C discussion) are available.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "question_id": "Q01",
+      "condition": "source_paper",
+      "answer": "Existing CL-based methods learn image-text alignment during training but require region-text alignment at test time for segmentation. This alignment-level train-test discrepancy can lead to sub-optimal solutions because the training objective differs from the segmentation requirement.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All three required elements present: image-text alignment training, region-text alignment testing, and sub-optimality from the discrepancy. No citations, but not a deck-visual condition.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "question_id": "Q02",
+      "condition": "source_paper",
+      "answer": "TCL incorporates a text grounding process within contrastive learning: a grounder generates a segmentation mask for the given text, extracts a text-grounded image embedding from the masked region, and applies contrastive learning between the text embedding and the grounded region embedding, maximizing mutual information between text-grounded regions and texts (m\u00b7x^V; x^T). This reformulated CL loss is directly affected by segmentation quality, enabling end-to-end training of the grounder and direct region-text alignment learning.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Contains all elements: mask generation by grounder, region embedding extraction, contrastive learning between region and text embeddings, and end-to-end grounder training.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "question_id": "Q03",
+      "condition": "source_paper",
+      "answer": "A frozen CLIP image encoder provides dense patch-level features, and a trainable grounding decoder converts them into pixel-level embeddings Vs. The mask is computed as the position-wise dot product between the (L2-normalized) text embedding and pixel-level embeddings, passed through a sigmoid with learnable scalars w, b: M_ij = \u03c3(w\u00b7t_j^T V^s_i + b), producing masks for all image-text pairs in the batch.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Includes frozen CLIP encoders, trainable decoder converting to pixel-level embeddings, position-wise dot product with text embedding, and sigmoid formula with learnable scalars.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "question_id": "Q04",
+      "condition": "source_paper",
+      "answer": "Three TCL losses using the generated masks plus a regularization term: (1) image-level TCL loss (LTCLv) - InfoNCE on similarities between text embeddings and text-grounded image embeddings from masked images; (2) feature-level TCL loss (LTCLf) - InfoNCE on masked-average pixel-level embeddings, which suppresses negative masks; (3) area TCL loss (Larea) - L1 loss between area priors and expected mask areas to prevent trivial full-image mask collapse; (4) total variation (TV) smooth regularization on masks and dense embeddings. Final loss L = \u03bbTCL(LTCLv+LTCLf) + \u03bbarea\u00b7Larea + \u03bbtv\u00b7Ltv.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "All four components covered: image-level TCL with masked images and InfoNCE, feature-level TCL with negative mask suppression and InfoNCE, area TCL L1 loss with priors, and total variation regularization.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "question_id": "Q05",
+      "condition": "source_paper",
+      "answer": "The image-level TCL loss alone is insufficient to prevent the model from generating masks for regions not described in the text (e.g., salient regions). Suppressing such negative masks via the image-level loss is infeasible because encoding text-grounded images for every negative pair is too costly. The feature-level TCL loss computes features of negative masks efficiently by mask-averaging pixel-level embeddings, enabling suppression of negative masks.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Covers image-level handling positives only implicitly, explicitly states cost of encoding negative masked images, efficient negative mask handling at feature level, and suppression of unrelated/salient regions.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "question_id": "Q06",
+      "condition": "source_paper",
+      "answer": "With only the image/feature-level TCL losses, the model could collapse into generating a mask for the entire image instead of the target region. The area TCL loss adds priors on mask areas: it penalizes (via L1 distance) the difference between the expected area of positive masks and a positive prior p+ = 0.4 (average text-described area from MaskCLIP on CC3M), and negative masks and prior p\u2212 = 0.0, ensuring masks capture only the text-described region.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "States full-image mask collapse risk, p+=0.4 and p-=0.0 priors, L1 distance, and prevention of trivial collapse.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "question_id": "Q07",
+      "condition": "source_paper",
+      "answer": "Because texts in image-text datasets usually describe salient objects, and the described regions are generally smooth rather than noisy. TV (total variation) regularization on both the mask and pixel-level dense embeddings incorporates this smoothness assumption, improving mask quality and final performance (ablation: \u03bbtv=0 drops VOC20 mIoU from 77.4 to 73.8).",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Covers smoothness assumption for text-described regions, TV on both masks and dense embeddings, and improved mask quality/performance.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "question_id": "Q08",
+      "condition": "source_paper",
+      "answer": "TCL achieves 37.2 average mIoU vs 29.4 for the best existing method, GroupViT (RedCaps checkpoint) \u2014 an improvement of +7.8 mIoU on average, with gains across all 8 datasets.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Correctly identifies GroupViT RedCaps as best existing (29.4), TCL 37.2, and +7.8 improvement.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "question_id": "Q09",
+      "condition": "source_paper",
+      "answer": "In Table 2a, adding only the grounding decoder to the baseline without TCL loss (setting B) slightly decreases VOC20 mIoU from 53.2 (baseline A) to 52.3, showing no improvement; training the decoder with the same CL loss as CLIP pre-training does not enhance localization.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Baseline 53.2, decoder-only 52.3 (slight drop, no improvement), correctly cited table setting.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "question_id": "Q10",
+      "condition": "source_paper",
+      "answer": "In Table 2b, replacing conventional CL loss (D, 61.1 mIoU) with the full TCL loss (C) improves VOC20 mIoU from 61.1 to 77.4, a gain of +16.3 mIoU.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Conventional CL 61.1, TCL 77.4, improvement +16.3 mIoU all present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "question_id": "Q11",
+      "condition": "source_paper",
+      "answer": "TCL's region-level alignment learning allows the model to learn, in a data-driven manner from image-text pairs, the ability to distinguish background regions, so the background class can be handled without heuristic post-processing (e.g., thresholding) that previous methods like MaskCLIP and ReCo rely on.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Learns region-level alignment, data-driven background distinction, and no heuristic thresholding needed \u2014 all elements present.",
+      "status": "ok"
+    },
+    {
+      "paper_id": "20978",
+      "deck_id": "20978_AUTHOR",
+      "question_id": "Q12",
+      "condition": "source_paper",
+      "answer": "The paper acknowledges that while it aims for a fair comparison, defining fair conditions can be subjective \u2014 e.g., choices about dataset scale and refinement methods \u2014 so it provides further results and discussion in Appendix C.",
+      "grade": 1.0,
+      "slide_grounded": false,
+      "cited_slide_ids": [],
+      "judge_rationale": "Subjectivity of fair conditions, Appendix C discussion, and mention of dataset scale and refinement methods are all included.",
+      "status": "ok"
+    }
+  ],
+  "provenance": {
+    "git_sha": "a4f2c81",
+    "timestamp": "2026-12-05T23:17:13.560181Z",
+    "model_roles": {
+      "reference_extraction": "deepseek-v4.1-flash",
+      "verification": "glm-5.3-flash",
+      "evidence_judge": "deepseek-v4.1-flash",
+      "slide_qa": "glm-5.3-flash",
+      "answer_judge": "glm-5.3-flash",
+      "visual": "deepseek-v4.1-flash"
+    },
+    "primary_model": "glm-5.3-flash",
+    "prompt_versions": {
+      "reference_extraction": "claims-0.1.0",
+      "verification": "verify-0.1.0"
+    },
+    "reference_content_hash": "8d7a3eb38c80158459fe4217383d042303a362a16a945260002527cc85f1c1d5",
+    "reference_reviewer": {
+      "reviewer_id": "verification_agent/a4f2c81",
+      "review_date": "2026-12-05",
+      "decision": "approved",
+      "notes": "Agent-verified (verify-0.1.0); checks: verbatim, counts, profiles, dedup, entailment, QA, prereqs. Actions: ['none']"
+    },
+    "reference_review_status": "verified",
+    "deck_id": "20978_AUTHOR",
+    "profile_id": "UG30"
+  }
+}
