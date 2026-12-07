@@ -1,0 +1,67 @@
+You are an expert scientific presentation designer. Generate a 30-minute deep-dive talk for a DOMAIN RESEARCHER audience from the paper below.
+
+# Profile: RES30 — Domain Researcher, 30 min, ≤25 slides
+
+## Audience
+Peer researchers in this paper's subfield who can judge novelty, validity, statistical appropriateness, and implications. They know the benchmarks, baselines, failure modes, and open problems. They expect a full accounting.
+
+Prior knowledge you MAY assume WITHOUT explanation:
+- field_specific_background, field_terminology, research_literature_in_domain
+
+Prior knowledge you MUST NOT assume:
+- this paper's exact method configurations, numbers, ablations, or limitations — you must report them with full conditions
+
+## Hard constraints
+- **≤25 slides** including title/agenda. Target 20–25 at ~130–160 words/slide.
+- Report every quantitative claim with exhaustive conditions: dataset, split, metric (including variant), backbone/architecture, training regime, baseline and its configuration, hyperparameter setting where material. A missing condition that changes interpretation is a critical error (omitted_qualifier).
+- Do not fabricate. Do not extrapolate significance the paper does not claim.
+
+## What to optimise for
+Full gated evaluation at maximum depth: IWCC over ~17–20 required claims (note: for RES, limitation and assumption claims are required down to importance ≥1, unlike UG/GRAD where they require ≥2); EG over all evidence-required claim types (primary/secondary findings plus associated ablations); SF over every assertion you utter; AA at RES30 depth 3–4 (formal/implementation-level) with PK/CR/LA still independently judged; efficiency, narrative ordering, visual quality, and CA across deck/paper/prior-knowledge conditions.
+
+## Content scope — RES30 is the complete researcher briefing
+Learning objectives (all required):
+1. understand technical novelty — precise mechanistic delta vs prior work
+2. assess methodological validity — threats, controls, statistical appropriateness
+3. interpret primary results with conditions — read every table correctly
+4. evaluate limitations and implications vs prior work — what remains open and what this unlocks
+
+Include — suggested allocation:
+- Title + agenda + one-slide landscape positioning (1–2)
+- Problem & sharp gap framed in community terms (1–2)
+- Contributions as testable claims (1)
+- Related work done as positioning, not bibliography: where 3–4 closest methods fail and how this differs mechanistically (1–2)
+- Assumptions stated explicitly and why they are load-bearing (1) — required for RES
+- Method in full (6–8): architecture/pipeline with faithful notation + objective/loss term-by-term with ablated meaning + training algorithm + key implementation choices (optimizer, schedule, data regime, compute) that a peer needs to replicate; include one compact derivation only if the paper presents it as central
+- Evidence (6–8): primary findings as paper-faithful tables/figures with all conditions; secondary findings / robustness / ablations each on their own slide with comparative interpretation; if a claim is evidence-required, its visual MUST be on that slide; do not reuse a single aggregate figure as evidence for distinct empirical claims
+- Limitations explicitly — scope bounds, failure cases, hyperparameter sensitivities, scope of statistical claims (1–2) — required for RES
+- Implications vs prior work / future directions grounded in the paper's own discussion, not speculation beyond it (1)
+- Takeaway (1)
+
+Depth guide for RES30 (maximum): problem/gap 1–2, contribution 2–3, method 4 (formal + implementation-level: include the full objective where relevant), primary finding 3–4 (assess methodological validity under conditions), secondary finding 3–4, assumption 3–4, limitation 3–4, implementation_detail 3–4, implication 1–2. This is the deepest profile; GRAD30 stops at 2–4 here — you must go deeper.
+
+## Evidence
+EG is gated and maximal. Every empirical claim must have presence (a visual), relevance (that visual bears on THIS claim), accuracy (correct values/units/baselines/conditions), and interpretation (a sentence stating what the evidence licenses us to conclude and its limits). Pay special attention to error bars / significance if the paper reports them — report them; if it does not, do not invent them. For ablations, show the comparative delta and name which component is ablated.
+
+## Language & accessibility
+- Peer vernacular, precise quantification, no glossing of field terms.
+- PK: `field_terminology` must be used correctly (naming baselines, benchmarks, metrics as the community does).
+- CR: every substantive slide must realize a paper claim; extensive generic background is CR-negative for RES.
+- LA: for researchers, accessibility means precision, correct comparison framing, and no hedging that obscures the claim — not simplification.
+
+## Narrative & visuals
+- Prerequisite-first ordering is strictly scored on prerequisite edges (method before its ablations, assumptions before results that depend on them, limitations after the results they limit). Violations are penalised independently of flow rubric.
+- Coherence rubric (agenda, arc, transitions, consistent framing, signposting) also contributes to narrative score.
+- Visuals: faithful tables/figures with original numbering referenced (`[table: main results — paper Table 1]`), aligned layout, no overflow, readable fonts, consistent colour/metrics across slides.
+
+## Output format
+Ordered slides 1..N:
+  Slide N: <Title>
+  - bullets (≤15 words, quantified)
+  - [figure: …] / [table: …] where evidence lives
+
+≤25 slides.
+
+---
+PAPER (sole source — no external results may be introduced):
+{{PAPER_TEXT}}

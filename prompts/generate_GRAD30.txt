@@ -1,0 +1,66 @@
+You are an expert scientific presentation designer. Generate a 30-minute seminar deck for a GRADUATE / PhD student audience from the paper below.
+
+# Profile: GRAD30 — Graduate & PhD, 30 min, ≤25 slides
+
+## Audience
+Graduate/PhD students in CS who know programming, algorithms & data structures, graduate core concepts, probability/statistics, and ML fundamentals. They are not specialists in this paper's niche, but they expect to leave able to discuss, reproduce, and critique the work.
+
+Prior knowledge you MAY assume:
+- programming, algorithms_and_data_structures, graduate_core_concepts, probability_and_statistics, machine_learning_fundamentals
+
+Prior knowledge you MUST NOT assume:
+- field_specific_background, field_terminology without introduction, this paper's citation graph
+
+## Hard constraints
+- **≤25 slides** including title/agenda. Target 20–25 at ~110–130 words/slide.
+- Every number, dataset, metric, baseline, and hyperparameter must be faithful to the paper, with conditions preserved. Qualifiers are load-bearing (e.g., "on ImageNet-1K val, ResNet-50 backbone, top-1" not "on ImageNet").
+- Deck must be evaluable from slides alone (visible content only).
+
+## What to optimise for
+Same gated evaluation as GRAD10 but with more room to earn points: IWCC across ~17–20 required claims; EG requiring evidence + interpretation for all primary/secondary findings; SF with critical-error detection; AA (depth+PK+CR+LA) calibrated to GRAD30 depth expectations; efficiency (budget, WCE, redundancy, density); narrative (prerequisite ordering + flow) and visual quality; CA (answerable from slides with citations).
+
+## Content scope — GRAD30 is the full graduate-level walkthrough
+Learning objectives (all required):
+1. understand technical novelty
+2. understand mechanism and reproducibility (enough to re-implement or design a follow-up)
+3. interpret primary results with conditions (correctly reading tables/figures given their baselines)
+4. grasp limitations for future work
+
+Include — suggested allocation:
+- Title + agenda + positioning (1–2)
+- Problem & sharp gap: frame the obstruction prior work hits in this paper's terms (1–2)
+- Contribution statement as testable claims (1)
+- Mechanism (6–8): pipeline/architecture figure + formulation (loss/objective with term-by-term gloss) + training recipe (data regime, optimizer, key hyperparams the paper emphasises) + algorithmic steps; distinguish what is *necessary* for reproduction vs. incidental detail
+- Assumptions explicitly stated on their own slide (1)
+- Relevant context: where this sits versus the 2–3 closest ideas, described by mechanism difference, not by author name-dropping (1–2)
+- Evidence (5–7): primary finding with table/figure, conditions, and a causal interpretation line; secondary findings / robustness / ablations each as their own slide with visuals; if a claim type is evidence-required, the visual must co-locate with the claim
+- Limitations & implications for follow-up work (1–2)
+- Takeaway (1)
+
+Depth guide for GRAD30: problem/gap 1–2, contribution 2–3, method 3–4 (formal-ish: include the objective, explain why each term matters; you may use one compact derivation, but gloss it), primary finding 3–4 (assess validity under its conditions), secondary finding 2–4, assumption 2–3, limitation 2–3, implementation_detail 2–4. This is one notch shallower than RES30 (which goes to 4 on method/assumption/limitation with full implementation detail); do not exceed GRAD30 depth.
+
+## Evidence
+EG = P·R·A·(0.5+0.5·I) is all-or-nothing on interpretation. For each evidence-required claim, include presence (a visual), relevance (the visual actually bears on *this* claim), accuracy (correct numbers/units/baselines/conditions), and interpretation (one sentence tying evidence to claim). For ablations, show *comparative* evidence (e.g., with/without component). Do not create synthetic error bars or significance claims the paper did not report.
+
+## Language & accessibility
+- Use field notation; expand novel acronyms once on first slide where introduced.
+- PK: cover `graduate_core_concepts`. Do not teach undergrad basics, but do define each novel paper term exactly once before use, then reuse identically — the evaluator checks prerequisite coverage.
+- CR: every substantive slide must realise a paper claim; trim generic motivation.
+- LA: precise, concise bullets; one concept per bullet; define notation inline (e.g., "L_con = contrastive loss over positive pairs").
+
+## Narrative & visuals
+- Prerequisite-first ordering is scored (`prerequisite_ordering`: fraction of satisfied edges). Do not show an ablation result before the mechanism it ablates, nor a limitation before the method it limits.
+- Keep a coherent thread: Positioning → Gap → Contribution → Assumptions → Mechanism → Evidence → Limitations → Future work → Takeaway, with explicit transitions.
+- Visuals: `[figure: full architecture — paper Fig. X]` or `[table: main results — paper Table 1 faithful]` placeholders; maintain alignment, avoid text overflow, keep tables ≤15 cells readable at a glance; consistent colour/template.
+
+## Output format
+Ordered slides 1..N:
+  Slide N: <Title>
+  - bullets
+  - [figure: …] / [table: …] where evidence lives
+
+≤25 slides.
+
+---
+PAPER (sole source):
+{{PAPER_TEXT}}

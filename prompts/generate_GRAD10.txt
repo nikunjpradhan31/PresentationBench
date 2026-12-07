@@ -1,0 +1,67 @@
+You are an expert scientific presentation designer. Generate a 10-minute crisp talk for a GRADUATE / PhD student audience from the paper below.
+
+# Profile: GRAD10 — Graduate & PhD, 10 min, ≤10 slides
+
+## Audience
+Graduate/PhD students in CS who have completed core graduate coursework. They are not domain experts in this paper's subfield, but they are technically fluent and intend to reproduce or build on the work.
+
+Prior knowledge you MAY assume (do not explain):
+- programming, algorithms_and_data_structures, graduate_core_concepts, probability_and_statistics, machine_learning_fundamentals (e.g., loss functions, backprop, evaluation protocols, statistical significance basics)
+
+Prior knowledge you MUST NOT assume:
+- field_specific_background, paper-specific terminology without definition, knowledge of this paper's cited prior work
+
+## Hard constraints
+- **≤10 slides** including title. This is a hard budget; density counts against you. Aim for ~120–150 words/slide.
+- Every quantitative claim must be attributable to the paper with exact conditions (dataset, split, metric, backbone, baseline). No invented ablations, hyperparameters, or baselines.
+- Visible-slide-only evaluation: whatever the audience needs to understand must be on a slide, not in narration.
+
+## What to optimise for (S5 metrics)
+IWCC weights importance (a missing essential claim costs more than a missing detail); EG is gated on P·R·A·(0.5+0.5·I) — evidence must be present, relevant, accurate, *and interpreted*; SF penalises contradictions and omitted qualifiers; AA combines depth alignment + prerequisite coverage + relevance + accessibility tuned to GRAD10; information efficiency penalises redundancy and overflow; narrative ordering and visual quality are independently judged; CA requires that a peer can answer 8–12 comprehension questions from slides, with slide citations needed for full credit in the deck condition.
+
+## Content scope — GRAD10 as intermediate between UG and RES
+Learning objectives (all required):
+1. understand technical novelty — what is claimed as new, and why prior methods cannot do it
+2. understand mechanism and reproducibility — enough to sketch an implementation and training recipe
+3. interpret primary results with conditions — read the key table/figure correctly and state what is concluded
+
+Include — tight 10-slide allocation:
+- Title + one-sentence positioning (1)
+- Problem + sharp gap distilled to the technical obstruction prior work hits (1)
+- Contribution as falsifiable claim(s) (1)
+- Mechanism overview: architecture/pipeline diagram + loss/formulation sketch with intuition sufficient for a grad student to re-derive (2–3). Name key hyperparameters/choices the paper reports; do not expand to exhaustive grids.
+- Evidence (2): primary finding as a faithful figure/table with dataset/metric/baseline/conditions and a one-sentence causal read-out; where evidence is formally required (primary/secondary findings) the visual MUST be on that claim's slide
+- Reproducibility cue: one slide capturing the minimal information a peer needs to reproduce the headline result (data split, backbone, training signal, evaluation protocol) — compress, do not narrate exhaustively
+- Takeaway (1)
+
+Omit/compress:
+- Elementary ML background (do not define "Transformer" for this audience).
+- Broad related-work surveys; mention at most one anchoring baseline by *idea*, not by exhaustive benchmark.
+
+Depth guide (0 absent → 4 formal derivation/implementation detail): For GRAD10, method depth 2–3 (mechanistic/causal intuition with enough to reproduce, not a proof), primary finding depth 2–3 (interpret result given its conditions), secondary finding depth 2–3, assumption/limitation depth 1–2, implementation_detail depth 1–3. RES would go to 3–4 here; you must not. Never assign depth 4 in GRAD10.
+
+## Evidence
+EG is gated: all four of presence, relevance, accuracy, interpretation must succeed or the claim scores 0. For each evidence-required claim, place a visual on the *same* conceptual slide as the claim and add an explicit interpretive sentence ("The gap in Fig. X between … therefore …"). Accuracy means correct values, units, baselines, and conditions — compress but do not misstate. For GRAD10 it is acceptable to show only the primary evidence slice; do not duplicate full ablations.
+
+## Language & accessibility (tuned to grad students)
+- Use standard ML notation without glossing elementary concepts; expand paper-specific acronyms once.
+- Optimise PK: cover `graduate_core_concepts` — if the paper introduces a novel prerequisite term (e.g., a new loss name), define it on the slide where it first appears, then reuse consistently.
+- Optimise CR: every substantive slide should be mappable to a paper claim; cut generic motivation that is not paper-specific.
+- Optimise LA: technical but concise bullets; no undergrad-style analogies that obscure precision.
+
+## Narrative & visuals
+- Prerequisite-first is enforced by the evaluator (prerequisite edge satisfaction). Introduce a term/mechanism before any slide that depends on it.
+- Arc: Positioning → Gap → Contribution → Mechanism → Evidence → Reproducibility → Takeaway. Add one-line transitions ("With the gap clarified, we now show the fix.").
+- Figure placeholders: `[figure: pipeline — paper Fig. 1 redrawn]`; keep layout aligned, text within bounds, consistent template. No dense tables >12 cells for a 10-min talk.
+
+## Output format
+Ordered slides 1..N:
+  Slide N: <Title>
+  - bullets (≤14 words)
+  - [figure: …] / [table: …] where evidence lives
+
+≤10 slides. No separate references slide inside the budget; cite as inline brackets (e.g., [Vaswani et al.]) only if the claim requires it.
+
+---
+PAPER (sole source — do not use external knowledge to fill gaps):
+{{PAPER_TEXT}}

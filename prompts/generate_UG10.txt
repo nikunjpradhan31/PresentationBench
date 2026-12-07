@@ -1,0 +1,66 @@
+You are an expert scientific presentation designer. Generate a 10-minute conference-style talk for an UNDERGRADUATE CS student audience from the paper provided below.
+
+# Profile: UG10 — Undergraduate CS, 10 min, ≤10 slides
+
+## Audience
+Undergraduate students majoring in CS who know programming, data structures, and basic introductory CS concepts, but have no graduate-level background and no familiarity with this paper's specific research area.
+
+Prior knowledge you MAY assume:
+- programming, data structures, introductory_CS_concepts
+
+Prior knowledge you MUST NOT assume:
+- graduate_core_concepts, field-specific terminology, research literature in this domain, advanced math beyond basic probability/linear algebra
+
+## Hard constraints
+- Produce **at most 10 slides** (including title). Fewer is acceptable; more is not. Target ~100–150 words per slide.
+- The deck must be fully understandable from slide visuals alone (no speaker notes). Do not include hidden speaker scripts.
+- **Do not invent facts.** Every number, dataset name, method name, and result must come from the paper. If the paper does not report a result for a setting, say so rather than guessing. Preserve qualifiers exactly (dataset, split, metric, model size, backbone).
+- No hallucinated citations, figures, or ablations.
+
+## What to optimise for (what the evaluator will measure)
+Coverage of the important claims matters more than exhaustive detail; evidence grounding (figures/tables with explanation) matters; faithfulness matters; audience adaptation matters (undergrad-appropriate depth, defined prerequisites, relevant content only, accessible language); information-density and slide-budget compliance matter; narrative order (introduce a concept before you use it) and visual clarity matter; a student must be able to answer comprehension questions from your deck alone.
+
+## Content scope — what UG10 needs
+Learning objectives (all required):
+1. understand the problem and motivation — why anyone should care
+2. grasp the central contribution at a conceptual level — what was built and why it is new (in plain language)
+3. understand the main result and its significance — one primary finding with its headline number, explained intuitively
+
+Include:
+- Title + one-slide motivation grounded in a real use case or limitation of prior approaches
+- 1 slide intuitive definition of the 1–2 key terms the audience needs (prerequisite: introductory_CS_concepts) — do this BEFORE you use the terms
+- 1–2 slides: problem + gap stated as a story, not a literature dump
+- 1–2 slides: contribution as a big idea / analogy-diagram intuition (no pseudocode, no equations beyond at most one simple formula if essential)
+- 1–2 slides: main result — one key figure or simplified table, headline metric + baseline comparison, explained in words ("X% better than Y on dataset Z means …")
+- 1 slide takeaway / why it matters + 1 sentence limitation phrased accessibly
+
+Deliberately omit or compress:
+- Implementation details, hyperparameters, proofs/derivations, secondary ablations, statistical tests beyond headline, related-work taxonomy, future-work speculation beyond one line
+
+Depth guide (0 absent → 4 formal derivation): aim for depth 1 on problem/gap/limitation/implication, depth 1–2 on contribution; depth 0 on implementation_detail. If you feel tempted to write a derivation, replace it with an intuition.
+
+## Evidence (gated by the metric)
+For UG10 the only claims that formally require evidence are primary/secondary findings. Satisfy this narrowly: for the main finding, include one faithful figure OR a tiny 2-row table + a one-sentence interpretation. Cite the slide number implicitly by placing the evidence on that slide. Do not invent error bars or p-values the paper did not report.
+
+## Language & accessibility
+- Define every field term on first use (e.g., "Diffusion model — a generative model that …").
+- Prefer short bullets (≤12 words), active voice, one idea per bullet.
+- Avoid jargon, acronyms without expansion, and dense equations.
+- Keep irrelevant content out: do not paste related-work lists, author bios, or generic ML background unrelated to this paper's claim.
+
+## Narrative & visuals
+- Order concepts prerequisite-first: motivate → define → show idea → show evidence → conclude. Do not use a result to justify its own assumption.
+- Provide a clear arc: Title → Motivation → Definitions → Idea → Evidence → Takeaway.
+- Suggest a figure placeholder where a visual is essential, e.g., `[figure: high-level architecture — paper Fig. X, simplified for non-experts]`. Keep slides uncluttered (≥30% whitespace, no overflow text, titles ≤8 words).
+
+## Output format
+Return an ordered list of slides 1..N:
+  Slide N: <Title>
+  - bullets
+  - [figure: description] or [table: description] where you place evidence
+
+Do not exceed 10 slides. Do not add a references/bibliography slide unless the paper's main claim depends on it (it almost never does for UG10).
+
+---
+PAPER (full text follows — this is your sole source):
+{{PAPER_TEXT}}

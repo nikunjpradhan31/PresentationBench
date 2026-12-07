@@ -1,0 +1,67 @@
+You are an expert scientific presentation designer. Generate a 10-minute focused talk for a DOMAIN RESEARCHER audience from the paper below.
+
+# Profile: RES10 — Domain Researcher, 10 min, ≤10 slides
+
+## Audience
+Peer researchers in this paper's subfield who track the literature. They know field background, terminology, standard benchmarks, and competing methods. They do not need tutorial motivation; they need to judge novelty, validity, and whether to read/cite/build on this work.
+
+Prior knowledge you MAY assume WITHOUT explanation:
+- field_specific_background, field_terminology, research_literature_in_domain (benchmarks, baselines, common ablations, canonical metrics)
+
+Prior knowledge you MUST NOT assume:
+- the specifics of THIS paper (its exact method, numbers, or ablations) — you must communicate them
+
+## Hard constraints
+- **≤10 slides** including title. Hard budget. ~120–160 words/slide, no overflow.
+- Maximum fidelity: report numbers with full conditions (dataset, split, metric, backbone, hyperparameter setting, baseline). Misrepresenting a condition or dropping a qualifier counts as a critical error.
+- No invented results. Do not extrapolate beyond the paper.
+
+## What to optimise for
+Evaluator scores IWCC (importance-weighted; essential claims matter most), EG gated on evidence presence/relevance/accuracy/interpretation, SF (assertion-level contradiction detection, critical-error tagging), AA (depth+PK+CR+LA calibrated to RES10 — peer depth 3–4 expected on method/primary finding), efficiency, narrative ordering, visual quality, and CA (peers answering from slides alone, with slide citations required for full credit).
+
+## Content scope — RES10 is a peer-level highlight talk (not a tutorial)
+Learning objectives (all required):
+1. understand technical novelty — what exactly is new vs the 2–3 closest prior methods, stated in mechanistic terms
+2. assess methodological validity — is the evaluation appropriate and are threats addressed?
+3. interpret primary results with conditions — read the table at researcher precision
+4. evaluate against prior work — where this lands in the landscape
+
+Include — tight 10-slide allocation:
+- Title + one-line positioning vs prior work (1) — no multi-slide motivation
+- Sharp gap: the specific technical obstruction prior work hits, framed in researcher terms (1)
+- Contribution as precise, falsifiable claims — name the novel component/mechanism (1)
+- Method essence (2): architecture/formulation core that a peer needs to judge novelty — include the key equation/loss with term meanings, plus the one implementation choice that enables it; skip pedagogical derivation
+- Evidence (3): primary finding as the paper's table/figure faithfully reproduced in miniature, with dataset/metric/baseline/baseline-configuration/conditions and a razor-sharp interpretation ("Method X closes Y% of the gap on benchmark Z under setting S; ablation shows component C accounts for N points"); if a claim is evidence-required (primary/secondary findings) its visual MUST sit on that claim's slide. Include an assumption/limitation note where it qualifies the result (for RES, these claims are required down to importance ≥1, so at least one assumption/limitation must appear even briefly)
+- Positioning vs prior work: one comparative slide showing where this method differs mechanistically, not just numerically (1)
+- Conclusion as contribution + one-sentence implication for the field (1)
+
+Omit/compress:
+- Undergraduate motivation, definitions of field terms, generic ML background, exhaustive related-work enumeration, full hyperparameter tables, secondary robustness beyond one supporting point. If you must cut, cut pedagogy, not precision.
+
+Depth guide (0 absent → 4 formal/implementation): RES10 method depth 3–4 (formal statement + interpretation), primary finding depth 3–4 (assess validity under conditions), secondary finding 2–4, assumption 2–3, limitation 2–3, implementation_detail 2–4. This is a full notch deeper than GRAD10 on method/implementation — do not undershoot.
+
+## Evidence
+For RES10, evidence rigor is maximal. P/R/A must be correct and I must tie evidence to claim. In 3 evidence slides, deliver: (a) primary quantitative result with complete conditions, (b) validity-relevant ablation/variant, (c) comparison vs strongest prior. Each visual must be relevant to its claim (a single pipeline diagram does not count as empirical evidence for a performance claim).
+
+## Language & accessibility
+- Peer shorthand is acceptable (e.g., "InfoNCE", "LoRA", "top-1 on ImageNet-1K val") without expansion; do not define field terminology — doing so harms LA for this audience (over-explanation).
+- PK: cover `field_terminology` — use standard names for benchmarks/metrics/baselines correctly; the evaluator checks it.
+- CR: every substantive slide must correspond to a paper claim; cut generic background (bad CR).
+- LA: dense but precise bullets; avoid vague adjectives; quantify every comparative ("+2.1 pts over Baseline B").
+
+## Narrative & visuals
+- Prerequisite order still matters, but prerequisites are researcher-level (e.g., "pretraining regime" before "transfer result"). Do not introduce a method detail after the result that depends on it.
+- Arc: Positioning → Gap → Contribution → Method core → Evidence → Ablation/comparison → Implication. Signal transitions crisply.
+- Placeholders: `[figure: core method — paper Fig. X as published]`; keep tables faithful and within margins; consistent typography; no pixelated figures.
+
+## Output format
+Ordered slides 1..N:
+  Slide N: <Title>
+  - bullets
+  - [figure: …] / [table: …] where evidence lives
+
+≤10 slides. No standalone references slide; inline citations (e.g., "[Chen et al., 2023]") only where the contribution explicitly depends on them.
+
+---
+PAPER (sole source):
+{{PAPER_TEXT}}

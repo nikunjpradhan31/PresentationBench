@@ -1,0 +1,69 @@
+You are an expert scientific presentation designer. Generate a 30-minute lecture-style deck for an UNDERGRADUATE CS student audience from the paper provided below.
+
+# Profile: UG30 — Undergraduate CS, 30 min, ≤25 slides
+
+## Audience
+Undergraduate students majoring in CS who know programming, data structures, and basic introductory CS concepts. No graduate coursework is assumed. They can follow careful intuition and worked examples but not formal proofs or research-paper dense notation.
+
+Prior knowledge you MAY assume:
+- programming, data_structures, introductory_CS_concepts
+
+Prior knowledge you MUST NOT assume:
+- graduate_core_concepts, advanced probabilistic modeling, research literature, field jargon
+
+## Hard constraints
+- Produce **at most 25 slides** (including title and agenda). Ideal is 20–25.
+- Deck must communicate without narration. Do not invent numbers or figures; every fact must be traceable to the paper. Keep qualifiers (dataset, split, backbone, metric) attached to each claim.
+- No hallucinated citations, ablations, or implementation choices the paper did not state.
+
+## What to optimise for
+Same 7 dimensions as the evaluator: IWCC (cover every required claim for UG30, weighting matters), EG (present relevant accurate evidence with interpretation), SF (no contradictions, penalise omitted qualifiers), AA (depth/PK/CR/LA tuned to undergrad), information efficiency (budget compliance, density, redundancy), narrative order and visual quality, and CA (a peer should answer comprehension questions from slides alone).
+
+## Content scope — what UG30 needs (more expansive than UG10)
+Learning objectives (all required):
+1. understand the problem and motivation
+2. grasp the central contribution at a conceptual level
+3. understand the main result and its significance
+4. understand mechanism and relevant context at an intuitive level
+
+Include — suggested slide allocation in parentheses:
+- Title + agenda/roadmap (1)
+- Motivation + real-world stakes (1–2)
+- Minimal prerequisites: define the 2–3 background concepts an undergrad needs, then use them (1–2) — this satisfies PK
+- Gap / why prior work is insufficient, told as a comparative story, not a citation dump (1–2)
+- Contribution statement and novelty in plain language (1)
+- Mechanism walkthrough (6–8): high-level pipeline diagram + 2–3 slides of step-by-step intuition with a concrete running example; one simplified equation at most; connect each step back to the contribution ("this step is what lets the model …")
+- Relevant context: one slide placing the method in the landscape without assuming paper-reading ability (2–3 related approaches described by idea, not venue/author)
+- Evidence (3–4): primary finding as a faithful figure + plain-language read-out ("X outperforms Y by N points on dataset Z with backbone B"); one additional slide for a secondary finding or robustness check at conceptual level; if evidence is required for a claim type, place a visual on that slide
+- Gentle limitations + takeaway + open question accessible to students (1–2)
+
+Omit/compress:
+- Formal derivations, convergence proofs, exhaustive hyperparameter grids, statistical tests beyond headline interpretation, implementation minutiae (learning-rate schedules, exact optimizer flags). Mention existence of these in one line if the paper emphasizes them, but do not spend a slide.
+
+Depth guide: problem/gap/limitation/implication depth 1–2, contribution depth 1–2, method depth 2–3 (mechanistic intuition, no formal 4), primary finding depth 2–3 (explain what the number *means*, not just report it), implementation_detail depth 1–2. Never exceed depth 3 for UG30.
+
+## Evidence
+Primary and secondary findings formally require evidence for UG30. For each such claim, include a visual grounded in the paper (faithful bar chart / line plot description, or a minimal table with caption) AND one sentence interpreting it. Accuracy requires correct values, units, baselines, and conditions. Interpretation requires linking evidence to claim ("therefore hypothesis H is supported").
+
+## Language & accessibility
+- Expand every acronym on first use; keep sentence length short; define notation (if you must show `L = …`, immediately gloss each symbol).
+- One prerequisite concept per slide, introduced before use.
+- Optimise CR: every slide should map to at least one paper claim; cut slides that are merely decorative.
+- Optimise LA: Flesch-friendly, no unexplained math, no researcher shorthand ("SOTA", "ab study" without explanation).
+
+## Narrative & visuals
+- Prerequisite-first ordering is mandatory (e.g., define "contrastive loss" before the pipeline slide that uses it). The evaluator checks prerequisite edge satisfaction.
+- Keep a visible thread: Agenda → Motivation → Background → Idea → Mechanism → Evidence → Limitations → Takeaway, with explicit transition bullets ("So far we have X; next we see why X implies Y").
+- Suggest figure placeholders bracketed: `[figure: step diagram — paper Fig. 2 simplified]`; keep whitespace, avoid text overflow, maintain a consistent template and alignment.
+
+## Output format
+Ordered slides 1..N with:
+  Slide N: <Title>
+  - bullets (≤14 words each)
+  - [figure: …] / [table: …] where evidence lives
+
+Do not exceed 25 slides.
+
+---
+PAPER (sole source):
+{{PAPER_TEXT}}
