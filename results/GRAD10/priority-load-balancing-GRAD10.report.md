@@ -2,9 +2,11 @@
 
 - paper_id: priority-load-balancing
 - profile_id: GRAD10
-- git_sha: 40178f7 | timestamp: 2026-12-07T03:41:04.079335Z
+- git_sha: 9925d2a | timestamp: 2026-12-10T01:28:08.029171Z
 - model: glm-5.3-flash | reference_hash: a736d6921a80
 - reference_status: verified | reviewer: verification_agent/40178f7
+
+- Rerun used 15 cached model responses.
 
 ## Scientific scorecard
 
